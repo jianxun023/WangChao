@@ -1,0 +1,79 @@
+[
+  {
+    "step": 0,
+    "rank": 128,
+    "smallest_singular_value": 0.4626878353181613,
+    "largest_singular_value": 1.0448004298730802,
+    "minimum_qr_diagonal": 0.7992747121131597
+  },
+  {
+    "step": 50,
+    "rank": 128,
+    "smallest_singular_value": 0.10584292463359132,
+    "largest_singular_value": 3.610326916172916,
+    "minimum_qr_diagonal": 0.29564563053872944
+  },
+  {
+    "step": 100,
+    "rank": 128,
+    "smallest_singular_value": 0.07971617137308598,
+    "largest_singular_value": 3.9139855467015168,
+    "minimum_qr_diagonal": 0.2590998910873192
+  },
+  {
+    "step": 150,
+    "rank": 128,
+    "smallest_singular_value": 0.06492639530236255,
+    "largest_singular_value": 4.123549002689912,
+    "minimum_qr_diagonal": 0.247828320523588
+  },
+  {
+    "step": 200,
+    "rank": 128,
+    "smallest_singular_value": 0.05887851918967738,
+    "largest_singular_value": 4.272035895634395,
+    "minimum_qr_diagonal": 0.24124600766613677
+  },
+  {
+    "step": 250,
+    "rank": 128,
+    "smallest_singular_value": 0.05357093348678304,
+    "largest_singular_value": 4.386049928383248,
+    "minimum_qr_diagonal": 0.23977081735986613
+  },
+  {
+    "step": 300,
+    "rank": 128,
+    "smallest_singular_value": 0.05014699903441763,
+    "largest_singular_value": 4.487162137341665,
+    "minimum_qr_diagonal": 0.23662922272916204
+  },
+  {
+    "step": 350,
+    "rank": 128,
+    "smallest_singular_value": 0.048062850477394996,
+    "largest_singular_value": 4.568087731874673,
+    "minimum_qr_diagonal": 0.23393167006751708
+  },
+  {
+    "step": 400,
+    "rank": 128,
+    "smallest_singular_value": 0.04677184674198089,
+    "largest_singular_value": 4.6268850536343615,
+    "minimum_qr_diagonal": 0.23203116968175358
+  },
+  {
+    "step": 450,
+    "rank": 128,
+    "smallest_singular_value": 0.045965374664158114,
+    "largest_singular_value": 4.6674809671273,
+    "minimum_qr_diagonal": 0.23077884851216385
+  },
+  {
+    "step": 500,
+    "rank": 128,
+    "smallest_singular_value": 0.04539162061644866,
+    "largest_singular_value": 4.698289840478424,
+    "minimum_qr_diagonal": 0.22986564613543595
+  }
+]

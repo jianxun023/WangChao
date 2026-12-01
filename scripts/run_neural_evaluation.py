@@ -57,7 +57,7 @@ def freeze_selection():
     return destination,selection
 
 
-def prepare_full_sources(data):
+def prepare_full_sources(data,etas=None):
     R,Rb=data["R"],data["Rb"]
     Rbi=la.solve_triangular(Rb,np.eye(len(Rb)))
     eigen,vec=la.eigh(data["K"])
@@ -65,7 +65,7 @@ def prepare_full_sources(data):
              "curl":np.sqrt(np.maximum(eigen,0.))[:,None]*vec.T,
              "trace":Rb@data["J"].T}
     caches=[]
-    for er,ei in TEST:
+    for er,ei in (TEST if etas is None else etas):
         eta=complex(er,ei);items=[]
         for a,c in ((1.,1.),(2.,16.)):
             L=a*data["K"]-c*eta*data["M"]-1j*data["B"]
@@ -77,7 +77,7 @@ def prepare_full_sources(data):
     return Rbi,factors,caches
 
 
-def evaluate_sources_cached(P,data,Rbi,factors,caches):
+def evaluate_sources_cached(P,data,Rbi,factors,caches,probes=None):
     rows=[]
     R,Rb=data["R"],data["Rb"]
     for cache in caches:
@@ -96,6 +96,15 @@ def evaluate_sources_cached(P,data,Rbi,factors,caches):
                 row[f"source_{j}_{name}_denominator"]=denom
                 row[f"source_{j}_{name}_relative_error"]=absolute/denom if denom>1e-14 else None
                 if name=="X":relative.append(absolute/denom)
+            if probes is not None:
+                EX=R@error;SX=R@item["S"]@Rbi
+                EP=EX@probes;SP=SX@probes
+                EC=EX-EP@probes.T;SC=SX-SP@probes.T
+                for name,numerator,denominator in (("probe",norm2(EP),norm2(SP)),
+                                                     ("probe_complement",norm2(EC),norm2(SC))):
+                    row[f"source_{j}_{name}_absolute_error"]=numerator
+                    row[f"source_{j}_{name}_denominator"]=denominator
+                    row[f"source_{j}_{name}_relative_error"]=numerator/denominator if denominator>1e-14 else None
             beta_r=float(la.svdvals(Lr)[-1]);betar.append(beta_r);betah.append(item["beta"])
             residual=la.solve_triangular(R.T,(data["load"]-item["L"]@Sr)@Rbi,lower=True)
             bound=norm2(residual)/item["beta"]

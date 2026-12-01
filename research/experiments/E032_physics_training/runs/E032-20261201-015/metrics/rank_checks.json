@@ -1,0 +1,79 @@
+[
+  {
+    "step": 0,
+    "rank": 128,
+    "smallest_singular_value": 0.6173851588548639,
+    "largest_singular_value": 1.0279284026888296,
+    "minimum_qr_diagonal": 0.8867249811461937
+  },
+  {
+    "step": 50,
+    "rank": 128,
+    "smallest_singular_value": 0.1434549679626361,
+    "largest_singular_value": 3.132551301258045,
+    "minimum_qr_diagonal": 0.4114276327215966
+  },
+  {
+    "step": 100,
+    "rank": 128,
+    "smallest_singular_value": 0.09815992008019923,
+    "largest_singular_value": 3.6281578164846877,
+    "minimum_qr_diagonal": 0.3395079711437531
+  },
+  {
+    "step": 150,
+    "rank": 128,
+    "smallest_singular_value": 0.08364439892077813,
+    "largest_singular_value": 3.9183837268155144,
+    "minimum_qr_diagonal": 0.30617013133597143
+  },
+  {
+    "step": 200,
+    "rank": 128,
+    "smallest_singular_value": 0.07374813486799522,
+    "largest_singular_value": 4.09792692030389,
+    "minimum_qr_diagonal": 0.2872567247428158
+  },
+  {
+    "step": 250,
+    "rank": 128,
+    "smallest_singular_value": 0.068644777497232,
+    "largest_singular_value": 4.216230214990545,
+    "minimum_qr_diagonal": 0.27398241498556714
+  },
+  {
+    "step": 300,
+    "rank": 128,
+    "smallest_singular_value": 0.06482897167463554,
+    "largest_singular_value": 4.300275650523326,
+    "minimum_qr_diagonal": 0.26534767362079437
+  },
+  {
+    "step": 350,
+    "rank": 128,
+    "smallest_singular_value": 0.061848507731656954,
+    "largest_singular_value": 4.3590010681449805,
+    "minimum_qr_diagonal": 0.260545945529478
+  },
+  {
+    "step": 400,
+    "rank": 128,
+    "smallest_singular_value": 0.05970655067074765,
+    "largest_singular_value": 4.3985295278952465,
+    "minimum_qr_diagonal": 0.2580402921120179
+  },
+  {
+    "step": 450,
+    "rank": 128,
+    "smallest_singular_value": 0.05825392041196206,
+    "largest_singular_value": 4.424519442063442,
+    "minimum_qr_diagonal": 0.2567075140372774
+  },
+  {
+    "step": 500,
+    "rank": 128,
+    "smallest_singular_value": 0.05717176706080043,
+    "largest_singular_value": 4.443614256085918,
+    "minimum_qr_diagonal": 0.25587829920845145
+  }
+]

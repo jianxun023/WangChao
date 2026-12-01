@@ -1,0 +1,70 @@
+{
+  "run_id": "E033-20261201-001",
+  "started_at_utc": "2026-12-01T04:02:56.632180+00:00",
+  "command": [
+    "scripts/run_physics_evaluation.py",
+    "--run-id",
+    "E033-20261201-001"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": null
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "torch": "2.9.1+cpu"
+  },
+  "code_commit": "3865c69225efe11ae4ee1ab50e79fd8f591dd097",
+  "code_provenance": "Git base plus verbatim source snapshot before execution",
+  "upstream_commit": "2d379f1c3981e17f0f01eebacc472bf0c9878a31",
+  "upstream_zip_sha256": "0f16951d30aa8d7a59406ca646e9185bf1be0acb9f84bfb9f17c133ebbbe1807",
+  "input_mesh_hashes": {
+    "T.mat": "64f7c7d7fc56eba266ea82c0141f8e91e218c0e39a20412f331e792a432e1ff8",
+    "Vp.mat": "bd2e0b0ad4fdcd08a6f13aee2ab7b12f2f84df5d4fe9697ac853807ca9883ac9",
+    "Fb.mat": "bfbfd2a40e30010e2f28d7cf84169af6a4dfb43d8f3a4b26b79073f0d6788637",
+    "Edge.mat": "05611e75a9154d3de2d8022ffc42db69097329258d9d8ac01555478b102133d8"
+  },
+  "git_worktree_status": " M scripts/run_neural_evaluation.py\n?? research/09_physics_training_experiment.md\n?? research/10_probe_coverage_theory.md\n?? research/experiments/E032P_physics_preflight/\n?? research/experiments/E032_physics_training/\n?? research/experiments/E033_physics_evaluation/\n?? research/results/stage3_selection.json\n?? scripts/build_stage3_report.py\n?? scripts/run_physics_evaluation.py\n?? scripts/run_physics_preflight.py\n?? scripts/run_physics_training.py\n?? src/maxwell_research/physics_training.py\n",
+  "input_artifacts": {
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz": "5b3919c1651c6d3ec3c37784a55bd08e1c1da3207ccf364e9480e7c0137711e0",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz": "b23387abd08615ff9d114a53cbba5f5a937c468e3625d057c78578c771b53111",
+    "research/results/stage3_selection.json": "d806df9e0e2028f45355edf1678cf05290f985cbc771853d3399cf0b89a66a45",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/full_reference.npz": "8d7901c640755d2fed665b900f4ce2710a414550c04368eafd59c79071c4a587",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/metrics/summary.json": "18c9597d750da86ad3595b3361f12fde2023d7466715e3176ad336196e44cffe",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/metrics/root_matching.csv": "548f1044a4f7329ad2d6fa5020a616e01f3f939c5f9cc79199b1da1976dd98e5",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/metrics/root_residuals.csv": "368a9a9d8db85e17b4560c9d49545b729d18eab9eb2cd3172af2dea78c7322db",
+    "research/experiments/E032_physics_training/runs/E032-20261201-001/artifacts/learned_basis.npz": "c956c16b0bb67061cc34ab3ddd50c860d8abb0e0f5543842993eb0a0a1b42c6a",
+    "research/experiments/E032_physics_training/runs/E032-20261201-002/artifacts/learned_basis.npz": "2b6dac5abafe63e0affa1f3b45d51392604fff77c30ca88ccc864f6ea84186fd",
+    "research/experiments/E032_physics_training/runs/E032-20261201-003/artifacts/learned_basis.npz": "0e63aff54e5ad3e19462dd6f8d54c98e56c3355696b8e049b956638fcc31c0c4",
+    "research/experiments/E032_physics_training/runs/E032-20261201-004/artifacts/learned_basis.npz": "411a665e2b36d092995916f163c83d0d338adfe22a576c04cc38c4d1dd975b26",
+    "research/experiments/E032_physics_training/runs/E032-20261201-005/artifacts/learned_basis.npz": "3c2eed2573c3dbfc138d4ef116fe3646e9014aa73e8edf2298b292bdb9ed9bae",
+    "research/experiments/E032_physics_training/runs/E032-20261201-006/artifacts/learned_basis.npz": "9e461da9a9d7252a2b53fcd7469166c6e8b0cdf50b14508c505d2f972c458274",
+    "research/experiments/E032_physics_training/runs/E032-20261201-007/artifacts/learned_basis.npz": "7179d7598a9989061f1186632b24e072ec305da875b0b6a85513f194dddfac85",
+    "research/experiments/E032_physics_training/runs/E032-20261201-008/artifacts/learned_basis.npz": "0369612eb327d57ebcc17eb3f47dc28249a680e03f58323059113b7b217132d7",
+    "research/experiments/E032_physics_training/runs/E032-20261201-009/artifacts/learned_basis.npz": "835caeef67d61e624dc518fb868fdd7104a46248d887b1d73b8646cf01c7f29a",
+    "research/experiments/E032_physics_training/runs/E032-20261201-010/artifacts/learned_basis.npz": "691d280b48075ed587e6349f4a2b177d8393c3d850bdf8cde3a483a89c2d9b9e",
+    "research/experiments/E032_physics_training/runs/E032-20261201-011/artifacts/learned_basis.npz": "5e3b2bf770f6baf21faa910652e7011ebc2f8bdddc3032d58e3eb151a6b189a4",
+    "research/experiments/E032_physics_training/runs/E032-20261201-012/artifacts/learned_basis.npz": "a065e45f23be201cafb3b7d4d4cfa599b1eef0858806f9d22f60d2dad053b7a2",
+    "research/experiments/E032_physics_training/runs/E032-20261201-013/artifacts/learned_basis.npz": "7d487332a992c4f16d06bd9311e641f3142c91ee65b48de6cb8635fe7aef698a",
+    "research/experiments/E032_physics_training/runs/E032-20261201-014/artifacts/learned_basis.npz": "a7d80bbaa730cb5b2bf89e028bf9a1f7f41b00c2b710a08ed98892447b21f945",
+    "research/experiments/E032_physics_training/runs/E032-20261201-015/artifacts/learned_basis.npz": "3a8d51298535e60a47a306d10e85cefc1a453e2155003ccd1106686c03c55960",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/learned_basis.npz": "468dd9bf57b2265ae792e1b53ef0c0b8b1fae11a320722027e141ffd666dc7e4",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-007/artifacts/learned_basis.npz": "a287677a6e0698c9f4d34e13f2a734cd03ff89efc1fdd3a21c7e94ed512b8192",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-008/artifacts/learned_basis.npz": "e392287303c73a3b4ff426b4b64db5f7b5d0e7a8d7c0f3d34a8e49a543868301",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-009/artifacts/learned_basis.npz": "af94f606b4393f5059d339b01d3c38c18fd13b305a9c40635d7725fe62e42205",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/learned_basis.npz": "95a50df53c72ecac8df7d2b2b050efc78e63591a1553b849bba08beff8f3f1f3",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/pod128_spectrum.npz": "f8df20d9886fc06706029cb5148145a92eb07ad91489c9fc1ed585c85b7a35f2",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-006_spectrum.npz": "45466018e020f4eaf389d10eebc82cf030d8fe9c2ea80ea568783a23f2ba985e",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-007_spectrum.npz": "306602efa4e3657f2aaa0c7d96a754868b9e33e9508af53d46a91f87267298f0",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-008_spectrum.npz": "fd31d059d75d818211a9f987dda6ed640d2cf899dda0b0c93dd4f064138d11cb",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-009_spectrum.npz": "d0957111151972b1306ad3071da85e32dd9eb03b88d59a85df7d63b558a9bbbe",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-010_spectrum.npz": "bb849fa34c3c47fd31745e69844c36df3380bd11f06a8a254d4fbf56ad3bdcc4"
+  },
+  "peak_rss_kib": 432080
+}

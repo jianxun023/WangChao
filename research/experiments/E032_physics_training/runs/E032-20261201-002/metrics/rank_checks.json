@@ -1,0 +1,79 @@
+[
+  {
+    "step": 0,
+    "rank": 128,
+    "smallest_singular_value": 0.4626878353181613,
+    "largest_singular_value": 1.0448004298730802,
+    "minimum_qr_diagonal": 0.7992747121131597
+  },
+  {
+    "step": 50,
+    "rank": 128,
+    "smallest_singular_value": 0.47870689286906,
+    "largest_singular_value": 1.0495905911047712,
+    "minimum_qr_diagonal": 0.8103713254571066
+  },
+  {
+    "step": 100,
+    "rank": 128,
+    "smallest_singular_value": 0.49540294928442535,
+    "largest_singular_value": 1.0504482915604507,
+    "minimum_qr_diagonal": 0.8199453933681642
+  },
+  {
+    "step": 150,
+    "rank": 128,
+    "smallest_singular_value": 0.514141093492211,
+    "largest_singular_value": 1.049760039897423,
+    "minimum_qr_diagonal": 0.8302067006127309
+  },
+  {
+    "step": 200,
+    "rank": 128,
+    "smallest_singular_value": 0.5329321354708919,
+    "largest_singular_value": 1.0484603737668092,
+    "minimum_qr_diagonal": 0.839919016083723
+  },
+  {
+    "step": 250,
+    "rank": 128,
+    "smallest_singular_value": 0.5501138852679206,
+    "largest_singular_value": 1.0469781929780821,
+    "minimum_qr_diagonal": 0.8483494585132209
+  },
+  {
+    "step": 300,
+    "rank": 128,
+    "smallest_singular_value": 0.5645465381776505,
+    "largest_singular_value": 1.045594704312665,
+    "minimum_qr_diagonal": 0.8551346008560236
+  },
+  {
+    "step": 350,
+    "rank": 128,
+    "smallest_singular_value": 0.5756981684188026,
+    "largest_singular_value": 1.0444690449978837,
+    "minimum_qr_diagonal": 0.8602048700067418
+  },
+  {
+    "step": 400,
+    "rank": 128,
+    "smallest_singular_value": 0.583656111687057,
+    "largest_singular_value": 1.0436485145345222,
+    "minimum_qr_diagonal": 0.8637349977096694
+  },
+  {
+    "step": 450,
+    "rank": 128,
+    "smallest_singular_value": 0.5890889060339434,
+    "largest_singular_value": 1.0430863356241906,
+    "minimum_qr_diagonal": 0.8661037664316229
+  },
+  {
+    "step": 500,
+    "rank": 128,
+    "smallest_singular_value": 0.5931730714214993,
+    "largest_singular_value": 1.0426662540577107,
+    "minimum_qr_diagonal": 0.8678629504781572
+  }
+]

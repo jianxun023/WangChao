@@ -1,0 +1,132 @@
+{
+  "frozen_at_utc": "2026-12-01T04:02:56.544668+00:00",
+  "rule": "minimum five-seed mean maximum validation rho_point; ties alphabetical",
+  "selected_physics_arm": "stable",
+  "validation_scores": {
+    "residual": 3.180557780300618,
+    "stable": 3.0925788285926488
+  },
+  "models": [
+    {
+      "run_id": "E032-20261201-001",
+      "arm": "fit",
+      "seed": 101,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-001/artifacts/learned_basis.npz",
+      "sha256": "c956c16b0bb67061cc34ab3ddd50c860d8abb0e0f5543842993eb0a0a1b42c6a",
+      "validation_max_rho_point": 3.5391007985580747
+    },
+    {
+      "run_id": "E032-20261201-002",
+      "arm": "fit",
+      "seed": 102,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-002/artifacts/learned_basis.npz",
+      "sha256": "2b6dac5abafe63e0affa1f3b45d51392604fff77c30ca88ccc864f6ea84186fd",
+      "validation_max_rho_point": 3.973927453183225
+    },
+    {
+      "run_id": "E032-20261201-003",
+      "arm": "fit",
+      "seed": 103,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-003/artifacts/learned_basis.npz",
+      "sha256": "0e63aff54e5ad3e19462dd6f8d54c98e56c3355696b8e049b956638fcc31c0c4",
+      "validation_max_rho_point": 3.347897728320253
+    },
+    {
+      "run_id": "E032-20261201-004",
+      "arm": "fit",
+      "seed": 104,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-004/artifacts/learned_basis.npz",
+      "sha256": "411a665e2b36d092995916f163c83d0d338adfe22a576c04cc38c4d1dd975b26",
+      "validation_max_rho_point": 3.330923172403341
+    },
+    {
+      "run_id": "E032-20261201-005",
+      "arm": "fit",
+      "seed": 105,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-005/artifacts/learned_basis.npz",
+      "sha256": "3c2eed2573c3dbfc138d4ef116fe3646e9014aa73e8edf2298b292bdb9ed9bae",
+      "validation_max_rho_point": 3.218397083285189
+    },
+    {
+      "run_id": "E032-20261201-006",
+      "arm": "residual",
+      "seed": 101,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-006/artifacts/learned_basis.npz",
+      "sha256": "9e461da9a9d7252a2b53fcd7469166c6e8b0cdf50b14508c505d2f972c458274",
+      "validation_max_rho_point": 2.7482266611829496
+    },
+    {
+      "run_id": "E032-20261201-007",
+      "arm": "residual",
+      "seed": 102,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-007/artifacts/learned_basis.npz",
+      "sha256": "7179d7598a9989061f1186632b24e072ec305da875b0b6a85513f194dddfac85",
+      "validation_max_rho_point": 3.5033061444251214
+    },
+    {
+      "run_id": "E032-20261201-008",
+      "arm": "residual",
+      "seed": 103,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-008/artifacts/learned_basis.npz",
+      "sha256": "0369612eb327d57ebcc17eb3f47dc28249a680e03f58323059113b7b217132d7",
+      "validation_max_rho_point": 3.0109977885122836
+    },
+    {
+      "run_id": "E032-20261201-009",
+      "arm": "residual",
+      "seed": 104,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-009/artifacts/learned_basis.npz",
+      "sha256": "835caeef67d61e624dc518fb868fdd7104a46248d887b1d73b8646cf01c7f29a",
+      "validation_max_rho_point": 3.3326419908845626
+    },
+    {
+      "run_id": "E032-20261201-010",
+      "arm": "residual",
+      "seed": 105,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-010/artifacts/learned_basis.npz",
+      "sha256": "691d280b48075ed587e6349f4a2b177d8393c3d850bdf8cde3a483a89c2d9b9e",
+      "validation_max_rho_point": 3.307616316498174
+    },
+    {
+      "run_id": "E032-20261201-011",
+      "arm": "stable",
+      "seed": 101,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-011/artifacts/learned_basis.npz",
+      "sha256": "5e3b2bf770f6baf21faa910652e7011ebc2f8bdddc3032d58e3eb151a6b189a4",
+      "validation_max_rho_point": 3.0234114565742534
+    },
+    {
+      "run_id": "E032-20261201-012",
+      "arm": "stable",
+      "seed": 102,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-012/artifacts/learned_basis.npz",
+      "sha256": "a065e45f23be201cafb3b7d4d4cfa599b1eef0858806f9d22f60d2dad053b7a2",
+      "validation_max_rho_point": 3.1042930399980837
+    },
+    {
+      "run_id": "E032-20261201-013",
+      "arm": "stable",
+      "seed": 103,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-013/artifacts/learned_basis.npz",
+      "sha256": "7d487332a992c4f16d06bd9311e641f3142c91ee65b48de6cb8635fe7aef698a",
+      "validation_max_rho_point": 3.0640647319813623
+    },
+    {
+      "run_id": "E032-20261201-014",
+      "arm": "stable",
+      "seed": 104,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-014/artifacts/learned_basis.npz",
+      "sha256": "a7d80bbaa730cb5b2bf89e028bf9a1f7f41b00c2b710a08ed98892447b21f945",
+      "validation_max_rho_point": 3.2476453407492283
+    },
+    {
+      "run_id": "E032-20261201-015",
+      "arm": "stable",
+      "seed": 105,
+      "artifact": "research/experiments/E032_physics_training/runs/E032-20261201-015/artifacts/learned_basis.npz",
+      "sha256": "3a8d51298535e60a47a306d10e85cefc1a453e2155003ccd1106686c03c55960",
+      "validation_max_rho_point": 3.023479573660315
+    }
+  ],
+  "test_evaluated_at_freeze": false
+}

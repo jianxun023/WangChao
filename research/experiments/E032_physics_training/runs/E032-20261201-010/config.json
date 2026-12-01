@@ -1,0 +1,76 @@
+{
+  "arm": "residual",
+  "family": "quadratic",
+  "width": 109,
+  "p": 128,
+  "seed": 105,
+  "steps": 500,
+  "optimizer": "AdamW",
+  "lr_initial": 0.0003,
+  "lr_final": 3e-05,
+  "weight_decay": 1e-06,
+  "gradient_clip": 5,
+  "dtype": "float64/complex128",
+  "torch_threads": 2,
+  "probe_seed": 20261203,
+  "probe_count": 32,
+  "stability_weight": 0.0,
+  "stability_pod_fraction": 0.8,
+  "training_etas": [
+    [
+      1.25,
+      0.2
+    ],
+    [
+      1.8,
+      0.2
+    ],
+    [
+      2.35,
+      0.2
+    ]
+  ],
+  "stability_etas": [
+    [
+      1.35,
+      -0.2
+    ],
+    [
+      1.35,
+      -0.5
+    ],
+    [
+      1.8,
+      -0.2
+    ],
+    [
+      1.8,
+      -0.5
+    ],
+    [
+      2.25,
+      -0.2
+    ],
+    [
+      2.25,
+      -0.5
+    ]
+  ],
+  "validation_etas": [
+    [
+      1.52,
+      0.12
+    ],
+    [
+      2.02,
+      -0.22
+    ]
+  ],
+  "warm_start": "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/model.pt",
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/model.pt"
+  ],
+  "checkpoint": "minimum_own_training_objective"
+}

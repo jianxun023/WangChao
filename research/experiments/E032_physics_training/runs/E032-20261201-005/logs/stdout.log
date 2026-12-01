@@ -1,0 +1,12 @@
+fit seed=105 step=0 objective=0.019941583 best=0.019941583
+fit seed=105 step=50 objective=0.019082402 best=0.019082402
+fit seed=105 step=100 objective=0.018164122 best=0.018164122
+fit seed=105 step=150 objective=0.01719353 best=0.01719353
+fit seed=105 step=200 objective=0.016282839 best=0.016282839
+fit seed=105 step=250 objective=0.01550253 best=0.01550253
+fit seed=105 step=300 objective=0.01488236 best=0.01488236
+fit seed=105 step=350 objective=0.014423217 best=0.014423217
+fit seed=105 step=400 objective=0.01410526 best=0.01410526
+fit seed=105 step=450 objective=0.013892353 best=0.013892353
+fit seed=105 step=500 objective=0.013734262 best=0.013734262
+{'arm': 'fit', 'family': 'quadratic', 'seed': 105, 'parameters': 66874, 'best_training_objective': 0.013734261884202018, 'best_step': 500, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.7529037156951492, 'raw_internal_gram_condition': 1.858078965384377, 'orthogonal_basis_gram_condition': 1.0000000000000033, 'orthogonal_basis_gram_defect': 3.894608285871535e-14, 'orthogonal_internal_trace_defect': 4.093168804549296e-15, 'weighted_divergence_relative_defect': 5.4170282722718885e-15, 'edge_quadrature_4_8_relative_difference_X': 0.0028247651087117656, 'teacher_to_learned_subspace_gap': 0.332903510989692, 'validation_max_relative_source_error_X': 0.9584746785578385, 'validation_max_rho_point': 3.218397083285189, 'validation_max_reciprocity_defect': 2.2595124073845505e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 1.394680179999341, 'training': 8.951200857998629, 'basis_diagnostics': 0.27463079200060747, 'validation': 2.0446939949997613}, 'outcome': 'trained_full_rank'}

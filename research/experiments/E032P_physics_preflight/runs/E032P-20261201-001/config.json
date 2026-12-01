@@ -1,0 +1,11 @@
+{
+  "seed": 20261203,
+  "probes": 32,
+  "warm_start_seed": 101,
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/model.pt"
+  ],
+  "dtype": "float64/complex128",
+  "torch_threads": 2
+}

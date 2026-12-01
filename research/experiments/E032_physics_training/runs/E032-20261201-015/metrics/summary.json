@@ -1,0 +1,75 @@
+{
+  "arm": "stable",
+  "family": "quadratic",
+  "seed": 105,
+  "parameters": 66874,
+  "best_training_objective": 0.008200471903404323,
+  "best_step": 500,
+  "initial_objectives": {
+    "fit": 0.01994158253544889,
+    "residual": 0.09169716724200434,
+    "stability": 0.016028950061072116,
+    "minimum_stability_ratio": 0.7425940616696971,
+    "stability_violating_nodes": 2,
+    "schur_sigmas": [
+      0.1802178107434235,
+      0.1617318466993798,
+      0.18584290821827784,
+      0.180643093363456,
+      0.08976627512807751,
+      0.07769288324955811
+    ],
+    "ratios": [
+      0.8270379137535367,
+      0.7425940616696971,
+      1.2593982390167233,
+      1.2606725421951244,
+      1.2686889883065344,
+      1.2712205882293128
+    ]
+  },
+  "final_objectives": {
+    "fit": 1.0629804356464307,
+    "residual": 0.008200471903404323,
+    "stability": 0.0,
+    "minimum_stability_ratio": 1.0169178566594441,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.23192063740627714,
+      0.22147767049107078,
+      0.18588413112552385,
+      0.18139486016804604,
+      0.08781718907231015,
+      0.07703011604800382
+    ],
+    "ratios": [
+      1.0643074584340289,
+      1.0169178566594441,
+      1.2596775935387254,
+      1.265918974544318,
+      1.2411420725780413,
+      1.2603763091064404
+    ]
+  },
+  "internal_rank": 128,
+  "total_dimension": 416,
+  "smallest_internal_singular_value": 0.0571717670608002,
+  "raw_internal_gram_condition": 6041.00884622277,
+  "orthogonal_basis_gram_condition": 1.000000000000003,
+  "orthogonal_basis_gram_defect": 3.8449442935671406e-14,
+  "orthogonal_internal_trace_defect": 1.1954406433373432e-14,
+  "weighted_divergence_relative_defect": 7.805381244955506e-15,
+  "edge_quadrature_4_8_relative_difference_X": 0.0013848121477722623,
+  "teacher_to_learned_subspace_gap": 0.7451489371290718,
+  "validation_max_relative_source_error_X": 1.0418425946991283,
+  "validation_max_rho_point": 3.023479573660315,
+  "validation_max_reciprocity_defect": 2.381891072664751e-15,
+  "residual_bounds_cover": true,
+  "timing_seconds": {
+    "preparation": 1.4067741199996817,
+    "training": 44.044137815000795,
+    "basis_diagnostics": 0.30439300699981686,
+    "validation": 2.244103676999657
+  },
+  "outcome": "trained_full_rank"
+}

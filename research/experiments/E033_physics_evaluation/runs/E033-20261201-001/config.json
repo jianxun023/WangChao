@@ -1,0 +1,111 @@
+{
+  "selection_artifact": "research/results/stage3_selection.json",
+  "selected_physics_arm": "stable",
+  "baseline_models": [
+    {
+      "run_id": "pod128",
+      "arm": "pod",
+      "seed": null,
+      "artifact": null,
+      "previous_id": "pod128"
+    },
+    {
+      "run_id": "initial-101",
+      "arm": "initial",
+      "seed": 101,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/learned_basis.npz",
+      "sha256": "468dd9bf57b2265ae792e1b53ef0c0b8b1fae11a320722027e141ffd666dc7e4",
+      "previous_id": "E030-20261201-006"
+    },
+    {
+      "run_id": "initial-102",
+      "arm": "initial",
+      "seed": 102,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-007/artifacts/learned_basis.npz",
+      "sha256": "a287677a6e0698c9f4d34e13f2a734cd03ff89efc1fdd3a21c7e94ed512b8192",
+      "previous_id": "E030-20261201-007"
+    },
+    {
+      "run_id": "initial-103",
+      "arm": "initial",
+      "seed": 103,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-008/artifacts/learned_basis.npz",
+      "sha256": "e392287303c73a3b4ff426b4b64db5f7b5d0e7a8d7c0f3d34a8e49a543868301",
+      "previous_id": "E030-20261201-008"
+    },
+    {
+      "run_id": "initial-104",
+      "arm": "initial",
+      "seed": 104,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-009/artifacts/learned_basis.npz",
+      "sha256": "af94f606b4393f5059d339b01d3c38c18fd13b305a9c40635d7725fe62e42205",
+      "previous_id": "E030-20261201-009"
+    },
+    {
+      "run_id": "initial-105",
+      "arm": "initial",
+      "seed": 105,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/learned_basis.npz",
+      "sha256": "95a50df53c72ecac8df7d2b2b050efc78e63591a1553b849bba08beff8f3f1f3",
+      "previous_id": "E030-20261201-010"
+    }
+  ],
+  "test_etas": [
+    [
+      1.28,
+      0.07
+    ],
+    [
+      1.74,
+      -0.09
+    ],
+    [
+      2.34,
+      -0.27
+    ]
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "match_relative_eta_cutoff": 0.1,
+  "strict_relative_eta_threshold": 0.001,
+  "dtype": "float64/complex128",
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/results/stage3_selection.json",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/full_reference.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/metrics/summary.json",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/metrics/root_matching.csv",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/metrics/root_residuals.csv",
+    "research/experiments/E032_physics_training/runs/E032-20261201-001/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-002/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-003/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-004/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-005/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-006/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-007/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-008/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-009/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-010/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-011/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-012/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-013/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-014/artifacts/learned_basis.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-015/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-007/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-008/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-009/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/learned_basis.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/pod128_spectrum.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-006_spectrum.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-007_spectrum.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-008_spectrum.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-009_spectrum.npz",
+    "research/experiments/E031_neural_evaluation/runs/E031-20261201-001/artifacts/E030-20261201-010_spectrum.npz"
+  ]
+}
