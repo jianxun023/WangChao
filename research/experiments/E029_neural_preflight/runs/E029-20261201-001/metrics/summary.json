@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "teacher_gram_defect": 1.5496424493642236e-14,
+  "internal_constraint_dimension": 289,
+  "checks": [
+    {
+      "family": "mlp",
+      "minimum_gradient_relative_error": 6.437760275931803e-11,
+      "full_loss": 1.0498244048769179,
+      "compressed_loss": 1.0498244048769176,
+      "loss_equivalence_error": 2.1150642325852959e-16,
+      "orientation_defect": 1.3675182435339181e-16,
+      "gradient_errors": [
+        2.3011427435963385e-09,
+        6.437760275931803e-11,
+        2.368702276003348e-10
+      ]
+    },
+    {
+      "family": "quadratic",
+      "minimum_gradient_relative_error": 6.862540884191258e-11,
+      "full_loss": 1.0626156395549886,
+      "compressed_loss": 1.0626156395549886,
+      "loss_equivalence_error": 0.0,
+      "orientation_defect": 1.0786316202374262e-16,
+      "gradient_errors": [
+        1.7277485836690095e-09,
+        6.862540884191258e-11,
+        4.0204026667226863e-10
+      ]
+    },
+    {
+      "family": "trigonometric",
+      "minimum_gradient_relative_error": 1.4226509813027332e-09,
+      "full_loss": 1.0447218293036111,
+      "compressed_loss": 1.0447218293036111,
+      "loss_equivalence_error": 0.0,
+      "orientation_defect": 1.1678413088103757e-16,
+      "gradient_errors": [
+        1.2192283217488615e-07,
+        1.4226509813027332e-09,
+        8.084267837717772e-09
+      ]
+    }
+  ]
+}

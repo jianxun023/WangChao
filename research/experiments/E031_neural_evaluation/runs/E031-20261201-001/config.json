@@ -1,0 +1,47 @@
+{
+  "selection_artifact": "research/results/stage2_selection.json",
+  "selected_task_formula": "quadratic",
+  "test_etas": [
+    [
+      1.33,
+      0.11
+    ],
+    [
+      1.95,
+      0.09
+    ],
+    [
+      2.28,
+      -0.16
+    ]
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "match_relative_eta_cutoff": 0.1,
+  "strict_relative_eta_threshold": 0.001,
+  "dtype": "complex128/float64",
+  "input_artifacts": [
+    "research/results/stage2_selection.json",
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E000_reference_audit/runs/E000-20261201-001/artifacts/mesh_level_2.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-001/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-002/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-003/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-004/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-005/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-007/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-008/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-009/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-011/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-012/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-013/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-014/artifacts/learned_basis.npz",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-015/artifacts/learned_basis.npz"
+  ]
+}

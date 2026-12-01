@@ -11,6 +11,7 @@ import resource
 import shutil
 import sys
 import traceback
+import subprocess
 
 
 def sha256(path):
@@ -71,6 +72,22 @@ def execute_run(root, folder, run_id, config, preregistration, work):
         "input_mesh_hashes":{n:sha256(root/"reference/matlab_3d"/n)
                              for n in ("T.mat","Vp.mat","Fb.mat","Edge.mat")},
     }
+    try:
+        provenance["code_commit"]=subprocess.check_output(
+            ["git","rev-parse","HEAD"],cwd=root,text=True,stderr=subprocess.DEVNULL).strip()
+        provenance["git_worktree_status"]=subprocess.check_output(
+            ["git","status","--porcelain"],cwd=root,text=True)
+        provenance["code_provenance"]="Git base plus verbatim source snapshot before execution"
+        patch=subprocess.check_output(["git","diff","HEAD","--","src","scripts"],cwd=root)
+        (run/"artifacts/working_code.diff").write_bytes(patch)
+    except (subprocess.CalledProcessError,FileNotFoundError):
+        pass
+    try:
+        provenance["dependencies"]["torch"]=importlib.metadata.version("torch")
+    except importlib.metadata.PackageNotFoundError:
+        pass
+    provenance["input_artifacts"]={
+        name:sha256(root/name) for name in config.get("input_artifacts",[])}
     dump(run/"provenance.json", provenance)
     snapshot = {str(p.relative_to(run)):sha256(p)
                 for parent in ("theory_snapshot","artifacts/code_snapshot")

@@ -1,0 +1,12 @@
+mlp seed=105 step=0 loss=1.10538297 best=1.10538297
+mlp seed=105 step=100 loss=0.86307800 best=0.86307800
+mlp seed=105 step=200 loss=0.65476619 best=0.65476619
+mlp seed=105 step=300 loss=0.56782496 best=0.56782496
+mlp seed=105 step=400 loss=0.50240536 best=0.50189127
+mlp seed=105 step=500 loss=0.44069729 best=0.44069729
+mlp seed=105 step=600 loss=0.39842044 best=0.39842044
+mlp seed=105 step=700 loss=0.36580695 best=0.36580695
+mlp seed=105 step=800 loss=0.34063869 best=0.34063869
+mlp seed=105 step=900 loss=0.32169559 best=0.32169559
+mlp seed=105 step=1000 loss=0.30752202 best=0.30752202
+{'family': 'mlp', 'seed': 105, 'parameters': 66560, 'best_training_loss': 0.307522020598057, 'best_step': 1000, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.016360971955660483, 'raw_internal_gram_condition': 4278.663709931345, 'orthogonal_basis_gram_condition': 1.000000000000003, 'orthogonal_basis_gram_defect': 3.432627987823809e-14, 'raw_internal_trace_defect': 0.0, 'orthogonal_internal_trace_defect': 1.9667636633705293e-14, 'weighted_divergence_relative_defect': 1.0243718695131528e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0003806761268631155, 'basis_operator_fitting_error_epsilon': 1.0001158031171034, 'lemma_N2_spectral_condition': False, 'lemma_N2_frobenius_sufficient_condition': False, 'teacher_to_learned_subspace_gap': 0.9967541353624703, 'validation_max_rho_point': 8.036911993697508, 'validation_max_relative_source_error_X': 1.7508703464580762, 'validation_max_reciprocity_defect': 2.702528778820305e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 1.0175482089998695, 'training': 12.976218687000255, 'basis_diagnostics': 0.2851753690001715, 'validation': 2.0761956040005316}, 'outcome': 'trained_full_rank'}

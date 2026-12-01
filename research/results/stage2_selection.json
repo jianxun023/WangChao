@@ -1,0 +1,131 @@
+{
+  "rule": "minimum five-seed mean of maximum validation rho_point; ties alphabetical",
+  "selected_task_formula": "quadratic",
+  "validation_scores": {
+    "quadratic": 4.807930083432858,
+    "trigonometric": 6.327292065984901
+  },
+  "models": [
+    {
+      "run_id": "E030-20261201-001",
+      "family": "mlp",
+      "seed": 101,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-001/artifacts/learned_basis.npz",
+      "sha256": "8610fc48d58b7d2ad2da251dcddcfe60e325a091a8a60eddf8424cde104a764c",
+      "validation_max_rho_point": 8.866682056428285
+    },
+    {
+      "run_id": "E030-20261201-002",
+      "family": "mlp",
+      "seed": 102,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-002/artifacts/learned_basis.npz",
+      "sha256": "accf8fb9da90574610e4300cf360ebaf108c9e950069a3315ffe97239c1a5bdd",
+      "validation_max_rho_point": 9.30626373671885
+    },
+    {
+      "run_id": "E030-20261201-003",
+      "family": "mlp",
+      "seed": 103,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-003/artifacts/learned_basis.npz",
+      "sha256": "7565a38a93d8f098605eef9d2f6c2e411108493c9936f99389f4e0c289f4110d",
+      "validation_max_rho_point": 9.116960708616881
+    },
+    {
+      "run_id": "E030-20261201-004",
+      "family": "mlp",
+      "seed": 104,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-004/artifacts/learned_basis.npz",
+      "sha256": "613fbeaa6e0e40adfc74dd5bbe99e7c363a4eeb531028d2b3ba7e7d1985bf615",
+      "validation_max_rho_point": 8.408684982707282
+    },
+    {
+      "run_id": "E030-20261201-005",
+      "family": "mlp",
+      "seed": 105,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-005/artifacts/learned_basis.npz",
+      "sha256": "e818ce57db5fc2ecf679a387d11f77edc30fd1b18fef4d6a640ffe04b0aa7107",
+      "validation_max_rho_point": 8.036911993697508
+    },
+    {
+      "run_id": "E030-20261201-006",
+      "family": "quadratic",
+      "seed": 101,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/learned_basis.npz",
+      "sha256": "468dd9bf57b2265ae792e1b53ef0c0b8b1fae11a320722027e141ffd666dc7e4",
+      "validation_max_rho_point": 4.771937112192895
+    },
+    {
+      "run_id": "E030-20261201-007",
+      "family": "quadratic",
+      "seed": 102,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-007/artifacts/learned_basis.npz",
+      "sha256": "a287677a6e0698c9f4d34e13f2a734cd03ff89efc1fdd3a21c7e94ed512b8192",
+      "validation_max_rho_point": 6.441175518220436
+    },
+    {
+      "run_id": "E030-20261201-008",
+      "family": "quadratic",
+      "seed": 103,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-008/artifacts/learned_basis.npz",
+      "sha256": "e392287303c73a3b4ff426b4b64db5f7b5d0e7a8d7c0f3d34a8e49a543868301",
+      "validation_max_rho_point": 4.709088962458587
+    },
+    {
+      "run_id": "E030-20261201-009",
+      "family": "quadratic",
+      "seed": 104,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-009/artifacts/learned_basis.npz",
+      "sha256": "af94f606b4393f5059d339b01d3c38c18fd13b305a9c40635d7725fe62e42205",
+      "validation_max_rho_point": 4.162318680893959
+    },
+    {
+      "run_id": "E030-20261201-010",
+      "family": "quadratic",
+      "seed": 105,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/learned_basis.npz",
+      "sha256": "95a50df53c72ecac8df7d2b2b050efc78e63591a1553b849bba08beff8f3f1f3",
+      "validation_max_rho_point": 3.955130143398412
+    },
+    {
+      "run_id": "E030-20261201-011",
+      "family": "trigonometric",
+      "seed": 101,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-011/artifacts/learned_basis.npz",
+      "sha256": "5614c0f3f8f735dc5dddabbd20e368412226d7c3aebd652bceae91cc46f7ba04",
+      "validation_max_rho_point": 6.908519347401972
+    },
+    {
+      "run_id": "E030-20261201-012",
+      "family": "trigonometric",
+      "seed": 102,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-012/artifacts/learned_basis.npz",
+      "sha256": "d9e099ce3e13a4581bd73899b84ebcbcceeb04d2113ad2308f5fee7cfb88610a",
+      "validation_max_rho_point": 5.9673224475987245
+    },
+    {
+      "run_id": "E030-20261201-013",
+      "family": "trigonometric",
+      "seed": 103,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-013/artifacts/learned_basis.npz",
+      "sha256": "beb4365d8637a4168f25f69333501e92e4083c96b0f8788cc7da8376fbe79260",
+      "validation_max_rho_point": 6.271070169455391
+    },
+    {
+      "run_id": "E030-20261201-014",
+      "family": "trigonometric",
+      "seed": 104,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-014/artifacts/learned_basis.npz",
+      "sha256": "82b8928969c3111684b1b7a936beab3207125c3a3b109a07692a451da1647e25",
+      "validation_max_rho_point": 7.216447229164197
+    },
+    {
+      "run_id": "E030-20261201-015",
+      "family": "trigonometric",
+      "seed": 105,
+      "artifact": "research/experiments/E030_neural_basis/runs/E030-20261201-015/artifacts/learned_basis.npz",
+      "sha256": "f0b7bcf36e3cd3f93f8e112b18f7930f86f26145d6c428b40e1bfd1ba1953c83",
+      "validation_max_rho_point": 5.273101136304222
+    }
+  ],
+  "test_has_been_evaluated": false
+}

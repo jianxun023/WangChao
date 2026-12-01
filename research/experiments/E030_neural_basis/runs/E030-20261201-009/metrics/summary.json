@@ -1,0 +1,32 @@
+{
+  "family": "quadratic",
+  "seed": 104,
+  "parameters": 66874,
+  "best_training_loss": 0.019063360047567375,
+  "best_step": 1000,
+  "internal_rank": 128,
+  "total_dimension": 416,
+  "smallest_internal_singular_value": 0.6766707700936225,
+  "raw_internal_gram_condition": 2.3153754566571396,
+  "orthogonal_basis_gram_condition": 1.0000000000000033,
+  "orthogonal_basis_gram_defect": 3.8021185613265074e-14,
+  "raw_internal_trace_defect": 0.0,
+  "orthogonal_internal_trace_defect": 4.103669134666618e-15,
+  "weighted_divergence_relative_defect": 5.524459414932032e-15,
+  "edge_quadrature_4_8_relative_difference_X": 0.0024491576190714096,
+  "basis_operator_fitting_error_epsilon": 0.4901682509148662,
+  "lemma_N2_spectral_condition": true,
+  "lemma_N2_frobenius_sufficient_condition": false,
+  "teacher_to_learned_subspace_gap": 0.4474601882635341,
+  "validation_max_rho_point": 4.162318680893959,
+  "validation_max_relative_source_error_X": 1.2129844352369108,
+  "validation_max_reciprocity_defect": 2.27210782932324e-15,
+  "residual_bounds_cover": true,
+  "timing_seconds": {
+    "preparation": 1.1832479540007625,
+    "training": 17.490520397999717,
+    "basis_diagnostics": 0.2978158030000486,
+    "validation": 2.2465757620002478
+  },
+  "outcome": "trained_full_rank"
+}

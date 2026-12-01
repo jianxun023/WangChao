@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "base_commit": "2d379f1c3981e17f0f01eebacc472bf0c9878a31",
+  "target_branch": "research/maxwell-stage1",
+  "runs": [
+    {
+      "run_id": "E000-20261201-001",
+      "checked_hash_entries": 39,
+      "status": "passed"
+    },
+    {
+      "run_id": "E010-20261201-001",
+      "checked_hash_entries": 36,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-001",
+      "checked_hash_entries": 42,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-002",
+      "checked_hash_entries": 44,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-003",
+      "checked_hash_entries": 44,
+      "status": "passed"
+    }
+  ],
+  "original_run_files_modified": false,
+  "maximum_artifact_bytes": 18024630,
+  "excluded": "duplicate root ZIP bundles; Python bytecode; Matplotlib font cache",
+  "historical_bytes_preserved_by_gitattributes": true,
+  "maintained_code_whitespace_check": "passed"
+}

@@ -1,0 +1,55 @@
+{
+  "run_id": "E031-20261201-001",
+  "started_at_utc": "2026-12-01T03:09:16.935549+00:00",
+  "command": [
+    "scripts/run_neural_evaluation.py",
+    "--run-id",
+    "E031-20261201-001"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": null
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "torch": "2.9.1+cpu"
+  },
+  "code_commit": "8cd4facdb82e5ce3f8804244da7d1d2c1a5ef23f",
+  "code_provenance": "Git base plus verbatim source snapshot before execution",
+  "upstream_commit": "2d379f1c3981e17f0f01eebacc472bf0c9878a31",
+  "upstream_zip_sha256": "0f16951d30aa8d7a59406ca646e9185bf1be0acb9f84bfb9f17c133ebbbe1807",
+  "input_mesh_hashes": {
+    "T.mat": "64f7c7d7fc56eba266ea82c0141f8e91e218c0e39a20412f331e792a432e1ff8",
+    "Vp.mat": "bd2e0b0ad4fdcd08a6f13aee2ab7b12f2f84df5d4fe9697ac853807ca9883ac9",
+    "Fb.mat": "bfbfd2a40e30010e2f28d7cf84169af6a4dfb43d8f3a4b26b79073f0d6788637",
+    "Edge.mat": "05611e75a9154d3de2d8022ffc42db69097329258d9d8ac01555478b102133d8"
+  },
+  "git_worktree_status": " M src/maxwell_research/archive.py\n?? requirements-neural.txt\n?? research/07_neural_basis_experiment.md\n?? research/08_neural_spectral_evaluation.md\n?? research/experiments/E029_neural_preflight/\n?? research/experiments/E030_neural_basis/\n?? research/experiments/E031_neural_evaluation/\n?? research/results/stage2_selection.json\n?? scripts/run_neural_evaluation.py\n?? scripts/run_neural_preflight.py\n?? scripts/run_neural_training.py\n?? src/maxwell_research/neural_basis.py\n",
+  "input_artifacts": {
+    "research/results/stage2_selection.json": "b9f9ba07dab52602bd6673b47cf20cb8a53fdb70fdcf7875e492252a2ff21fd5",
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz": "5b3919c1651c6d3ec3c37784a55bd08e1c1da3207ccf364e9480e7c0137711e0",
+    "research/experiments/E000_reference_audit/runs/E000-20261201-001/artifacts/mesh_level_2.npz": "c8e2a91d74b254958480812936e8ea80c5920eacd0f70ea42102ccf62b52b100",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-001/artifacts/learned_basis.npz": "8610fc48d58b7d2ad2da251dcddcfe60e325a091a8a60eddf8424cde104a764c",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-002/artifacts/learned_basis.npz": "accf8fb9da90574610e4300cf360ebaf108c9e950069a3315ffe97239c1a5bdd",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-003/artifacts/learned_basis.npz": "7565a38a93d8f098605eef9d2f6c2e411108493c9936f99389f4e0c289f4110d",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-004/artifacts/learned_basis.npz": "613fbeaa6e0e40adfc74dd5bbe99e7c363a4eeb531028d2b3ba7e7d1985bf615",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-005/artifacts/learned_basis.npz": "e818ce57db5fc2ecf679a387d11f77edc30fd1b18fef4d6a640ffe04b0aa7107",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-006/artifacts/learned_basis.npz": "468dd9bf57b2265ae792e1b53ef0c0b8b1fae11a320722027e141ffd666dc7e4",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-007/artifacts/learned_basis.npz": "a287677a6e0698c9f4d34e13f2a734cd03ff89efc1fdd3a21c7e94ed512b8192",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-008/artifacts/learned_basis.npz": "e392287303c73a3b4ff426b4b64db5f7b5d0e7a8d7c0f3d34a8e49a543868301",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-009/artifacts/learned_basis.npz": "af94f606b4393f5059d339b01d3c38c18fd13b305a9c40635d7725fe62e42205",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-010/artifacts/learned_basis.npz": "95a50df53c72ecac8df7d2b2b050efc78e63591a1553b849bba08beff8f3f1f3",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-011/artifacts/learned_basis.npz": "5614c0f3f8f735dc5dddabbd20e368412226d7c3aebd652bceae91cc46f7ba04",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-012/artifacts/learned_basis.npz": "d9e099ce3e13a4581bd73899b84ebcbcceeb04d2113ad2308f5fee7cfb88610a",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-013/artifacts/learned_basis.npz": "beb4365d8637a4168f25f69333501e92e4083c96b0f8788cc7da8376fbe79260",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-014/artifacts/learned_basis.npz": "82b8928969c3111684b1b7a936beab3207125c3a3b109a07692a451da1647e25",
+    "research/experiments/E030_neural_basis/runs/E030-20261201-015/artifacts/learned_basis.npz": "f0b7bcf36e3cd3f93f8e112b18f7930f86f26145d6c428b40e1bfd1ba1953c83"
+  },
+  "peak_rss_kib": 432300
+}

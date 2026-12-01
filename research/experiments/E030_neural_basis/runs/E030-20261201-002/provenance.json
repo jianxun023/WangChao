@@ -1,0 +1,42 @@
+{
+  "run_id": "E030-20261201-002",
+  "started_at_utc": "2026-12-01T03:03:45.490888+00:00",
+  "command": [
+    "scripts/run_neural_training.py",
+    "--run-id",
+    "E030-20261201-002",
+    "--family",
+    "mlp",
+    "--seed",
+    "102"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": null
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "torch": "2.9.1+cpu"
+  },
+  "code_commit": "8cd4facdb82e5ce3f8804244da7d1d2c1a5ef23f",
+  "code_provenance": "Git base plus verbatim source snapshot before execution",
+  "upstream_commit": "2d379f1c3981e17f0f01eebacc472bf0c9878a31",
+  "upstream_zip_sha256": "0f16951d30aa8d7a59406ca646e9185bf1be0acb9f84bfb9f17c133ebbbe1807",
+  "input_mesh_hashes": {
+    "T.mat": "64f7c7d7fc56eba266ea82c0141f8e91e218c0e39a20412f331e792a432e1ff8",
+    "Vp.mat": "bd2e0b0ad4fdcd08a6f13aee2ab7b12f2f84df5d4fe9697ac853807ca9883ac9",
+    "Fb.mat": "bfbfd2a40e30010e2f28d7cf84169af6a4dfb43d8f3a4b26b79073f0d6788637",
+    "Edge.mat": "05611e75a9154d3de2d8022ffc42db69097329258d9d8ac01555478b102133d8"
+  },
+  "git_worktree_status": " M src/maxwell_research/archive.py\n?? requirements-neural.txt\n?? research/07_neural_basis_experiment.md\n?? research/experiments/E029_neural_preflight/\n?? research/experiments/E030_neural_basis/\n?? scripts/run_neural_preflight.py\n?? scripts/run_neural_training.py\n?? src/maxwell_research/neural_basis.py\n",
+  "input_artifacts": {
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz": "5b3919c1651c6d3ec3c37784a55bd08e1c1da3207ccf364e9480e7c0137711e0"
+  },
+  "peak_rss_kib": 433776
+}

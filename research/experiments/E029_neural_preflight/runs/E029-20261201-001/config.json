@@ -1,0 +1,7 @@
+{
+  "seed": 20261201,
+  "input_artifacts": [
+    "research/experiments/E020_source_reduction/runs/E020-20261201-002/artifacts/pod_training.npz"
+  ],
+  "dtype": "float64"
+}

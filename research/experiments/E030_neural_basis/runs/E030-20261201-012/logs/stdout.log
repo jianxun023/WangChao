@@ -1,0 +1,12 @@
+trigonometric seed=102 step=0 loss=1.08634106 best=1.08634106
+trigonometric seed=102 step=100 loss=0.62280832 best=0.62280832
+trigonometric seed=102 step=200 loss=0.42478727 best=0.42478727
+trigonometric seed=102 step=300 loss=0.26793108 best=0.26793108
+trigonometric seed=102 step=400 loss=0.17257452 best=0.17257452
+trigonometric seed=102 step=500 loss=0.11125009 best=0.11125009
+trigonometric seed=102 step=600 loss=0.07657936 best=0.07657936
+trigonometric seed=102 step=700 loss=0.05683395 best=0.05683395
+trigonometric seed=102 step=800 loss=0.04567092 best=0.04567092
+trigonometric seed=102 step=900 loss=0.03928051 best=0.03928051
+trigonometric seed=102 step=1000 loss=0.03506469 best=0.03506469
+{'family': 'trigonometric', 'seed': 102, 'parameters': 66874, 'best_training_loss': 0.035064686444981084, 'best_step': 1000, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.5586702009283805, 'raw_internal_gram_condition': 3.4375817002008557, 'orthogonal_basis_gram_condition': 1.0000000000000029, 'orthogonal_basis_gram_defect': 3.764496647592877e-14, 'raw_internal_trace_defect': 0.0, 'orthogonal_internal_trace_defect': 4.155779949683293e-15, 'weighted_divergence_relative_defect': 5.445140387285338e-15, 'edge_quadrature_4_8_relative_difference_X': 0.004426281939062222, 'basis_operator_fitting_error_epsilon': 0.6063703306843254, 'lemma_N2_spectral_condition': True, 'lemma_N2_frobenius_sufficient_condition': False, 'teacher_to_learned_subspace_gap': 0.5358296615046638, 'validation_max_rho_point': 5.9673224475987245, 'validation_max_relative_source_error_X': 1.6301913453124122, 'validation_max_reciprocity_defect': 2.7738267069537372e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 0.8546457309994366, 'training': 19.417209598000227, 'basis_diagnostics': 0.2909760870006721, 'validation': 2.191310443000475}, 'outcome': 'trained_full_rank'}
