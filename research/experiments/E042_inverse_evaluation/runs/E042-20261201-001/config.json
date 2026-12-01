@@ -1,0 +1,170 @@
+{
+  "selection_artifact": "research/results/stage7_selection.json",
+  "baseline_models": [
+    {
+      "run_id": "pod128",
+      "arm": "pod",
+      "seed": null,
+      "artifact": null,
+      "previous_id": "pod128"
+    },
+    {
+      "run_id": "initial-101",
+      "arm": "initial",
+      "seed": 101,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/learned_basis.npz",
+      "sha256": "d5184adf2bcf3799ae9937272245a9aa2a6175f6a03cd318f203fc801796c08d",
+      "previous_id": "initial-101"
+    },
+    {
+      "run_id": "E038-20261201-001",
+      "arm": "residual",
+      "seed": 101,
+      "artifact": "research/experiments/E038_restart_training/runs/E038-20261201-001/artifacts/learned_basis.npz",
+      "sha256": "a9fbbdf3b3662a89a5819298dc10221f83f2e55bee86abbd9354c77db3d1cc26",
+      "previous_id": "E038-20261201-001"
+    },
+    {
+      "run_id": "initial-102",
+      "arm": "initial",
+      "seed": 102,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-007/artifacts/learned_basis.npz",
+      "sha256": "0c306017ac4f1b9f5d47eab9d48456c6287a7209db1e6e957a5d42bac39a893c",
+      "previous_id": "initial-102"
+    },
+    {
+      "run_id": "E038-20261201-002",
+      "arm": "residual",
+      "seed": 102,
+      "artifact": "research/experiments/E038_restart_training/runs/E038-20261201-002/artifacts/learned_basis.npz",
+      "sha256": "37c6e7a70c606d03799ae8e7a7c6aceb8aa401fefc2b0ebb24ebd5df06176a5d",
+      "previous_id": "E038-20261201-002"
+    },
+    {
+      "run_id": "initial-103",
+      "arm": "initial",
+      "seed": 103,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/learned_basis.npz",
+      "sha256": "322fcd6800f2deb1867a740a932af0ad61415b30f22f0a99ca6b9690c004b889",
+      "previous_id": "initial-103"
+    },
+    {
+      "run_id": "E038-20261201-003",
+      "arm": "residual",
+      "seed": 103,
+      "artifact": "research/experiments/E038_restart_training/runs/E038-20261201-003/artifacts/learned_basis.npz",
+      "sha256": "af275c3c5d819868cc656c812b6c5614cf273f785782b99a95dcee0dbda10282",
+      "previous_id": "E038-20261201-003"
+    },
+    {
+      "run_id": "initial-104",
+      "arm": "initial",
+      "seed": 104,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-009/artifacts/learned_basis.npz",
+      "sha256": "0a4ecf8dba214cb9a651c4fb61ccfe3e8bedc2aac1a07ffb0991fbd1e0866fb4",
+      "previous_id": "initial-104"
+    },
+    {
+      "run_id": "E038-20261201-004",
+      "arm": "residual",
+      "seed": 104,
+      "artifact": "research/experiments/E038_restart_training/runs/E038-20261201-004/artifacts/learned_basis.npz",
+      "sha256": "7fbc0e2e149aa5e32f64f31456be307f36247dd4dc67d79a9f4fc01609d20a8d",
+      "previous_id": "E038-20261201-004"
+    },
+    {
+      "run_id": "initial-105",
+      "arm": "initial",
+      "seed": 105,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-010/artifacts/learned_basis.npz",
+      "sha256": "82576f1ecffaf9f29196802aed2d62d28fa4b77568b795aaa3b32f471509c1cb",
+      "previous_id": "initial-105"
+    },
+    {
+      "run_id": "E038-20261201-005",
+      "arm": "residual",
+      "seed": 105,
+      "artifact": "research/experiments/E038_restart_training/runs/E038-20261201-005/artifacts/learned_basis.npz",
+      "sha256": "c9895819ac0d3e85a6f0f110abbc1391a94e896c3dabda8365f411dfb7e53e39",
+      "previous_id": "E038-20261201-005"
+    }
+  ],
+  "test_etas": [
+    [
+      1.34,
+      -0.21
+    ],
+    [
+      1.93,
+      -0.36
+    ],
+    [
+      2.29,
+      0.16
+    ]
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "match_relative_eta_cutoff": 0.1,
+  "strict_relative_eta_threshold": 0.001,
+  "reference_cluster_relative_tolerance": 1e-08,
+  "field_metrics": [
+    "joint L2",
+    "joint Hcurl"
+  ],
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/results/stage7_selection.json",
+    "research/experiments/E041V_inverse_validation/runs/E041V-20261201-001/output_manifest.json",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/full_reference.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/metrics/summary.json",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/metrics/root_matching.csv",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/metrics/root_residuals.csv",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/learned_basis.npz",
+    "research/experiments/E038_restart_training/runs/E038-20261201-001/artifacts/learned_basis.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-007/artifacts/learned_basis.npz",
+    "research/experiments/E038_restart_training/runs/E038-20261201-002/artifacts/learned_basis.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/learned_basis.npz",
+    "research/experiments/E038_restart_training/runs/E038-20261201-003/artifacts/learned_basis.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-009/artifacts/learned_basis.npz",
+    "research/experiments/E038_restart_training/runs/E038-20261201-004/artifacts/learned_basis.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-010/artifacts/learned_basis.npz",
+    "research/experiments/E038_restart_training/runs/E038-20261201-005/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-001/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-002/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-003/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-004/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-005/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-006/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-007/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-008/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-009/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-010/artifacts/learned_basis.npz",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-001/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-002/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-003/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-004/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-005/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-006/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-007/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-008/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-009/artifacts/model.pt",
+    "research/experiments/E041_inverse_training/runs/E041-20261201-010/artifacts/model.pt",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/pod128_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/initial-101_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/E038-20261201-001_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/initial-102_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/E038-20261201-002_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/initial-103_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/E038-20261201-003_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/initial-104_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/E038-20261201-004_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/initial-105_spectrum.npz",
+    "research/experiments/E039_restart_evaluation/runs/E039-20261201-001/artifacts/E038-20261201-005_spectrum.npz"
+  ]
+}

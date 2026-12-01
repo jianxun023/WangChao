@@ -1,0 +1,44 @@
+[
+  {
+    "arm": "boundary",
+    "epsilon": 1e-05,
+    "autograd": -1.180965569848928e-05,
+    "finite_difference": -1.180965559718916e-05,
+    "relative_error": 8.577737028127539e-09
+  },
+  {
+    "arm": "boundary",
+    "epsilon": 3e-06,
+    "autograd": -1.180965569848928e-05,
+    "finite_difference": -1.1809655539365044e-05,
+    "relative_error": 1.3474079205876373e-08
+  },
+  {
+    "arm": "boundary",
+    "epsilon": 1e-06,
+    "autograd": -1.180965569848928e-05,
+    "finite_difference": -1.1809653623941208e-05,
+    "relative_error": 1.756654153320746e-07
+  },
+  {
+    "arm": "inverse",
+    "epsilon": 1e-05,
+    "autograd": -0.00041389603502434884,
+    "finite_difference": -0.0004138960271737879,
+    "relative_error": 1.896747082126849e-08
+  },
+  {
+    "arm": "inverse",
+    "epsilon": 3e-06,
+    "autograd": -0.00041389603502434884,
+    "finite_difference": -0.000413896051691213,
+    "relative_error": 4.026823669794309e-08
+  },
+  {
+    "arm": "inverse",
+    "epsilon": 1e-06,
+    "autograd": -0.00041389603502434884,
+    "finite_difference": -0.0004138960285615667,
+    "relative_error": 1.561450602442062e-08
+  }
+]

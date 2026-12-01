@@ -1,0 +1,40 @@
+{
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "arms": [
+    "boundary",
+    "inverse"
+  ],
+  "gradient_steps": [
+    1e-05,
+    3e-06,
+    1e-06
+  ],
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_0.npz",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_1.npz",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_2.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/model.pt",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-007/artifacts/model.pt",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/model.pt",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-009/artifacts/model.pt",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-010/artifacts/model.pt",
+    "research/experiments/E038_restart_training/runs/E038-20261201-001/config.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-001/metrics/initial_objectives.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-002/config.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-002/metrics/initial_objectives.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-003/config.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-003/metrics/initial_objectives.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-004/config.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-004/metrics/initial_objectives.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-005/config.json",
+    "research/experiments/E038_restart_training/runs/E038-20261201-005/metrics/initial_objectives.json"
+  ]
+}

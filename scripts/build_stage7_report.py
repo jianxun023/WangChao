@@ -1,6 +1,8 @@
 """Write a readable seventh-round report from archived data; never retrain."""
 import csv,json,os
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import numpy as np
 os.environ['MPLCONFIGDIR']='/tmp/maxwell-stage7-matplotlib'
 import matplotlib
@@ -36,7 +38,8 @@ def fmt(x,scale=1.,digits=3):return '不可用' if x is None else f'{scale*x:.{d
 
 
 def main():
-    assert json.loads((EVAL/'status.json').read_text())['state']=='completed'
+    status=json.loads((EVAL/'status.json').read_text());assert status['state']=='completed'
+    completed_date=datetime.fromisoformat(status['ended_at_utc']).astimezone(ZoneInfo('Asia/Shanghai')).date().isoformat()
     evaluation=json.loads((EVAL/'metrics/summary.json').read_text());models=evaluation['models']
     selection=json.loads((OUT/'stage7_selection.json').read_text());lookup={(m['arm'],m['seed']):m for m in models}
     aggregates=[]
@@ -82,9 +85,30 @@ def main():
     matched={(r['run_id'],int(r['predicted_index'])) for r in matching}
     extras=[r for r in roots if (r['run_id'],int(r['predicted_index'])) not in matched]
     write_csv(OUT/'stage7_extra_roots.csv',extras,list(roots[0]))
-    write_csv(OUT/'stage7_field_subspaces.csv',read_csv(EVAL/'metrics/field_subspaces.csv'))
+    fields=read_csv(EVAL/'metrics/field_subspaces.csv')
+    write_csv(OUT/'stage7_field_subspaces.csv',fields)
+    # Keep the two repeated roots together. Taking the worse root within each
+    # cluster avoids making a conclusion depend on the order of a repeated pair.
+    cluster_summary=[]
+    for arm in ORDER:
+        group=[m for m in models if m['arm']==arm]
+        for cluster_id,indices in enumerate(evaluation['reference_clusters']):
+            root_errors=[]
+            for model in group:
+                values=[float(r['relative_eta_error']) for r in matching
+                        if r['run_id']==model['run_id'] and int(r['reference_index']) in indices]
+                root_errors.append(max(values) if len(values)==len(indices) else None)
+            row=dict(arm=arm,cluster_id=cluster_id,reference_indices=';'.join(map(str,indices)),dimension=len(indices))
+            for key,values in [('max_relative_eta_error',root_errors)]+[
+                (f'field_gap_{metric}',[float(r['gap']) if r['valid']=='True' else None for r in fields
+                                      if r['arm']==arm and int(r['cluster_id'])==cluster_id and r['metric']==metric])
+                for metric in ('L2','Hcurl')]:
+                row.update({key+'_'+k:v for k,v in stats(values).items()})
+            cluster_summary.append(row)
+    write_csv(OUT/'stage7_cluster_summary.csv',cluster_summary)
     summary=dict(new_runs=13,total_runs=109,new_training_runs=10,reused_training_models=5,evaluated_spaces=21,
-        selected_arm=selection['selected_arm'],aggregate=aggregates,paired=paired_summary,
+        selected_arm=selection['selected_arm'],completed_date_local=completed_date,timezone='Asia/Shanghai',
+        validation_scores=selection['validation_scores'],aggregate=aggregates,paired=paired_summary,
         all_five_strict_roots_success_count=sum(agg[a]['strict_success_count'] for a in opt.ARMS),
         extra_prediction_models=sum(agg[a]['extra_root_models'] for a in opt.ARMS),
         final_own_loss_worse_than_initial_by_arm={a:sum(r['final_objective']>r['initial_objective']+1e-12 for r in training if r['arm']==a) for a in opt.ARMS},
@@ -119,17 +143,31 @@ def main():
     selected=selection['selected_arm'];comparison=next(r for r in paired_summary if r['comparison']=='inverse_minus_boundary')
     def val(a,k,scale=1):return fmt(agg[a][k+'_mean'],scale)
     def improved(key):return comparison[key+'_improved_seeds']
-    lead=(f"我们完成了两种边界目标的配对比较，每组五个种子。按事先规定的新验证规则，选择的是“{LABEL[selected]}”。"
+    def paired_improved(name,key):return next(r for r in paired_summary if r['comparison']==name)[key+'_improved_seeds']
+    lead=(f"这次没有得到比上一轮更好的整体方案。我们完成了两种边界目标的配对比较，每组五个种子。"
+          f"按事先规定的新验证规则，选择的是“{LABEL[selected]}”。"
           f"直接拟合组的平均最大源误差为{val('boundary',KEYS[0],100)}%，最大匹配特征值误差为{val('boundary',KEYS[3],100)}%；"
           f"逆加权组分别为{val('inverse',KEYS[0],100)}%和{val('inverse',KEYS[3],100)}%。"
           f"五个种子逐一比较，逆加权组的源误差有{improved(KEYS[0])}/5更小，特征值误差有{improved(KEYS[3])}/5更小。")
+    interpretation=(f"逆加权组确实降低了它所针对的逆扰动指标，也就是边界响应误差被逆算子放大后的大小：新测试点的平均最坏ρ从直接拟合的"
+        f"{val('boundary',KEYS[2])}降到{val('inverse',KEYS[2])}，五个配对种子全部下降。"
+        f"但它相对历史低学习率残差组，源误差在{5-paired_improved('inverse_minus_residual',KEYS[0])}/5个种子上更大，"
+        f"两场联合H(curl)子空间距离在{5-paired_improved('inverse_minus_residual',KEYS[5])}/5个种子上更大。"
+        f"这说明改善这个替代指标，尚不足以改善我们真正要计算的特征值和两个电场。")
+    next_step=("下一轮先检查误差来自哪些特征值和电场方向。对现有五个根按一个单根、两个双根簇分别处理，"
+        "计算边界算子的左右核方向及其随频率的变化，再检查降阶误差是否集中在这些方向。"
+        "对单根使用简单根条件下的扰动公式；双根须先检查秩和簇条件，不能套用单根公式。"
+        "完成诊断后再决定是否增加针对这些方向的训练项。该工作登记为E043计划，尚未执行；"
+        "正式运行前仍要冻结完整公式、证明、阈值和失败规则。已知五个根只作开发基准，后续训练若使用它们，必须明确记录所用谱标签。")
     text=rf'''# 第七轮研究总结：换一种训练目标，特征值和电场会不会更准
 
-版本v0.8，2026-12-01，北京时间。新增13次运行，累计109次；其中新增神经训练10次。前96次运行与前六轮报告保持原样。
+版本v0.8，{completed_date}，北京时间。运行编号沿用UTC日期20261201。新增13次运行，累计109次；其中新增神经训练10次。前96次运行与前六轮报告保持原样。
 
 ## 这次得到了什么
 
 {lead}
+
+{interpretation}
 
 本轮10个新模型中，五根全部达到0.1%且没有漏根或额外根的模型为 **{summary['all_five_strict_roots_success_count']}/10**；出现额外根的模型为 **{summary['extra_prediction_models']}/10**。这些结果以固定网格的五个全阶参考根为准，不代表连续精确谱。
 
@@ -156,13 +194,15 @@ J_W=\frac1{{nm}}\sum_l\|T_w(\eta_l)^{{-1}}\Delta_l\|_F^2.$$
 
 两组都加相同六点Schur稳定罚项。都使用同样三个训练点的完整全阶边界教师；逆加权不多求教师点，但多了逆作用计算。两损失的尺度和方向权重都不同，本轮没有把所有梯度尺度因素单独消融，不能把差异全部归因于某一个因素。
 
-N14给出有限点上的ρ_l≤√(m j_l)以及maxρ_l≤√(nmJ_W)，并写出实参数方向导数。只有足够小的损失才推出这些点的可逆性；有限点零损失仍可能产生区域内额外根。N15用正交投影/主角证明场子空间距离d=√(1−σ_min²)，对相位和簇内基变换不变。两者都是明确假设下的标准有限维推导，不宣称原创。
+N14给出有限点上的ρ_l≤√(m j_l)以及maxρ_l≤√(nmJ_W)，其中j_l=∥T_w(η_l)⁻¹Δ_l∥_F²/m，并写出实参数方向导数。只有足够小的损失才推出这些点的可逆性；有限点零损失仍可能产生区域内额外根。N15用正交投影/主角证明场子空间距离d=√(1−σ_min²)，对相位和簇内基变换不变。这里σ_min是两组正交基交叉Gram矩阵的最小奇异值。两者都是明确假设下的标准有限维推导，不宣称原创。
 
 完整方程、全部符号、假设、N14/N15证明、反例和冻结规则见[本轮方案与完整理论](../14_inverse_weighted_goal_experiment.md)。每次运行另保存该文件及历史全部理论的不可变副本与SHA-256。连续谱收敛、源极点可靠排除和全轮廓认证仍未完成。
 
 ## 相同测试条件下的结果
 
 训练点固定为1.25+0.2i、1.8+0.2i、2.35+0.2i。新验证点为1.43−0.24i、2.16+0.13i，先按每模型最大逆扰动、再五种子平均选组。选定并冻结哈希以后，才评价新测试点1.34−0.21i、1.93−0.36i、2.29+0.16i。五个谱根是历轮已知的持续基准，不能称盲测。其他轮次源测试点不同，不把跨轮均值直接相减当改进。
+
+验证分数为：直接拟合{selection['validation_scores']['boundary']:.6f}，逆加权{selection['validation_scores']['inverse']:.6f}，越小越好。因此本轮选择记录仍为逆加权；看到谱和场测试以后，没有更换选择结果。“按验证规则被选中”与“已经成为更好的最终求解器”是两件事。
 
 下表先对每个模型取最坏测试点/源/根/簇，再跨种子平均。源、边界和谱误差为百分数；ρ和场子空间距离为无量纲。
 
@@ -171,10 +211,27 @@ N14给出有限点上的ρ_l≤√(m j_l)以及maxρ_l≤√(nmJ_W)，并写出�
 '''
     for arm in ORDER:
         text+='| '+LABEL[arm]+' | '+' | '.join(val(arm,key,100 if i in (0,1,3) else 1) for i,key in enumerate(KEYS))+' |\n'
-    text+='\n均值、样本标准差、最小/最大值与缺失数量均保存在 [汇总CSV](stage7_aggregate.csv)。POD是一个确定性空间，不是五个独立样本。\n\n| 方法 | 模型数 | 五根严格达标模型 | 有额外根模型 | 漏根总数 | 有源极点模型 | 场比较不可用模型 |\n|---|---:|---:|---:|---:|---:|---:|\n'
+    text+='\n均值、样本标准差、最小/最大值与缺失数量均保存在 [汇总CSV](stage7_aggregate.csv)。POD指从全阶解快照提取主要方向的降阶基，是一个确定性空间，不是五个独立样本。五种子比较只描述本次结果，不据此宣称总体统计显著。\n\n| 方法 | 模型数 | 五根严格达标模型 | 有额外根模型 | 漏根总数 | 有源极点模型 | 场比较不可用模型 |\n|---|---:|---:|---:|---:|---:|---:|\n'
     for a in aggregates:text+='| '+LABEL[a['arm']]+' | '+' | '.join(str(a[k]) for k in ('count','strict_success_count','extra_root_models','missed_roots','pole_models','field_invalid_models'))+' |\n'
     text+='''
 两个参考双根簇分别位于η≈1.45905613、2.10672729，单根η≈1.43248542。场比较使用重新求解的全阶920维铅笔特征向量，对联合M和K+M度量分别白化正交化。它补充了谱场质量证据，不是新网格上的收敛实验。单根还保存最小联合相位距离，重根不随意逐向量比较。
+
+## 哪些电场仍然差得更多
+
+下面把三个根簇分开。每格依次是“簇内最大η误差的均值（%） / 两场联合H(curl)子空间距离的均值”。双根先在各模型内取两个根中较大的误差，再跨种子平均，不把双根的任意编号当成物理身份。
+
+| 方法 | 单根η≈1.432485 | 双根η≈1.459056 | 双根η≈2.106727 |
+|---|---:|---:|---:|
+'''
+    for arm in ORDER:
+        group=[r for r in cluster_summary if r['arm']==arm]
+        text+='| '+LABEL[arm]+' | '+' | '.join(fmt(r['max_relative_eta_error_mean'],100)+' / '+fmt(r['field_gap_Hcurl_mean']) for r in group)+' |\n'
+    worst_cluster_count=sum(max((r for r in fields if r['run_id']==m['run_id'] and r['metric']=='Hcurl'),
+                               key=lambda r:float(r['gap']))['cluster_id']=='1' for m in models if m['field_all_clusters_valid'])
+    text+=f'''
+21个被评价空间中，{worst_cluster_count}个的最大H(curl)场空间距离出现在η≈1.459056的双根簇。这个定位来自本轮结果，尚不能据此断定原因是网络维数不足、损失方向不对还是根簇敏感；下一轮要区分这些原因。逐簇均值、标准差和范围见[根簇汇总CSV](stage7_cluster_summary.csv)。
+
+历史残差组在本轮相同新源点上的误差为{val('residual',KEYS[0],100)}%，并非第六轮旧测试点的57.617%。这里比较的是重新计算后的同一组测试。逆加权相对直接拟合的平均η误差只改善{100*(agg['boundary'][KEYS[3]+'_mean']-agg['inverse'][KEYS[3]+'_mean']):.3f}个百分点，且只在2/5种子中改善；这不足以宣称取得了稳定的谱精度优势。两种新目标的平均η误差和H(curl)场距离均比历史残差组大。
 
 ## 每个种子的结果和训练是否下降
 
@@ -197,6 +254,18 @@ N14给出有限点上的ρ_l≤√(m j_l)以及maxρ_l≤√(nmJ_W)，并写出�
 
 本轮固定网格、材料、网络和两个预先选定目标。更细网格、色散材料、几何变化和不同维数尚未比较；当前浮点结果不构成全轮廓证书，也不说明连续电场已经收敛。
 
+## 为什么逆扰动变小，特征值和电场还会变差
+
+逆扰动指标是在少数非特征值点计算的，衡量那些点上边界方程受近似误差影响的程度。特征值却是边界算子出现核的地方，根本身不能直接代入这个逆矩阵指标。根的位置、重根是否分裂和对应场方向还受到局部敏感性影响。N14的有限节点反例已经说明：即使采样点误差为零，也不能推出区域内的根正确。
+
+因此本轮支持的结论是：当前三点训练、128个内部方向和500步预算下，逆加权确实改善了有限点逆扰动，但没有同时改善最终谱场结果。它没有证明逆加权在所有设置下无效，也没有证明神经空间已经达到表达极限。训练目标全部下降，只排除了“本轮所有训练连自身目标都没有降下来”这种说法；不能证明已经达到各目标的全局最优。
+
+## 下一轮先做什么
+
+{next_step}
+
+目前保留历史残差模型作为谱场比较的参考，不把本轮验证选择误写成已完成方法升级。POD仍作为源与场精度的必要对照；它这两项更好，但当前五根的最大η误差更大，没有一种方法在所有指标上占优。
+
 ## 原始资料和复现
 
 - [逐种子CSV](stage7_per_seed.csv)、[配对差值](stage7_paired_differences.csv)、[配对汇总](stage7_paired_summary.csv)。
@@ -207,7 +276,13 @@ N14给出有限点上的ρ_l≤√(m j_l)以及maxρ_l≤√(nmJ_W)，并写出�
 在独立仓库副本中，设置PYTHONPATH=src、OPENBLAS_NUM_THREADS=1、OMP_NUM_THREADS=2，依次运行run_inverse_preflight.py、run_inverse_batch.py、run_inverse_validation.py、run_inverse_evaluation.py，再运行build_stage7_report.py和validate_stage7_archive.py。现有run_id不可覆盖；重新实验必须更换编号并同步配置引用。
 '''
     (OUT/'stage7_report.md').write_text(text)
-    (OUT/'stage7_plain_summary.md').write_text('# 第七轮，先看这几句话\n\n'+lead+f'\n\n严格五根目标：{summary["all_five_strict_roots_success_count"]}/10。出现额外根的模型：{summary["extra_prediction_models"]}/10。\n\n两个电场已按单根/重根簇做同网格比较，详细数值和限制见[完整本轮报告](stage7_report.md)。源误差、特征值误差和场空间距离是三种不同指标，不能相互替代。\n')
+    plain='# 第七轮：损失降下来了，最终结果还没有一起变好\n\n'+lead+'\n\n'+interpretation+'\n\n'
+    plain+='所有比较都在同一个三维网格上完成。种子是不同随机起点的编号；每个种子下，两种方法从完全相同的权重开始。表中先对每个模型取最坏误差，再对五个种子取平均。源误差衡量给定边界输入后的响应准确度，不能代替最终两个特征电场的误差。最后一列同时考虑电场及其旋度，衡量两场所张成的空间是否接近参考，越小越好，不能读成幅值误差百分比。\n\n| 方法 | 源误差 | 特征值η误差 | 两场空间距离H(curl) |\n|---|---:|---:|---:|\n'
+    for arm in ('residual','boundary','inverse'):
+        plain+=f'| {LABEL[arm]} | {val(arm,KEYS[0],100)}% | {val(arm,KEYS[3],100)}% | {val(arm,KEYS[5])} |\n'
+    plain+=f'\n10个新模型都完成了500步，自身训练目标全部下降，也没有发现漏根或额外根。但五个特征值全部达到0.1%误差要求的模型仍为{summary["all_five_strict_roots_success_count"]}/10。21个被评价空间中，{worst_cluster_count}个的最差场空间比较都落在η≈1.459056的双根簇。\n\n'
+    plain+='下一轮先围绕这对重根，查清哪些电场变化会把特征值推偏，并检查现有低维空间能否表示这些电场。先弄清误差来源，再决定改训练目标还是扩大空间。这项诊断已经登记为下一轮计划，还没有执行。使用已知特征值做诊断，也不能当作对未知问题的测试成绩。\n\n本轮新增13次实际运行，累计109次。完整公式、假设、证明、每个种子的结果和原始文件见[完整本轮报告](stage7_report.md)及[运行前冻结方案](../14_inverse_weighted_goal_experiment.md)。目前结论以同网格有限元解为参考，还没有证明连续问题的精度，也没有证明整体计算更快。\n'
+    (OUT/'stage7_plain_summary.md').write_text(plain)
     files=list(OUT.glob('stage7_*.csv'))+[OUT/'stage7_summary.json',OUT/'stage7_report.md',OUT/'stage7_plain_summary.md',figures/'stage7_comparison.png',figures/'stage7_comparison.svg']
     dump(OUT/'stage7_report_manifest.json',{str(p.relative_to(ROOT)):sha256(p) for p in files})
     print(lead,flush=True)

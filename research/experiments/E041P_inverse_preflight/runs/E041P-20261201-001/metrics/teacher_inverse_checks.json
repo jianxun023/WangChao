@@ -1,0 +1,23 @@
+[
+  {
+    "eta_real": 1.25,
+    "eta_imag": 0.2,
+    "condition_number": 116.17457967225965,
+    "inverse_norm_2": 139.62828223403875,
+    "inverse_relative_residual": 1.1448324376933019e-14
+  },
+  {
+    "eta_real": 1.8,
+    "eta_imag": 0.2,
+    "condition_number": 118.67583002596162,
+    "inverse_norm_2": 140.36592326872466,
+    "inverse_relative_residual": 1.3679079190120929e-14
+  },
+  {
+    "eta_real": 2.35,
+    "eta_imag": 0.2,
+    "condition_number": 120.74222030262614,
+    "inverse_norm_2": 141.1755346575517,
+    "inverse_relative_residual": 1.7983268704828183e-14
+  }
+]

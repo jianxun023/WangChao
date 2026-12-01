@@ -1,0 +1,12 @@
+boundary seed=101 step=0 J=0.00102044097 stability=0
+boundary seed=101 step=50 J=0.000891314204 stability=0
+boundary seed=101 step=100 J=0.000784557217 stability=0
+boundary seed=101 step=150 J=0.000698407166 stability=0
+boundary seed=101 step=200 J=0.000632189458 stability=0
+boundary seed=101 step=250 J=0.000583014689 stability=0
+boundary seed=101 step=300 J=0.000547735273 stability=0
+boundary seed=101 step=350 J=0.000523443346 stability=0
+boundary seed=101 step=400 J=0.000507454478 stability=0
+boundary seed=101 step=450 J=0.000497124305 stability=0
+boundary seed=101 step=500 J=0.000489655557 stability=0
+{'arm': 'boundary', 'seed': 101, 'primary_step': 500, 'parameters': 66874, 'primary_training_objective': 0.0004896555566469058, 'best_diagnostic_step': 500, 'best_diagnostic_objective': 0.0004896555566469058, 'final_optimizer_steps': [500], 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.034639744215970394, 'raw_internal_gram_condition': 28595.038627011305, 'orthogonal_basis_gram_condition': 1.0000000000000038, 'orthogonal_basis_gram_defect': 3.974541076239453e-14, 'orthogonal_internal_trace_defect': 1.9700107229885002e-14, 'weighted_divergence_relative_defect': 1.3793753170963873e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0006707378808292462, 'timing_seconds': {'preparation': 2.4866769450018182, 'training': 129.90399039499607, 'basis_diagnostics': 0.35390153999469476}, 'outcome': 'trained_full_rank'}

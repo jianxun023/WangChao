@@ -1,11 +1,13 @@
 # 三维 Maxwell 传输特征值研究
 
-研究结构保持的神经降阶方法。当前见 [第六轮研究报告](research/results/stage6_report.md)：固定物理残差和谱点，独立比较清零/保留AdamW完整状态与高/低学习率幅度。验证选择reset_low。新源与持续谱的五种子平均最大相对误差为RH：源90.855%、η0.993%；RL：源57.617%、η1.093%；CH：源107.681%、η1.065%；CL：源61.223%、η1.058%。五根全部≤0.1%且无额外根为0/20候选；额外根模型0/20。
+我们用神经网络学习低维空间，再通过Maxwell方程计算传输特征值和两组向量场。最终目标包括谱精度、漏根/额外根、场质量和完整计算成本。
 
-第六轮新增18次实际运行：预检1、训练15、统一新验证1、冻结测试1；另复用5个第五轮RH历史模型，20候选及5初始/POD共26空间统一评价。累计96次运行。最后共同目标高于初始的数量：{'reset_high': 3, 'reset_low': 0, 'carry_high': 5, 'carry_low': 0}。 全部主模型固定最后500步，最优自身目标仅诊断；保留全部负结果、额外根和原始数据。
+当前先看[第七轮通俗总结](research/results/stage7_plain_summary.md)，完整数据与解释见[第七轮报告](research/results/stage7_report.md)。本轮没有得到整体更好的方案。新验证按原定规则选择逆加权组。直接边界拟合：平均最大源误差59.059%，最大匹配η误差1.126%；逆加权边界拟合：分别为67.299%和1.103%。五根全部达到0.1%且无额外根的模型为0/10；有额外根的模型为0/10。逆加权虽在五个种子上都减小有限点逆扰动，但相对历史残差模型，五个种子的源误差和两场H(curl)空间距离都更大。
 
-[完整研究档案](research/README.md) 包含方程、理论台账、实验登记和每次不可变证明附件。新增N12的AdamW一步代数及裁剪反例、N13带Lipschitz假设的局部下降充分条件；不宣称全局优化或连续谱认证。历史 [第五轮](research/results/stage5_report.md)、[第四轮](research/results/stage4_report.md)、[第三轮](research/results/stage3_report.md)、[第二轮](research/results/stage2_report.md)、[第一轮](research/results/stage1_report.md) 保持原样。
+本轮固定已经选好的低学习率、相同五个起点和500步预算，比较直接边界拟合与逆加权边界拟合。新增13次运行，其中10次训练；累计109次运行。新增两个电场的单根/重根簇子空间比较，结果以同网格全阶场为参考，不冒充连续精确解。
 
-代码、权重/优化器、501点曲线、配对/二因素统计、谱/极点/场及SHA-256均上传，见 [发布说明](research/PUBLICATION.md)。RH历史训练成本和11个不变谱文件复用明确标注；所有新源量重算。逆加权边界目标留为E041独立实验，尚未运行；完整VSR、FiLM/FNO/PENN比较与跨网格泛化未完成。
+下一步E043先诊断单根/双根簇的左右核方向和局部敏感性，再决定如何改训练目标；尚未执行，不能宣称已经找到误差原因。 具体理由见[下一轮准备说明](research/experiments/E043_root_sensitivity/plan.md)。
 
-依赖见requirements-reference.txt、requirements-neural.txt，复现入口见报告。reference/保留原MATLAB资料，上游提交2d379f1c3981e17f0f01eebacc472bf0c9878a31。当前分支research/maxwell-stage6，基于第五轮72c3fdc；前78次归档不变。
+[研究档案](research/README.md)保存全部方程、证明、方案、运行记录与原始文件；[本轮完整方案](research/14_inverse_weighted_goal_experiment.md)包含N14/N15的假设、证明和有限点反例。普通线性代数结果不宣称原创。
+
+前六轮报告和96次原始运行不改动。完整复现及发布范围见[发布说明](research/PUBLICATION.md)。当前分支research/maxwell-stage7，起点提交8751b31；不把历史教师、POD和暖启动训练计为零成本，也未宣称整体加速或全轮廓认证。

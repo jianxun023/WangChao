@@ -1,0 +1,103 @@
+{
+  "arm": "boundary",
+  "seed": 102,
+  "primary_step": 500,
+  "parameters": 66874,
+  "initial_objectives": {
+    "objective": 0.03345060216363626,
+    "boundary": 0.03345060216363626,
+    "inverse": 0.05887642964228129,
+    "residual": 0.05567873198920103,
+    "stability": 0.0,
+    "per_eta_boundary": [
+      0.03422194538163085,
+      0.03344696519096099,
+      0.032682895918316954
+    ],
+    "per_eta_inverse": [
+      0.056026962029799426,
+      0.05950433587625644,
+      0.06109799102078801
+    ],
+    "rank": 128,
+    "smallest_singular_value": 0.03784349962344472,
+    "largest_singular_value": 5.815035023531808,
+    "minimum_stability_ratio": 1.239367667498381,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.27172203139421147,
+      0.2699256995852106,
+      0.18571167501483138,
+      0.18066299483280485,
+      0.0892426611018195,
+      0.07773521826500815
+    ],
+    "ratios": [
+      1.2469601147529328,
+      1.239367667498381,
+      1.2585089133657985,
+      1.2608114306269504,
+      1.2612886216511443,
+      1.2719132790008758
+    ]
+  },
+  "final_objectives": {
+    "objective": 0.03081344198229355,
+    "boundary": 0.03081344198229355,
+    "inverse": 0.05183132379646999,
+    "residual": 0.0692041257272226,
+    "stability": 0.0,
+    "per_eta_boundary": [
+      0.030198700600064576,
+      0.0309379992684874,
+      0.03130362607832868
+    ],
+    "per_eta_inverse": [
+      0.05126514279140177,
+      0.05218409401804942,
+      0.05204473457995878
+    ],
+    "rank": 128,
+    "smallest_singular_value": 0.03423624654041815,
+    "largest_singular_value": 6.22534295824619,
+    "minimum_stability_ratio": 1.2443254416900007,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.27185783539869735,
+      0.2710054684884608,
+      0.1853076965431762,
+      0.1802595016921547,
+      0.08873444157887317,
+      0.07731151613083044
+    ],
+    "ratios": [
+      1.2475833331800463,
+      1.2443254416900007,
+      1.2557712798414369,
+      1.2579955315305025,
+      1.2541058293220158,
+      1.264980612150126
+    ]
+  },
+  "primary_training_objective": 0.03081344198229355,
+  "best_diagnostic_step": 500,
+  "best_diagnostic_objective": 0.03081344198229355,
+  "final_optimizer_steps": [
+    500
+  ],
+  "internal_rank": 128,
+  "total_dimension": 416,
+  "smallest_internal_singular_value": 0.03423624654041807,
+  "raw_internal_gram_condition": 33063.91484155018,
+  "orthogonal_basis_gram_condition": 1.0000000000000024,
+  "orthogonal_basis_gram_defect": 3.861380566079797e-14,
+  "orthogonal_internal_trace_defect": 1.9849942248403492e-14,
+  "weighted_divergence_relative_defect": 1.4180445906229427e-14,
+  "edge_quadrature_4_8_relative_difference_X": 0.00029410072234022723,
+  "timing_seconds": {
+    "preparation": 2.499201931997959,
+    "training": 156.08067451600073,
+    "basis_diagnostics": 0.36216134000278544
+  },
+  "outcome": "trained_full_rank"
+}

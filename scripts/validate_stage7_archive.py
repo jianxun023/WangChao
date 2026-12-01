@@ -2,6 +2,7 @@
 import ast,csv,json,re,subprocess
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import numpy as np
 import torch
 from maxwell_research.archive import dump,sha256
@@ -113,6 +114,18 @@ def main():
     with np.load(evaluation/'artifacts/full_reference_fields.npz') as f:ref=f['target_eigenvalues'];full_fields=f['target_fields']
     clusters=read(evaluation/'metrics/summary.json')['reference_clusters']
     matching=csv_rows(evaluation/'metrics/root_matching.csv')
+    for row in csv_rows(OUT/'stage7_cluster_summary.csv'):
+        arm=row['arm'];cluster=int(row['cluster_id']);indices=clusters[cluster]
+        group=[m for m in models if m['arm']==arm];values=[]
+        for m in group:
+            errors=[float(r['relative_eta_error']) for r in matching if r['run_id']==m['run_id'] and int(r['reference_index']) in indices]
+            if len(errors)==len(indices):values.append(max(errors))
+        assert len(values)==int(row['max_relative_eta_error_available_count'])
+        if values:assert abs(np.mean(values)-float(row['max_relative_eta_error_mean']))<1e-12
+        for metric in ('L2','Hcurl'):
+            values=[float(r['gap']) for r in field_rows if r['arm']==arm and int(r['cluster_id'])==cluster and r['metric']==metric and r['valid']=='True']
+            assert len(values)==int(row[f'field_gap_{metric}_available_count'])
+            if values:assert abs(np.mean(values)-float(row[f'field_gap_{metric}_mean']))<1e-12
     for m in models:
         with np.load(evaluation/f'artifacts/{m["run_id"]}_spectrum.npz') as f:arrays=dict(f)
         recomputed=field_comparison(arrays,[r for r in matching if r['run_id']==m['run_id']],full_fields,clusters,data)
@@ -123,14 +136,14 @@ def main():
     register=csv_rows(ROOT/'research/experiment_register.csv');completed=[r for r in register if r['status']=='completed']
     assert {r['run_id'] for r in completed}==set(runs) and len(completed)==109
     links=0
-    for name in ('README.md','research/README.md','research/results/stage7_report.md','research/results/stage7_plain_summary.md','research/14_inverse_weighted_goal_experiment.md'):
+    for name in ('README.md','research/README.md','research/results/stage7_report.md','research/results/stage7_plain_summary.md','research/14_inverse_weighted_goal_experiment.md','research/experiments/E043_root_sensitivity/plan.md'):
         path=ROOT/name;text=path.read_text();assert not any(ord(c)<32 and c not in '\n\r\t' for c in text),name
         for target in re.findall(r'\]\(([^)]+)\)',text):
             if target.startswith(('http:','https:','#')):continue
             assert (path.parent/target.split('#',1)[0]).exists(),target;links+=1
     parsed=0
     for p in list((ROOT/'src').rglob('*.py'))+list((ROOT/'scripts').glob('*.py')):ast.parse(p.read_text(),filename=str(p));parsed+=1
-    result=dict(status='passed',date='2026-12-01',timezone='Asia/Shanghai',branch='research/maxwell-stage7',base_commit=BASE,
+    result=dict(status='passed',date=datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat(),timezone='Asia/Shanghai',branch='research/maxwell-stage7',base_commit=BASE,
         total_runs=len(runs),new_runs=len(new_runs),hash_entries_checked=hashes,previous_96_runs_unchanged=True,
         model_reproductions=reproduced,training_code_identical=True,initial_weights_paired=True,
         fixed_final_step_verified=True,selection_frozen_before_test=True,unchanged_cached_spectra=11,

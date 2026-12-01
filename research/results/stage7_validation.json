@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "branch": "research/maxwell-stage7",
+  "base_commit": "8751b310f119d97b503a3e428efd9844728703c3",
+  "total_runs": 109,
+  "new_runs": 13,
+  "hash_entries_checked": 6599,
+  "previous_96_runs_unchanged": true,
+  "model_reproductions": [
+    {
+      "run_id": "E041-20261201-001",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-002",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-003",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-004",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-005",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-006",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-007",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-008",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-009",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    },
+    {
+      "run_id": "E041-20261201-010",
+      "loss_error": 0.0,
+      "best_loss_error": 0.0,
+      "edge_relative_error": 0.0
+    }
+  ],
+  "training_code_identical": true,
+  "initial_weights_paired": true,
+  "fixed_final_step_verified": true,
+  "selection_frozen_before_test": true,
+  "unchanged_cached_spectra": 11,
+  "field_rows_recomputed": 126,
+  "statistics_verified": true,
+  "theory_unchanged_after_preregistration": true,
+  "maintained_links_checked": 47,
+  "python_files_parsed": 50,
+  "scope": "Archive and numerical reproduction; no continuous-spectrum or full-contour certification."
+}
