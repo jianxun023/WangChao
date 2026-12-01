@@ -1,0 +1,9 @@
+__pycache__/
+report.pdf
+report.aux
+report.log
+report.toc
+report.out
+build-pass-*.txt
+preview_*.png
+report_extracted.txt

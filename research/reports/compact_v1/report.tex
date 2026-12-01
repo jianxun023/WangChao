@@ -1,0 +1,1462 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  12pt,
+  a4paper,
+  oneside,
+  openany]{report}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[AutoFakeSlant=0.15]{Noto Serif CJK SC}
+  \setsansfont[]{Noto Sans CJK SC}
+  \setmonofont[]{Noto Sans Mono CJK SC}
+  \setmathfont[]{Latin Modern Math}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[top=22mm,bottom=22mm,left=22mm,right=20mm,headsep=7mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{5}
+\usepackage{fvextra}
+\usepackage{xurl}
+\usepackage{newunicodechar}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{bookmark}
+\usepackage{needspace}
+\microtypesetup{protrusion=false}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\setlength{\emergencystretch}{3em}
+\newfontfamily\fallbackfont{DejaVu Sans}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.13}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Maxwell 神经降阶研究 · 精编技术报告}
+\fancyhead[R]{\small 2026-12-01}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\chapter}[display]{\normalfont\huge\bfseries\color{blue!35!black}}{\Large\thechapter}{6pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{18pt}
+\titleformat{\section}{\Large\bfseries\color{blue!35!black}}{\thesection}{.7em}{}
+\setcounter{secnumdepth}{1}
+\renewcommand{\contentsname}{目录}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\allowdisplaybreaks
+\hypersetup{bookmarksnumbered=true,bookmarksdepth=2,linktoc=all,pdfauthor={WangChao 研究档案},pdftitle={三维 Maxwell 传输特征值神经降阶研究：精编技术报告}}
+\makeatletter
+\renewcommand{\@pnumwidth}{3em}
+\renewcommand{\@tocrmarg}{4em}
+\renewcommand*{\l@section}{\@dottedtocline{1}{1.5em}{3em}}
+\makeatother
+\renewcommand{\maketitle}{%
+\begin{titlepage}
+\vspace*{20mm}
+{\sffamily\large\color{blue!45!black} WANGCHAO RESEARCH ARCHIVE\par}
+\vspace{14mm}
+{\Huge\bfseries 三维 Maxwell\par 传输特征值\par 神经降阶研究\par}
+\vspace{12mm}
+{\Large 六轮研究技术报告 · 精编版\par}
+\vspace{5mm}
+{\large 研究目标\quad 方法与实现\quad 关键理论\par}
+{\large 实验过程\quad 核心证据\quad 当前结论\par}
+\vspace{15mm}
+\noindent\rule{\textwidth}{0.6pt}\par
+\vspace{5mm}
+{\normalsize 基于六轮、96 次归档运行\par}
+{\normalsize 八组关键命题的完整条件与证明\par}
+\vfill
+{\normalsize 版本：精编 v1.0\quad 日期：2026 年 12 月 1 日\par}
+{\normalsize 科学数据基线：第六轮 / \texttt{a937f99}\par}
+\vspace{8mm}
+{\small 完整原始记录另存于研究档案。当前结论区分条件式证明、数值支持与待证问题。\par}
+\end{titlepage}}
+\newunicodechar{š}{{\fallbackfont š}}
+\newunicodechar{ʳ}{{\fallbackfont ʳ}}
+\newunicodechar{ˣ}{{\fallbackfont ˣ}}
+\newunicodechar{̂}{{\fallbackfont ̂}}
+\newunicodechar{̃}{{\fallbackfont ̃}}
+\newunicodechar{ᵀ}{{\fallbackfont ᵀ}}
+\newunicodechar{ᵐ}{{\fallbackfont ᵐ}}
+\newunicodechar{ᵗ}{{\fallbackfont ᵗ}}
+\newunicodechar{⁰}{{\fallbackfont ⁰}}
+\newunicodechar{⁵}{{\fallbackfont ⁵}}
+\newunicodechar{⁶}{{\fallbackfont ⁶}}
+\newunicodechar{⁷}{{\fallbackfont ⁷}}
+\newunicodechar{⁸}{{\fallbackfont ⁸}}
+\newunicodechar{⁹}{{\fallbackfont ⁹}}
+\newunicodechar{⁺}{{\fallbackfont ⁺}}
+\newunicodechar{⁻}{{\fallbackfont ⁻}}
+\newunicodechar{ⁿ}{{\fallbackfont ⁿ}}
+\newunicodechar{₀}{{\fallbackfont ₀}}
+\newunicodechar{₁}{{\fallbackfont ₁}}
+\newunicodechar{₂}{{\fallbackfont ₂}}
+\newunicodechar{₃}{{\fallbackfont ₃}}
+\newunicodechar{₈}{{\fallbackfont ₈}}
+\newunicodechar{₉}{{\fallbackfont ₉}}
+\newunicodechar{ₜ}{{\fallbackfont ₜ}}
+\newunicodechar{ℂ}{{\fallbackfont ℂ}}
+\newunicodechar{ℛ}{{\fallbackfont ℛ}}
+\newunicodechar{ℝ}{{\fallbackfont ℝ}}
+\newunicodechar{↦}{{\fallbackfont ↦}}
+\newunicodechar{∖}{{\fallbackfont ∖}}
+\newunicodechar{⋐}{{\fallbackfont ⋐}}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={三维 Maxwell },
+  pdfauthor={WangChao 研究档案},
+  colorlinks=true,
+  linkcolor={blue!40!black},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue!50!black},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{三维 Maxwell 传输特征值神经降阶研究}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{六轮研究技术报告 · 精编版}
+\author{WangChao 研究档案}
+\date{2026 年 12 月 1 日}
+
+\begin{document}
+\maketitle
+
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{1}
+\tableofcontents
+}
+\chapter{研究摘要与核心结论}\label{overview}
+
+本报告是六轮研究的精编版，覆盖研究目标、数学模型、方法实现、关键理论、实验演化与当前结论。科学数据截至
+2026 年 12 月 1 日，固定于仓库提交 \nolinkurl{a937f99}；对应 96
+次独立运行，其中 80
+次为神经训练。此次仅重新组织研究材料，没有新增数值实验。
+
+最终目标是在指定复谱区域内求解三维 Maxwell
+传输特征值及向量特征场，并控制误差、漏根、额外根和总计算成本。实际主线为“实值神经空间基＋兼容边元映射＋完整边界提升＋可微
+Galerkin 求解”。该原型已经建立，最终高精度谱求解目标尚未达到。
+
+\section{最重要的六条结论}\label{ux6700ux91cdux8981ux7684ux516dux6761ux7ed3ux8bba}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{结构保持已经实现。}
+  当前固定空间保留源输入复线性、离散散度约束和复对称互易结构；对谱参数的全纯性以相关源矩阵可逆为条件。
+\item
+  \textbf{任务型固定公式有表示收益。} 二次、三角聚合比普通 MLP
+  更好地拟合同维 POD 教师，并改善根数表现。这不是完整
+  VSR，也不是相同预算下的普遍优势定理。
+\item
+  \textbf{有限输入方向存在覆盖缺口。}
+  第三轮探测方向误差较小而补空间误差仍大；第四轮完整边界训练改善源误差，验证了扩大输入覆盖的实际价值。
+\item
+  \textbf{源误差与谱误差不能互相替代。}
+  第五、六轮均出现源指标改善而最大匹配特征值误差略变差的现象。谱敏感方向、源稳定性与逆算子放大必须单独控制。
+\item
+  \textbf{优化协议会显著影响结果。}
+  第六轮降低整条学习率曲线后，两组低学习率候选均消除了末步目标高于起点的情况；单独保留完整
+  AdamW 状态没有相同效果。
+\item
+  \textbf{严格目标仍未完成。} 六轮均没有神经模型达到“五个参考根全部相对
+  \(\eta\) 误差不超过 \(0.1\%\) 且无额外根”。最新验证选中的 RL
+  组，新源平均最大误差为 57.617\%，最大匹配谱误差均值为 1.093\%。
+\end{enumerate}
+
+\section{阅读与结论边界}\label{ux9605ux8bfbux4e0eux7ed3ux8bbaux8fb9ux754c}
+
+第 2--4 章说明问题和算法，第 5
+章集中给出八组关键命题的完整条件与证明，第 6--7
+章说明实验协议和六轮证据，第 8--10
+章给出研究边界、复现路径和关键补充数据。命题编号 K1--K8
+是本精编版的阅读索引，对应已有理论，不表示新增原创定理。
+
+“条件式证明”表示明确假设下的数学结论；“数值支持”仅覆盖实际网格、材料、种子和训练预算；“待证”与“文献适用性待核验”不作为已成立结论。当前主要实验是固定网格常系数基准，没有完成材料/\allowbreak{}几何泛化、全轮廓可靠认证或连续
+Maxwell 谱收敛。
+
+完整的 38 项命名理论、96
+次运行说明、配置和机器指标仍保留在\href{https://github.com/jianxun023/WangChao/tree/11e6924207af6a41040e50d9a8d94c7974135011/research/reports/comprehensive_v1}{完整版档案}。本精编版只收入支撑主要结论所必需的内容。
+
+\chapter{计算目的、参考文献与方法选择}\label{purpose}
+
+\section{从原论文计算目标出发}\label{ux4eceux539fux8bbaux6587ux8ba1ux7b97ux76eeux6807ux51faux53d1}
+
+R01 为 Chao Wang 的 \emph{Numerical Approximation of Maxwell
+Transmission Eigenvalue Problem in Dispersive Media via Holomorphic
+Operator Function}，用户提供的 23 页
+PDF。本研究沿用其“辅助阻抗源问题—边界算子函数—传输特征值”的计算思想。第
+3 节给出源问题及全纯框架，第 4 节涉及谱逼近条件，第 5
+节涉及轮廓积分；材料与目标区域集中在 PDF 第 17--18 页。
+
+网络的最终任务不是拟合某一张场图，也不是只使 PDE
+残差下降，而是形成一个在目标区域内可用于传输谱计算的近似源算子。对每个候选特征值，需要同时追踪根的匹配、代数重复数、源极点、完整离散残差和两种边界诊断。目标进一步包括联合归一化的两场以及重根簇子空间，但当前没有建立连续特征场精度结论。
+
+当前主要神经实验只研究 R01 Case 1 对应的单位立方体常系数模型。色散模型
+\(N=16(1+\delta\eta)I\) 仅在首轮结构检查中取 \(\delta=0,0.1\)
+作过有限点核验；不能把它写成已经完成色散材料泛化。原文复杂各向异性系数、非多项式色散和
+L 形几何仍未开展神经实验。
+
+原文印刷的 \(F_2\) 非对角项符号给出一般非 Hermitian 矩阵，而连续理论有
+Hermitian
+假设。研究计划保留完整抄录和审计问题，未擅自对称化后称为复现原算例。连续
+Fredholm 性、迹空间、源可逆域和正则逼近条件也未被有限矩阵实验替代。
+
+\section{任务型神经元文献的借鉴边界}\label{ux4efbux52a1ux578bux795eux7ecfux5143ux6587ux732eux7684ux501fux9274ux8fb9ux754c}
+
+R02 为 Feng-Lei Fan、Meng Wang、Hang-Cheng Dong、Jianwei Ma、Tieyong
+Zeng 的 \emph{No \nolinkurl{One-Size-Fits-All} Neurons: Task-based
+Neurons for Artificial Neural
+Networks}，arXiv:2405.02369v2，所附版本封面为 15 Jun
+2026。借鉴其先设计/\allowbreak{}搜索聚合公式、再参数化为神经元的思路，以及三角聚合扩展。
+
+本项目实际比较的是三个固定聚合公式：线性、线性加二次、线性加正弦。尚未执行表达式树搜索、完整
+VSR、搜索成本比较或符号结构的自动发现。因此正确名称是“受任务型神经元启发的固定公式消融”。R02
+的一般学习实验不能直接证明 Maxwell 的 \(H(\mathrm{curl})\)
+逼近或谱收敛。
+
+\Needspace{7\baselineskip}
+
+\section{DeepONet、FiLM、物理嵌入、PENN 与 FNO
+的定位}\label{deeponetfilmux7269ux7406ux5d4cux5165penn-ux4e0e-fno-ux7684ux5b9aux4f4d}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+候选模块
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+在本问题中的作用与必要条件
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+当前执行情况
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+DeepONet 型分离表示 &
+用空间基与输入相关系数组合；若分支对边界源一般非线性，需另证源线性 &
+采用了基展开思想；系数由 Galerkin 方程计算，未训练一般 branch 网络 \\
+FiLM & 用 \(\gamma(\mu),\beta(\mu)\) 调制材料相关空间；一次谱搜索中固定
+\(\mu\)，基不随 \(\eta\) 变 & 数学方案已写出，尚未实施材料条件化训练 \\
+物理方程嵌入 & 用精确离散 Maxwell 矩阵及可微求解替代纯数据输出 &
+已实现，并从第三轮开始反向传播穿过物理求解层 \\
+PENN &
+若指物理编码/\allowbreak{}物理嵌入网络，可对应硬约束、兼容离散或结构化更新；具体论文定义须另行固定
+& 没有以独立 PENN 架构名义完成对照，不能报告其优劣 \\
+FNO/PINO &
+可用于规则网格场映射；需处理边元/\allowbreak{}切向迹、复谱全纯性和几何适配
+& 尚未实施，保留为后期算子学习对照 \\
+\end{longtable}
+
+\endgroup
+
+现阶段更适配理论目标的组合，是“实值空间神经基＋兼容边元映射＋完整边界提升＋精确可微
+Galerkin 层''。FiLM
+可以在后续跨材料研究中加入。这个选择有结构上的理由和当前实现证据；现有实验没有直接比较全部组合，不能声称已通过实验排出全局最优架构。
+
+与普通端到端算子回归相比，此路径把对边界输入的线性、材料公式和离散方程放入计算图，使可证明的部分与需要学习的空间表示部分分开。它的代价是保留较大边界维数、需要离线参考计算，并且训练仍面临稳定性与目标不匹配问题。
+
+\chapter{数学问题、离散空间与基本符号}\label{model}
+
+\section{连续目标问题与辅助源问题}\label{ux8fdeux7eedux76eeux6807ux95eeux9898ux4e0eux8f85ux52a9ux6e90ux95eeux9898}
+
+设 \(\Omega\subset\mathbb R^3\) 为有界 Lipschitz 区域，\(n\)
+为外法向，\(\eta=k^2\ne0\) 为复谱参数，\(\mu\)
+为固定材料参数。最终问题为
+
+\[\begin{aligned}
+\nabla\times(A(x,\eta,\mu)\nabla\times u)-\eta N(x,\eta,\mu)u&=0,\\
+\nabla\times\nabla\times v-\eta v&=0,\\
+(u-v)\times n&=0,\\
+(A\nabla\times u-\nabla\times v)\times n&=0.
+\end{aligned}\]
+
+内积约定为对第一变量线性。取
+
+\[\begin{gathered}X=\{w\in H(\mathrm{curl},\Omega):w\times n\in L_t^2(\partial\Omega)\},\\
+\|w\|_X^2=\|w\|_{L^2}^2+\|\nabla\times w\|_{L^2}^2+\|w\times n\|_{L^2(\partial\Omega)}^2.\end{gathered}\]
+
+一般 \(H(\mathrm{curl})\) 场的切向迹首先位于负阶迹空间；上述 \(L^2\)
+边界要求是额外约束。连续磁迹的范数还需另行论证，不能由低阶边元场直接宣称有经典
+\(L^2\) 二阶边界导数。
+
+令 \(\gamma w=(I-nn^T)w\)。辅助源分别满足
+
+\[\begin{gathered}a_j(\eta;u_j,z)=\langle g,\gamma z\rangle,\\
+a_j(\eta;w,z)=(A_j\operatorname{curl}w,\operatorname{curl}z)-\eta(N_jw,z)-i\langle\gamma w,\gamma z\rangle.\end{gathered}\]
+
+当前
+\(\Omega=(0,1)^3\)，\((A_1,N_1)=(2I,16I)\)，\((A_0,N_0)=(I,I)\)。两个源有各自阻抗条件；一般
+\(g\)
+下不要求它们的切向迹相同。只有在最终传输特征点，边界源差的核条件使两场满足传输匹配。把两场传输条件强加给所有训练源会改变本来要求解的算子。
+
+\section{Whitney
+边元和精确矩阵}\label{whitney-ux8fb9ux5143ux548cux7cbeux786eux77e9ux9635}
+
+最低阶第一类 Nédélec 元的边基为
+
+\[\psi_{ab}=\lambda_a\nabla\lambda_b-\lambda_b\nabla\lambda_a,\qquad
+\operatorname{curl}\psi_{ab}=2\nabla\lambda_a\times\nabla\lambda_b.\]
+
+全局边从较小顶点编号指向较大编号，自由度为有向线积分。单元质量积分和面质量积分使用重心坐标的精确二次矩公式；首轮另用独立积分核对。定义
+
+\[K_{ij}=(\operatorname{curl}\psi_j,\operatorname{curl}\psi_i),\quad
+M_{ij}=(\psi_j,\psi_i),\quad B_{ij}=\langle\gamma\psi_j,\gamma\psi_i\rangle.\]
+
+\(K,B\) 半正定，\(M\) 正定。\(J\)
+是边界自由度零延拓，\(C=J^T\)，\(H=J^TBJ>0\)。本离散边界输出用未旋转切向基系数表示，其零点与旋转迹为零等价；不能与不同边界基表示逐项比较。
+
+\[\begin{gathered}G=K+M+B=R^TR,\\ H=R_b^TR_b,\qquad
+L_0=K-\eta M-iB,\quad L_1=2K-16\eta M-iB,\end{gathered}\]
+\[S_j=L_j^{-1}JH,\qquad T=C(S_1-S_0),\qquad T_w=R_bTR_b^{-1}.\]
+
+白化使矩阵二范数对应所声明的物理输入/\allowbreak{}输出范数。未白化矩阵的奇异值会依赖系数尺度，不能直接叫作
+\(X\) 范数的稳定常数。
+
+\section{维数、约束与参考谱}\label{ux7ef4ux6570ux7ea6ux675fux4e0eux53c2ux8003ux8c31}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3200}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.6800}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+对象
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+维数或设置
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+四面体 / 全部边自由度 & 384 / 604 \\
+内部边 / 边界边 & 316 / 288 \\
+内部顶点梯度约束 & 27 \\
+约束内部空间 & 289 \\
+全部散度兼容空间 & 577 \\
+神经内部基 / 总源空间 & 128 / 416 \\
+全阶直接传输矩阵 / 降阶直接传输矩阵 & 920 / 544 \\
+\end{longtable}
+
+\endgroup
+
+固定目标矩形为 \(D=(1.2,2.4)+i(-0.6,0.6)\)，\(k=\sqrt\eta\)
+采用主值。当前同网格五个参考根，按代数重复数列出为
+
+\[\begin{aligned}
+\eta^{\mathrm{ref}}_1&\approx1.432485421818153,\\
+\eta^{\mathrm{ref}}_{2,3}&\approx1.4590561283166803,\quad1.4590561283167895,\\
+\eta^{\mathrm{ref}}_{4,5}&\approx2.106727288425602,\quad2.106727288425674.
+\end{aligned}\]
+
+两组近重复数值不能被当作互不相关的简单根随意比较特征向量。它们是固定网格浮点参考；三层网格计算已提示离散值随网格变化，当前没有把参考不确定度控制到连续精确谱误差的某一比例。因此
+\(0.1\%\) 验收首先指相对该固定离散参考。
+
+\chapter{神经空间、可微求解与训练目标}\label{methods}
+
+\section{梯度消去、边界提升和内部神经映射}\label{ux68afux5ea6ux6d88ux53bbux8fb9ux754cux63d0ux5347ux548cux5185ux90e8ux795eux7ecfux6620ux5c04}
+
+以 \(D_0\) 表示零边界分片线性标量函数的梯度边系数，\(E_I\)
+为内部边零延拓。设置
+
+\[Q=I-D_0(D_0^TMD_0)^{-1}D_0^TM,\qquad P_b=QJ.\]
+
+由 \(CD_0=0\) 有 \(CQ=C\) 和 \(CP_b=I\)。\(Q\) 是 \(M\) 正交投影，满足
+\(D_0^TMQ=0\)；它的收缩性属于 \(M\) 范数，不能自动换成 \(G\)
+范数。当前非零
+\(\eta\)、标量非零材料因子使全阶源解满足同一离散约束，因此消去这 27
+个梯度方向不会主动删除目标源解。
+
+网络输入为 \(2x-1\)，输出 128 个实三维向量函数。二次聚合为
+
+\[h_{\ell+1}=\tanh\!\left(W_\ell h_\ell+U_\ell(h_\ell\odot h_\ell)+b_\ell\right).\]
+
+两个隐藏层宽 109，末层线性输出 \(3\times128=384\)，共 66874
+个实参数。普通 MLP 宽 128、66560 个参数；三角网络宽 109、66874
+个参数，二次项改为
+\(U_\ell\sin(\pi h_\ell)\)。这对应近似参数预算匹配，不对应相同宽度或相同每步运算量。
+
+内部边 \(e=[a,b]\) 上用固定四点 Gauss 规则：
+
+\[\begin{gathered}F_{\theta,ej}=\sum_{q=1}^4w_q(x_b-x_a)\cdot\phi_{\theta,j}(x_a+t_q(x_b-x_a)),\\ Y_\theta=QE_IF_\theta.\end{gathered}\]
+
+八点积分只作诊断，未在测试后改变四点模型。固定分解
+\(QE_I=Z\mathcal C\)，其中 \(Z^TGZ=I_{289}\)；取
+\(W_\theta=\operatorname{qr}(\mathcal C F_\theta)\)，得到内部基
+\(ZW_\theta\)。空间为 \(\operatorname{span}[P_b,ZW_\theta]\)，经 \(G\)
+正交化得到实基 \(P\)。
+
+\section{Galerkin 层与 Schur
+消元}\label{galerkin-ux5c42ux4e0e-schur-ux6d88ux5143}
+
+\[\widetilde S_j=P(P^TL_jP)^{-1}P^TJH,\qquad \widetilde T=C(\widetilde S_1-\widetilde S_0).\]
+
+给定网络权重后，\(P\) 对谱参数固定；源输入仅通过线性右端进入，材料关系由
+\(L_j(\eta)\) 精确携带。训练中对实参数反向传播穿过边积分、实
+QR、复数求解和损失。评价中的有限精度程序本身不被宣称为严格全纯函数；理论指其理想精确算术模型。
+
+令 \(F=JHR_b^{-1}\)，对每个源设置
+
+\[\begin{gathered}C_b=P_b^TLP_b,\quad D_b=P_b^TLZ,\\
+E_s=Z^TLZ-D_b^TC_b^{-1}D_b,\quad b_0=C_b^{-1}P_b^TF,\quad f=-D_b^Tb_0.\end{gathered}\]
+
+此处用 \(D_b\) 避免与目标域 \(D\) 混淆；历史附件中的相同耦合块记为
+\(D\)。当相关块可逆时，
+
+\[X_\theta=W_\theta(W_\theta^TE_sW_\theta)^{-1}W_\theta^Tf,\]
+\[\widetilde S R_b^{-1}=P_bb_0+(Z-P_bC_b^{-1}D_b)X_\theta.\]
+
+这把每步动态求解缩为 128 阶，等价于完整 416 维 Galerkin
+层。固定边界消元和缓存有自身成本，不能将它们称为免费。
+
+\section{四类实际训练量}\label{ux56dbux7c7bux5b9eux9645ux8badux7ec3ux91cf}
+
+教师拟合损失为
+
+\[\mathcal L_{\mathrm{fit}}=\|R(Y_\theta-\Phi_*)\|_F^2/128.\]
+
+教师 \(\Phi_*\)
+来自三个训练谱点的完整边界源快照、实值原/\allowbreak{}对偶
+POD。它不是逐个源的预测网络。第二轮拟合固定教师基的取向，可能受基取向及优化可达性影响。
+
+对于正交输入探测 \(U\)，物理残差损失为
+
+\[\mathcal L_R(U)=\frac16\sum_{\eta,j}
+\frac{\|R^{-T}(F-L_j\widetilde S_jR_b^{-1})U\|_F^2}{\|R^{-T}FU\|_F^2}.\]
+
+第三轮 \(U\) 为固定 32 方向；第四轮比较固定 32、完整 288、自适应 32 增至
+96。完整残差测试使用整个有限元测试空间，但“完整测试空间”不等于“完整边界输入”；两种完整性需分开说明。
+
+稳定性罚项为
+
+\[\mathcal L_{\mathrm{stab}}=\frac16\sum_{\ell=1}^6
+\left[1-\frac{\sigma_{\min}(W_\theta^TE_{s,\ell}W_\theta)}{\tau_\ell}\right]_+^2,\qquad
+\tau_\ell=0.8\,\sigma_{\min}(W_*^TE_{s,\ell}W_*).\]
+
+六点为 \(\{1.35,1.8,2.25\}+i\{-0.2,-0.5\}\)，只约束材料源。最小 Schur
+奇异值不直接等于完整物理范数下的
+\(\beta_r\)。这是软罚项，有限点为零既不证明节点之间无极点，也不证明连续域稳定。
+
+第五轮边界教师目标为
+
+\[\mathcal L_T(\mathcal E)=\frac13\sum_{\eta\in\mathcal E}
+\frac{\|\widetilde T_w(\eta)-T_w(\eta)\|_F^2}{\|T_w(\eta)\|_F^2}.\]
+
+这里 \(T_w\) 由完整训练源求解获得。T
+组是有全阶输出教师的目标导向训练；不能称为无教师物理训练。训练 Frobenius
+指标与测试边界二范数指标也不是同一个量。
+
+\section{精确残差压缩与自适应方向}\label{ux7cbeux786eux6b8bux5deeux538bux7f29ux4e0eux81eaux9002ux5e94ux65b9ux5411}
+
+残差可写成 \(\mathcal R_\theta=R_0-A_RX_\theta\)。薄 QR \(A_R=Q_RB_R\)
+给出 \(C_R=Q_R^*R_0\) 与 \(R_\perp=R_0-Q_RC_R\)，故
+
+\[\|\mathcal R_\theta U\|_F^2=\|(C_R-B_RX_\theta)U\|_F^2+
+\operatorname{tr}(U^*R_\perp^*R_\perp U).\]
+
+这是 N8 的精确恒等式；正交剩余项完整保留。N9
+在当前固定权重下选取已有探测空间正交补上残差 Gram
+矩阵的前若干特征向量，最大化新增未归一化捕获能量。该最优性不意味着归一化损失单调、下一步网络更新有效或谱误差下降。
+
+\chapter{关键数学理论与完整证明}\label{theory-chain}
+
+本章将原有理论整理为八组命题。除特别说明外，固定网格
+\(h\)、材料参数及谱点；\(G=R^*R>0\)、\(H=R_b^*R_b>0\)，\(\|u\|_X=\|Ru\|_2\)，\(\|g\|_Y=\|R_bg\|_2\)。\(L\)
+表示某一源矩阵，\(P\) 表示满列秩的 Galerkin 基，\(C=J^T\)
+为边界限制。星号为共轭转置，\(T\)
+上标为普通转置。源及降阶矩阵是否可逆必须针对所声明的区域另行核验。
+
+下列结论均为有限维标准原理或其直接组合。它们构成本研究的方法依据，未宣称学术原创；对连续
+Maxwell 问题的推广不自动成立。
+
+\section{K1：约束、源线性、全纯性与互易性}\label{k1ux7ea6ux675fux6e90ux7ebfux6027ux5168ux7eafux6027ux4e0eux4e92ux6613ux6027}
+
+\textbf{假设。} \(M\) 为实对称正定矩阵；\(D_0\) 的列线性无关，且
+\(CD_0=0\)、\(CE_I=0\)、\(CJ=I\)。网络边积分输出 \(F_\theta\)
+为实矩阵，训练后对 \(\eta\) 固定。定义
+
+\[Q=I-D_0(D_0^TMD_0)^{-1}D_0^TM,\qquad P_b=QJ,\qquad Y_\theta=QE_IF_\theta.\]
+
+另假设 \(L(\eta)\) 在开集 \(U\) 上全纯，\(P^TL(\eta)P\) 在 \(U\)
+上可逆，其中 \(P\) 是 \(\operatorname{span}[P_b,Y_\theta]\)
+的固定实基。对互易性进一步假设全阶 \(L\)
+在讨论点可逆，\(L^T=L\)，\(J,H\) 为实矩阵且 \(H^T=H\)。
+
+\textbf{结论。} \(Q^2=Q\)、\(D_0^TMQ=0\)、\(CQ=C\)。因此
+
+\[CP_b=I,\qquad CY_\theta=0,\qquad D_0^TMY_\theta=0.\]
+
+若 \(\operatorname{rank}Y_\theta=p\)，则总空间维数为 \(m+p\)。降阶源
+
+\[\widetilde S(\eta)=P(P^TL(\eta)P)^{-1}P^TJH\]
+
+对边界输入复线性，在 \(U\) 上全纯。若
+\(F=C L^{-1}JH\)，则全阶和降阶边界响应均满足 \((HF)^T=HF\)，白化响应
+\(R_bFR_b^{-1}\) 为复对称矩阵。
+
+\textbf{证明。} 记 \(A=D_0^TMD_0\)。由正定性和满秩，\(A>0\)。令
+\(V=D_0A^{-1}D_0^TM\)，直接计算得 \(V^2=V\)，故 \(Q^2=(I-V)^2=Q\)，并且
+
+\[D_0^TMQ=D_0^TM-AA^{-1}D_0^TM=0.\]
+
+由 \(CD_0=0\) 得 \(CQ=C\)，进而得到三个边界/\allowbreak{}散度恒等式。从
+\(Y_\theta\) 取出 \(p\) 个独立列组成 \(Y_0\)。若 \(P_ba+Y_0b=0\)，左乘
+\(C\) 得 \(a=0\)；再由 \(Y_0\) 满列秩得 \(b=0\)，因此总维数为 \(m+p\)。
+
+源公式是固定矩阵对 \(g\) 的作用，因此复线性。\(P^TLP\)
+的元素是全纯函数的固定线性组合；其逆可写成伴随矩阵除以非零行列式，所以在
+\(U\) 全纯。乘积仍全纯，且
+
+\[\partial_\eta\widetilde S=-P L_r^{-1}L_r' L_r^{-1}P^TJH,\qquad L_r=P^TLP.\]
+
+最后，\(HF=HJ^TL^{-1}JH\) 在普通转置下不变；实基使 \(P^TLP\)
+也复对称，降阶同理。利用 \(H=R_b^TR_b\)，有
+
+\[R_bFR_b^{-1}=R_bJ^TL^{-1}JR_b^T,\]
+
+其转置不变。证毕。
+
+\textbf{对研究的含义。}
+这些结构由构造保证，而不是通过拟合损失近似满足。结论没有给出降阶矩阵在整个目标矩形可逆的保证。一般复空间未必有实基；原文印刷的非对称材料也不能直接使用上述互易假设。对应原编号
+L1、L2、N1、RCP1。
+
+\section{K2：最佳空间逼近、完整残差与输出误差}\label{k2ux6700ux4f73ux7a7aux95f4ux903cux8fd1ux5b8cux6574ux6b8bux5deeux4e0eux8f93ux51faux8befux5dee}
+
+\textbf{假设。} 有限维半双线性型 \(a(u,z)=z^*Lu\)
+对第一变量线性、第二变量共轭线性，满足
+
+\[|a(u,z)|\le M_a\|u\|_X\|z\|_X.\]
+
+全阶解 \(u_h\) 存在；子空间 \(W\) 上的 inf-sup 常数定义为
+
+\[\beta_r=\inf_{0\ne w\in W}\sup_{0\ne z\in W}
+\frac{|a(w,z)|}{\|w\|_X\|z\|_X}>0.\]
+
+令 \(u_r\in W\) 满足精确 Galerkin 方程。对残差界，再假设全阶稳定常数
+\(\beta_h>0\)。
+
+\textbf{结论。}
+
+\[\|u_h-u_r\|_X\le\left(1+\frac{M_a}{\beta_r}\right)\inf_{w\in W}\|u_h-w\|_X.\]
+
+对任意近似场 \(v\)，完整残差 \(r_v=JHg-Lv\) 满足
+
+\[\|u_h-v\|_X\le\beta_h^{-1}\|R^{-*}r_v\|_2,\qquad
+\beta_h=\sigma_{\min}(R^{-*}LR^{-1}).\]
+
+\textbf{证明。} \(\beta_r>0\) 意味着有限维降阶方阵可逆。任取
+\(w\in W\)，Galerkin 正交性给
+
+\[a(u_r-w,z)=a(u_h-w,z),\qquad z\in W.\]
+
+所以 \(\beta_r\|u_r-w\|_X\le M_a\|u_h-w\|_X\)。由三角不等式，再对 \(w\)
+取下确界，得到第一式。对任意 \(v\)，误差满足 \(L(u_h-v)=r_v\)。白化后有
+
+\[R(u_h-v)=(R^{-*}LR^{-1})^{-1}R^{-*}r_v.\]
+
+逆矩阵二范数为 \(\beta_h^{-1}\)，得到第二式。证毕。
+
+\textbf{完整输入算子形式。} 对 \(S=L^{-1}JH\) 及任意
+\(\widetilde S\)，逐列或直接右乘 \(R_b^{-1}\) 得
+
+\[\|R(S-\widetilde S)R_b^{-1}\|_2
+\le\beta_h^{-1}\|R^{-*}(JH-L\widetilde S)R_b^{-1}\|_2.\]
+
+以 Frobenius 范数替代右端二范数仍是上界。若
+\(\|C\|_{X\to Y}\le1\)，则两个源的边界差误差满足
+
+\[\|\widetilde T_w-T_w\|_2\le
+\sum_{j=0}^1\|R(S_j-\widetilde S_j)R_b^{-1}\|_2.\]
+
+这是先对单位边界输入应用迹有界性与三角不等式，再取上确界的结果。本模型
+\(G=K+M+B\)，由 \(u^*Bu\le u^*Gu\) 可得所需迹界。
+
+\textbf{实现误差补充。} 若实际组装型、载荷和线性求解残差分别有界为
+\(\delta_a,\delta_\ell,\epsilon_{\rm solve}\)，则对计算解
+\(\widetilde u\in W\)，
+
+\[\|u_r-\widetilde u\|_X\le\beta_r^{-1}
+(\delta_\ell+\delta_a\|\widetilde u\|_X+\epsilon_{\rm solve}).\]
+
+证明只需把 \(a(u_r-\widetilde u,z)\)
+分解为载荷差、双线性型差和代数残差，再使用
+inf-sup。该项与准最优误差相加得到总源误差。
+
+\textbf{对研究的含义。}
+满秩、低损失和低降阶残差均不代替稳定性。浮点奇异值只是诊断值，认证需要可靠下界。对应原编号
+T1--T3、L4、N5。
+
+\section{K3：边界秩障碍与有限探测限制}\label{k3ux8fb9ux754cux79e9ux969cux788dux4e0eux6709ux9650ux63a2ux6d4bux9650ux5236}
+
+\textbf{假设。} 完整边界空间维数为 \(m\)。两源使用基 \(P_0,P_1\)，列数为
+\(r_0,r_1\)；相关降阶矩阵可逆。另设探测矩阵
+\(U\in\mathbb C^{m\times q}\) 满足 \(U^*U=I_q\) 且 \(q<m\)。
+
+\textbf{结论一。}
+\(\operatorname{rank}\widetilde T\le r_0+r_1\)；若两源共享同一个 \(r\)
+维基，则 \(\operatorname{rank}\widetilde T\le r\)。当相应上界小于 \(m\)
+时，边界矩阵对所有可逆源谱点都奇异。
+
+\textbf{证明。}
+每个降阶源算子的秩不超过其基维数，左右乘矩阵不增秩，两矩阵之差的秩不超过秩之和。共享基时可将
+\(CP\) 从左侧提出，所以秩至多 \(r\)。证毕。
+
+\textbf{结论二。} 对任意 \(c>0\)，存在一般线性误差算子 \(E\) 使
+
+\[RER_b^{-1}U=0,\qquad\|RER_b^{-1}\|_2=c.\]
+
+\textbf{证明。} 因 \(q<m\)，可取单位 \(v\in\ker U^*\)，再取单位
+\(a\in\mathbb C^n\)。定义 \(E=cR^{-1}av^*R_b\)。前式由 \(v^*U=0\)
+得到，后式由单位向量秩一矩阵 \(av^*\) 的唯一非零奇异值为 1 得到。证毕。
+
+\textbf{对研究的含义。} 保留 288
+个边界提升可避免最直接的秩不足障碍，但不保证无伪根。32
+个方向上的小损失一般不能控制 288 维输入的全部误差。上述秩一反例不是本
+Maxwell 神经空间可达性的证明，也不是第三轮误差唯一原因的证明。对应原编号
+L3、N7。
+
+\section{K4：Schur
+求解与残差压缩的精确性}\label{k4schur-ux6c42ux89e3ux4e0eux6b8bux5deeux538bux7f29ux7684ux7cbeux786eux6027}
+
+\textbf{假设。} \(P_b,Z\)
+为固定实矩阵，\(CP_b=I\)、\(CZ=0\)、\(Z^TGZ=I\)。\(W\)
+满列秩，\(L^T=L\)。定义 \(F=JHR_b^{-1}\)，
+
+\[\begin{aligned}
+C_b&=P_b^TLP_b, & D_b&=P_b^TLZ,\\
+E_s&=Z^TLZ-D_b^TC_b^{-1}D_b,& b_0&=C_b^{-1}P_b^TF,\\
+f&=-D_b^Tb_0,& A_s&=W^TE_sW.
+\end{aligned}\]
+
+假设 \(C_b,A_s\) 均可逆。
+
+\textbf{结论。} 令 \(a=A_s^{-1}W^Tf\)，则
+
+\[\widetilde U=P_bb_0+(Z-P_bC_b^{-1}D_b)Wa\]
+
+等于空间 \(\operatorname{span}[P_b,ZW]\) 中、右端为 \(F\) 的 Galerkin
+解。
+
+\textbf{证明。} \(Z^TF=0\) 来自 \(CZ=0\)。块方程为
+
+\[\begin{pmatrix}C_b&D_bW\\W^TD_b^T&W^TZ^TLZW\end{pmatrix}
+\begin{pmatrix}t\\a\end{pmatrix}=
+\begin{pmatrix}P_b^TF\\0\end{pmatrix}.\]
+
+第一行给 \(t=b_0-C_b^{-1}D_bWa\)；代入第二行得 \(A_sa=W^Tf\)，再代回
+\(P_bt+ZWa\) 即得结论。可逆性保证过程可逆。证毕。
+
+\textbf{残差压缩。} 将白化残差写为 \(R_0-A_RX\)，取薄 QR
+\(A_R=Q_RB_R\)，\(Q_R^*Q_R=I\)。令
+\(C_R=Q_R^*R_0\)、\(R_\perp=R_0-Q_RC_R\)，则对任意探测矩阵 \(U\)，
+
+\[\|(R_0-A_RX)U\|_F^2=
+\|(C_R-B_RX)U\|_F^2+\|R_\perp U\|_F^2.\]
+
+\textbf{证明。} \(Q_R^*R_\perp=0\)，将
+\(R_0-A_RX=Q_R(C_R-B_RX)+R_\perp\)
+代入并展开平方范数，交叉项为零。证毕。
+
+\textbf{逐点稳定性补充。} 令
+\(V=[P_b,ZW]\)、\(G_r=V^TGV\)、\(s=\sigma_{\min}(A_s)>0\)、\(d=\|C_b^{-1}D_bW\|_2\)。精确块
+LU 分解给
+
+\[\beta_r\ge\left[\lambda_{\max}(G_r)(1+d)^2
+\max\{\|C_b^{-1}\|_2,s^{-1}\}\right]^{-1}.\]
+
+这里 \(\beta_r\) 是 \(\operatorname{range}(V)\) 上按 \(X\) 范数定义的
+inf-sup 常数。上下三角因子逆的范数至多
+\(1+d\)，中间对角块逆的范数为上述最大值；再用 \(G_r\) 白化即得。它解释了
+Schur 奇异值与完整稳定常数的关系，同时表明只惩罚 Schur
+奇异值不能忽略其余常数。
+
+\textbf{对研究的含义。} 训练中从 416 阶缩到 128 阶是精确消元；残差 QR
+未丢弃正交剩余项。浮点求值仍需预检；有限点稳定性不能推成区域证书。对应原编号
+N4、N6、N8。
+
+\section{K5：对偶误差恒等式及同空间指标退化}\label{k5ux5bf9ux5076ux8befux5deeux6052ux7b49ux5f0fux53caux540cux7a7aux95f4ux6307ux6807ux9000ux5316}
+
+\textbf{假设。} \(L\) 和 \(P^*LP\)
+可逆。\(U=L^{-1}F\)，\(\widetilde U=P(P^*LP)^{-1}P^*F\)，\(r=F-L\widetilde U\)。令全对偶矩阵满足
+\(L^*Z_d=C^*R_b^*\)。
+
+\textbf{结论。} 对任意同空间对偶 \(Z_r=PA\)，
+
+\[R_bC(U-\widetilde U)=Z_d^*r=(Z_d-Z_r)^*r,\qquad Z_r^*r=0.\]
+
+对两源边界差，
+
+\[\Delta T_w=\widetilde T_w-T_w=-Z_{d,1}^*r_1+Z_{d,0}^*r_0.\]
+
+\textbf{证明。} 由 \(U-\widetilde U=L^{-1}r\) 及 \(Z_d^*=R_bCL^{-1}\)
+得第一恒等式。Galerkin 方程给 \(P^*r=0\)，所以
+\(Z_r^*r=A^*P^*r=0\)。两源应用同一恒等式并按 \(\widetilde T-T\)
+取符号即可。证毕。
+
+\textbf{非零真实误差的反例。} 取
+\(L=I_2\)、\(P=e_1\)、\(F=C^*=e_2\)、\(R_b=1\)。此时
+\(\widetilde U=0\)，同空间对偶加权残差为零，而真实输出误差为
+1。这是一般有限矩阵反例，不宣称由当前 Maxwell 网络可达。
+
+\textbf{误差乘积解释。} 对 \(Y\) 范数为 1 的边界输入
+\(g,q\)，定义全对偶解 \(L^*z(q)=C^*Hq\)。若 \(a\) 的有界常数为
+\(M_a\)，则
+
+\[|q^*HC(u-u_r)|\le M_a\|u-u_r\|_X\inf_{z_r\in W}\|z(q)-z_r\|_X.\]
+
+证明是在恒等式中减去任意 \(z_r\)，再应用双线性型有界性。对单位 \(g,q\)
+取上确界可得边界算子误差界。因此改善原、对偶共同空间有理论动机，但使用退化为零的同空间残差不能直接估计真实输出误差。对应原编号
+RCP3、N10。
+
+\section{K6：逆扰动、轮廓计数与节点间控制}\label{k6ux9006ux6270ux52a8ux8f6eux5ed3ux8ba1ux6570ux4e0eux8282ux70b9ux95f4ux63a7ux5236}
+
+\textbf{点态假设。} \(T_w\)
+可逆，\(\Delta=\widetilde T_w-T_w\)，\(\rho=\|T_w^{-1}\Delta\|_2\)。
+
+\textbf{点态结论及证明。} 乘积范数界给
+
+\[\rho\le\|T_w^{-1}\|_2\|\Delta\|_F
+=\|T_w^{-1}\|_2\|T_w\|_F\,\epsilon_T,\qquad
+\epsilon_T=\frac{\|\Delta\|_F}{\|T_w\|_F}.\]
+
+若 \(\rho<1\)，写 \(\widetilde T_w=T_w(I+T_w^{-1}\Delta)\)，由 Neumann
+级数及逆矩阵差恒等式，
+
+\[\|\widetilde T_w^{-1}-T_w^{-1}\|_2
+\le\frac{\rho}{1-\rho}\|T_w^{-1}\|_2.\]
+
+\textbf{轮廓假设。} \(D\) 为有界 Jordan 域、\(\Gamma=\partial D\)
+正向分段光滑；\(T_w,\widetilde T_w\) 在 \(\overline D\)
+的某邻域全纯，\(T_w\) 在 \(\Gamma\) 可逆，且
+
+\[\rho_\Gamma=\sup_{\eta\in\Gamma}\|T_w^{-1}(\eta)\Delta(\eta)\|_2<1.\]
+
+\textbf{轮廓结论。} 两个行列式在 \(D\) 内的零点数按代数重数计相同。
+
+\textbf{证明。} 令
+\(T_t=T_w+t\Delta\)，\(0\le t\le1\)。在轮廓上，\(T_t=T_w(I+tT_w^{-1}\Delta)\)，第二因子由
+Neumann 级数可逆。因此 \(\det T_t\) 在轮廓非零。辩值原理给
+
+\[N(t)=\frac{1}{2\pi i}\int_\Gamma
+\operatorname{tr}(T_t^{-1}T_t')\,d\eta.\]
+
+该整数值函数随 \(t\) 连续，所以恒定，\(N(0)=N(1)\)。证毕。
+
+\textbf{节点间控制。} 按弧长参数化轮廓，令
+\(K(s)=T_w(\gamma(s))^{-1}\Delta(\gamma(s))\)。若分段绝对连续且有可靠上界
+\(\|K'(s)\|\le L_K\)，节点覆盖所有分段端点、最大弧长间距为
+\(\Delta s\)，则
+
+\[\rho_\Gamma\le\max_i\|K(s_i)\|+\tfrac12L_K\Delta s.\]
+
+证明：任一点到最近节点弧长不超过
+\(\Delta s/2\)，积分导数后用三角不等式。若已知可靠上界
+\(\|T_w^{-1}\|\le M\)、\(\|T_w'\|\le M_1\)、\(\|\Delta\|\le\epsilon\)、\(\|\Delta'\|\le\epsilon_1\)，则逆矩阵导数公式给
+\(L_K\le M^2M_1\epsilon+M\epsilon_1\)。
+
+\textbf{对研究的含义。} 三个谱点上的平均损失不控制未见谱点；有限点
+\(\rho<1\)
+不验证全轮廓条件。总根数相同也不保证位置正确，须对孤立根簇分别控制。当前未获得可靠节点间界和舍入证书。源矩阵存在极点时需使用亚纯计数，不能直接套用此处全纯结论。对应原编号
+T4、T5、L5、N11。
+
+\section{K7：直接谱等价、极点计数与根位置敏感度}\label{k7ux76f4ux63a5ux8c31ux7b49ux4ef7ux6781ux70b9ux8ba1ux6570ux4e0eux6839ux4f4dux7f6eux654fux611fux5ea6}
+
+\textbf{离散谱等价假设。} \(H\)、两个源矩阵 \(L_1,L_0\) 可逆。以共享边界
+\(t\) 表示
+\(u=(u_I,t)\)、\(v=(v_I,t)\)；\(A_1=2K-16\eta M\)、\(A_0=K-\eta M\)。定义
+
+\[\mathcal P_h(\eta)=
+\begin{pmatrix}
+A_{1,II}&0&A_{1,Ib}\\
+0&-A_{0,II}&-A_{0,Ib}\\
+A_{1,bI}&-A_{0,bI}&A_{1,bb}-A_{0,bb}
+\end{pmatrix}.\]
+
+\textbf{结论与证明。} 若
+\(T_hg=0\)、\(g\ne0\)，两个源解边界相同，内部方程给前两块行，边界方程相减使共同的载荷及阻抗项抵消，得到第三行。反之，对
+\(\mathcal P_h\) 的非零核向量定义
+
+\[g=H^{-1}(A_{1,bI}u_I+A_{1,bb}t)-it.\]
+
+第三块行保证两源的 \(g\) 相同。若
+\(g=0\)，源可逆性迫使两场为零，矛盾。因此核一一对应。相同论证适用于保留边界的降阶空间。
+
+\textbf{亚纯计数关系。} 假设矩阵为多项式函数且在某点正则。构造
+
+\[\mathcal F=\begin{pmatrix}L_1&0&-JH\\0&L_0&-JH\\C&-C&0\end{pmatrix}.\]
+
+对前两块 Schur 消元得
+\(\det\mathcal F=(-1)^m\det L_1\det L_0\det T_h\)，其中 \(m\)
+为边界维数，本实验 \(m=288\)。另一种消元先用变量
+\(t=v_b\)、\(d=u_b-v_b\)，由最后一组方程令
+\(d=0\)，边界行相减消去共同源，再消去源变量，剩下
+\(\mathcal P_h\)。置换、行相减及变量变换仅带来非零常数，故
+
+\[\det T_h=c_0\frac{\det H\det\mathcal P_h}{\det L_1\det L_0},\qquad c_0\ne0.\]
+
+在相关行列式均无轮廓零点时，取对数导数积分，绕数等于传输根数减去两套源极点数；共同零点的抵消由恒等式计入。故跨下半平面的搜索不能忽略源极点。
+
+\textbf{简单根敏感度假设。} \(F,E\) 在 \(\eta_0\)
+附近全纯，\(\operatorname{rank}F(\eta_0)=m-1\)，存在非零 \(x,y\) 满足
+
+\[Fx=0,\quad y^*F=0,\quad y^*F'(\eta_0)x\ne0.\]
+
+\textbf{结论及证明。} 对 \(F_t=F+tE\)，充分小 \(t\) 下存在局部解析根支，
+
+\[\eta(t)=\eta_0-t\frac{y^*E(\eta_0)x}{y^*F'(\eta_0)x}+O(t^2).\]
+
+秩假设使 \(\operatorname{adj}F(\eta_0)=cxy^*\)、\(c\ne0\)。对
+\(f(\eta,t)=\det(F+tE)\) 使用行列式导数公式，有
+\(f_\eta=c y^*F'x\ne0\)、\(f_t=c y^*Ex\)。解析隐函数定理给出根支，求导得上式。证毕。
+
+\textbf{对研究的含义。}
+平均输出误差未必对准敏感的左右核方向。当前重复根簇不能直接套简单根公式；\(t=1\)
+也不能在没有余项控制时当严格全局界。直接完整矩阵分解避免了粗轮廓采样误差，但浮点分解仍不是区间认证。对应原编号
+D3、D5、N3、T6。
+
+\section{K8：AdamW
+重启与条件式下降}\label{k8adamw-ux91cdux542fux4e0eux6761ux4ef6ux5f0fux4e0bux964d}
+
+\textbf{假设。} 参数 \(\theta\in\mathbb R^d\)、原始梯度
+\(g=\nabla J(\theta)\) 有限。裁剪后
+\(q=\gamma g\)，\(\gamma=\min\{1,5/(\|g\|_2+10^{-6})\}\)。历史状态为
+\((m,v,t_0)\)，\(v\ge0\)；\(\beta_1=0.9\)、\(\beta_2=0.999\)、\(\epsilon=10^{-8}\)、权重衰减
+\(\lambda=10^{-6}\)，不使用 AMSGrad 或最大化模式。
+
+\textbf{一步公式。} 各分量逐元素运算：
+
+\[\begin{aligned}
+t&=t_0+1,\\
+m^+&=\beta_1m+(1-\beta_1)q,\\
+v^+&=\beta_2v+(1-\beta_2)q^2,\\
+p&=\frac{m^+/(1-\beta_1^t)}{\sqrt{v^+/(1-\beta_2^t)}+\epsilon},\\
+\theta^+&=(1-\alpha\lambda)\theta-\alpha p.
+\end{aligned}\]
+
+\textbf{重置首步结论及证明。} 若 \(m=v=0,t_0=0\)，偏差修正因子约去后
+\(p_i=q_i/(|q_i|+\epsilon)\)。当非零 \(|q_i|\gg\epsilon\) 时，\(|p_i|\)
+接近 1，故其二范数可接近
+\(\sqrt d\)。所以梯度裁剪本身不保证参数更新很小。保留状态则同时改变
+\(m,v\) 和偏差修正计数，不能仅凭当前梯度决定下一步。
+
+\textbf{明确反例。} 一维
+\(J(\theta)=\theta^2/2\)，\(0<\theta<5-10^{-6}\)、\(\lambda=0\)、重置状态时，裁剪不激活，
+
+\[\theta^+=\theta\left(1-\frac{\alpha}{\theta+\epsilon}\right).\]
+
+故 \(J(\theta^+)>J(\theta)\) 当且仅当
+\(\alpha>2(\theta+\epsilon)\)。这是一般优化反例，不是 Maxwell
+可达性反例，也不说明 carry 一定优于 reset。
+
+\textbf{下降假设。} 令 \(d=\lambda\theta+p\)，假设整个线段
+\(\theta-s\alpha d\)、\(0\le s\le1\) 位于 \(J\) 可微且梯度
+\(L_J\)-Lipschitz 的区域，\(L_J>0\)。
+
+\textbf{结论。}
+
+\[J(\theta-\alpha d)\le J(\theta)-\alpha g^Td+
+\tfrac12L_J\alpha^2\|d\|_2^2.\]
+
+若 \(g^Td>0\) 且 \(0<\alpha<2g^Td/(L_J\|d\|^2)\)，则严格下降。
+
+\textbf{证明。} 沿线段积分得到
+
+\[J(\theta-\alpha d)-J(\theta)
+=-\alpha\int_0^1\nabla J(\theta-s\alpha d)^Td\,ds.\]
+
+减加 \(g\)，用 Lipschitz 条件和 Cauchy--Schwarz 估计余项为
+\(\alpha\int_0^1L_Js\alpha\|d\|^2ds=L_J\alpha^2\|d\|^2/2\)。代入步长条件即得严格负差。证毕。
+
+\textbf{对研究的含义。} 实际
+\(L_J\)、整段光滑域以及奇异值重合处的可微性均未认证。第六轮观察支持当前固定目标下的小学习率协议，不构成全局训练收敛或其它目标上的结论。对应原编号
+N12、N13。
+
+\section{理论链的整体使用方式}\label{ux7406ux8bbaux94feux7684ux6574ux4f53ux4f7fux7528ux65b9ux5f0f}
+
+理论链为：空间最佳逼近经 \(\beta_r^{-1}\)
+放大形成源误差，完整残差可作后验检查，源误差传到边界输出，再经
+\(T_w^{-1}\)
+和谱条件数放大，最后在全轮廓前提下连接根计数与根位置。每一环的常数、可逆域和误差范数都不能省略。
+
+若在整个轮廓上有统一最佳逼近量 \(d_j\)、有界常数 \(M_j\)、降阶稳定下界
+\(b_j>0\)，则
+
+\[\Delta_\Gamma=\|C\|\sum_{j=0}^1(1+M_j/b_j)d_j\]
+
+上界边界算子误差。再满足 K6 的全纯/\allowbreak{}无极点前提，且
+\(\sup_\Gamma\|T_w^{-1}\|\Delta_\Gamma<1\)，即可由 K2 和 K6
+得到固定离散的计数保持。该推论适用于任何满足条件的空间，不能单凭它宣称神经元优于
+POD。
+
+连续谱误差、网格一致稳定性、共同源解流形的近似效率与优化可达性仍是额外问题。当前最有价值的研究方向正位于这些条件尚未接通的地方。
+
+\chapter{实验过程、数据划分与统计规则}\label{protocol}
+
+\section{六轮演化}\label{ux516dux8f6eux6f14ux5316}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+轮次
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+新增运行
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+核心问题
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+验证选中
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+为下一轮留下的问题
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & 5 & 参考模型、结构、POD 与互易性 & 不适用 & 同维神经空间是否有效 \\
+2 & 17 & 固定聚合公式的表示比较 & quadratic &
+好的基拟合为何源误差仍大 \\
+3 & 17 & 物理残差与有限点稳定性 & stable & 32 个输入方向是否覆盖不足 \\
+4 & 17 & 全边界与自适应方向 & full & 谱参数分布和输出目标如何影响谱 \\
+5 & 22 & R/T 目标 × U/V 谱点分布 & \nolinkurl{residual_spread} &
+优化重启及目标下降失败的作用 \\
+6 & 18 & reset/carry × high/low 学习率 & \nolinkurl{reset_low} &
+固定优化协议后再比较谱敏感目标 \\
+\end{longtable}
+
+\endgroup
+
+轮次是逻辑研究阶段，不表示六个不同自然日。原始运行时间保存为
+UTC，逐次记录同时给出北京时间。大部分神经轮次使用配对种子
+101–105；五个样本只能作当前受控比较，未作总体统计显著性或最优性声明。
+
+\section{训练、验证与测试分离}\label{ux8badux7ec3ux9a8cux8bc1ux4e0eux6d4bux8bd5ux5206ux79bb}
+
+第二至四轮的主训练谱点为
+\(U=\{1.25+0.2i,1.8+0.2i,2.35+0.2i\}\)。第五轮另定义
+\(V=\{1.25+0.2i,1.8-0.2i,2.35-0.45i\}\)，保持三点预算和实部，只重分布两个虚部。第六轮全部固定为
+U。具体新验证/\allowbreak{}新源测试点在各轮原报告中完整列出。
+
+验证规则通常先对单个模型取验证点最大
+\(\rho_{\mathrm{point}}\)，再对五种子取平均，选择较小的候选组。先冻结选择、模型哈希和时间，再统一评价全部组。已读测试点若用于下一轮设计，即成为开发信息，下一轮另留新源点。
+
+五个传输参考根自首轮已知，后续都是同一个持续谱基准，不能称为盲测。跨轮新源测试点不同，因此不能把每轮各自的源误差均值直接连接成严格可比的收敛曲线；只能在同轮共同测试点上作配对比较。持续谱指标可对同参考比较，但仍受训练协议、检查点规则和模型来源变化影响。
+
+\section{检查点规则和成本边界}\label{ux68c0ux67e5ux70b9ux89c4ux5219ux548cux6210ux672cux8fb9ux754c}
+
+第二轮最低训练拟合损失；第三轮各组最低自身目标；第四轮每 50
+步的共同全边界目标最低值；第五、六轮一律最后第 500
+步作为主模型，最低自身目标仅诊断。所有规则预先记录，报告保留变化。不能在看到谱结果后用“最好检查点”替代第五、六轮预定末步结果。
+
+步数相同不代表每步成本相同。第四轮所有组的共同检查点评分、以及自适应方向选择都访问完整训练边界信息，不能声称仅使用
+32/96 方向数据。第五轮 T
+目标使用全阶教师，其信息预算与纯物理梯度目标不同。第六轮 RH
+复用模型保留历史训练成本，不计零成本。
+
+所有轮次以 float64/complex128 为主，CPU 上 Torch 两线程、BLAS
+一线程。神经运行环境为 Python 3.12.14、NumPy 2.3.5、SciPy
+1.17.0、PyTorch 2.9.1+cpu；逐次 provenance
+为准确来源。总速度优势需包含教师、缓存、训练、验证和在线谱求解，当前没有整体加速结论。
+
+\section{指标定义}\label{ux6307ux6807ux5b9aux4e49}
+
+\[e_{S,j}(\eta)=\frac{\|R(S_j-\widetilde S_j)R_b^{-1}\|_2}{\|RS_jR_b^{-1}\|_2},\qquad
+e_{T,2}(\eta)=\frac{\|\widetilde T_w-T_w\|_2}{\|T_w\|_2},\]
+\[\rho_{\mathrm{point}}(\eta)=\|T_w^{-1}(\widetilde T_w-T_w)\|_2,\qquad
+e_{\eta,j}=\frac{|\widehat\eta_j-\eta_j^{\mathrm{ref}}|}{|\eta_j^{\mathrm{ref}}|}.\]
+
+文中“平均最大误差”先在一个种子内对测试点及源取最大，再跨种子取平均，绝非把所有样本先平均。样本标准差使用
+ddof=1；POD 是一个确定性空间，不是五次独立重复。
+
+谱采用带虚拟节点的 Hungarian 匹配：允许相对距离不超过
+0.1，严格达标阈值为
+0.001；同时列漏根、额外根、源极点和完整/\allowbreak{}降阶矩阵残差。最大匹配误差本身不包含额外根，不能单独作为成功指标。分母不超过
+\(10^{-14}\) 时保留绝对量并把相对量记 null，不静默填零。
+
+原计划的特征场联合归一化使用 \(L^2\)；已归档谱场使用 \(u^*Gu+v^*Gv=1\)
+以计算离散残差。这是不同用途的归一化，应显式转换后再比较。当前未比较任意选取的单个重根场；第二边界指标是离散弱边界平衡，不是连续经典磁迹误差。
+
+\chapter{六轮结果的综合解读}\label{findings}
+
+\section{第一轮：建立可检查的参考而非假设参考正确}\label{ux7b2cux4e00ux8f6eux5efaux7acbux53efux68c0ux67e5ux7684ux53c2ux8003ux800cux975eux5047ux8bbeux53c2ux8003ux6b63ux786e}
+
+三层网格为 6/48/384 个四面体、19/98/604
+个边自由度。独立体/\allowbreak{}面积分误差不超过
+\(2.531\times10^{-16}\)，直接谱和源问题恢复场的最大相对 X 误差为
+\(8.135\times10^{-14}\)。材料、边方向和两种离散表达的核对为后续研究提供参照。
+
+重要负结果是细网格矩形上 64 节点相位绕数给出 1，128 节点给出
+5，而完整广义谱有 5
+个根。它是本实现的粗矩形采样失败案例，不是对原论文圆形轮廓算法的普遍反证。
+
+保留完整 288 边界方向后，实 POD 总维数 352/416/544 的测试最大源误差约为
+115.172\%/\allowbreak{}12.853\%/\allowbreak{}0.2834\%。544 已占全阶 604
+的
+90.1\%，精度提升伴随有限压缩。实值原/\allowbreak{}对偶空间把互易性缺陷压到约
+\(2.163\times10^{-15}\)，复 POD 可达
+\(5.701\times10^{-2}\)；结构收益不等于精度显著优越。
+
+\section{第二轮：表示收益存在，但未传递为高精度谱求解}\label{ux7b2cux4e8cux8f6eux8868ux793aux6536ux76caux5b58ux5728ux4f46ux672aux4f20ux9012ux4e3aux9ad8ux7cbeux5ea6ux8c31ux6c42ux89e3}
+
+三组各五种子、1000 步。MLP、二次、三角平均教师拟合损失为
+0.29768、0.02267、0.03347。二次损失低约 13.13
+倍，按验证选择二次。测试最大源误差均值依次
+195.48\%、172.21\%、193.32\%，POD 为 13.06\%。
+
+二次/\allowbreak{}三角均预测五根、无额外根；MLP 有 11--13 个候选、其中
+6--8 个额外根。材料降阶源极点分别为 MLP 5--6、二次 0--2、三角
+2–3。二次最大匹配谱误差均值约 1.203\%，仍远高于
+0.1\%。说明教师基拟合、源稳定性和最终谱位置是不同问题。
+
+\section{第三轮：物理训练改善已见方向，补空间仍困难}\label{ux7b2cux4e09ux8f6eux7269ux7406ux8badux7ec3ux6539ux5584ux5df2ux89c1ux65b9ux5411ux8865ux7a7aux95f4ux4ecdux56f0ux96be}
+
+从二次监督模型配对继续训练 500 步，比较 fit、residual、stable。验证选择
+stable。新源误差均值：初始 181.12\%，fit 123.12\%，residual
+113.58\%，stable 110.02\%，POD 12.60\%。纯残差组探测空间误差约
+10.97\%，未训练补空间约 113.63\%。
+
+新三组均没有检测到区域内源极点，继续拟合也做到，因此不能把消极点效果独占归因于稳定性罚项。stable
+的最大匹配谱误差均值 1.890\%，比 fit 的 1.264\%
+更差。有限方向残差下降没有控制全部输入或谱敏感方向，构成第四轮覆盖消融的动机。
+
+\section{第四轮：完整边界是有效改进，但没有解决全部瓶颈}\label{ux7b2cux56dbux8f6eux5b8cux6574ux8fb9ux754cux662fux6709ux6548ux6539ux8fdbux4f46ux6ca1ux6709ux89e3ux51b3ux5168ux90e8ux74f6ux9888}
+
+全部从第三轮 stable 模型出发，比较
+fixed32、full、adaptive，稳定罚项相同。新源误差均值分别
+105.70\%、62.82\%、107.70\%，POD 12.82\%；最大匹配谱误差分别
+2.023\%、1.052\%、1.278\%。full 被验证选中。
+
+full 的种子 102/103 源误差仍约 108\%，其余约
+30–37\%；均值改善不能掩盖种子分化。15
+个模型均满秩、无漏根/\allowbreak{}额外根、无浮点检测到的源极点，但严格五根达标仍为
+0/\allowbreak{}15。自适应最差残差方向的单步能量最优性没有保证当前训练路径最终优于
+full。
+
+\section{第五轮：边界目标、谱点分布与额外根}\label{ux7b2cux4e94ux8f6eux8fb9ux754cux76eeux6807ux8c31ux70b9ux5206ux5e03ux4e0eux989dux5916ux6839}
+
+四组为 RU、RV、TU、TV：R 表示完整物理残差，T 表示边界 Frobenius
+教师目标，U/V 为前述谱点分布。20 个模型均从第四轮 full 出发、重置
+AdamW、固定最后 500 步。
+
+\Needspace{12\baselineskip}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+组
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+新源误差均值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+边界二范数误差均值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+最大点态扰动均值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+最大匹配谱误差均值
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+起点 & 62.703\% & 47.346\% & 1.20355 & 1.05227\% \\
+RU & 91.184\% & 80.561\% & 1.06878 & 0.99330\% \\
+RV & 57.913\% & 44.364\% & 0.98998 & 1.02730\% \\
+TU & 79.461\% & 63.165\% & 1.14981 & 1.04327\% \\
+TV & 82.149\% & 71.330\% & 1.63482 & 1.15954\% \\
+POD & 12.132\% & 2.963\% & 0.37981 & 1.47518\% \\
+\end{longtable}
+
+\endgroup
+
+验证选择 RV。RV 相对 RU
+的五个种子源误差都改善，但最大匹配谱误差平均略差。TV 在种子 102/103/105
+分别多出 3/1/1
+根；其余候选无额外根。额外根的降阶残差约机器精度，而完整残差约
+\(0.0082\)--\(0.0102\)，到最近源极点距离约
+0.52–1.08，不能简单解释成直接落在源极点上。
+
+7/20 候选最后自身训练目标高于起点；TV 种子 103 即便目标由 0.0122129 降到
+0.0107075
+仍有额外根。因此“优化尚未充分”与“平均输出目标不直接控制谱”需要分别检验，不能只选其中一种解释。第六轮先隔离优化协议；第五轮
+TV 的额外根成因尚未被第六轮直接证明。
+
+\section{第六轮：学习率幅度的作用强于单独保留状态}\label{ux7b2cux516dux8f6eux5b66ux4e60ux7387ux5e45ux5ea6ux7684ux4f5cux7528ux5f3aux4e8eux5355ux72ecux4fddux7559ux72b6ux6001}
+
+全部固定 R/\allowbreak{}U、同一五个起点、完整边界和稳定罚项。RH
+重置状态高学习率，RL 重置低学习率，CH 保留完整状态高学习率，CL
+保留完整状态低学习率。低组将整条余弦学习率缩小十倍。carry 保留
+\(m,v,t=500\)，不是只保留一阶动量；末步计数为 1000，reset 为 500。
+
+\Needspace{12\baselineskip}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+组
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+新源误差均值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+边界二范数误差均值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+最大点态扰动均值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+最大匹配谱误差均值
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+起点 & 62.473\% & 47.352\% & 1.21865 & 1.05227\% \\
+RH & 90.855\% & 80.505\% & 1.07264 & 0.99330\% \\
+RL & 57.617\% & 44.402\% & 0.99506 & 1.09298\% \\
+CH & 107.681\% & 98.372\% & 1.09262 & 1.06495\% \\
+CL & 61.223\% & 46.554\% & 1.15417 & 1.05789\% \\
+POD & 11.822\% & 3.347\% & 0.38719 & 1.47518\% \\
+\end{longtable}
+
+\endgroup
+
+验证选择 RL。最后共同目标比起点更差的数量为 RH 3/5、RL 0/5、CH 5/5、CL
+0/\allowbreak{}5。两个低学习率组的全部五种子源误差相对起点都改善，但最大匹配谱误差全部略有恶化。20
+个候选均五根、无漏根/\allowbreak{}额外根、浮点诊断无区域内源极点，严格达标仍为
+0/20。
+
+20 次手工 AdamW 一步与 Torch 的参数最大差为 \(5.55\times10^{-17}\)，历史
+RH 首步得到复核。RH 的最大目标尖峰均在第 2 步；CH
+可在更晚的步数出现峰值。小学习率在该目标和预算下改善末步结果，不能推出其它目标、其它网格或任意优化问题的同样结论。
+
+\begin{figure}
+\centering
+\includegraphics[width=0.94\textwidth,height=\textheight]{latest_comparison.pdf}
+\caption{第六轮共同测试上的源误差与持续谱误差：五种子均值与一个样本标准差；POD
+为确定性基线。源指标改善不保证谱位置同时改善。数据来自
+stage6\_summary.json。}
+\end{figure}
+
+\chapter{当前成果、失败边界与可发表的理论问题}\label{conclusions}
+
+\section{已建立的成果}\label{ux5df2ux5efaux7acbux7684ux6210ux679c}
+
+第一，具有可追溯 MATLAB 来源和独立 Python
+装配的三维离散参考。第二，将实神经场映射到散度兼容、完整边界保留的边元空间，并通过可微
+Galerkin
+层保持源线性及条件式全纯/\allowbreak{}互易结构。第三，建立从空间误差、残差、稳定常数、边界输出到谱扰动的条件式理论链。第四，完成六轮有明确对照、数据冻结、配对种子、负结果和成本记录的研究过程。
+
+这些成果支持一项严格的固定离散方法研究。潜在理论贡献应围绕已有标准工具未解决的连接处展开：共同源流形的可压缩性、稳定神经空间的构造、谱敏感误差的可计算控制、以及可靠轮廓认证。是否具备原创性仍需系统相关工作检索，不应将标准投影、Schur、Neumann
+或下降引理重新命名为新定理。
+
+\section{尚不能成立的说法}\label{ux5c1aux4e0dux80fdux6210ux7acbux7684ux8bf4ux6cd5}
+
+现有证据不支持“已完成高精度三维 Maxwell
+神经谱求解”“已证明任务神经元优于所有网络”“已完成完整 VSR/FiLM/FNO/PENN
+对比”“源损失下降就保证谱误差下降”“有限点无极点即全域认证”“已获得连续特征场误差界”或“整体计算已加速”。
+
+同维 POD
+的源误差更小而最大匹配谱误差更大，提示当前训练目标、空间取向和谱敏感方向并不一致；它没有证明网络在完整谱质量上优于
+POD。还应同时检查额外根、根簇、场误差、全部成本和参考不确定度。
+
+\section{开放问题与下一轮方案边界}\label{ux5f00ux653eux95eeux9898ux4e0eux4e0bux4e00ux8f6eux65b9ux6848ux8fb9ux754c}
+
+O1：连续边界算子的正确迹空间、Fredholm
+性与谱等价。O2：网格与内部维数联合极限的一致稳定性和正则收敛。O3：神经边插值的
+\(X\)
+稳定性及对网格常数的控制。O4：连续谱、重根及无谱污染。O5：任务字典对共同源解流形的近似效率。O6：公式搜索、优化可达性和泛化的分离。
+
+最近的后续计划为 E041：固定明确的优化器协议与学习率后，比较边界
+Frobenius
+目标和包含逆敏感度信息的目标，保持或清楚分列监督信息预算，另留新验证/\allowbreak{}测试点。候选数学量可由
+\(T_w^{-1}(\widetilde T_w-T_w)\)
+或富集对偶误差构造；需要避免同空间对偶退化、训练点靠近奇异根造成的数值不稳定，并明确正则化是否改变目标。该计划尚未执行，报告不填预测实验值。
+
+\chapter{证据来源、复现与文献}\label{reproducibility}
+
+\section{固定科学基线与复现原则}\label{ux56faux5b9aux79d1ux5b66ux57faux7ebfux4e0eux590dux73b0ux539fux5219}
+
+本精编版使用已完成的六轮结果，不生成新训练、不重选模型、不修改历史报告。科学数据基线为
+\nolinkurl{a937f99f7ed312e5914d46ac4b75c2dff6f18017}，完整版文档发布为
+\nolinkurl{11e6924207af6a41040e50d9a8d94c7974135011}。原 MATLAB
+审计来源为 \nolinkurl{2d379f1c3981e17f0f01eebacc472bf0c9878a31}。
+
+96 次运行均有独立 run\_id，保存
+report、config、preregistration、provenance、status、metrics、artifacts、理论/\allowbreak{}源码快照和输入输出哈希。运行时的实际代码以对应快照为准，不将后来的提交冒充当时版本。原档案的
+9,094
+条输出及快照哈希在完整版构建时已核对；本版核对直接使用的文档与数据源。
+
+同一组的五个种子不能挑选最好者作为主要结果；复用历史空间的谱数据不计成新增训练。机器记录中的
+null
+表示不可用或不适用，不等于零。原始数据与完整证明保留在固定仓库，精简排版不改变它们的效力或范围。
+
+重建本文只需读取固定结果并运行文档构建脚本，不需要训练。若重做科学实验，应在独立副本使用新
+run\_\allowbreak{}id，并同步冻结输入引用；不可在现有归档目录直接覆盖运行。依赖、命令、线程数及浮点精度以各
+provenance/config 为准。
+
+\section{六轮结果的准确入口}\label{ux516dux8f6eux7ed3ux679cux7684ux51c6ux786eux5165ux53e3}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+轮次
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+固定文档
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+主要原始证据
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & \nolinkurl{stage1_report.md} &
+E000、E010、E020；三层参考谱、结构、POD \\
+2 & \nolinkurl{stage2_report.md} & E029--E031；15 模型及冻结评价 \\
+3 & \nolinkurl{stage3_report.md} & E032P、E032、E033；探测与补空间 \\
+4 & \nolinkurl{stage4_report.md} &
+E034P、E034、E035；全边界与方向记录 \\
+5 & \nolinkurl{stage5_report.md} &
+E036P、E036、E037；交互效应和额外根 \\
+6 & \nolinkurl{stage6_report.md} &
+E038P、E038、E038V、E039；优化器协议 \\
+\end{longtable}
+
+\endgroup
+
+上述报告位于固定版本的
+\href{https://github.com/jianxun023/WangChao/tree/a937f99f7ed312e5914d46ac4b75c2dff6f18017/research/results}{research/results}，逐次原始文件位于
+\href{https://github.com/jianxun023/WangChao/tree/a937f99f7ed312e5914d46ac4b75c2dff6f18017/research/experiments}{research/experiments}。逐种子
+CSV、配对差值及全量 summary
+都可从阶段报告继续追溯。正文显示值经过舍入，论文再制表应直接读取
+CSV/JSON。
+
+\section{两篇主要文献与引用边界}\label{ux4e24ux7bc7ux4e3bux8981ux6587ux732eux4e0eux5f15ux7528ux8fb9ux754c}
+
+\textbf{R01.} Chao Wang. \emph{Numerical Approximation of Maxwell
+Transmission Eigenvalue Problem in Dispersive Media via Holomorphic
+Operator Function}. 用户提供的 \nolinkurl{ex_article.pdf}，23
+页；不根据模板推定期刊或发表年份。
+
+计算目标及源问题框架见第 3 节；连续谱逼近涉及第 2 节定理 2.5、第 4
+节假设 A 和定理 4.7；轮廓算法见第 5 节；材料及区域见第 17--18
+页。原文关于迹空间、Hermitian 材料、Fredholm
+性、正则性和正则逼近的假设尚未逐项独立核验，不能据此声称本神经方法已获得连续谱误差阶。印刷
+\(F_2\) 的非对称性问题仍需核对。
+
+\textbf{R02.} Feng-Lei Fan, Meng Wang, Hang-Cheng Dong, Jianwei Ma,
+Tieyong Zeng. \emph{No \nolinkurl{One-Size-Fits-All} Neurons: Task-based
+Neurons for Artificial Neural Networks}.
+arXiv:2405.02369v2，所附版本封面日期为 15 Jun 2026。
+
+借鉴第 3 节的任务型聚合公式思想及补充材料第 1.7
+节的三角扩展。本文仅训练固定公式对照，未复现完整 VSR；R02
+的一般机器学习结果不能替代 Maxwell 的空间逼近或谱收敛证明。
+
+原 PDF、来源记录与哈希见固定版本的
+\href{https://github.com/jianxun023/WangChao/tree/a937f99f7ed312e5914d46ac4b75c2dff6f18017/research/references}{research/references}。38
+项完整理论及各运行当时的理论快照，以完整版与原档案为准。
+
+\chapter{关键数据补充与理论索引}\label{key-data}
+
+\section{第六轮全部候选的逐种子结果}\label{ux7b2cux516dux8f6eux5168ux90e8ux5019ux9009ux7684ux9010ux79cdux5b50ux7ed3ux679c}
+
+下表保留 20 个候选的主要数据，RH 的五个模型为历史复用，其余 15
+个为本轮新增。源与谱列均为百分数；目标比值为末步共同目标除以起点目标，小于
+1 表示下降。所有主模型均取第 500
+步。新源测试使用同一组三个点；谱使用已知五根持续基准。
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+组
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+种子
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+最大源误差（\%）
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+最大匹配谱误差（\%）
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+末步/起点目标
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+RH & 101 & 107.947 & 1.0417 & 2.5031 \\
+RH & 102 & 107.620 & 1.0167 & 0.9231 \\
+RH & 103 & 106.747 & 0.8436 & 1.1744 \\
+RH & 104 & 106.650 & 1.0674 & 1.3634 \\
+RH & 105 & 25.311 & 0.9971 & 0.8318 \\
+RL & 101 & 25.361 & 1.3173 & 0.7862 \\
+RL & 102 & 107.268 & 1.0510 & 0.8937 \\
+RL & 103 & 106.429 & 0.9137 & 0.8047 \\
+RL & 104 & 25.924 & 1.1144 & 0.6818 \\
+RL & 105 & 23.101 & 1.0684 & 0.7603 \\
+CH & 101 & 107.396 & 1.2738 & 1.6063 \\
+CH & 102 & 108.225 & 1.0195 & 1.0989 \\
+CH & 103 & 107.395 & 0.9732 & 1.1937 \\
+CH & 104 & 108.001 & 1.0369 & 1.4839 \\
+CH & 105 & 107.389 & 1.0213 & 1.6060 \\
+CL & 101 & 29.156 & 1.2973 & 0.9261 \\
+CL & 102 & 107.647 & 1.0296 & 0.9664 \\
+CL & 103 & 106.434 & 0.8636 & 0.9475 \\
+CL & 104 & 34.673 & 1.0521 & 0.9318 \\
+CL & 105 & 28.205 & 1.0468 & 0.9292 \\
+\end{longtable}
+
+\endgroup
+
+全部候选的预测根数均为 5，漏根和额外根均为 0；浮点检测的区域内源极点均为
+0。但五根全部达到 0.1\% 的候选仍为 0/20。RL 的源指标优于 RH
+的现象在五个配对种子中一致，最大匹配谱误差的方向则相反。较大的种子差异说明不能只报告均值或最好种子。
+
+\Needspace{7\baselineskip}
+
+\section{精编命题与原始理论对应}\label{ux7cbeux7f16ux547dux9898ux4e0eux539fux59cbux7406ux8bbaux5bf9ux5e94}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+本文命题
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+原编号
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+所解决的问题
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+K1 & L1、L2、N1、RCP1 & 约束、源线性、全纯性、互易性 \\
+K2 & T1--T3、L4、N5 & 空间/\allowbreak{}残差误差与稳定性 \\
+K3 & L3、N7 & 边界维数和有限探测限制 \\
+K4 & N4、N6、N8 & 精确求解加速与逐点稳定性 \\
+K5 & RCP3、N10 & 输出目标与同空间对偶退化 \\
+K6 & T4、T5、L5、N11 & 点态逆扰动到轮廓计数 \\
+K7 & D3、D5、N3、T6 & 直接谱、源极点与根敏感度 \\
+K8 & N12、N13 & 优化器状态与条件式下降 \\
+\end{longtable}
+
+\endgroup
+
+总体误差链还对应原推论 C1。边元积分、梯度恒等式、POD
+最佳性、实值快照关系、教师拟合空间距离、贪心方向最优性和字典逼近等辅助证明，在完整版的
+D1、D2、D4、D6、P1、P2、RCP2、N2、N9、L6、T7
+中保存。本版保留它们对方法选择的影响，不重复展开全部附件。
+
+\section{后续研究的最低验收条件}\label{ux540eux7eedux7814ux7a76ux7684ux6700ux4f4eux9a8cux6536ux6761ux4ef6}
+
+下一轮 E041
+应固定优化协议再比较目标，明确全阶教师与对偶信息预算，先冻结新验证与新测试。评价必须同时保留源误差、边界误差、点态逆扰动、全部根/\allowbreak{}极点、严格达标数和完整残差。若获得更小损失但额外根增加，应如实记为谱目标未达成。
+
+连续收敛、可靠轮廓认证与整体加速分别需要新的理论和成本证据。当前结果支持继续研究结构保持与谱敏感训练目标，尚不支持把这一原型作为完成的高精度求解器。
+
+\end{document}

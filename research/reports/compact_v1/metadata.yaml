@@ -1,0 +1,20 @@
+documentclass: report
+classoption: [oneside, openany]
+papersize: a4
+fontsize: 12pt
+geometry: [top=22mm, bottom=22mm, left=22mm, right=20mm, headsep=7mm]
+mainfont: Noto Serif CJK SC
+mainfontoptions: [AutoFakeSlant=0.15]
+sansfont: Noto Sans CJK SC
+monofont: Noto Sans Mono CJK SC
+mathfont: Latin Modern Math
+colorlinks: true
+linkcolor: blue!40!black
+urlcolor: blue!50!black
+toc: true
+toc-depth: 1
+numbersections: true
+title: 三维 Maxwell 传输特征值神经降阶研究
+subtitle: 六轮研究技术报告 · 精编版
+author: WangChao 研究档案
+date: 2026 年 12 月 1 日

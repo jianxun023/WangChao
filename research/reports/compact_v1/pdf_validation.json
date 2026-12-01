@@ -1,0 +1,21 @@
+{
+  "pdf_pages": 30,
+  "pdf_bytes": 408437,
+  "pdf_sha256": "3317b0a21084ffe32100150c9b86c53227ea7cb598c359ce8c9872b2e563ed0b",
+  "direct_input_hashes_checked": 32,
+  "input_hash_errors": [],
+  "frozen_source_errors": [],
+  "stage6_mean_and_std_checks": 32,
+  "stage6_candidate_rows_checked": 20,
+  "chapters": 10,
+  "bookmarks": 50,
+  "theory_groups": 8,
+  "missing_key_terms": [],
+  "missing_glyph_warnings": [],
+  "overfull_box_count": 0,
+  "page_edge_issues": [],
+  "text_characters": 25911,
+  "scientific_baseline": "a937f99f7ed312e5914d46ac4b75c2dff6f18017",
+  "new_scientific_experiments": 0,
+  "validation_scope": "Document, data transcription and file integrity; no spectral certification."
+}

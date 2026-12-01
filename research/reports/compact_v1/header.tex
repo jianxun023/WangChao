@@ -1,0 +1,59 @@
+\usepackage{fvextra}
+\usepackage{xurl}
+\usepackage{newunicodechar}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{bookmark}
+\usepackage{needspace}
+\microtypesetup{protrusion=false}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\setlength{\emergencystretch}{3em}
+\newfontfamily\fallbackfont{DejaVu Sans}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.13}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Maxwell 神经降阶研究 · 精编技术报告}
+\fancyhead[R]{\small 2026-12-01}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\chapter}[display]{\normalfont\huge\bfseries\color{blue!35!black}}{\Large\thechapter}{6pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{18pt}
+\titleformat{\section}{\Large\bfseries\color{blue!35!black}}{\thesection}{.7em}{}
+\setcounter{secnumdepth}{1}
+\renewcommand{\contentsname}{目录}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\allowdisplaybreaks
+\hypersetup{bookmarksnumbered=true,bookmarksdepth=2,linktoc=all,pdfauthor={WangChao 研究档案},pdftitle={三维 Maxwell 传输特征值神经降阶研究：精编技术报告}}
+\makeatletter
+\renewcommand{\@pnumwidth}{3em}
+\renewcommand{\@tocrmarg}{4em}
+\renewcommand*{\l@section}{\@dottedtocline{1}{1.5em}{3em}}
+\makeatother
+\renewcommand{\maketitle}{%
+\begin{titlepage}
+\vspace*{20mm}
+{\sffamily\large\color{blue!45!black} WANGCHAO RESEARCH ARCHIVE\par}
+\vspace{14mm}
+{\Huge\bfseries 三维 Maxwell\par 传输特征值\par 神经降阶研究\par}
+\vspace{12mm}
+{\Large 六轮研究技术报告 · 精编版\par}
+\vspace{5mm}
+{\large 研究目标\quad 方法与实现\quad 关键理论\par}
+{\large 实验过程\quad 核心证据\quad 当前结论\par}
+\vspace{15mm}
+\noindent\rule{\textwidth}{0.6pt}\par
+\vspace{5mm}
+{\normalsize 基于六轮、96 次归档运行\par}
+{\normalsize 八组关键命题的完整条件与证明\par}
+\vfill
+{\normalsize 版本：精编 v1.0\quad 日期：2026 年 12 月 1 日\par}
+{\normalsize 科学数据基线：第六轮 / \texttt{a937f99}\par}
+\vspace{8mm}
+{\small 完整原始记录另存于研究档案。当前结论区分条件式证明、数值支持与待证问题。\par}
+\end{titlepage}}
