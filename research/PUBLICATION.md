@@ -1,18 +1,18 @@
-# 第五轮实验结果发布说明
+# 第六轮实验结果发布说明
 
-2026-12-01（Asia/Shanghai）。仓库jianxun023/WangChao，分支research/maxwell-stage5，基于第四轮提交60b5944dbf59c890a2a03e726c55a00685555b2f。
+2026-12-01（Asia/Shanghai）。仓库jianxun023/WangChao，分支research/maxwell-stage6，基于第五轮提交72c3fdc7e5853c449f9b60c38f08f5f9917e3add。
 
-新增第五轮报告、PNG/SVG、全部逐种子/汇总/配对/二因素CSV；E036P预检、E036的20次训练、E037的26空间评价，共22次。累计78次，旧56次和旧报告字节不变。N10/N11的完整公式、假设和证明随每次运行不可变归档。
+新增第六轮报告、PNG/SVG、逐种子/曲线/配对/二因素/首步/额外根CSV；E038P预检、E038的15次训练、E038V新验证、E039的26空间评价，共18次，累计96次。RH5个历史模型不重复计为新运行。前78次及旧报告字节不变。
 
-验证选择为residual_spread。三个新源点与已知持续谱的五种子平均最大相对误差：RU：源91.184%、边界80.561%、η0.993%；RV：源57.913%、边界44.364%、η1.027%；TU：源79.461%、边界63.165%、η1.043%；TV：源82.149%、边界71.330%、η1.160%。新20模型中，五根全部达到0.1%且无额外根为0/20。TV有3/5模型出现额外根，种子102/103/105分别多出3/1/1根；匹配误差不包含这些额外根。 主模型全部固定第500步，诊断最优状态不偷换主评价；所有负结果保留。教师辅助的边界目标、共享缓存、初始POD及前轮训练的成本和信息用途明确记录。
+验证选择reset_low。新源与持续谱的五种子平均最大相对误差为RH：源90.855%、η0.993%；RL：源57.617%、η1.093%；CH：源107.681%、η1.065%；CL：源61.223%、η1.058%。五根全部≤0.1%且无额外根为0/20候选；额外根模型0/20。 最后共同目标高于初始的数量：{'reset_high': 3, 'reset_low': 0, 'carry_high': 5, 'carry_low': 0}。 主模型全部最后500步，诊断最优不替换主评价。RH历史成本、POD与前轮训练保留，11个不变谱文件逐字节复用E037；所有新源量重算。N12/N13的完整公式、假设和证明随每次新运行归档。
 
-原始缓存分五文件、主/最优/最后权重与优化器、501训练目标、11交叉诊断、全谱/极点/场、配置、日志及输入输出哈希直接入库。六个不变谱文件逐字节复用E035，新源全部重算。持续参考谱不是未知谱测试。
+主/最优/最后权重、优化器初始/最终状态、501点曲线、11点秩/稳定性、单步梯度/增量、完整谱/极点/场、配置、日志及输入输出哈希均入库。逆加权目标留为E041，未执行。
 
 ```sh
 sha256sum -c research/archive_manifest.sha256
-PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 /workspace/.venvs/maxwell-neural/bin/python scripts/validate_stage5_archive.py
+PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 /workspace/.venvs/maxwell-neural/bin/python scripts/validate_stage6_archive.py
 ```
 
-验证核对78次归档、20个主/最优模型重载后的边积分和损失、固定最后步规则、统一代码/配对初始权重、冻结早于测试、缓存谱字节、配对/二因素统计、链接和登记表。见results/stage5_validation.json与publication_validation.json。均为归档和实现验证，不是连续谱或全轮廓认证。
+校验覆盖96次归档、20主/诊断最优损失与边积分重载、15新模型优化器初始/最终状态、冻结先于测试、11个谱字节复用、配对/二因素统计、链接和登记。见results/stage6_validation.json及publication_validation.json。这些不是Lipschitz常数、全轮廓或连续谱证书。
 
-Git基线加执行源码全文/哈希共同记录，不仅依赖未提交diff。不上传重复ZIP、虚拟环境、字节码或字体缓存。历史发布说明/验证/清单在releases/stage1_*至stage4_*，应在各自历史提交中复核。当前入口为 [第五轮报告](results/stage5_report.md)。
+历史发布说明/验证/清单保存在releases/stage1_*至stage5_*，应在各自历史提交中复核。不上传虚拟环境、字节码、字体缓存、重复ZIP。当前入口为 [第六轮报告](results/stage6_report.md)。

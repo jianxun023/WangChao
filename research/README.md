@@ -1,8 +1,8 @@
 # 三维色散 Maxwell 神经降阶方法研究档案
 
-版本 v0.6，更新日期 2026-12-01，时区 Asia/Shanghai。
+版本 v0.7，更新日期 2026-12-01，时区 Asia/Shanghai。
 
-本档案保存研究目标、条件式理论、开放问题与实验记录。累计78次：首轮5次，第二至四轮各17次，第五轮22次。首先阅读 [第五轮报告](results/stage5_report.md)。验证选择为residual_spread。三个新源点与已知持续谱的五种子平均最大相对误差：RU：源91.184%、边界80.561%、η0.993%；RV：源57.913%、边界44.364%、η1.027%；TU：源79.461%、边界63.165%、η1.043%；TV：源82.149%、边界71.330%、η1.160%。新20模型中，五根全部达到0.1%且无额外根为0/20。TV有3/5模型出现额外根，种子102/103/105分别多出3/1/1根；匹配误差不包含这些额外根。 历史 [第四轮](results/stage4_report.md)、[第三轮](results/stage3_report.md)、[第二轮](results/stage2_report.md)、[第一轮](results/stage1_report.md) 保持原样。边界目标使用全阶训练教师，成本与信息用途单列；所有结论限于当前离散矩阵及算法。
+本档案保存研究目标、条件式理论、开放问题与实验记录。累计96次，首先阅读 [第六轮报告](results/stage6_report.md)。第六轮新增18次实际运行，另复用5个历史RH候选，26空间统一评价。验证选择reset_low。新源与持续谱的五种子平均最大相对误差为RH：源90.855%、η0.993%；RL：源57.617%、η1.093%；CH：源107.681%、η1.065%；CL：源61.223%、η1.058%。五根全部≤0.1%且无额外根为0/20候选；额外根模型0/20。 最后共同目标高于初始的数量：{'reset_high': 3, 'reset_low': 0, 'carry_high': 5, 'carry_low': 0}。 历史 [第五轮](results/stage5_report.md)、[第四轮](results/stage4_report.md)、[第三轮](results/stage3_report.md)、[第二轮](results/stage2_report.md)、[第一轮](results/stage1_report.md) 保持原样。当前结论限于固定离散问题与训练协议。
 
 建议按以下顺序阅读。
 
@@ -21,13 +21,15 @@
 
 12. [谱参数覆盖、边界目标与N10/N11](12_spectral_coverage_goal_experiment.md) 包含二因素方案、全对偶残差恒等式、同空间退化、点态逆扰动界和完整证明。
 
+13. [优化器状态/学习率二因素与N12/N13](13_optimizer_restart_experiment.md) 包含固定目标协议、完整AdamW公式、裁剪反例、局部下降条件及证明。
+
 研究暂定题目为《面向三维色散 Maxwell 传输特征值问题的结构保持神经降阶方法与条件式谱误差分析》。任务型神经元是否产生更好的逼近效率是需要验证的子问题。
 
 本文中的“已给出证明”表示文档包含在明确假设下的完整推导，不表示新定理已经过外部同行审查。“计划”“待证”与“经验假设”均不作为已成立结论使用。
 
 工程位置说明
 
-- 当前工作目录为 /workspace/publish/WangChao，分支 research/maxwell-stage5，基线为第四轮提交 60b5944。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
+- 当前工作目录为 /workspace/publish/WangChao，分支 research/maxwell-stage6，基线为第五轮提交 72c3fdc。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
 - 参考 MATLAB 程序原样保存在 reference/，独立 Python 实现在 src/maxwell_research/，运行入口在 scripts/。
 - 核对用源代码来自此前的只读检出，其提交为 2d379f1c3981e17f0f01eebacc472bf0c9878a31。原始 3D.zip、解压文件、网格和哈希已保存。
 - 本档案随附两篇本次直接使用的 PDF。来源信息见 references/source_manifest.json。

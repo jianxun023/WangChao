@@ -1,0 +1,79 @@
+{
+  "arm": "carry_high",
+  "seed": 102,
+  "primary_step": 500,
+  "parameters": 66874,
+  "initial_objectives": {
+    "objective": 0.05567873198920103,
+    "residual": 0.05567873198920103,
+    "stability": 0.0,
+    "rank": 128,
+    "smallest_singular_value": 0.03784349962344472,
+    "largest_singular_value": 5.815035023531808,
+    "minimum_stability_ratio": 1.239367667498381,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.27172203139421147,
+      0.2699256995852106,
+      0.18571167501483138,
+      0.18066299483280485,
+      0.0892426611018195,
+      0.07773521826500815
+    ],
+    "ratios": [
+      1.2469601147529328,
+      1.239367667498381,
+      1.2585089133657985,
+      1.2608114306269504,
+      1.2612886216511443,
+      1.2719132790008758
+    ]
+  },
+  "final_objectives": {
+    "objective": 0.061186228707372246,
+    "residual": 0.061186228707372246,
+    "stability": 0.0,
+    "rank": 128,
+    "smallest_singular_value": 0.03745001527606578,
+    "largest_singular_value": 6.363971915716857,
+    "minimum_stability_ratio": 1.248869111619368,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.27258244117439484,
+      0.2719950483496527,
+      0.18520839250183155,
+      0.1801440920640934,
+      0.08868938796675009,
+      0.07714405131847293
+    ],
+    "ratios": [
+      1.2509086229866115,
+      1.248869111619368,
+      1.25509832795968,
+      1.2571901104845449,
+      1.253469075468718,
+      1.262240532127751
+    ]
+  },
+  "primary_training_objective": 0.061186228707372246,
+  "best_diagnostic_step": 6,
+  "best_diagnostic_objective": 0.05531952122377809,
+  "final_optimizer_steps": [
+    1000
+  ],
+  "internal_rank": 128,
+  "total_dimension": 416,
+  "smallest_internal_singular_value": 0.03745001527606564,
+  "raw_internal_gram_condition": 28877.02909876064,
+  "orthogonal_basis_gram_condition": 1.0000000000000036,
+  "orthogonal_basis_gram_defect": 3.8451929414115816e-14,
+  "orthogonal_internal_trace_defect": 2.015217771412941e-14,
+  "weighted_divergence_relative_defect": 1.4558315169106765e-14,
+  "edge_quadrature_4_8_relative_difference_X": 0.0002073716830776136,
+  "timing_seconds": {
+    "preparation": 2.5676824699985445,
+    "training": 86.73407339000187,
+    "basis_diagnostics": 0.34978290399885736
+  },
+  "outcome": "trained_full_rank"
+}

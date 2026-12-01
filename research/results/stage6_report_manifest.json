@@ -1,0 +1,16 @@
+{
+  "research/results/stage6_report.md": "7a33e7190a59021e16f4ecccdf40e946ccfc943d8a84cf1f0047e390cd553f8e",
+  "research/results/stage6_summary.json": "2d1509104fcd0b888a11e61a23c80a64f524e2ca8963a71446600229a71156a7",
+  "research/results/stage6_aggregate.csv": "4d18bed90cd2b0f710274bfc2113b655add916f08206b925026927b45e76e18e",
+  "research/results/stage6_per_seed.csv": "6c028c563a7a73f950076a20e71d628e6266321bc63c3bc7f0baf24f1d6a0a15",
+  "research/results/stage6_training_curves.csv": "02ec20bdc03aff63932e0606ffe1dbf1ce30f51695a12dccddd78cc00ef0a581",
+  "research/results/stage6_checkpoints.csv": "db75733cd8e2ee84eed288860e8ab7d43aece03b33c66403039fb21efe65d9d1",
+  "research/results/stage6_paired_differences.csv": "77028105221c64cd23b8367c0c770c4cdfa5a1a2864807869e45dd2ccc5b9762",
+  "research/results/stage6_paired_summary.csv": "cbc6543958793004caaf8566ebceeb557fdb5c1d31220e62cf08056d8a9ed784",
+  "research/results/stage6_factorial_effects.csv": "941bcd1f1ad8331c859214df470f1a3e17751f4325d26e38512f8d2b7ce79245",
+  "research/results/stage6_factorial_summary.csv": "183180f5787e41774c2017f835f62faef6b45a4ef3391173d64aca80c3821a4d",
+  "research/results/stage6_extra_roots.csv": "1f957ebbd800c27d24fab7db1676a05469b0672d036b1f784eb09da8ccede7f1",
+  "research/results/stage6_first_steps.csv": "2a6ed92c996bad3c642900d95651363562624d88c52e59026510476f5844e6d0",
+  "research/results/figures/stage6_comparison.png": "a1f1137a67ec871ce3b419b477ef67408bfd799896270e1d5cb6950f1060acc9",
+  "research/results/figures/stage6_comparison.svg": "00b6d237a1444acda8a533213b8214dc071e9cf55ffaf28624944c6697fa569b"
+}

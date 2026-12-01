@@ -1,0 +1,72 @@
+{
+  "arm": "carry_low",
+  "seed": 101,
+  "family": "quadratic",
+  "width": 109,
+  "p": 128,
+  "steps": 500,
+  "objective": "residual_upper+stability",
+  "optimizer": "AdamW",
+  "optimizer_state": "carry complete m/v/step500",
+  "lr_initial": 2.9999999999999997e-05,
+  "lr_final": 3e-06,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 1e-06,
+  "gradient_clip": 5.0,
+  "training_etas": [
+    [
+      1.25,
+      0.2
+    ],
+    [
+      1.8,
+      0.2
+    ],
+    [
+      2.35,
+      0.2
+    ]
+  ],
+  "stability_etas": [
+    [
+      1.35,
+      -0.2
+    ],
+    [
+      1.35,
+      -0.5
+    ],
+    [
+      1.8,
+      -0.2
+    ],
+    [
+      1.8,
+      -0.5
+    ],
+    [
+      2.25,
+      -0.2
+    ],
+    [
+      2.25,
+      -0.5
+    ]
+  ],
+  "dtype": "float64/complex128",
+  "torch_threads": 2,
+  "warm_start": "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/model.pt",
+  "checkpoint": "fixed final step 500; own-best diagnostic only; no validation read",
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_0.npz",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_1.npz",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_2.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/model.pt"
+  ]
+}

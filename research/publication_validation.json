@@ -2,576 +2,570 @@
   "status": "passed",
   "date": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "target_branch": "research/maxwell-stage5",
-  "base_commit": "60b5944dbf59c890a2a03e726c55a00685555b2f",
+  "target_branch": "research/maxwell-stage6",
+  "base_commit": "72c3fdc7e5853c449f9b60c38f08f5f9917e3add",
   "runs": [
     {
       "run_id": "E000-20261201-001",
-      "checked_hash_entries": 39,
-      "status": "passed"
+      "checked_hash_entries": 39
     },
     {
       "run_id": "E010-20261201-001",
-      "checked_hash_entries": 36,
-      "status": "passed"
+      "checked_hash_entries": 36
     },
     {
       "run_id": "E020-20261201-001",
-      "checked_hash_entries": 42,
-      "status": "passed"
+      "checked_hash_entries": 42
     },
     {
       "run_id": "E020-20261201-002",
-      "checked_hash_entries": 44,
-      "status": "passed"
+      "checked_hash_entries": 44
     },
     {
       "run_id": "E020-20261201-003",
-      "checked_hash_entries": 44,
-      "status": "passed"
+      "checked_hash_entries": 44
     },
     {
       "run_id": "E029-20261201-001",
-      "checked_hash_entries": 49,
-      "status": "passed"
+      "checked_hash_entries": 49
     },
     {
       "run_id": "E030-20261201-001",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-002",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-003",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-004",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-005",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-006",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-007",
-      "checked_hash_entries": 55,
-      "status": "passed"
+      "checked_hash_entries": 55
     },
     {
       "run_id": "E030-20261201-008",
-      "checked_hash_entries": 57,
-      "status": "passed"
+      "checked_hash_entries": 57
     },
     {
       "run_id": "E030-20261201-009",
-      "checked_hash_entries": 57,
-      "status": "passed"
+      "checked_hash_entries": 57
     },
     {
       "run_id": "E030-20261201-010",
-      "checked_hash_entries": 57,
-      "status": "passed"
+      "checked_hash_entries": 57
     },
     {
       "run_id": "E030-20261201-011",
-      "checked_hash_entries": 57,
-      "status": "passed"
+      "checked_hash_entries": 57
     },
     {
       "run_id": "E030-20261201-012",
-      "checked_hash_entries": 57,
-      "status": "passed"
+      "checked_hash_entries": 57
     },
     {
       "run_id": "E030-20261201-013",
-      "checked_hash_entries": 59,
-      "status": "passed"
+      "checked_hash_entries": 59
     },
     {
       "run_id": "E030-20261201-014",
-      "checked_hash_entries": 59,
-      "status": "passed"
+      "checked_hash_entries": 59
     },
     {
       "run_id": "E030-20261201-015",
-      "checked_hash_entries": 59,
-      "status": "passed"
+      "checked_hash_entries": 59
     },
     {
       "run_id": "E031-20261201-001",
-      "checked_hash_entries": 76,
-      "status": "passed"
+      "checked_hash_entries": 76
     },
     {
       "run_id": "E032P-20261201-001",
-      "checked_hash_entries": 66,
-      "status": "passed"
+      "checked_hash_entries": 66
     },
     {
       "run_id": "E032-20261201-001",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-002",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-003",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-004",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-005",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-006",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-007",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-008",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-009",
-      "checked_hash_entries": 74,
-      "status": "passed"
+      "checked_hash_entries": 74
     },
     {
       "run_id": "E032-20261201-010",
-      "checked_hash_entries": 76,
-      "status": "passed"
+      "checked_hash_entries": 76
     },
     {
       "run_id": "E032-20261201-011",
-      "checked_hash_entries": 76,
-      "status": "passed"
+      "checked_hash_entries": 76
     },
     {
       "run_id": "E032-20261201-012",
-      "checked_hash_entries": 76,
-      "status": "passed"
+      "checked_hash_entries": 76
     },
     {
       "run_id": "E032-20261201-013",
-      "checked_hash_entries": 78,
-      "status": "passed"
+      "checked_hash_entries": 78
     },
     {
       "run_id": "E032-20261201-014",
-      "checked_hash_entries": 78,
-      "status": "passed"
+      "checked_hash_entries": 78
     },
     {
       "run_id": "E032-20261201-015",
-      "checked_hash_entries": 78,
-      "status": "passed"
+      "checked_hash_entries": 78
     },
     {
       "run_id": "E033-20261201-001",
-      "checked_hash_entries": 99,
-      "status": "passed"
+      "checked_hash_entries": 99
     },
     {
       "run_id": "E034P-20261201-001",
-      "checked_hash_entries": 83,
-      "status": "passed"
+      "checked_hash_entries": 83
     },
     {
       "run_id": "E034-20261201-001",
-      "checked_hash_entries": 94,
-      "status": "passed"
+      "checked_hash_entries": 94
     },
     {
       "run_id": "E034-20261201-002",
-      "checked_hash_entries": 96,
-      "status": "passed"
+      "checked_hash_entries": 96
     },
     {
       "run_id": "E034-20261201-003",
-      "checked_hash_entries": 98,
-      "status": "passed"
+      "checked_hash_entries": 98
     },
     {
       "run_id": "E034-20261201-004",
-      "checked_hash_entries": 98,
-      "status": "passed"
+      "checked_hash_entries": 98
     },
     {
       "run_id": "E034-20261201-005",
-      "checked_hash_entries": 100,
-      "status": "passed"
+      "checked_hash_entries": 100
     },
     {
       "run_id": "E034-20261201-006",
-      "checked_hash_entries": 100,
-      "status": "passed"
+      "checked_hash_entries": 100
     },
     {
       "run_id": "E034-20261201-007",
-      "checked_hash_entries": 100,
-      "status": "passed"
+      "checked_hash_entries": 100
     },
     {
       "run_id": "E034-20261201-008",
-      "checked_hash_entries": 100,
-      "status": "passed"
+      "checked_hash_entries": 100
     },
     {
       "run_id": "E034-20261201-009",
-      "checked_hash_entries": 102,
-      "status": "passed"
+      "checked_hash_entries": 102
     },
     {
       "run_id": "E034-20261201-010",
-      "checked_hash_entries": 102,
-      "status": "passed"
+      "checked_hash_entries": 102
     },
     {
       "run_id": "E034-20261201-011",
-      "checked_hash_entries": 110,
-      "status": "passed"
+      "checked_hash_entries": 110
     },
     {
       "run_id": "E034-20261201-012",
-      "checked_hash_entries": 110,
-      "status": "passed"
+      "checked_hash_entries": 110
     },
     {
       "run_id": "E034-20261201-013",
-      "checked_hash_entries": 110,
-      "status": "passed"
+      "checked_hash_entries": 110
     },
     {
       "run_id": "E034-20261201-014",
-      "checked_hash_entries": 110,
-      "status": "passed"
+      "checked_hash_entries": 110
     },
     {
       "run_id": "E034-20261201-015",
-      "checked_hash_entries": 110,
-      "status": "passed"
+      "checked_hash_entries": 110
     },
     {
       "run_id": "E035-20261201-001",
-      "checked_hash_entries": 117,
-      "status": "passed"
+      "checked_hash_entries": 117
     },
     {
       "run_id": "E036P-20261201-001",
-      "checked_hash_entries": 102,
-      "status": "passed"
+      "checked_hash_entries": 102
     },
     {
       "run_id": "E036-20261201-001",
-      "checked_hash_entries": 108,
-      "status": "passed"
+      "checked_hash_entries": 108
     },
     {
       "run_id": "E036-20261201-002",
-      "checked_hash_entries": 110,
-      "status": "passed"
+      "checked_hash_entries": 110
     },
     {
       "run_id": "E036-20261201-003",
-      "checked_hash_entries": 112,
-      "status": "passed"
+      "checked_hash_entries": 112
     },
     {
       "run_id": "E036-20261201-004",
-      "checked_hash_entries": 112,
-      "status": "passed"
+      "checked_hash_entries": 112
     },
     {
       "run_id": "E036-20261201-005",
-      "checked_hash_entries": 114,
-      "status": "passed"
+      "checked_hash_entries": 114
     },
     {
       "run_id": "E036-20261201-006",
-      "checked_hash_entries": 114,
-      "status": "passed"
+      "checked_hash_entries": 114
     },
     {
       "run_id": "E036-20261201-007",
-      "checked_hash_entries": 114,
-      "status": "passed"
+      "checked_hash_entries": 114
     },
     {
       "run_id": "E036-20261201-008",
-      "checked_hash_entries": 114,
-      "status": "passed"
+      "checked_hash_entries": 114
     },
     {
       "run_id": "E036-20261201-009",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-010",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-011",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-012",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-013",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-014",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-015",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-016",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-017",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-018",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-019",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E036-20261201-020",
-      "checked_hash_entries": 116,
-      "status": "passed"
+      "checked_hash_entries": 116
     },
     {
       "run_id": "E037-20261201-001",
-      "checked_hash_entries": 138,
-      "status": "passed"
+      "checked_hash_entries": 138
+    },
+    {
+      "run_id": "E038P-20261201-001",
+      "checked_hash_entries": 121
+    },
+    {
+      "run_id": "E038V-20261201-001",
+      "checked_hash_entries": 126
+    },
+    {
+      "run_id": "E038-20261201-001",
+      "checked_hash_entries": 123
+    },
+    {
+      "run_id": "E038-20261201-002",
+      "checked_hash_entries": 127
+    },
+    {
+      "run_id": "E038-20261201-003",
+      "checked_hash_entries": 127
+    },
+    {
+      "run_id": "E038-20261201-004",
+      "checked_hash_entries": 127
+    },
+    {
+      "run_id": "E038-20261201-005",
+      "checked_hash_entries": 129
+    },
+    {
+      "run_id": "E038-20261201-006",
+      "checked_hash_entries": 129
+    },
+    {
+      "run_id": "E038-20261201-007",
+      "checked_hash_entries": 129
+    },
+    {
+      "run_id": "E038-20261201-008",
+      "checked_hash_entries": 131
+    },
+    {
+      "run_id": "E038-20261201-009",
+      "checked_hash_entries": 131
+    },
+    {
+      "run_id": "E038-20261201-010",
+      "checked_hash_entries": 133
+    },
+    {
+      "run_id": "E038-20261201-011",
+      "checked_hash_entries": 133
+    },
+    {
+      "run_id": "E038-20261201-012",
+      "checked_hash_entries": 133
+    },
+    {
+      "run_id": "E038-20261201-013",
+      "checked_hash_entries": 133
+    },
+    {
+      "run_id": "E038-20261201-014",
+      "checked_hash_entries": 133
+    },
+    {
+      "run_id": "E038-20261201-015",
+      "checked_hash_entries": 133
+    },
+    {
+      "run_id": "E039-20261201-001",
+      "checked_hash_entries": 156
     }
   ],
-  "hash_entries_checked": 6740,
+  "hash_entries_checked": 9094,
   "model_reproductions": [
     {
       "run_id": "E036-20261201-001",
+      "arm": "reset_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 1,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
       "run_id": "E036-20261201-002",
+      "arm": "reset_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
       "run_id": "E036-20261201-003",
+      "arm": "reset_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 1,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
       "run_id": "E036-20261201-004",
+      "arm": "reset_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 1,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
       "run_id": "E036-20261201-005",
+      "arm": "reset_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-006",
+      "run_id": "E038-20261201-001",
+      "arm": "reset_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-007",
+      "run_id": "E038-20261201-002",
+      "arm": "reset_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-008",
+      "run_id": "E038-20261201-003",
+      "arm": "reset_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-009",
+      "run_id": "E038-20261201-004",
+      "arm": "reset_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-010",
+      "run_id": "E038-20261201-005",
+      "arm": "reset_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-011",
+      "run_id": "E038-20261201-006",
+      "arm": "carry_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 0,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-012",
+      "run_id": "E038-20261201-007",
+      "arm": "carry_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 0,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-013",
+      "run_id": "E038-20261201-008",
+      "arm": "carry_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-014",
+      "run_id": "E038-20261201-009",
+      "arm": "carry_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-015",
+      "run_id": "E038-20261201-010",
+      "arm": "carry_high",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-016",
+      "run_id": "E038-20261201-011",
+      "arm": "carry_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-017",
+      "run_id": "E038-20261201-012",
+      "arm": "carry_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 0,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-018",
+      "run_id": "E038-20261201-013",
+      "arm": "carry_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-019",
+      "run_id": "E038-20261201-014",
+      "arm": "carry_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 500,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     },
     {
-      "run_id": "E036-20261201-020",
+      "run_id": "E038-20261201-015",
+      "arm": "carry_low",
       "edge_relative_error": 0.0,
-      "objective_absolute_error": 0.0,
-      "primary_step": 500,
-      "diagnostic_best_step": 0,
-      "diagnostic_best_loss_error": 0.0
+      "loss_absolute_error": 0.0,
+      "best_loss_absolute_error": 0.0,
+      "primary_step": 500
     }
   ],
-  "identical_training_code": true,
-  "identical_goal_module": true,
-  "paired_initial_weights_identical": true,
-  "fixed_step_500_primary_models_verified": true,
+  "identical_new_training_code": true,
+  "identical_restart_module": true,
+  "initial_and_final_optimizer_states_verified": true,
+  "fixed_step_500_models_verified": true,
   "selection_frozen_before_test": true,
   "reused_spectra_bytes_identical": true,
+  "cached_spectra_count": 11,
   "paired_and_factorial_statistics_verified": true,
-  "posthoc_optimization_diagnostics_verified": true,
-  "extra_roots_explicitly_retained": true,
-  "previous_56_runs_modified": false,
-  "maintained_python_files_parsed": 33,
-  "maintained_links_checked": 45,
-  "scope": "Archive integrity, final and diagnostic-best model/loss reproduction, frozen factorial design; no interval or continuous-spectrum certificate",
+  "theory_preregistration_unchanged": true,
+  "previous_78_runs_modified": false,
+  "maintained_python_files_parsed": 41,
+  "maintained_links_checked": 49,
+  "scope": "Archive integrity and numerical reproduction; conditional optimizer formulas, no certified Lipschitz constant or continuous/contour spectrum certificate",
   "maximum_artifact_bytes": 61432769,
   "excluded": "virtual environment; bytecode; font cache; duplicate ZIP bundles",
   "maintained_code_whitespace_check": "passed",

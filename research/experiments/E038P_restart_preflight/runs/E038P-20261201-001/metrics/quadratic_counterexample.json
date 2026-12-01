@@ -1,0 +1,9 @@
+{
+  "initial_theta": 0.0001,
+  "alpha": 0.0003,
+  "epsilon": 1e-08,
+  "lambda_decay": 0.0,
+  "expected_theta": -0.00019997000299970004,
+  "actual_theta": -0.0001999700029997,
+  "loss_ratio": 3.998800209970002
+}

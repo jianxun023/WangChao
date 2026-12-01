@@ -1,0 +1,12 @@
+carry_high seed=104 step=0 J=0.0177681908 stability=0
+carry_high seed=104 step=50 J=0.0159708221 stability=0
+carry_high seed=104 step=100 J=0.0159539235 stability=0
+carry_high seed=104 step=150 J=0.031120237 stability=0
+carry_high seed=104 step=200 J=0.0287842797 stability=0
+carry_high seed=104 step=250 J=0.0278124472 stability=0
+carry_high seed=104 step=300 J=0.0272285129 stability=0
+carry_high seed=104 step=350 J=0.0268561776 stability=0
+carry_high seed=104 step=400 J=0.0266205331 stability=0
+carry_high seed=104 step=450 J=0.0264716506 stability=0
+carry_high seed=104 step=500 J=0.0263654939 stability=0
+{'arm': 'carry_high', 'seed': 104, 'primary_step': 500, 'parameters': 66874, 'primary_training_objective': 0.026365493910831886, 'best_diagnostic_step': 97, 'best_diagnostic_objective': 0.014757541173338494, 'final_optimizer_steps': [1000], 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.053110838920174756, 'raw_internal_gram_condition': 17628.89700503596, 'orthogonal_basis_gram_condition': 1.0000000000000042, 'orthogonal_basis_gram_defect': 3.9432308223477166e-14, 'orthogonal_internal_trace_defect': 1.566902150153961e-14, 'weighted_divergence_relative_defect': 1.0454894605677586e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0007163943569028977, 'timing_seconds': {'preparation': 1.943228641001042, 'training': 78.99982961800197, 'basis_diagnostics': 0.38711142700049095}, 'outcome': 'trained_full_rank'}
