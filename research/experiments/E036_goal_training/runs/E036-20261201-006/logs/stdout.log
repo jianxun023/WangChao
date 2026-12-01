@@ -1,0 +1,12 @@
+residual_spread seed=101 step=0 own=0.018085846 R_U=0.0154879 T_U=0.00102044 T_V=0.00130867
+residual_spread seed=101 step=50 own=0.020150099 R_U=0.0177111 T_U=0.00182577 T_V=0.00198103
+residual_spread seed=101 step=100 own=0.017616952 R_U=0.0155564 T_U=0.0010961 T_V=0.00118286
+residual_spread seed=101 step=150 own=0.016416462 R_U=0.0145583 T_U=0.000864542 T_V=0.000923539
+residual_spread seed=101 step=200 own=0.01559432 R_U=0.0138729 T_U=0.000740293 T_V=0.000785252
+residual_spread seed=101 step=250 own=0.014993425 R_U=0.0133692 T_U=0.000660224 T_V=0.000697113
+residual_spread seed=101 step=300 own=0.01455687 R_U=0.0130016 T_U=0.000605956 T_V=0.000637895
+residual_spread seed=101 step=350 own=0.01424974 R_U=0.0127422 T_U=0.000569375 T_V=0.000598212
+residual_spread seed=101 step=400 own=0.014043013 R_U=0.0125673 T_U=0.000545426 T_V=0.00057233
+residual_spread seed=101 step=450 own=0.013906667 R_U=0.0124518 T_U=0.000529913 T_V=0.000555606
+residual_spread seed=101 step=500 own=0.013806209 R_U=0.0123667 T_U=0.000518624 T_V=0.000543454
+{'arm': 'residual_spread', 'objective': 'residual', 'domain': 'spread', 'family': 'quadratic', 'seed': 101, 'parameters': 66874, 'primary_step': 500, 'primary_training_objective': 0.013806209355962934, 'best_diagnostic_step': 500, 'best_diagnostic_objective': 0.013806209355962934, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.043325738700678115, 'raw_internal_gram_condition': 20706.724389794683, 'orthogonal_basis_gram_condition': 1.0000000000000036, 'orthogonal_basis_gram_defect': 3.9785404134537754e-14, 'orthogonal_internal_trace_defect': 1.8164485823564227e-14, 'weighted_divergence_relative_defect': 1.264129718322864e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0005843961807723507, 'teacher_to_learned_subspace_gap': 0.6702157198143658, 'validation_max_relative_source_error_X': 0.25331267883818304, 'validation_max_rho_point': 0.9402417685451803, 'validation_max_boundary_operator_error': 0.08249461350905286, 'validation_max_reciprocity_defect': 2.1941687076529197e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 2.1577706480020424, 'training': 89.91627616099868, 'cross_diagnostics': 2.1482522699952824, 'optimization_and_loop': 87.7680238910034, 'basis_diagnostics': 0.5189012980008556, 'validation': 2.208402386997477}, 'outcome': 'trained_full_rank'}

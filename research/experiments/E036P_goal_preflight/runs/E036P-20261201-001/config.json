@@ -1,0 +1,32 @@
+{
+  "seed": 20261205,
+  "etas": [
+    [
+      1.25,
+      0.2
+    ],
+    [
+      1.8,
+      0.2
+    ],
+    [
+      2.35,
+      0.2
+    ],
+    [
+      1.8,
+      -0.2
+    ],
+    [
+      2.35,
+      -0.45
+    ]
+  ],
+  "dtype": "float64/complex128",
+  "torch_threads": 2,
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/model.pt"
+  ]
+}

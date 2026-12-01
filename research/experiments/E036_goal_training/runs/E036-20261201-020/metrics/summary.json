@@ -1,0 +1,86 @@
+{
+  "arm": "boundary_spread",
+  "objective": "boundary",
+  "domain": "spread",
+  "family": "quadratic",
+  "seed": 105,
+  "parameters": 66874,
+  "primary_step": 500,
+  "primary_training_objective": 0.0100331232250563,
+  "best_diagnostic_step": 0,
+  "best_diagnostic_objective": 0.001078873815964462,
+  "initial_objectives": {
+    "residual_upper": 0.01479360428420285,
+    "boundary_upper": 0.0008783547049977486,
+    "residual_spread": 0.017133293053262638,
+    "boundary_spread": 0.001078873815964462,
+    "stability": 0.0,
+    "minimum_stability_ratio": 1.244201866120035,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.27220266791554476,
+      0.2709785545846618,
+      0.18528808064508479,
+      0.18043137823263758,
+      0.08825683423662603,
+      0.07715515241151365
+    ],
+    "ratios": [
+      1.2491658047690164,
+      1.244201866120035,
+      1.2556383491434087,
+      1.259195024028111,
+      1.2473556865208495,
+      1.2624221695884161
+    ]
+  },
+  "final_objectives": {
+    "residual_upper": 0.04460238491603883,
+    "boundary_upper": 0.01190198253165701,
+    "residual_spread": 0.051669349664947774,
+    "boundary_spread": 0.0100331232250563,
+    "stability": 0.0,
+    "minimum_stability_ratio": 1.2271993687953378,
+    "stability_violating_nodes": 0,
+    "schur_sigmas": [
+      0.27208066053834923,
+      0.27099970639046733,
+      0.18508103238310059,
+      0.18079099905131238,
+      0.08683067102468518,
+      0.07672080890927063
+    ],
+    "ratios": [
+      1.2486059004716439,
+      1.244298984935564,
+      1.2542352489711486,
+      1.2617047468371247,
+      1.2271993687953378,
+      1.2553153873540461
+    ]
+  },
+  "internal_rank": 128,
+  "total_dimension": 416,
+  "smallest_internal_singular_value": 0.046675655296895886,
+  "raw_internal_gram_condition": 16541.727868492042,
+  "orthogonal_basis_gram_condition": 1.000000000000003,
+  "orthogonal_basis_gram_defect": 3.916629737016945e-14,
+  "orthogonal_internal_trace_defect": 1.6213814301255825e-14,
+  "weighted_divergence_relative_defect": 1.1399166765641484e-14,
+  "edge_quadrature_4_8_relative_difference_X": 0.0007944118741000765,
+  "teacher_to_learned_subspace_gap": 0.8881849195859697,
+  "validation_max_relative_source_error_X": 1.1718394260886524,
+  "validation_max_rho_point": 1.1770273759113778,
+  "validation_max_boundary_operator_error": 0.9236405905623188,
+  "validation_max_reciprocity_defect": 2.155289126037985e-15,
+  "residual_bounds_cover": true,
+  "timing_seconds": {
+    "preparation": 2.601424311000301,
+    "training": 82.8443976210001,
+    "cross_diagnostics": 2.1060653290005575,
+    "optimization_and_loop": 80.73833229199954,
+    "basis_diagnostics": 0.452705869996862,
+    "validation": 2.1889495470022666
+  },
+  "outcome": "trained_full_rank"
+}

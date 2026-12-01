@@ -1,0 +1,12 @@
+boundary_upper seed=101 step=0 own=0.001020441 R_U=0.0154879 T_U=0.00102044 T_V=0.00130867
+boundary_upper seed=101 step=50 own=0.011545513 R_U=0.0332476 T_U=0.0115455 T_V=0.0112229
+boundary_upper seed=101 step=100 own=0.011414763 R_U=0.0324801 T_U=0.0114148 T_V=0.0110922
+boundary_upper seed=101 step=150 own=0.01134194 R_U=0.0322569 T_U=0.0113419 T_V=0.0110104
+boundary_upper seed=101 step=200 own=0.011284711 R_U=0.0321535 T_U=0.0112847 T_V=0.0109416
+boundary_upper seed=101 step=250 own=0.01123941 R_U=0.0320868 T_U=0.0112394 T_V=0.0108857
+boundary_upper seed=101 step=300 own=0.011204823 R_U=0.0320358 T_U=0.0112048 T_V=0.0108426
+boundary_upper seed=101 step=350 own=0.01117973 R_U=0.0319965 T_U=0.0111797 T_V=0.0108112
+boundary_upper seed=101 step=400 own=0.011162511 R_U=0.0319679 T_U=0.0111625 T_V=0.0107897
+boundary_upper seed=101 step=450 own=0.011151015 R_U=0.0319481 T_U=0.011151 T_V=0.0107752
+boundary_upper seed=101 step=500 own=0.011142474 R_U=0.0319329 T_U=0.0111425 T_V=0.0107645
+{'arm': 'boundary_upper', 'objective': 'boundary', 'domain': 'upper', 'family': 'quadratic', 'seed': 101, 'parameters': 66874, 'primary_step': 500, 'primary_training_objective': 0.01114247352616875, 'best_diagnostic_step': 0, 'best_diagnostic_objective': 0.0010204409741744775, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.04274183681385908, 'raw_internal_gram_condition': 18798.619434941404, 'orthogonal_basis_gram_condition': 1.0000000000000033, 'orthogonal_basis_gram_defect': 3.9527020241969233e-14, 'orthogonal_internal_trace_defect': 1.6268939018929113e-14, 'weighted_divergence_relative_defect': 1.125953516317549e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0007048165372105341, 'teacher_to_learned_subspace_gap': 0.9821117588318617, 'validation_max_relative_source_error_X': 1.1260604502139504, 'validation_max_rho_point': 1.1157298540940568, 'validation_max_boundary_operator_error': 0.9535566567170716, 'validation_max_reciprocity_defect': 2.203111811428805e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 2.495261722997384, 'training': 78.11516925800242, 'cross_diagnostics': 1.9698204750020523, 'optimization_and_loop': 76.14534878300037, 'basis_diagnostics': 0.4470363209984498, 'validation': 2.149016268002015}, 'outcome': 'trained_full_rank'}

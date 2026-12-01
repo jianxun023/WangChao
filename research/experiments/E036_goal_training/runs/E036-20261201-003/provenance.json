@@ -1,0 +1,49 @@
+{
+  "run_id": "E036-20261201-003",
+  "started_at_utc": "2026-12-01T07:33:12.128655+00:00",
+  "command": [
+    "scripts/run_goal_training.py",
+    "--run-id",
+    "E036-20261201-003",
+    "--arm",
+    "residual_upper",
+    "--seed",
+    "103"
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": null
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "torch": "2.9.1+cpu"
+  },
+  "code_commit": "60b5944dbf59c890a2a03e726c55a00685555b2f",
+  "code_provenance": "Git base plus verbatim source snapshot before execution",
+  "upstream_commit": "2d379f1c3981e17f0f01eebacc472bf0c9878a31",
+  "upstream_zip_sha256": "0f16951d30aa8d7a59406ca646e9185bf1be0acb9f84bfb9f17c133ebbbe1807",
+  "input_mesh_hashes": {
+    "T.mat": "64f7c7d7fc56eba266ea82c0141f8e91e218c0e39a20412f331e792a432e1ff8",
+    "Vp.mat": "bd2e0b0ad4fdcd08a6f13aee2ab7b12f2f84df5d4fe9697ac853807ca9883ac9",
+    "Fb.mat": "bfbfd2a40e30010e2f28d7cf84169af6a4dfb43d8f3a4b26b79073f0d6788637",
+    "Edge.mat": "05611e75a9154d3de2d8022ffc42db69097329258d9d8ac01555478b102133d8"
+  },
+  "git_worktree_status": "?? research/12_spectral_coverage_goal_experiment.md\n?? research/experiments/E036P_goal_preflight/\n?? research/experiments/E036_goal_training/\n?? research/releases/stage4_PUBLICATION.md\n?? research/releases/stage4_publication_validation.json\n?? research/releases/stage4_upload_manifest.sha256\n?? research/results/stage5_environment.json\n?? scripts/run_goal_evaluation.py\n?? scripts/run_goal_preflight.py\n?? scripts/run_goal_training.py\n?? scripts/validate_stage5_archive.py\n?? src/maxwell_research/spectral_goal.py\n",
+  "input_artifacts": {
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz": "5b3919c1651c6d3ec3c37784a55bd08e1c1da3207ccf364e9480e7c0137711e0",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz": "b23387abd08615ff9d114a53cbba5f5a937c468e3625d057c78578c771b53111",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_0.npz": "69283b7e1a02f0858956ff3c1245771e3ada77dc1735748d7818b25c334eb19d",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_1.npz": "1e378d034b6b90e65af304e8a9378177a56790dce2afb407cf018675c46d4b6d",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_2.npz": "89bc087fa37af404e50a524325797516338386b0fc90ee4c6b9d8f88ab795b0b",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_3.npz": "228a1ce05e934f9c942e87c2ef320377d18670124194ce223854c80629ea7446",
+    "research/experiments/E036P_goal_preflight/runs/E036P-20261201-001/artifacts/case_4.npz": "6529438993abe033e39635cfc2f96af693437c0ea5ac006658d8007db26da736",
+    "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/model.pt": "f8ad2612793ed558ba7de66bfec0157bf5323d805012632385a12711c5a9293b"
+  },
+  "peak_rss_kib": 730604
+}

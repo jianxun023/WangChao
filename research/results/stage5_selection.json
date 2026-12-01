@@ -1,0 +1,234 @@
+{
+  "frozen_at_utc": "2026-12-01T08:01:24.465717+00:00",
+  "rule": "minimum five-seed mean maximum validation rho_point; ties alphabetical",
+  "selected_physics_arm": "residual_spread",
+  "validation_scores": {
+    "residual_upper": 1.0692354053489486,
+    "residual_spread": 0.9913703700744538,
+    "boundary_upper": 1.1521151794413906,
+    "boundary_spread": 1.3785497060670906
+  },
+  "models": [
+    {
+      "run_id": "E036-20261201-001",
+      "arm": "residual_upper",
+      "seed": 101,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-001/artifacts/learned_basis.npz",
+      "sha256": "cd6d95ad03a73d4fd6334adf05f63a9eac923c9a355eb7d6360b9ee931c582a1",
+      "validation_max_rho_point": 1.1264796273613673,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-001/artifacts/model.pt",
+      "model_sha256": "ae7fe3263565c45bcd9f24020a925d3d148f457b48c3d7f78910c13ef37a100a",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-002",
+      "arm": "residual_upper",
+      "seed": 102,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-002/artifacts/learned_basis.npz",
+      "sha256": "103ac7cbb30cf86f528eebc31ce70ba2e3a1877d6df616e2735aca427dd842df",
+      "validation_max_rho_point": 1.11334267247246,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-002/artifacts/model.pt",
+      "model_sha256": "02c4d184048b95c12d9a74bd8ec9de1c57c5ebcfa8431032a58cec1ffae2ee03",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-003",
+      "arm": "residual_upper",
+      "seed": 103,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-003/artifacts/learned_basis.npz",
+      "sha256": "0597c1c58a0f42e7ff490d6517e0420c451b8917dbc4017833d2bdc6feb17395",
+      "validation_max_rho_point": 1.0881591819974443,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-003/artifacts/model.pt",
+      "model_sha256": "f95a21a3bfd3d96b75c2458829b89b5f224dc6011442b6ec982db9658e3531e2",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-004",
+      "arm": "residual_upper",
+      "seed": 104,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-004/artifacts/learned_basis.npz",
+      "sha256": "c4f501785bfe1c52e65c9d5fd6b3ac2f63fc00f5dc6c3b67b9079d8803ac2e1e",
+      "validation_max_rho_point": 1.0709642239706356,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-004/artifacts/model.pt",
+      "model_sha256": "2a77be04425f565b25cd1799f30ea855f561df203b35e7ab781a2e6c086b90b9",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-005",
+      "arm": "residual_upper",
+      "seed": 105,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-005/artifacts/learned_basis.npz",
+      "sha256": "7d4ee2cdba2d93cf8adfbe7b3a20536e115bce54b30d8ec5c7e700e6bd504dee",
+      "validation_max_rho_point": 0.9472313209428359,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-005/artifacts/model.pt",
+      "model_sha256": "b9e946cfa1dfa7b22fa9ee6b40835a6ecf52bb49bd8926c31b57c6a7beaf7d7b",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-006",
+      "arm": "residual_spread",
+      "seed": 101,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-006/artifacts/learned_basis.npz",
+      "sha256": "18377084705371db8de10ccae570a248e009c2ec1f74f2955b3c8bed68a7f7f8",
+      "validation_max_rho_point": 0.9402417685451803,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-006/artifacts/model.pt",
+      "model_sha256": "c3cac29a1436204c1f60b72141b776961827462bce18578980cfd4ffd63dd2e4",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-007",
+      "arm": "residual_spread",
+      "seed": 102,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-007/artifacts/learned_basis.npz",
+      "sha256": "dfa53be0d44cb470185eec55055ebc45e7993502064f4abafd4bdf62ced8d0dc",
+      "validation_max_rho_point": 1.1053318507144014,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-007/artifacts/model.pt",
+      "model_sha256": "e48142e32172d53585bc19a0bfca7c15bd5298860ab8a6efc4c07cc7f037d5dd",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-008",
+      "arm": "residual_spread",
+      "seed": 103,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-008/artifacts/learned_basis.npz",
+      "sha256": "8e7f62534e314f6f81e3a6cdcc8b985e5e99127b6a7c74539ce76925526ed97b",
+      "validation_max_rho_point": 1.0753604636401595,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-008/artifacts/model.pt",
+      "model_sha256": "b83173ac97947247cb13bd4339ceb9105bbd23b1a5b21ca6d68348b19061a2cd",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-009",
+      "arm": "residual_spread",
+      "seed": 104,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-009/artifacts/learned_basis.npz",
+      "sha256": "5fe50c9c20077d0f03312418102bc2ee58998187a1aa9c9a742a6ded9b5ebd62",
+      "validation_max_rho_point": 0.9382961397789962,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-009/artifacts/model.pt",
+      "model_sha256": "7ffb759c2549ee0407657630e0b10f60bd5406165b15ea1826b4600bc86a1e04",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-010",
+      "arm": "residual_spread",
+      "seed": 105,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-010/artifacts/learned_basis.npz",
+      "sha256": "94debad1daa9b1a751cb420d6aa940977f57775eccd7358a6555d2000578dcaf",
+      "validation_max_rho_point": 0.8976216276935319,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-010/artifacts/model.pt",
+      "model_sha256": "6c3ab43f026bfa66066b8cffce93dfd70de7ae422e6c5896e0c68b3246e627b4",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-011",
+      "arm": "boundary_upper",
+      "seed": 101,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-011/artifacts/learned_basis.npz",
+      "sha256": "37405c6ad5284a315811e9ad3596ac0440387f505d8a60ad9a245e41fc09ae16",
+      "validation_max_rho_point": 1.1157298540940568,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-011/artifacts/model.pt",
+      "model_sha256": "59f27bc48aa364b95edf8dc6f48aca2324dd2255ba8fda26abf81327587fe42b",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-012",
+      "arm": "boundary_upper",
+      "seed": 102,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-012/artifacts/learned_basis.npz",
+      "sha256": "91b9f02483cdbe141e6196e02b332ebf462ffbf05eda2e6606379c43d567befa",
+      "validation_max_rho_point": 1.341309779908488,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-012/artifacts/model.pt",
+      "model_sha256": "35ea8ff282a1859a4d2f80f616dfff9a72dcf465781fed0978ae7dae7aeeb7f6",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-013",
+      "arm": "boundary_upper",
+      "seed": 103,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-013/artifacts/learned_basis.npz",
+      "sha256": "02856a88afd80c1d9e4512fd28c09cb3d9de52572843a964fa4eef4aaa1ce77a",
+      "validation_max_rho_point": 1.1695553259801599,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-013/artifacts/model.pt",
+      "model_sha256": "458dcec581cd16353f661b271f48f9f0425515b5176b0a66cf915e2cae925260",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-014",
+      "arm": "boundary_upper",
+      "seed": 104,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-014/artifacts/learned_basis.npz",
+      "sha256": "6f219876ec324610abb6b59690570a2614d6bac1df9a7682de77b7bb9849d26f",
+      "validation_max_rho_point": 1.1121178085120378,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-014/artifacts/model.pt",
+      "model_sha256": "4fa4e5f577a65ca43ce70aa19448586a110b4b6e5d2958f3d39b5adb3bb950b4",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-015",
+      "arm": "boundary_upper",
+      "seed": 105,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-015/artifacts/learned_basis.npz",
+      "sha256": "40716754f7a717e8ee595c750035501471ea0ef10a6c8f2603d7cf7db7ce8d9d",
+      "validation_max_rho_point": 1.02186312871221,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-015/artifacts/model.pt",
+      "model_sha256": "10273237ca9a472e09bd9fb5a93f566ae9c9b76bbb3d7bd236d71e752e58d1f2",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-016",
+      "arm": "boundary_spread",
+      "seed": 101,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-016/artifacts/learned_basis.npz",
+      "sha256": "74c77d56a6c086a9ba3f9800764850d97e5f5cc22f7cf79cc7959bf2de5d86fb",
+      "validation_max_rho_point": 1.0642923254401129,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-016/artifacts/model.pt",
+      "model_sha256": "e6fc5b9ec84e9490945c7619c42349268cfabe18aa2aa8731275ed4de2d1dcf1",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-017",
+      "arm": "boundary_spread",
+      "seed": 102,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-017/artifacts/learned_basis.npz",
+      "sha256": "a8b5741594e80ad3061092e32e97c1e9cd1f65a6752155c7dfe5063ae4c05100",
+      "validation_max_rho_point": 2.239414618168245,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-017/artifacts/model.pt",
+      "model_sha256": "0220240c77839219f935a4a21204343e3d08d32fb9beffdba5703227d219af73",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-018",
+      "arm": "boundary_spread",
+      "seed": 103,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-018/artifacts/learned_basis.npz",
+      "sha256": "84f890f4b15eb7824bab3e0da8e7c724e11bfb82dfc28dc7cce8fdb6c1a88cb8",
+      "validation_max_rho_point": 1.3645057487122416,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-018/artifacts/model.pt",
+      "model_sha256": "3a6a56747a35599dd404aa119558f3f471f202f1caf3748d08f052821fa5df19",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-019",
+      "arm": "boundary_spread",
+      "seed": 104,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-019/artifacts/learned_basis.npz",
+      "sha256": "f75c7cd364a000c8fcebd0941712391845bcbe335031380ad81efd12762117f1",
+      "validation_max_rho_point": 1.047508462103476,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-019/artifacts/model.pt",
+      "model_sha256": "2742d44ffc3f2894981d2bdd1c440f8ed149a47755dffe75b467fbedcb02d19d",
+      "primary_step": 500
+    },
+    {
+      "run_id": "E036-20261201-020",
+      "arm": "boundary_spread",
+      "seed": 105,
+      "artifact": "research/experiments/E036_goal_training/runs/E036-20261201-020/artifacts/learned_basis.npz",
+      "sha256": "8f57478f289f1c477805a59b27e6de752058615dfcfdf5cfe789b05531833842",
+      "validation_max_rho_point": 1.1770273759113778,
+      "model_artifact": "research/experiments/E036_goal_training/runs/E036-20261201-020/artifacts/model.pt",
+      "model_sha256": "93edae911faeecd10b0fc43a0aaf4559c3999b9e07d7cf37087d648afacde0af",
+      "primary_step": 500
+    }
+  ],
+  "test_evaluated_at_freeze": false
+}

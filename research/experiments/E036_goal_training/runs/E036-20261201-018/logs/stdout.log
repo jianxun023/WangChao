@@ -1,0 +1,12 @@
+boundary_spread seed=103 step=0 own=0.012212917 R_U=0.0301466 T_U=0.0122473 T_V=0.0122129
+boundary_spread seed=103 step=50 own=0.013327836 R_U=0.0376937 T_U=0.0135662 T_V=0.0133278
+boundary_spread seed=103 step=100 own=0.012190946 R_U=0.0397939 T_U=0.0127511 T_V=0.0121909
+boundary_spread seed=103 step=150 own=0.011536452 R_U=0.0490712 T_U=0.013064 T_V=0.0115365
+boundary_spread seed=103 step=200 own=0.011205292 R_U=0.0512977 T_U=0.0131116 T_V=0.0112053
+boundary_spread seed=103 step=250 own=0.011011115 R_U=0.0520965 T_U=0.0131059 T_V=0.0110111
+boundary_spread seed=103 step=300 own=0.01088924 R_U=0.0524814 T_U=0.0130953 T_V=0.0108892
+boundary_spread seed=103 step=350 own=0.010811299 R_U=0.0526931 T_U=0.0130875 T_V=0.0108113
+boundary_spread seed=103 step=400 own=0.010761797 R_U=0.0528188 T_U=0.0130828 T_V=0.0107618
+boundary_spread seed=103 step=450 own=0.010730255 R_U=0.0528971 T_U=0.0130802 T_V=0.0107303
+boundary_spread seed=103 step=500 own=0.010707511 R_U=0.0529535 T_U=0.0130787 T_V=0.0107075
+{'arm': 'boundary_spread', 'objective': 'boundary', 'domain': 'spread', 'family': 'quadratic', 'seed': 103, 'parameters': 66874, 'primary_step': 500, 'primary_training_objective': 0.010707511044768308, 'best_diagnostic_step': 500, 'best_diagnostic_objective': 0.010707511044768308, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.05432571910476849, 'raw_internal_gram_condition': 11561.450309752001, 'orthogonal_basis_gram_condition': 1.0000000000000027, 'orthogonal_basis_gram_defect': 3.920210210797189e-14, 'orthogonal_internal_trace_defect': 1.2640673328297942e-14, 'weighted_divergence_relative_defect': 1.0057842491411662e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0009336562432960614, 'teacher_to_learned_subspace_gap': 0.967085729028205, 'validation_max_relative_source_error_X': 1.17465027919504, 'validation_max_rho_point': 1.3645057487122416, 'validation_max_boundary_operator_error': 0.9317108684917134, 'validation_max_reciprocity_defect': 2.2326334517337604e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 2.4277380550011003, 'training': 85.15260159800164, 'cross_diagnostics': 2.120348339994962, 'optimization_and_loop': 83.03225325800668, 'basis_diagnostics': 0.45795514099881984, 'validation': 2.2716205729993817}, 'outcome': 'trained_full_rank'}
