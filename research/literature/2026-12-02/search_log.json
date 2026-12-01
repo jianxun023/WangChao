@@ -1,0 +1,1074 @@
+{
+  "audit_id": "L001",
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "scope": "Initial source-based review, not an exhaustive scholarly database search. GitHub repository search first pages and citation chasing only.",
+  "search_query_count": 28,
+  "completed_http200_count": 26,
+  "parser_recovery": "Nullable repository descriptions caused parsing errors in the second search batch. The saved HTML was parsed again offline; original unsuccessful queries are not silently relabeled.",
+  "blocked_observations": [
+    {
+      "host": "api.crossref.org",
+      "observed_error": "CONNECT tunnel failed, response 403",
+      "evidence": "Observed in this conversation before the GitHub search; raw terminal response not separately retained in this archive.",
+      "accessed_at_utc": null
+    },
+    {
+      "host": "api.openalex.org",
+      "observed_error": "CONNECT tunnel failed, response 403",
+      "evidence": "Observed in this conversation before the GitHub search; raw terminal response not separately retained in this archive.",
+      "accessed_at_utc": null
+    },
+    {
+      "host": "export.arxiv.org",
+      "observed_error": "CONNECT tunnel failed, response 403",
+      "evidence": "Observed in this conversation before the GitHub search; raw terminal response not separately retained in this archive.",
+      "accessed_at_utc": null
+    }
+  ],
+  "runtime_note": "User edited an environment template/draft; current instance still had its previous restricted policy. No further configuration action requested after user said publication was unavailable in this chat.",
+  "not_completed": [
+    "Crossref and OpenAlex database search",
+    "arXiv API search and newly found paper full-text review",
+    "Exhaustive forward/backward citation search",
+    "Independent reproduction of cited performance or theorem verification"
+  ],
+  "queries": [
+    {
+      "query": "Maxwell reduced basis",
+      "url": "https://github.com/search?q=Maxwell+reduced+basis&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:47.838527+00:00",
+      "status": 200,
+      "sha256": "2c000a36eaf0300c9bde88f9337460c9ebd0db6bde8c4ede708f6e349f96ccc7",
+      "result_count": 1,
+      "page_count": 1,
+      "results": [
+        {
+          "repository": "yukubo/sample_word2vec_skipgram",
+          "description": "://www.apache.org/licenses/LICENSE-2.0 # # Unless required by applicable law or agreed to in writing, software # distributed under the Li…",
+          "updated_at": "2018-09-11T02:28:15.634Z"
+        }
+      ],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "Maxwell model reduction",
+      "url": "https://github.com/search?q=Maxwell+model+reduction&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:47.839531+00:00",
+      "status": 200,
+      "sha256": "0c974edff049cb4b12ab223d0aa0601c8d62b0dc2ea9f43859bc69782f59d6b9",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "neural Galerkin",
+      "url": "https://github.com/search?q=neural+Galerkin&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:48.439008+00:00",
+      "status": 200,
+      "sha256": "dbf5238cd29fb4b538bbb71a137aece5d1da7cd5360766048bba992f86674a90",
+      "result_count": 36,
+      "page_count": 4,
+      "results": [
+        {
+          "repository": "scaomath/galerkin-transformer",
+          "description": "[NeurIPS 2021] Galerkin Transformer: Neural Operator built on Attention for PDEs",
+          "updated_at": "2024-06-14T11:57:42.081Z"
+        },
+        {
+          "repository": "huangjh-pub/neural-galerkin",
+          "description": "[SIGGRAPH Asia 2022] A Neural Galerkin Solver for Accurate Surface Reconstruction",
+          "updated_at": "2022-12-21T13:27:35.124Z"
+        },
+        {
+          "repository": "Jianxun-Wang/graphGalerkin",
+          "description": "Physics-informed graph neural Galerkin networks: A unified framework for solving PDE-governed forward and inverse problems",
+          "updated_at": "2022-01-25T17:50:43.812Z"
+        },
+        {
+          "repository": "pehersto/ng",
+          "description": "Neural Galerkin",
+          "updated_at": "2023-10-25T22:52:37.283Z"
+        },
+        {
+          "repository": "jdongg/galerkinNNs",
+          "description": "Galerkin neural networks for approximating PDEs",
+          "updated_at": "2025-03-22T16:17:14.310Z"
+        },
+        {
+          "repository": "FraBet29/Neural_Galerkin",
+          "description": "",
+          "updated_at": "2024-11-03T22:31:51.857Z"
+        },
+        {
+          "repository": "Victor-MichelDansac/DG-PINNs",
+          "description": "Approximately well-balanced Discontinuous Galerkin methods using bases enriched with Physics-Informed Neural Networks",
+          "updated_at": "2024-02-12T08:17:29.964Z"
+        },
+        {
+          "repository": "GCaptainNemo/Deep-Galerkin-Method",
+          "description": "Use neural network as a universal function approximator to solve partial differential equation.",
+          "updated_at": "2021-06-13T02:56:39.666Z"
+        },
+        {
+          "repository": "hanveiga/1d-dg-nn",
+          "description": "1d discontinuous galerkin fortran code integrated with a neural net",
+          "updated_at": "2025-02-11T13:46:28.983Z"
+        },
+        {
+          "repository": "chenlu-hung/GalerkinNN",
+          "description": "Galerkin Neural Network",
+          "updated_at": "2026-05-10T05:38:52.040Z"
+        }
+      ],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "transmission eigenvalue neural",
+      "url": "https://github.com/search?q=transmission+eigenvalue+neural&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:48.456859+00:00",
+      "status": 200,
+      "sha256": "44b5ae8f86a942714cd47e66a0f10c9ee9ac3a44b700193e18e8a982bf83a21d",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "transmission eigenvalue reduced",
+      "url": "https://github.com/search?q=transmission+eigenvalue+reduced&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:49.104015+00:00",
+      "status": 200,
+      "sha256": "361d30ac933522a5861f0586eba7c0de6f8606212017303d53cfc87111e769ee",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "subspace neural network eigenvalue",
+      "url": "https://github.com/search?q=subspace+neural+network+eigenvalue&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:49.172141+00:00",
+      "status": 200,
+      "sha256": "f095d91e620d1f25a506a443119fafae8b064a9f5dd2a7906e392885adef63d9",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "reduced basis eigenvalue",
+      "url": "https://github.com/search?q=reduced+basis+eigenvalue&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:49.653299+00:00",
+      "status": 200,
+      "sha256": "22fa02a1d0c4477db87c94ab83afbf1cd02e8d8018b043fbb3200d01e3b8e0a8",
+      "result_count": 3,
+      "page_count": 1,
+      "results": [
+        {
+          "repository": "lgarrigue/reduced_basis_and_perturbation",
+          "description": "Code of the article \"On reduced basis methods for eigenvalue problems, and on its coupling with perturbation theory\"",
+          "updated_at": "2025-01-17T11:06:16.534Z"
+        },
+        {
+          "repository": "phmandl/modalanalyse",
+          "description": "... methods derive reduced order models for multi degree of freedom systems by using an appropriate modal basis Conduct harmonic response…",
+          "updated_at": "2020-06-15T17:37:19.028Z"
+        },
+        {
+          "repository": "BenJ-cell/ML-SVM",
+          "description": "... . sklearn.decomposition.RandomizedPCA uses a principal component analysis (PCA) using randomized SVD (singular vector decomposition).…",
+          "updated_at": "2022-03-23T22:14:32.339Z"
+        }
+      ],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "physics informed deep subspace",
+      "url": "https://github.com/search?q=physics+informed+deep+subspace&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:49.787355+00:00",
+      "status": 200,
+      "sha256": "9f7c3e01708d3e444de1d4994a2b9c3ef98b18c74b53b6425e867dbd61b53486",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "neural reduced basis",
+      "url": "https://github.com/search?q=neural+reduced+basis&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:50.261497+00:00",
+      "status": 200,
+      "sha256": "802ee16d520efa1d1a280e293103174db48372d572a7e9dd6f2a3b6750774fdf",
+      "result_count": 11,
+      "page_count": 2,
+      "results": [
+        {
+          "repository": "DuktigYajie/TGPT-PINN",
+          "description": "Transformed Generative Pre-Trained Physics-Informed Neural Networks (TGPT-PINN), a framework that extends Physics-Informed Neural Network…",
+          "updated_at": "2024-04-10T14:32:16.303Z"
+        },
+        {
+          "repository": "TommyDanMa/reduced-basis-neural-surrogates",
+          "description": "Small Neural Networks for Big PDEs: Low-Rank Structure in Scientific Machine Learning",
+          "updated_at": "2026-11-14T10:06:52.586Z"
+        },
+        {
+          "repository": "ddrous/nodepint",
+          "description": "Parallel-in-time integration of Neural ODEs with reduced basis approximation",
+          "updated_at": "2024-04-23T11:37:46.094Z"
+        },
+        {
+          "repository": "haolanzheng/rebano",
+          "description": "Reduced Basis Neural Operator",
+          "updated_at": "2026-11-28T22:03:51.000Z"
+        },
+        {
+          "repository": "Ethancohenn/scientific-ml-polytechnique",
+          "description": "Project from the “ML for Numerical Analysis” course at École Polytechnique merging numerical methods (least squares, finite elements, red…",
+          "updated_at": "2025-05-10T04:35:28.703Z"
+        },
+        {
+          "repository": "daksh4930/Loan-Approval-Prediction-Using-Radial-Basis-Function",
+          "description": "Loan approval prediction is an important problem in financial institutions to reduce risk and improve decision-making. In this project we…",
+          "updated_at": "2026-08-11T15:23:05.943Z"
+        },
+        {
+          "repository": "TommyDanMa/RadiativeSurrogates.jl",
+          "description": "When Is Coefficient Learning the Right Factorization? A diagnostic study of reduced-basis neural surrogates for the heat equation with a …",
+          "updated_at": "2026-11-14T10:06:30.730Z"
+        },
+        {
+          "repository": "NivedhaPeriaswamy/CyberSign",
+          "description": "Cyber Sign, an automated signature software verification that identifies counterfeit and indigenous signature there by saving time and re…",
+          "updated_at": "2016-09-15T08:26:25.656Z"
+        },
+        {
+          "repository": "Praburaj-Krishnan/CyberSign",
+          "description": "Cyber Sign - an automated signature verification software that identifies counterfeit and indigenous signature there by saving time and r…",
+          "updated_at": "2016-09-15T07:51:46.992Z"
+        },
+        {
+          "repository": "ARKAtheVLOGGER/Hand-Written-Digit-Classification-using-Neural-Networks",
+          "description": "... can vary according to our requirements. The output layer: The nodes here are called output units. It provides us with the final predi…",
+          "updated_at": "2022-08-16T17:20:10.654Z"
+        }
+      ],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "port reduction",
+      "url": "https://github.com/search?q=port+reduction&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:50.324084+00:00",
+      "status": 200,
+      "sha256": "138a4a4dbd870d81a3c538f2bbbca44483e8848f60aad2e726ac375bc689fa29",
+      "result_count": 175,
+      "page_count": 18,
+      "results": [
+        {
+          "repository": "marxin/cvise",
+          "description": "Super-parallel Python port of the C-Reduce",
+          "updated_at": "2026-11-23T19:47:07.000Z"
+        },
+        {
+          "repository": "ivh/PyReduce",
+          "description": "A Python port of the popular IDL data reduction package REDUCE.",
+          "updated_at": "2026-11-27T20:02:55.000Z"
+        },
+        {
+          "repository": "MORLab/MORpH",
+          "description": "MORpH - Model reduction of port-Hamiltonian systems",
+          "updated_at": "2023-10-01T16:34:04.861Z"
+        },
+        {
+          "repository": "photom/pyaudacity_noisered",
+          "description": "Audacity Noise Reduction Python Porting Library",
+          "updated_at": "2023-10-05T15:25:56.119Z"
+        },
+        {
+          "repository": "ambientlight/reductive-observable",
+          "description": "Minimal port of https://github.com/redux-observable/redux-observable to reason reductive",
+          "updated_at": "2020-04-06T10:53:14.465Z"
+        },
+        {
+          "repository": "waqasbhatti/cdips-pipeline",
+          "description": "Port of the HATPI pipeline for CDIPS Project TESS image-subtraction reductions",
+          "updated_at": "2024-07-17T18:09:14.252Z"
+        },
+        {
+          "repository": "markthomas93/rnnoise-wasm",
+          "description": "Wasm Port of Recurrent neural network for audio noise reduction. Based on xiph/rnnoise C++ project",
+          "updated_at": "2020-07-07T23:53:59.163Z"
+        },
+        {
+          "repository": "DavidSM64/ExoQuantJS",
+          "description": "A javascript port of the color reduction library ExoQuant",
+          "updated_at": "2019-04-21T09:38:06.527Z"
+        },
+        {
+          "repository": "lmt-heterodyne/dreampy3",
+          "description": "Dreampy Ported to python3. DREAMPY: Data Reduction and ANalysis Methods in PYthon",
+          "updated_at": "2024-02-02T15:15:55.114Z"
+        },
+        {
+          "repository": "ozgrakkurt/fastrange-rs",
+          "description": "A fast alternative to the modulo reduction ported to Rust",
+          "updated_at": "2023-06-28T11:30:40.135Z"
+        }
+      ],
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "reduced basis Maxwell eigenvalue",
+      "url": "https://github.com/search?q=reduced+basis+Maxwell+eigenvalue&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:50.792863+00:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "neural eigenvalue Maxwell",
+      "url": "https://github.com/search?q=neural+eigenvalue+Maxwell&type=repositories",
+      "source": "GitHub public repository search",
+      "accessed_at_utc": "2026-12-01T17:34:50.956769+00:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "log_group": "github_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"Maxwell\" \"reduced basis\" in:readme",
+      "url": "https://github.com/search?q=%22Maxwell%22+%22reduced+basis%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:37:57.591305+00:00",
+      "status": 200,
+      "sha256": "8e746dd2802220ec28ea4b608d6629fb86c7fd1f8f28539770d737885827d432",
+      "result_count": 17,
+      "page_count": 2,
+      "results": [
+        {
+          "repository": "feelpp/feelpp",
+          "description": "💎 Feel++: Finite Element Embedded Language and Library in C++"
+        },
+        {
+          "repository": "FreeFem/FreeFem-days",
+          "description": "FreeFem Days Conference - previous editions archives"
+        },
+        {
+          "repository": "djeada/Computational-Fluid-Dynamics-CFD-Resources",
+          "description": "This repo is a work in progress aimed at gathering useful open-source resources for CFD engineers in one place. It includes notes, script…"
+        },
+        {
+          "repository": "arjunveejay/TuckerROMs",
+          "description": ""
+        },
+        {
+          "repository": "bitzhangcy/Neural-PDE-Solver",
+          "description": ""
+        },
+        {
+          "repository": "SADPR/parametric-wave-rom",
+          "description": ""
+        },
+        {
+          "repository": "ashybabashyba/mor_dgtd",
+          "description": ""
+        },
+        {
+          "repository": "sagpant/feelpp",
+          "description": ""
+        },
+        {
+          "repository": "Shtenco/synergy_binary_quantum_theory",
+          "description": ""
+        },
+        {
+          "repository": "jadnohra/tag_export",
+          "description": "An export of my digital library (Mathematics, Logic, Physics, Numerical Analysis, Machine Learning, Computer Science)"
+        }
+      ],
+      "parser_error_recovered": "expected string or bytes-like object, got 'NoneType'",
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"Maxwell\" \"model order reduction\" in:readme",
+      "url": "https://github.com/search?q=%22Maxwell%22+%22model+order+reduction%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:01.336177+00:00",
+      "status": 200,
+      "sha256": "324a8a390bf8c2fa849416e7c0b2cd674cd24b0d1d2e8f831a891bf4864e7dcc",
+      "result_count": 30,
+      "page_count": 3,
+      "results": [
+        {
+          "repository": "sissa/P1.4_seed",
+          "description": "Applied Mathematics - Numerical Analysis: An introduction to Scientific Computing"
+        },
+        {
+          "repository": "feelpp/feelpp",
+          "description": "💎 Feel++: Finite Element Embedded Language and Library in C++"
+        },
+        {
+          "repository": "luca-heltai/numerical-analysis-2021-2022",
+          "description": ""
+        },
+        {
+          "repository": "luca-heltai/numerical-analysis-2020-2021",
+          "description": "Numerical Analysis -- Applied Mathematics"
+        },
+        {
+          "repository": "luca-heltai/numerical-analysis-2022-2023",
+          "description": "Applied Mathematics: an Introduction to Scientific Computing by Numerical Analysis"
+        },
+        {
+          "repository": "denocris/Introduction-to-Numerical-Analysis",
+          "description": "Course P1.4 of Master HPC"
+        },
+        {
+          "repository": "mgirfogl/numerical-analysis-2023-2024",
+          "description": ""
+        },
+        {
+          "repository": "annaivagnes/numerical_analysis_2025-2026",
+          "description": "Material for the course of \"Applied math: numerical analysis and scientific computing\" held at SISSA (Trieste, Italy), in the academic ye…"
+        },
+        {
+          "repository": "fraromor/DD-ROM-GNN-Friedrichs",
+          "description": "Vanishing Viscosity solution predicting Graph Neural Networks and Domain Decomposable Reduced Order Models based on the Discontinuous Gal…"
+        },
+        {
+          "repository": "bitzhangcy/Neural-PDE-Solver",
+          "description": ""
+        }
+      ],
+      "parser_error_recovered": "expected string or bytes-like object, got 'NoneType'",
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"LS-Net\" in:readme",
+      "url": "https://github.com/search?q=%22LS-Net%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:05.194547+00:00",
+      "status": 200,
+      "sha256": "52835edd171c9115a06a991d95f018d3887ce0224c01f095bb56ef1d0e159f4e",
+      "result_count": 110,
+      "page_count": 11,
+      "results": [
+        {
+          "repository": "getlantern/http-proxy-archived",
+          "description": "HTTP Proxy with TLS support"
+        },
+        {
+          "repository": "lh9171338/Line-Segment-Detection-Papers",
+          "description": "Line segment detection papers"
+        },
+        {
+          "repository": "HKUST-Aerial-Robotics/Flow-Motion-Depth",
+          "description": "This is the project page of the paper \"Flow-Motion and Depth Network for Monocular Stereo and Beyond''"
+        },
+        {
+          "repository": "jzbontar/mc-cnn",
+          "description": "Stereo Matching by Training a Convolutional Neural Network to Compare Image Patches"
+        },
+        {
+          "repository": "ckddls1321/SLAM_Resources",
+          "description": "SLAM Resources to follow up current SLAM trends and papers. "
+        },
+        {
+          "repository": "aayushbansal/MarrRevisited",
+          "description": "Marr Revisited: 2D-3D Alignment via Surface Normal Prediction"
+        },
+        {
+          "repository": "IQSS/Zelig4",
+          "description": "Old version of the statistical package Zelig, v4.x. New version is in the Zelig repo."
+        },
+        {
+          "repository": "alexbhr/dp-util",
+          "description": "Radware DefensePro Configuration and Scripting Utility"
+        },
+        {
+          "repository": "litespeedtech/ols-proxy-docker-env",
+          "description": "Easy-to-deploy OpenLiteSpeed Docker reverse proxy for multiple applications and services, including HTTPS/SSL setup, ACME, HTTP/3, WebSoc…"
+        },
+        {
+          "repository": "changhao-chen/deep-learning-localization-mapping",
+          "description": "A collection of deep learning based localization models"
+        }
+      ],
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"transmission eigenvalue\" in:readme",
+      "url": "https://github.com/search?q=%22transmission+eigenvalue%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:08.985676+00:00",
+      "status": 200,
+      "sha256": "ea603a5493e5b5ac2eb345a0ad3d21ea55ad2aa381b82633a4e69b2b2501404c",
+      "result_count": 17,
+      "page_count": 2,
+      "results": [
+        {
+          "repository": "npallikarakis/ML_inv_eigenvalue",
+          "description": "Scripts for the paper \"Application of machine learning regression models to inverse eigenvalue problems\". Authors Nikolaos Pallikarakis a…"
+        },
+        {
+          "repository": "david-gaspard/Ebsolve",
+          "description": "Solving the matrix transport equation for the transmission eigenvalue distribution in a disordered waveguide"
+        },
+        {
+          "repository": "aizanygman/transmission-eigenvalues",
+          "description": ""
+        },
+        {
+          "repository": "LinkedInMindset/InverseProblem_2D",
+          "description": "My research work alongside Dr. Liem at Kansas State University and Trung Truong also of Kansas State University."
+        },
+        {
+          "repository": "david-gaspard/RecurGreen",
+          "description": "Recursive Green method to solve the wave equation in a disordered waveguide"
+        },
+        {
+          "repository": "kleefeld80/ITEtrajectory",
+          "description": ""
+        },
+        {
+          "repository": "david-gaspard/Waffle",
+          "description": "Wave Field From Finite Elements"
+        },
+        {
+          "repository": "david-gaspard/Usador",
+          "description": "Usadel equation solver for arbitrary disordered regions"
+        },
+        {
+          "repository": "kleefeld80/elastic-ite-bem",
+          "description": "Source code to the paper Computing elastic interior transmission eigenvalues"
+        },
+        {
+          "repository": "dominicblanco/Transmissioneigenvalues.jl",
+          "description": "Julia code for computer-assisted proofs of solutions to a system with a continuous symmetry"
+        }
+      ],
+      "parser_error_recovered": "expected string or bytes-like object, got 'NoneType'",
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"subspace\" \"eigenvalue\" \"neural\" in:readme",
+      "url": "https://github.com/search?q=%22subspace%22+%22eigenvalue%22+%22neural%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:12.713164+00:00",
+      "status": 200,
+      "sha256": "0fb29121e355dbb567705d5b5f5013d6b99a291180eba01653ccf31d53bef9e2",
+      "result_count": 1003,
+      "page_count": 100,
+      "results": [
+        {
+          "repository": "little-book-of/linear-algebra",
+          "description": "A concise, beginner-friendly introduction to the core ideas of linear algebra."
+        },
+        {
+          "repository": "ritchieng/the-incredible-pytorch",
+          "description": "The Incredible PyTorch: a curated list of tutorials, papers, projects, communities and more relating to PyTorch. "
+        },
+        {
+          "repository": "Zhenyu-LIAO/RMT4ML",
+          "description": "Matlab Notebook for visualizing random matrix theory results and their applications to machine learning"
+        },
+        {
+          "repository": "wjmaddox/drbayes",
+          "description": "Code Repo for \"Subspace Inference for Bayesian Deep Learning\""
+        },
+        {
+          "repository": "DS-AI-GATE/dsai-gate",
+          "description": "A Repository consisting resources primarily of the Gate DA and AI"
+        },
+        {
+          "repository": "Renatochaz/Mathematics_for_Machine_Learning",
+          "description": "Notes and step-by-step exercises resolution to aid students learning the base math for machine learning. Content summed up from the the c…"
+        },
+        {
+          "repository": "hippylib/hippyflow",
+          "description": "Dimension reduced surrogate construction for parametric PDE maps"
+        },
+        {
+          "repository": "ShanechiLab/PSID",
+          "description": "Preferential Subspace Identification Algorithm"
+        },
+        {
+          "repository": "acuschwarze/mathematics-and-ai",
+          "description": "Code repository for the Spring 2024 course Math 76.01 \"Mathematics and AI\" at Dartmouth College"
+        },
+        {
+          "repository": "ShanechiLab/PyPSID",
+          "description": "Preferential Subspace Identification Algorithm"
+        }
+      ],
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"nonlinear eigenvalue\" \"reduced\" in:readme",
+      "url": "https://github.com/search?q=%22nonlinear+eigenvalue%22+%22reduced%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:16.534211+00:00",
+      "status": 200,
+      "sha256": "860dd73dc778a4d1c82a15342f4b5fa2eb812e3abb0706098262fb5baf4ec1f5",
+      "result_count": 21,
+      "page_count": 3,
+      "results": [
+        {
+          "repository": "nla-group/block_aaa",
+          "description": "Block-AAA: discrete rational least squares approximation"
+        },
+        {
+          "repository": "JuliaPDE/SurveyofPDEPackages",
+          "description": "Survey of the packages of the Julia ecosystem for solving partial differential equations"
+        },
+        {
+          "repository": "tang0389/RSI_NLEVP",
+          "description": "A Rational-Chebyshev Projection Method for Nonlinear Eigenvalue Problems"
+        },
+        {
+          "repository": "ikarambal/Countour-Integral-for-Nonlinear-Eigenvalue-Problems",
+          "description": ""
+        },
+        {
+          "repository": "chiyaxing666-sudo/nepv-visual-lab",
+          "description": "Interactive NEPv visual lab"
+        },
+        {
+          "repository": "Theozeud/AtomicKohnSham",
+          "description": "Solver to compute the groundstate of atoms and ions formulated in the Extended-Kohn-Sham framework."
+        },
+        {
+          "repository": "laphuhao/Shrinkage-covariance-estimation",
+          "description": ""
+        },
+        {
+          "repository": "L-N1988/Critical-State-of-Granular-Flows",
+          "description": "Solve intermediate state of granular flows by travling-wave method."
+        },
+        {
+          "repository": "ElsevierSoftwareX/SOFTX-D-21-00089",
+          "description": "RPExpand: Software for Riesz projection expansion of resonance phenomena. "
+        },
+        {
+          "repository": "lauwan1981/my-webpage",
+          "description": ""
+        }
+      ],
+      "parser_error_recovered": "expected string or bytes-like object, got 'NoneType'",
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"GPT-PINN\" in:readme",
+      "url": "https://github.com/search?q=%22GPT-PINN%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:20.208759+00:00",
+      "status": 200,
+      "sha256": "cabaa7d30d84e5102508306be37026c51c86c83197a03c5f4d7d7f2a27b18d3a",
+      "result_count": 15,
+      "page_count": 2,
+      "results": [
+        {
+          "repository": "skoohy/GPT-PINN",
+          "description": "Generative Pre-Trained Physics-Informed Neural Networks Implementation"
+        },
+        {
+          "repository": "DuktigYajie/TGPT-PINN",
+          "description": "Transformed Generative Pre-Trained Physics-Informed Neural Networks (TGPT-PINN), a framework that extends Physics-Informed Neural Network…"
+        },
+        {
+          "repository": "qiaosun22/AwesomePhysicsInformedLLMs",
+          "description": "Tracing the most recent advances in Physics Informedd LLMs."
+        },
+        {
+          "repository": "ljq2025/ROM-GPT-PINN",
+          "description": "GPT-PINN framework is used to construct parametric reduced order model for computational electromagnetics problems"
+        },
+        {
+          "repository": "DuktigYajie/VGPT-PINN",
+          "description": "Entropy-enhanced Generative Pre-Trained Physics Informed Neural Networks for parameterized nonlinear conservation laws"
+        },
+        {
+          "repository": "mikedidem/GPT-PINN_GW",
+          "description": ""
+        },
+        {
+          "repository": "AI4Phys/Awesome-AI-for-Physics",
+          "description": "Official implementation for the paper \"Aligning Perception, Reasoning, Modeling and Interaction: A Survey on Physical AI\""
+        },
+        {
+          "repository": "Chen-ZJ79/PINNs-Notes",
+          "description": ""
+        },
+        {
+          "repository": "YumengWang0/Foundationmodel",
+          "description": ""
+        },
+        {
+          "repository": "foocker/deeplearningtheory",
+          "description": ""
+        }
+      ],
+      "parser_error_recovered": "expected string or bytes-like object, got 'NoneType'",
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"port reduction\" \"Smetana\" in:readme",
+      "url": "https://github.com/search?q=%22port+reduction%22+%22Smetana%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:38:23.665305+00:00",
+      "status": 200,
+      "sha256": "8c817a3271634fb7dbc5769c1ac0ea0a617b5fc52d84094124f423513d10d72a",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_readme_searches_recovered.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"2509.03622\" in:readme",
+      "url": "https://github.com/search?q=%222509.03622%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:40:51.873272+00:00",
+      "status": 200,
+      "sha256": "3119fc7b6166baada1d1f9b86508fffccb57d42315800b1cdb3caad451e62f0a",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"LS-Net\" \"PDE\" in:readme",
+      "url": "https://github.com/search?q=%22LS-Net%22+%22PDE%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:40:55.403301+00:00",
+      "status": 200,
+      "sha256": "6c542e1f6a887bcbd286fb0b898594ecfba3fb267f993ad91d79710697b3e56d",
+      "result_count": 4,
+      "page_count": 1,
+      "results": [
+        {
+          "repository": "Mathmode/LS-Net4ParametricPDEs",
+          "description": "Pieces of code for the experiments described in the manuscript \"A Least-Squares-Based Neural Network (LS-Net) for Solving Linear Parametr…"
+        },
+        {
+          "repository": "haolanzheng/rebano",
+          "description": "Reduced Basis Neural Operator"
+        },
+        {
+          "repository": "Sahil-Singh2002/Solving-PDE-s-using-Deep-Learning-Algorithms",
+          "description": "Traditional methods for solving these PDEs are computationally expensive. Recently, Deep Neural Networks (DNNs) have been identified as a…"
+        },
+        {
+          "repository": "lewisbakkero/sparsis",
+          "description": ""
+        }
+      ],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"subspace method\" \"neural\" in:readme",
+      "url": "https://github.com/search?q=%22subspace+method%22+%22neural%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:40:59.009776+00:00",
+      "status": 200,
+      "sha256": "0683614ca15574df88d0aecfa4cbab842ec3948c6f1098d6fff3533209d45875",
+      "result_count": 180,
+      "page_count": 18,
+      "results": [
+        {
+          "repository": "ShlezingerLab/SubspaceNet",
+          "description": ""
+        },
+        {
+          "repository": "Zhenyu-LIAO/RMT4ML",
+          "description": "Matlab Notebook for visualizing random matrix theory results and their applications to machine learning"
+        },
+        {
+          "repository": "zephyrhours/Hyperspectral-Anomaly-Detection-LSUNRSORAD-and-LSAD-CR-IDW-",
+          "description": "This is the code for the paper nemed 'Anomaly Detection for Hyperspectral Imagery Based on the Regularized Subspace Method and Collaborat…"
+        },
+        {
+          "repository": "DanielMartensson/MataveID",
+          "description": "System identification toolbox for GNU Octave and MATLAB"
+        },
+        {
+          "repository": "Puneet2000/In-Depth-ML",
+          "description": "In depth machine learning resources"
+        },
+        {
+          "repository": "scikit-adaptation/skada",
+          "description": "Domain adaptation toolbox compatible with scikit-learn and pytorch"
+        },
+        {
+          "repository": "zephyrhours/Hyperspectral-Anomaly-Detection-2S-GLRT",
+          "description": "This is the code of paper named \"Multipixel Anomaly Detection With Unknown Patterns for Imagery\""
+        },
+        {
+          "repository": "DA-MUSIC/DR-MUSIC_ICASSP23",
+          "description": ""
+        },
+        {
+          "repository": "zephyrhours/Hyperspectral-Anomaly-Detection-CRDBPSW",
+          "description": "Collaborative representation with background purification and saliency weight for hyperspectral anomaly detection"
+        },
+        {
+          "repository": "pengxbin/Weeds-Detection-and-Segmentation",
+          "description": "Deep Learning, Computer Vision.https://user-images.githubusercontent.com/29514438/59464881-3e445a80-8e47-11e9-9bd1-81978ec011a1.jpg"
+        }
+      ],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"harmonic Maxwell\" in:readme",
+      "url": "https://github.com/search?q=%22harmonic+Maxwell%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:41:02.783839+00:00",
+      "status": 200,
+      "sha256": "d841d2c64cbe736546d080fcde993cf22bcbd569f4125c0a263ae051b5942d97",
+      "result_count": 40,
+      "page_count": 4,
+      "results": [
+        {
+          "repository": "stanfordnqp/jaxwell",
+          "description": "Jaxwell is JAX + Maxwell"
+        },
+        {
+          "repository": "eitcom/awesome-eit",
+          "description": "Awesome EIT (Electrical Impedance Tomography) libraries and applications."
+        },
+        {
+          "repository": "IvoVellekoop/wavesim_py",
+          "description": ""
+        },
+        {
+          "repository": "rosskynch/MIT_Forward",
+          "description": "hp-FEM Forward solver for the MIT problem."
+        },
+        {
+          "repository": "mitmath/18336",
+          "description": "18.336 - Fast Methods for Partial Differential and Integral Equations "
+        },
+        {
+          "repository": "Raiden-Numerics/mufem",
+          "description": "API-first finite element multiphysics solver for electromagnetics"
+        },
+        {
+          "repository": "FMatti/Maxwell-MRI",
+          "description": "Minimal rational interpolation (MRI) suite for time-harmonic problems in electromagnetism governed by Maxwell's equations."
+        },
+        {
+          "repository": "Mathmode/DFR_solving_MaxwellsEquations",
+          "description": ""
+        },
+        {
+          "repository": "Qile-J/CV_DeepONet",
+          "description": ""
+        },
+        {
+          "repository": "Mathmode/Adaptive-Deep-Fourier-Residual-method-via-overlapping-domain-decomposition",
+          "description": "The source code of the paper: Adaptive Deep Fourier Residual method via overlapping domain decomposition"
+        }
+      ],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"transmission eigenvalues\" \"neural\" in:readme",
+      "url": "https://github.com/search?q=%22transmission+eigenvalues%22+%22neural%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:41:06.206185+00:00",
+      "status": 200,
+      "sha256": "4fb8147187d4266691806b9d018bbc4c778c068ca1931721f051fa0084f65e91",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"Maxwell\" \"eigenvalue\" \"neural network\" in:readme",
+      "url": "https://github.com/search?q=%22Maxwell%22+%22eigenvalue%22+%22neural+network%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:41:09.554896+00:00",
+      "status": 200,
+      "sha256": "488c6c1a1ae22d32ee70f7ed874a9c024366e40dee6c80c9b77b1b74cc9491b9",
+      "result_count": 190,
+      "page_count": 19,
+      "results": [
+        {
+          "repository": "bitzhangcy/Neural-PDE-Solver",
+          "description": ""
+        },
+        {
+          "repository": "tsotchke/spin_based_neural_network",
+          "description": "Spin-Based Neural Computation Framework for simulating quantum mechanical systems written in C"
+        },
+        {
+          "repository": "camlab-ethz/TensorMesh",
+          "description": "A fast, differentiable, JIT-free, debugging-friendly finite element library for PyTorch."
+        },
+        {
+          "repository": "JuliaPDE/SurveyofPDEPackages",
+          "description": "Survey of the packages of the Julia ecosystem for solving partial differential equations"
+        },
+        {
+          "repository": "goutam-tech/USEL",
+          "description": "USEL is an open-source CPU-based scientific computing framework for computational physics and quantum research. It provides modular numer…"
+        },
+        {
+          "repository": "djeada/Computational-Fluid-Dynamics-CFD-Resources",
+          "description": "This repo is a work in progress aimed at gathering useful open-source resources for CFD engineers in one place. It includes notes, script…"
+        },
+        {
+          "repository": "uhub/awesome-matlab",
+          "description": "A curated list of awesome MATLAB frameworks, libraries and software."
+        },
+        {
+          "repository": "doujiang-zheng/Awesome-Graph-Learning-Papers-List",
+          "description": "Advances on machine learning of graphs, covering the reading list of recent top academic conferences."
+        },
+        {
+          "repository": "theerfan/Q",
+          "description": "My attempt at researching Quantum Mechanics & Quantum Computing when I was a junior."
+        },
+        {
+          "repository": "nplan-io/ml_paper_club",
+          "description": "A repository of papers that have been presented at nPlan's machine learning paper club "
+        }
+      ],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"Certified reduced basis methods and output bounds\" in:readme",
+      "url": "https://github.com/search?q=%22Certified+reduced+basis+methods+and+output+bounds%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:41:13.347009+00:00",
+      "status": 200,
+      "sha256": "539f88a52f84e05694fcdf74da0277411d739aaff234d3f3926912e978e63029",
+      "result_count": 0,
+      "page_count": 0,
+      "results": [],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    },
+    {
+      "query": "\"Learning preconditioners for conjugate gradient\" in:readme",
+      "url": "https://github.com/search?q=%22Learning+preconditioners+for+conjugate+gradient%22+in%3Areadme&type=repositories",
+      "source": "GitHub public repository search including README",
+      "accessed_at_utc": "2026-12-01T17:41:16.932601+00:00",
+      "status": 200,
+      "sha256": "4be2962415661615f33e63adb203211940a1749062f91a917eca7d800a78ed1e",
+      "result_count": 4,
+      "page_count": 1,
+      "results": [
+        {
+          "repository": "jarcities/ece228_final_project_code",
+          "description": "Neural preconditioners for PDE solvers for a graduate course final project."
+        },
+        {
+          "repository": "lizhihao2022/Awesome-AI4PDE",
+          "description": "Awesome AI4PDE is a curated list of resources and literature focusing on the intersection of Artificial Intelligence and Partial Differen…"
+        },
+        {
+          "repository": "bitzhangcy/Neural-PDE-Solver",
+          "description": ""
+        },
+        {
+          "repository": "tomaszbednarz/visual-computing.matters.today",
+          "description": "SIGGRAPH Asia 2023 Visual Computing TPC"
+        }
+      ],
+      "log_group": "github_targeted_searches.json",
+      "requested_page": 1,
+      "returned_page_count_is_total_available_not_pages_read": true,
+      "raw_response_in_this_archive": false
+    }
+  ]
+}

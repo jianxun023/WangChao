@@ -1,0 +1,95 @@
+{
+  "audit_id": "L001",
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "f3aae6bb5a0b47faaf55148bb091861da44fd9f4",
+  "numerical_version": "v0.8 unchanged",
+  "completed_numerical_runs": 109,
+  "new_numerical_runs": 0,
+  "E043_status": "planned_not_executed",
+  "manifest_excludes_itself": true,
+  "payload_files": [
+    {
+      "path": "research/literature/2026-12-02/README.md",
+      "sha256": "cd88d6f57d7f3fc1400a628fd4069c61a4523d07e6e31bd8082b3d55873043b9",
+      "bytes": 17253
+    },
+    {
+      "path": "research/literature/2026-12-02/evidence_notes.md",
+      "sha256": "cb7d6830ec4faf3a9b9edc30d853c1bcd76667e3fcca6b32c0530dd483191512",
+      "bytes": 27626
+    },
+    {
+      "path": "research/literature/2026-12-02/mathematical_notes.md",
+      "sha256": "676e149aae781698be410036cdd66905af191f735dd323ae22b6990ffb23cfeb",
+      "bytes": 11473
+    },
+    {
+      "path": "research/literature/2026-12-02/plain_summary.md",
+      "sha256": "808c2aaf88d80829e3c604c91ba09588febb599c2c187ecc3b7d56b76209a19c",
+      "bytes": 3536
+    },
+    {
+      "path": "research/literature/2026-12-02/records.json",
+      "sha256": "5eec2eae96d7249a1e9ec2521fb952af7d393a1694e1e7c7e8898c35966d0c50",
+      "bytes": 23810
+    },
+    {
+      "path": "research/literature/2026-12-02/references.bib",
+      "sha256": "725356cbdfb88b261e6b3283c20cb5bef1486a9b6c9a44368cfc99ec6dc1f18b",
+      "bytes": 11369
+    },
+    {
+      "path": "research/literature/2026-12-02/search_log.json",
+      "sha256": "e4dfa752fb5e264e93119b0a46c8f12c64de6c2b77290f522a018058ef2f2ed4",
+      "bytes": 47132
+    },
+    {
+      "path": "research/literature/2026-12-02/source_manifest.json",
+      "sha256": "4a591a7b5acb65541dd4d27483825838e8ea714ff545ece6295d9e84d2726c94",
+      "bytes": 15988
+    },
+    {
+      "path": "research/literature/2026-12-02/validation.json",
+      "sha256": "66ae028e542ca11fcb33a0cc2c2288efe60af77bb89c50384d4f6df9aaf65e78",
+      "bytes": 2810
+    }
+  ],
+  "integration_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "798e72407c9292991bddb19e5222836b5e0acc007ece68144a83e726469c50d1",
+      "bytes": 4405
+    },
+    {
+      "path": "README.md",
+      "sha256": "fc45ca0ab53d9b08a676d73ba8dff4f8a2ccf012bfe9a7cdf93865dd8f126954",
+      "bytes": 2572
+    },
+    {
+      "path": "research/README.md",
+      "sha256": "40d4ad6d2ce48d7f0196d0b428c0d9babed109844d24bd64f9e151de22dd45ef",
+      "bytes": 4946
+    },
+    {
+      "path": "research/01_research_plan.md",
+      "sha256": "5710177f19aff9ef00100ac03f7a09c0782d42603898a5ddb852b82d0e8c9230",
+      "bytes": 21426
+    },
+    {
+      "path": "research/02_theory_ledger.md",
+      "sha256": "fca19b231a637762a1595be305d9f3593220b032dfed0c83418e457921ff5886",
+      "bytes": 29401
+    },
+    {
+      "path": "research/CHANGELOG.md",
+      "sha256": "589e4f655366abaf26ae998de4a3a45d1802d35ed2b1de0955569ceb33ca6da4",
+      "bytes": 8220
+    },
+    {
+      "path": "research/experiment_register.csv",
+      "sha256": "ecf51c8b1c4b7be97919341d2cf042a566bf69e51636268ee71c4cde038b1cfc",
+      "bytes": 26491
+    }
+  ]
+}

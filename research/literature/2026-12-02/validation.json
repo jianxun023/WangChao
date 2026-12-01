@@ -1,0 +1,120 @@
+{
+  "audit_id": "L001",
+  "checked_at_local": "2026-12-02T01:58:51.362514+08:00",
+  "baseline_commit": "f3aae6bb5a0b47faaf55148bb091861da44fd9f4",
+  "status": "passed",
+  "checks": {
+    "record_counts": {
+      "literature_and_leads": 31,
+      "source_items": 32,
+      "queries": 28,
+      "http200": 26,
+      "http429": 2
+    },
+    "unique_ids_and_evidence_references": "passed",
+    "source_hashes_verified_against_read_content": 32,
+    "successful_search_response_hashes_verified": 26,
+    "paper_identifiers_matched_to_available_source_texts": [
+      [
+        "A02",
+        "arxiv",
+        "2405.02369v2"
+      ],
+      [
+        "A03",
+        "arxiv",
+        "2105.14094"
+      ],
+      [
+        "A04",
+        "arxiv",
+        "2405.00815"
+      ],
+      [
+        "A05",
+        "arxiv",
+        "2303.14878"
+      ],
+      [
+        "A06",
+        "arxiv",
+        "2403.03459"
+      ],
+      [
+        "A07",
+        "arxiv",
+        "2509.09611"
+      ],
+      [
+        "A08",
+        "arxiv",
+        "2410.15089"
+      ],
+      [
+        "A09",
+        "arxiv",
+        "2305.09578"
+      ],
+      [
+        "A10",
+        "arxiv",
+        "2408.11924"
+      ],
+      [
+        "A11",
+        "doi",
+        "10.1016/j.jcp.2018.02.037"
+      ],
+      [
+        "A12",
+        "doi",
+        "10.1016/j.jcp.2023.112588"
+      ],
+      [
+        "A13",
+        "doi",
+        "10.1016/j.cma.2021.114502"
+      ],
+      [
+        "A14",
+        "arxiv",
+        "2308.03378"
+      ],
+      [
+        "A15",
+        "doi",
+        "10.1137/15M1026614"
+      ],
+      [
+        "A16",
+        "doi",
+        "10.1016/j.camwa.2023.11.038"
+      ],
+      [
+        "C01",
+        "arxiv",
+        "2305.16432"
+      ],
+      [
+        "C02",
+        "arxiv",
+        "2509.03622"
+      ]
+    ],
+    "identifier_check_scope": "This verifies transcription only, not independent DOI resolution or paper full-text verification.",
+    "bibtex_entries_and_balanced_braces": 26,
+    "local_markdown_link_targets_checked": 76,
+    "numerical_register": "109 completed rows unchanged; E043 remains planned; only its literature note changed.",
+    "git_scope": "Only current documentation/navigation/register note and new literature files changed; no tracked historical run, result, reference PDF or implementation file changed.",
+    "diff_whitespace": "passed",
+    "new_numerical_experiments": 0,
+    "external_code_execution": false,
+    "mathematical_review": "Manual algebra and assumption review of A/B/C completed; standard finite-dimensional conditional derivations, no novelty or continuous-spectrum claim."
+  },
+  "not_checked": [
+    "new paper full text and proofs",
+    "independent publication metadata resolution",
+    "performance reproduction",
+    "exhaustive novelty search"
+  ]
+}

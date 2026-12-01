@@ -1,0 +1,626 @@
+{
+  "audit_id": "L001",
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "f3aae6bb5a0b47faaf55148bb091861da44fd9f4",
+  "theorem_reuse_policy": "No new external paper theorem is claimed independently verified; see mathematical_notes.md for standard self-contained derivations.",
+  "records": [
+    {
+      "id": "A01",
+      "title": "Numerical Approximation of Maxwell Transmission Eigenvalue Problem in Dispersive Media via Holomorphic Operator Function",
+      "authors": [
+        "Chao Wang"
+      ],
+      "year": null,
+      "publication_type": "user_supplied_manuscript",
+      "reading_level": "supplied_pdf",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "定义目标：三维 Maxwell 传输特征值、成对特征场、Nédélec 离散与全纯算子方法。",
+      "limits": "未独立核验期刊、发表年份或 DOI；本文参考文献的条目不等于读过被引全文。",
+      "bibkey": "WangSuppliedMaxwell"
+    },
+    {
+      "id": "A02",
+      "title": "No One-Size-Fits-All Neurons: Task-based Neurons for Artificial Neural Networks",
+      "authors": [
+        "Feng-Lei Fan",
+        "Meng Wang",
+        "Hang-Cheng Dong",
+        "Jianwei Ma",
+        "Tieyong Zeng"
+      ],
+      "year": 2026,
+      "publication_type": "arxiv_v2",
+      "reading_level": "supplied_pdf",
+      "evidence_ids": [
+        "R02",
+        "NewT123-WM__Task_based_neurons.md"
+      ],
+      "relevance": "先用向量化符号回归搜索聚合公式，再参数化形成神经元；本项目借鉴来源。",
+      "limits": "本项目只完成固定候选公式比较，没有完整 VSR；该文的一般任务结果不构成 Maxwell 谱定理。",
+      "bibkey": "Fan2026TaskNeuronsV2",
+      "arxiv": "2405.02369v2",
+      "version_date": "2026-06-15",
+      "first_preprint_year": 2024
+    },
+    {
+      "id": "A03",
+      "title": "Galerkin neural networks: A framework for approximating variational equations with error control",
+      "authors": [
+        "M. Ainsworth",
+        "J. Dong"
+      ],
+      "year": 2021,
+      "publication_type": "journal_metadata_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "galerkinNNs-readme"
+      ],
+      "relevance": "明确用 DNN 基函数组成低维空间；神经基加 Galerkin 的直接先例。",
+      "limits": "作者说明把初始框架用于 SPD 问题；不能将其保证直接搬到非自伴传输谱。正文定理未核验。",
+      "bibkey": "AinsworthDong2021Galerkin",
+      "arxiv": "2105.14094",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "43",
+      "number": "4",
+      "pages": "A2474--A2501"
+    },
+    {
+      "id": "A04",
+      "title": "Extended Galerkin neural network approximation of singular variational problems with error control",
+      "authors": [
+        "M. Ainsworth",
+        "J. Dong"
+      ],
+      "year": 2024,
+      "publication_type": "arxiv_metadata_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "galerkinNNs-readme"
+      ],
+      "relevance": "作者说明包含非 SPD 扩展和已知奇异函数富集。",
+      "limits": "未读全文；不能据此确认适用于复色散 Maxwell 的重根和全轮廓计数。",
+      "bibkey": "AinsworthDong2024Extended",
+      "arxiv": "2405.00815"
+    },
+    {
+      "id": "A05",
+      "title": "GPT-PINN: Generative Pre-Trained Physics-Informed Neural Networks toward non-intrusive Meta-learning of parametric PDEs",
+      "authors": [
+        "Yanlai Chen",
+        "Shawn Koohy"
+      ],
+      "year": 2024,
+      "publication_type": "journal_metadata_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "skoohy__GPT-PINN.md"
+      ],
+      "relevance": "完整 PINN 作为外层网络的基函数/激活，贪心选择参数并建立低维近似。",
+      "limits": "README 示例是 Klein-Gordon、Allen-Cahn、Burgers；不是本问题的三维传输谱验证。",
+      "bibkey": "ChenKoohy2024GPTPINN",
+      "arxiv": "2303.14878",
+      "journal": "Finite Elements in Analysis and Design",
+      "volume": "228",
+      "pages": "104047"
+    },
+    {
+      "id": "A06",
+      "title": "TGPT-PINN: Nonlinear model reduction with transformed GPT-PINNs",
+      "authors": [
+        "Yanlai Chen",
+        "Yajie Ji",
+        "Akil Narayan",
+        "Zhenli Xu"
+      ],
+      "year": 2024,
+      "publication_type": "arxiv_metadata_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "DuktigYajie__TGPT-PINN.md"
+      ],
+      "relevance": "将 PINN 与 reduced basis 组合扩展到非线性降阶。",
+      "limits": "本次只读作者介绍和引用信息，未核验定理和当前发表状态。",
+      "bibkey": "Chen2024TGPTPINN",
+      "arxiv": "2403.03459"
+    },
+    {
+      "id": "A07",
+      "title": "ReBaNO: Reduced Basis Neural Operator Mitigating Generalization Gaps and Achieving Discretization Invariance",
+      "authors": [
+        "Haolan Zheng",
+        "Yanlai Chen",
+        "Jiequn Han",
+        "Yue Yu"
+      ],
+      "year": 2025,
+      "publication_type": "arxiv_metadata_from_author_repository",
+      "reading_level": "author_readme_with_formulas",
+      "evidence_ids": [
+        "rebano-readme"
+      ],
+      "relevance": "离线贪心 PINN 基，在线物理残差求系数；作者说明含与 LS-Net、DeepONet、FNO 等对照。",
+      "limits": "实验涉及 1D Poisson、2D Darcy 和 2D Navier-Stokes；跨分辨率和优越性是作者报告，未独立验证，也未验证本问题。",
+      "bibkey": "Zheng2025ReBaNO",
+      "arxiv": "2509.09611"
+    },
+    {
+      "id": "A08",
+      "title": "A Least-Squares-Based Neural Network (LS-Net) for Solving Linear Parametric PDEs",
+      "authors": null,
+      "year": 2024,
+      "publication_type": "arxiv_identifier_from_author_repository",
+      "reading_level": "author_readme_and_selected_code",
+      "evidence_ids": [
+        "Mathmode__LS-Net4ParametricPDEs.html",
+        "Mathmode__LS-Net4ParametricPDEs.md",
+        "Mathmode__LS-Net4ParametricPDEs__CITATION.cff",
+        "Mathmode__LS-Net4ParametricPDEs__2D_transmission_problem__SRC__loss.py",
+        "Mathmode__LS-Net4ParametricPDEs__2D_transmission_problem__SRC__models.py"
+      ],
+      "relevance": "代码中学习空间函数，组装弱式矩阵，tf.linalg.lstsq 求线性系数，再对网络参数求导。",
+      "limits": "完整论文作者与发表信息待核验；CITATION.cff 明确是软件引用，只列 Shima Baharlouei、Carlos Uriarte，不能当成论文完整作者表。2D transmission 是标量界面源问题，不是 Maxwell 传输特征值。",
+      "bibkey": "LSNet2024MetadataPending",
+      "arxiv": "2410.15089",
+      "inspected_code_commit": "a9d189b2c98cfddb4b7245ebbfb73f2582810c1b",
+      "authors_status": "paper_author_list_not_verified"
+    },
+    {
+      "id": "A09",
+      "title": "Deep Fourier Residual method for solving time-harmonic Maxwell's equations",
+      "authors": null,
+      "year": 2023,
+      "publication_type": "arxiv_identifier_from_author_repository",
+      "reading_level": "author_readme_abstract",
+      "evidence_ids": [
+        "Mathmode__DFR_solving_MaxwellsEquations.md"
+      ],
+      "relevance": "H(curl) 弱残差对偶范数、Helmholtz 分解与二维/三维测试空间的 Fourier 构造。",
+      "limits": "README 作者栏目列 Jamie M. Taylor、Manuela Bastidas；未将仓库名单充作已核验的论文完整顺序。正文定理和传输谱适用性未复核。",
+      "bibkey": "MaxwellDFR2023MetadataPending",
+      "arxiv": "2305.09578",
+      "authors_status": "paper_author_list_not_verified"
+    },
+    {
+      "id": "A10",
+      "title": "On reduced basis methods for eigenvalue problems, and on its coupling with perturbation theory",
+      "authors": [
+        "Louis Garrigue",
+        "Benjamin Stamm"
+      ],
+      "year": 2024,
+      "publication_type": "arxiv_metadata_from_author_repository",
+      "reading_level": "author_readme_metadata_only",
+      "evidence_ids": [
+        "lgarrigue__reduced_basis_and_perturbation.md"
+      ],
+      "relevance": "降阶特征值与扰动分析的直接文献入口。",
+      "limits": "仅核对题名、作者、标识；具体自伴性、非线性、根簇和误差假设待阅读全文。",
+      "bibkey": "GarrigueStamm2024EigenvalueRB",
+      "arxiv": "2408.11924"
+    },
+    {
+      "id": "A11",
+      "title": "Non-intrusive reduced order modeling of nonlinear problems using neural networks",
+      "authors": [
+        "J. S. Hesthaven",
+        "S. Ubbiali"
+      ],
+      "year": 2018,
+      "publication_type": "journal_metadata_from_secondary_bibliography",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "pymor-bibliography"
+      ],
+      "relevance": "较早的神经降阶文献；来源为 pyMOR 参考文献 HU18。",
+      "limits": "未读本论文正文，不引用其误差定理或宣称其方法与当前求解层完全相同。",
+      "bibkey": "HesthavenUbbiali2018",
+      "doi": "10.1016/j.jcp.2018.02.037",
+      "journal": "Journal of Computational Physics",
+      "volume": "363",
+      "pages": "55--78"
+    },
+    {
+      "id": "A12",
+      "title": "Neural Galerkin Scheme with Active Learning for High-Dimensional Evolution Equations",
+      "authors": [
+        "Bruna",
+        "Peherstorfer",
+        "Vanden-Eijnden"
+      ],
+      "year": 2023,
+      "publication_type": "journal_metadata_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "ng-readme"
+      ],
+      "relevance": "Neural Galerkin 和主动采样的相关脉络。",
+      "limits": "对象是演化方程，不等同于当前固定基空间的静态传输谱方法；正文未核验。",
+      "bibkey": "Bruna2023NeuralGalerkin",
+      "doi": "10.1016/j.jcp.2023.112588",
+      "journal": "Journal of Computational Physics"
+    },
+    {
+      "id": "A13",
+      "title": "Physics-informed graph neural Galerkin networks: A unified framework for solving PDE-governed forward and inverse problems",
+      "authors": [
+        "Han Gao",
+        "Matthew J. Zahr",
+        "Jian-Xun Wang"
+      ],
+      "year": 2022,
+      "publication_type": "journal_metadata_from_author_repository",
+      "reading_level": "author_readme_metadata_only",
+      "evidence_ids": [
+        "Jianxun-Wang__graphGalerkin.md"
+      ],
+      "relevance": "图网络与 Galerkin 物理框架已有先例。",
+      "limits": "README 主要是题名与引用；未据此推断具体 Maxwell 处理或证明。",
+      "bibkey": "Gao2022GraphGalerkin",
+      "doi": "10.1016/j.cma.2021.114502",
+      "journal": "Computer Methods in Applied Mechanics and Engineering",
+      "volume": "390",
+      "pages": "114502"
+    },
+    {
+      "id": "A14",
+      "title": "Friedrichs' systems discretized with the Discontinuous Galerkin method: domain decomposable model order reduction and Graph Neural Networks approximating vanishing viscosity solutions",
+      "authors": [
+        "Francesco Romor",
+        "Davide Torlo",
+        "Gianluigi Rozza"
+      ],
+      "year": 2023,
+      "publication_type": "arxiv_metadata_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "fraromor__DD-ROM-GNN-Friedrichs.md"
+      ],
+      "relevance": "仓库给出 maxwellParallel 和 run_FOM_ROM.py 的离线/在线 Maxwell 降阶流程。",
+      "limits": "图网络 vanishing-viscosity 章节是另一应用，不能把题名中的 GNN 和 Maxwell 代码拼成已经完成 Maxwell 神经传输谱求解的结论。",
+      "bibkey": "Romor2023Friedrichs",
+      "arxiv": "2308.03378"
+    },
+    {
+      "id": "A15",
+      "title": "pyMOR - Generic Algorithms and Interfaces for Model Order Reduction",
+      "authors": [
+        "R. Milk",
+        "S. Rave",
+        "F. Schindler"
+      ],
+      "year": 2016,
+      "publication_type": "journal_metadata_from_software_repository",
+      "reading_level": "software_readme",
+      "evidence_ids": [
+        "pymor__pymor.md"
+      ],
+      "relevance": "传统 reduced basis、POD 及不同降阶方法的开源入口。",
+      "limits": "软件能力不等于我们的 Maxwell TE 验证；正文未复核。",
+      "bibkey": "Milk2016pyMOR",
+      "doi": "10.1137/15M1026614",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "38",
+      "number": "5",
+      "pages": "S194--S216"
+    },
+    {
+      "id": "A16",
+      "title": "Application of machine learning regression models to inverse eigenvalue problems",
+      "authors": null,
+      "year": null,
+      "publication_type": "journal_metadata_incomplete_from_author_repository",
+      "reading_level": "author_readme",
+      "evidence_ids": [
+        "npallikarakis__ML_inv_eigenvalue.md"
+      ],
+      "relevance": "用少量已知特征值回归势函数或折射率，明确是逆问题。",
+      "limits": "未核验完整作者和出版年份，不由 DOI 字符串推断；不作为三维 Maxwell 正向传输谱已经解决的证据。",
+      "bibkey": "InverseEigenvalueMLMetadataPending",
+      "doi": "10.1016/j.camwa.2023.11.038",
+      "journal": "Computers & Mathematics with Applications"
+    },
+    {
+      "id": "B01",
+      "title": "An integral method for solving nonlinear eigenvalue problems",
+      "authors": [
+        "W.-J. Beyn"
+      ],
+      "year": 2012,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "轮廓积分非线性特征值方法",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef3",
+      "journal": "Linear Algebra and its Applications",
+      "volume": "436",
+      "pages": "3839--3863",
+      "source_reference_number": 3,
+      "source_pdf_page": 21
+    },
+    {
+      "id": "B02",
+      "title": "Finding eigenvalues of holomorphic Fredholm operator pencils using boundary value problems and contour integrals",
+      "authors": [
+        "W.-J. Beyn",
+        "Y. Latushkin",
+        "J. Rottmann-Matthes"
+      ],
+      "year": 2014,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "全纯 Fredholm 算子束与轮廓积分",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef4",
+      "journal": "Integral Equations and Operator Theory",
+      "volume": "78",
+      "pages": "155--211",
+      "source_reference_number": 4,
+      "source_pdf_page": 21
+    },
+    {
+      "id": "B03",
+      "title": "Finite element methods for Maxwell's transmission eigenvalues",
+      "authors": [
+        "P. Monk",
+        "J. Sun"
+      ],
+      "year": 2012,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "Maxwell 传输谱有限元基线",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef35",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "34",
+      "pages": "B247--B264",
+      "source_reference_number": 35,
+      "source_pdf_page": 23
+    },
+    {
+      "id": "B04",
+      "title": "Finite element/holomorphic operator function method for the transmission eigenvalue problem",
+      "authors": [
+        "B. Gong",
+        "J. Sun",
+        "T. Turner",
+        "C. Zheng"
+      ],
+      "year": 2022,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "有限元与全纯算子分析的已有脉络",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef19",
+      "journal": "Mathematics of Computation",
+      "volume": "91",
+      "pages": "2517--2537",
+      "source_reference_number": 19,
+      "source_pdf_page": 22
+    },
+    {
+      "id": "B05",
+      "title": "Error estimate for a mixed finite element method for Maxwell's transmission eigenvalue problem",
+      "authors": [
+        "C. Wang",
+        "J. Cui",
+        "J. Sun"
+      ],
+      "year": 2024,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "Maxwell 混合有限元误差分析",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef45",
+      "journal": "ESAIM: Mathematical Modelling and Numerical Analysis",
+      "volume": "58",
+      "pages": "1185--1200",
+      "source_reference_number": 45,
+      "source_pdf_page": 23
+    },
+    {
+      "id": "B06",
+      "title": "A mixed finite element scheme for three-dimensional Maxwell's transmission eigenvalue problems",
+      "authors": [
+        "Q. Liu",
+        "T. Li",
+        "W. W. Lin",
+        "S. Zhang"
+      ],
+      "year": 2025,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "明确针对三维 Maxwell 传输谱的有限元方案",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef33",
+      "journal": "Inverse Problems",
+      "volume": "41",
+      "pages": "045012",
+      "source_reference_number": 33,
+      "source_pdf_page": 23
+    },
+    {
+      "id": "B07",
+      "title": "A multi-level method for transmission eigenvalues of anisotropic media",
+      "authors": [
+        "X. Ji",
+        "J. Sun"
+      ],
+      "year": 2013,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "多层传输谱算法；具体方程类别需看正文",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef27",
+      "journal": "Journal of Computational Physics",
+      "volume": "255",
+      "pages": "422--435",
+      "source_reference_number": 27,
+      "source_pdf_page": 23
+    },
+    {
+      "id": "B08",
+      "title": "A multigrid method for Helmholtz transmission eigenvalue problems",
+      "authors": [
+        "X. Ji",
+        "J. Sun",
+        "H. Xie"
+      ],
+      "year": 2014,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "标量 Helmholtz 多重网格；不能直接称 Maxwell 理论",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef28",
+      "journal": "Journal of Scientific Computing",
+      "volume": "60",
+      "pages": "276--294",
+      "source_reference_number": 28,
+      "source_pdf_page": 23
+    },
+    {
+      "id": "B09",
+      "title": "A multilevel correction method for interior transmission eigenvalue problem",
+      "authors": [
+        "H. Xie",
+        "X. Wu"
+      ],
+      "year": 2017,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "多层校正基线；适用方程和复杂性待核验",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef50",
+      "journal": "Journal of Scientific Computing",
+      "volume": "72",
+      "pages": "586--604",
+      "source_reference_number": 50,
+      "source_pdf_page": 23
+    },
+    {
+      "id": "B10",
+      "title": "A finite element method for Maxwell's transmission eigenvalue problem in anisotropic media",
+      "authors": [
+        "J. Han"
+      ],
+      "year": 2026,
+      "publication_type": "citation_in_supplied_manuscript",
+      "reading_level": "bibliographic_entry_only",
+      "evidence_ids": [
+        "R01"
+      ],
+      "relevance": "各向异性 Maxwell 传输谱的近期线索",
+      "limits": "仅从用户原文参考文献读到；未独立核验元数据、正文假设、证明或实验。",
+      "bibkey": "SuppliedRef21",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "48",
+      "pages": "A1028--A1049",
+      "source_reference_number": 21,
+      "source_pdf_page": 22
+    },
+    {
+      "id": "C01",
+      "title": "Learning preconditioners for conjugate gradient PDE solvers",
+      "authors": null,
+      "year": null,
+      "publication_type": "lead_not_verified_paper",
+      "reading_level": "lead_only",
+      "evidence_ids": [
+        "bitzhangcy__Neural-PDE-Solver.md"
+      ],
+      "relevance": "后续全文查找入口。",
+      "limits": "第三方清单给出的学习预条件文献线索；尚未核验原文。不能将 CG 的 SPD 结论用于当前复不定系统。",
+      "arxiv": "2305.16432",
+      "bibkey": null
+    },
+    {
+      "id": "C02",
+      "title": "Accurate and scalable deep Maxwell solvers using multilevel iterative methods",
+      "authors": null,
+      "year": null,
+      "publication_type": "lead_not_verified_paper",
+      "reading_level": "lead_only",
+      "evidence_ids": [
+        "bitzhangcy__Neural-PDE-Solver.md"
+      ],
+      "relevance": "后续全文查找入口。",
+      "limits": "第三方清单给出的 Maxwell 多层神经求解线索；题名以外的范围和性能尚未核验。",
+      "arxiv": "2509.03622",
+      "bibkey": null
+    },
+    {
+      "id": "C03",
+      "title": "ROM-GPT-PINN",
+      "authors": null,
+      "year": null,
+      "publication_type": "lead_not_verified_paper",
+      "reading_level": "lead_only",
+      "evidence_ids": [
+        "ljq2025__ROM-GPT-PINN.md"
+      ],
+      "relevance": "后续全文查找入口。",
+      "limits": "仓库介绍涉及二维散射和三维静磁矢势；没有核验到相应论文，不能标成三维 Maxwell 传输谱结果。",
+      "arxiv": null,
+      "bibkey": null
+    },
+    {
+      "id": "C04",
+      "title": "TuckerROMs",
+      "authors": null,
+      "year": null,
+      "publication_type": "lead_not_verified_paper",
+      "reading_level": "lead_only",
+      "evidence_ids": [
+        "arjunveejay__TuckerROMs.md"
+      ],
+      "relevance": "后续全文查找入口。",
+      "limits": "代码说明涉及 Maxwell 张量降阶、curl-enriched bases 与 Q-DEIM；未核验对应论文，作为方法线索。",
+      "arxiv": null,
+      "bibkey": null
+    },
+    {
+      "id": "C05",
+      "title": "RPExpand",
+      "authors": null,
+      "year": null,
+      "publication_type": "lead_not_verified_paper",
+      "reading_level": "lead_only",
+      "evidence_ids": [
+        "ElsevierSoftwareX__SOFTX-D-21-00089.md"
+      ],
+      "relevance": "后续全文查找入口。",
+      "limits": "Riesz 投影、电磁光学共振与频率相关材料的相关软件；开放共振问题不等同传输特征值问题。",
+      "arxiv": null,
+      "bibkey": null
+    }
+  ]
+}
