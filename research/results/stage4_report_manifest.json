@@ -1,0 +1,12 @@
+{
+  "research/results/stage4_report.md": "630d2823b1a845ea67edab6d83e19e08b03345b9dbf9fffee07b935f29ef27c6",
+  "research/results/stage4_summary.json": "07a4151297bafd36a39ea73b87c094a956514a9c3bea6faf7c9b044ea8e87ad7",
+  "research/results/stage4_aggregate.csv": "22de4257fb6f01ab230769416e836e7a620c6e3708d33a9c1cdb17170cb1f331",
+  "research/results/stage4_per_seed.csv": "1375a5d3e3e2be622bc6f58e8dbbae97b26f8c694d17a64a8a3c1976eaf03c10",
+  "research/results/stage4_direction_updates.csv": "cd3ea49e0d996074c829383963bff56c9c8917dffa24d0a74291a2aec8f6efc9",
+  "research/results/stage4_training_curves.csv": "633d2aaca734928837a3c66c0e76b72a4e492285709d65b7c965133c8ee0f650",
+  "research/results/stage4_paired_differences.csv": "d52c329aa00955055b56e6de4aad91ca210e007078dc863c7d29ac46d44edb51",
+  "research/results/stage4_paired_summary.csv": "f1ab7fb43aedc31b029cd437d8e72c41346c3626c07d0dc85df82c30a9011054",
+  "research/results/figures/stage4_comparison.png": "5f06721c08d8173fc8cd9e1f61075ab915af520d5d27226f35bff2528ff48a8f",
+  "research/results/figures/stage4_comparison.svg": "2326b6b526eb8a6d86dfb6db611933a64f15e1ce29785899be2a78c89e6e0e25"
+}

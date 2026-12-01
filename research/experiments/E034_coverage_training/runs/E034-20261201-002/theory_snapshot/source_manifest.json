@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "recorded_date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "id": "R01",
+      "path": "R01_ex_article.pdf",
+      "original_upload": "sediment://file_0000000014a88209b6a3fb06d5ab8260",
+      "sha256": "28235a57a98e6fc43c7c3a64bb771f683d6fc1b759ecb168a4f029b6f0c2473b",
+      "bytes": 1946630
+    },
+    {
+      "id": "R02",
+      "path": "R02_task_based_neurons.pdf",
+      "original_upload": "sediment://file_00000000fb308211a737cc6b2da83618",
+      "sha256": "0a8ba4274402821fe0e47138195b53401db9e6b603abb13b1a84d9b186dcb1dd",
+      "bytes": 1446164
+    },
+    {
+      "id": "R03",
+      "repository": "https://github.com/jianxun023/WangChao",
+      "inspected_commit": "2d379f1c3981e17f0f01eebacc472bf0c9878a31",
+      "inspected_path_in_commit": "3D.zip:3D/Dirichlet_boundaryDele.m"
+    }
+  ]
+}

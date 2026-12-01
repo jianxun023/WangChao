@@ -1,0 +1,86 @@
+{
+  "arm": "full",
+  "seed": 101,
+  "family": "quadratic",
+  "width": 109,
+  "p": 128,
+  "steps": 500,
+  "optimizer": "AdamW",
+  "lr_initial": 0.0003,
+  "lr_final": 3e-05,
+  "weight_decay": 1e-06,
+  "gradient_clip": 5,
+  "dtype": "float64/complex128",
+  "torch_threads": 2,
+  "stability_weight": 1.0,
+  "stability_pod_fraction": 0.8,
+  "training_etas": [
+    [
+      1.25,
+      0.2
+    ],
+    [
+      1.8,
+      0.2
+    ],
+    [
+      2.35,
+      0.2
+    ]
+  ],
+  "stability_etas": [
+    [
+      1.35,
+      -0.2
+    ],
+    [
+      1.35,
+      -0.5
+    ],
+    [
+      1.8,
+      -0.2
+    ],
+    [
+      1.8,
+      -0.5
+    ],
+    [
+      2.25,
+      -0.2
+    ],
+    [
+      2.25,
+      -0.5
+    ]
+  ],
+  "validation_etas": [
+    [
+      1.61,
+      0.15
+    ],
+    [
+      2.18,
+      -0.24
+    ]
+  ],
+  "adaptive_update_steps": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400
+  ],
+  "adaptive_add_count": 8,
+  "checkpoint": "minimum full residual plus stability among steps 0,50,...,500",
+  "warm_start": "research/experiments/E032_physics_training/runs/E032-20261201-011/artifacts/model.pt",
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/experiments/E034P_coverage_preflight/runs/E034P-20261201-001/artifacts/coverage_cache.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-011/artifacts/model.pt"
+  ]
+}

@@ -1,0 +1,12 @@
+adaptive seed=102 step=0 q=32 loss=0.03330789 common=0.1073285 best_step=0
+adaptive seed=102 step=50 q=40 loss=0.3163045 common=0.09604322 best_step=50
+adaptive seed=102 step=100 q=48 loss=0.2173659 common=0.08712275 best_step=100
+adaptive seed=102 step=150 q=56 loss=0.1617155 common=0.07424019 best_step=150
+adaptive seed=102 step=200 q=64 loss=0.1300144 common=0.06603092 best_step=200
+adaptive seed=102 step=250 q=72 loss=0.1059742 common=0.05941705 best_step=250
+adaptive seed=102 step=300 q=80 loss=0.09046005 common=0.0551564 best_step=300
+adaptive seed=102 step=350 q=88 loss=0.07698537 common=0.05043895 best_step=350
+adaptive seed=102 step=400 q=96 loss=0.06927804 common=0.04782791 best_step=400
+adaptive seed=102 step=450 q=96 loss=0.06731169 common=0.04665818 best_step=450
+adaptive seed=102 step=500 q=96 loss=0.0661154 common=0.04602457 best_step=500
+{'arm': 'adaptive', 'family': 'quadratic', 'seed': 102, 'parameters': 66874, 'best_training_objective': 0.046024573723530415, 'best_step': 500, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.04938713539378604, 'raw_internal_gram_condition': 15483.84356813461, 'orthogonal_basis_gram_condition': 1.0000000000000029, 'orthogonal_basis_gram_defect': 3.88123099859688e-14, 'orthogonal_internal_trace_defect': 1.6142880959083025e-14, 'weighted_divergence_relative_defect': 1.0143182583869776e-14, 'edge_quadrature_4_8_relative_difference_X': 0.00034836672905291414, 'teacher_to_learned_subspace_gap': 0.9999074239017111, 'best_active_count': 96, 'final_active_count': 96, 'validation_max_relative_source_error_X': 1.0849748165646849, 'validation_max_rho_point': 1.2220119207857343, 'validation_max_reciprocity_defect': 2.2642043282327457e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 1.635248637998302, 'training': 48.866128090998245, 'common_scoring': 0.761960118998104, 'direction_selection': 1.564972387994203, 'optimization_and_loop': 46.53919558400594, 'basis_diagnostics': 0.46462385899940273, 'validation': 2.065622556998278}, 'outcome': 'trained_full_rank'}

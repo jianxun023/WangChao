@@ -1,0 +1,594 @@
+{
+  "status": "passed",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "target_branch": "research/maxwell-stage4",
+  "base_commit": "0ef7d9dcea1073129370f87e6cc52e29206c0112",
+  "runs": [
+    {
+      "run_id": "E000-20261201-001",
+      "checked_hash_entries": 39,
+      "status": "passed"
+    },
+    {
+      "run_id": "E010-20261201-001",
+      "checked_hash_entries": 36,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-001",
+      "checked_hash_entries": 42,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-002",
+      "checked_hash_entries": 44,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-003",
+      "checked_hash_entries": 44,
+      "status": "passed"
+    },
+    {
+      "run_id": "E029-20261201-001",
+      "checked_hash_entries": 49,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-001",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-002",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-003",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-004",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-005",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-006",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-007",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-008",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-009",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-010",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-011",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-012",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-013",
+      "checked_hash_entries": 59,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-014",
+      "checked_hash_entries": 59,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-015",
+      "checked_hash_entries": 59,
+      "status": "passed"
+    },
+    {
+      "run_id": "E031-20261201-001",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032P-20261201-001",
+      "checked_hash_entries": 66,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-001",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-002",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-003",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-004",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-005",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-006",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-007",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-008",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-009",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-010",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-011",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-012",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-013",
+      "checked_hash_entries": 78,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-014",
+      "checked_hash_entries": 78,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-015",
+      "checked_hash_entries": 78,
+      "status": "passed"
+    },
+    {
+      "run_id": "E033-20261201-001",
+      "checked_hash_entries": 99,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034P-20261201-001",
+      "checked_hash_entries": 83,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-001",
+      "checked_hash_entries": 94,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-002",
+      "checked_hash_entries": 96,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-003",
+      "checked_hash_entries": 98,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-004",
+      "checked_hash_entries": 98,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-005",
+      "checked_hash_entries": 100,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-006",
+      "checked_hash_entries": 100,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-007",
+      "checked_hash_entries": 100,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-008",
+      "checked_hash_entries": 100,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-009",
+      "checked_hash_entries": 102,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-010",
+      "checked_hash_entries": 102,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "checked_hash_entries": 110,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "checked_hash_entries": 110,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "checked_hash_entries": 110,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "checked_hash_entries": 110,
+      "status": "passed"
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "checked_hash_entries": 110,
+      "status": "passed"
+    },
+    {
+      "run_id": "E035-20261201-001",
+      "checked_hash_entries": 117,
+      "status": "passed"
+    }
+  ],
+  "hash_entries_checked": 4210,
+  "model_reproductions": [
+    {
+      "run_id": "E034-20261201-001",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 0
+    },
+    {
+      "run_id": "E034-20261201-002",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-003",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 0
+    },
+    {
+      "run_id": "E034-20261201-004",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 0
+    },
+    {
+      "run_id": "E034-20261201-005",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 0
+    },
+    {
+      "run_id": "E034-20261201-006",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 5.204170427930421e-18,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-007",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 1.3877787807814457e-17,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-008",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 3.469446951953614e-18,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-009",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-010",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 1.734723475976807e-18,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "edge_relative_error": 0.0,
+      "objective_absolute_error": 0.0,
+      "best_step": 500
+    }
+  ],
+  "greedy_reproductions": [
+    {
+      "run_id": "E034-20261201-011",
+      "step": 50,
+      "gain_relative_defect": 1.710440383902906e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 100,
+      "gain_relative_defect": 1.280087454909108e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 150,
+      "gain_relative_defect": 4.672392402227413e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 200,
+      "gain_relative_defect": 1.831646354040365e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 250,
+      "gain_relative_defect": 2.0285410427046655e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 300,
+      "gain_relative_defect": 1.26863956862425e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 350,
+      "gain_relative_defect": 1.649742587572131e-16
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "step": 400,
+      "gain_relative_defect": 2.2112581140055661e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 50,
+      "gain_relative_defect": 2.519710788635263e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 100,
+      "gain_relative_defect": 1.5733933553891943e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 150,
+      "gain_relative_defect": 6.17077590573477e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 200,
+      "gain_relative_defect": 1.3301153398959304e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 250,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 300,
+      "gain_relative_defect": 3.449981027385597e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 350,
+      "gain_relative_defect": 4.0818517925647105e-16
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "step": 400,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 50,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 100,
+      "gain_relative_defect": 1.5885600558220793e-16
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 150,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 200,
+      "gain_relative_defect": 4.498776850410318e-16
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 250,
+      "gain_relative_defect": 1.3051011580203604e-16
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 300,
+      "gain_relative_defect": 4.690861617984623e-16
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 350,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "step": 400,
+      "gain_relative_defect": 2.7239471549084766e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 50,
+      "gain_relative_defect": 1.717822496355299e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 100,
+      "gain_relative_defect": 2.5373767353140436e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 150,
+      "gain_relative_defect": 7.943458349058292e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 200,
+      "gain_relative_defect": 5.971677939479941e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 250,
+      "gain_relative_defect": 2.0919777221407146e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 300,
+      "gain_relative_defect": 1.4655268427777802e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 350,
+      "gain_relative_defect": 7.144161253241686e-16
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "step": 400,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 50,
+      "gain_relative_defect": 3.4743546020836825e-16
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 100,
+      "gain_relative_defect": 2.486211592822143e-16
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 150,
+      "gain_relative_defect": 0.0
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 200,
+      "gain_relative_defect": 1.8464124003309015e-16
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 250,
+      "gain_relative_defect": 4.573519391858863e-16
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 300,
+      "gain_relative_defect": 1.6083597006655307e-16
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 350,
+      "gain_relative_defect": 1.517391586895158e-16
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "step": 400,
+      "gain_relative_defect": 3.6449528152389085e-16
+    }
+  ],
+  "identical_training_code": true,
+  "identical_coverage_module": true,
+  "paired_initial_weights_identical": true,
+  "common_checkpoint_selection_verified": true,
+  "selection_frozen_before_test": true,
+  "reused_spectra_bytes_identical": true,
+  "previous_39_runs_modified": false,
+  "maintained_python_files_parsed": 26,
+  "maintained_links_checked": 40,
+  "scope": "Archive integrity, deterministic numerical reproduction and greedy optimality diagnostics; no interval or continuous-spectrum certificate"
+}

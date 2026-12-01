@@ -1,0 +1,192 @@
+{
+  "frozen_at_utc": "2026-12-01T07:12:00.380161+00:00",
+  "rule": "minimum five-seed mean maximum validation rho_point; ties alphabetical",
+  "selected_physics_arm": "full",
+  "validation_scores": {
+    "full": 1.1539785385071208,
+    "adaptive": 1.1657155680797033
+  },
+  "models": [
+    {
+      "run_id": "E034-20261201-001",
+      "arm": "fixed32",
+      "seed": 101,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-001/artifacts/learned_basis.npz",
+      "sha256": "5e3b2bf770f6baf21faa910652e7011ebc2f8bdddc3032d58e3eb151a6b189a4",
+      "validation_max_rho_point": 3.0384658493933943,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-001/artifacts/model.pt",
+      "model_sha256": "e0075f22f031e4fe36ac0971baab4633dfe31bd4c723167cb58c53dc6ff6804b",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-001/artifacts/best_directions.npz",
+      "directions_sha256": "f293a523043929b2111aaa04e25014c1e89c55dac3d206b1ff5133695868b8d9"
+    },
+    {
+      "run_id": "E034-20261201-002",
+      "arm": "fixed32",
+      "seed": 102,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-002/artifacts/learned_basis.npz",
+      "sha256": "66f0b7399813a7b7bf56578678bd3a346a2d18de4cc1e9c9dc109ddbf611f456",
+      "validation_max_rho_point": 2.7423098773913415,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-002/artifacts/model.pt",
+      "model_sha256": "810b6450aed3673386e1e334839fe6a23b44c23ed5b2d2ebeb43ec02a3befe92",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-002/artifacts/best_directions.npz",
+      "directions_sha256": "f293a523043929b2111aaa04e25014c1e89c55dac3d206b1ff5133695868b8d9"
+    },
+    {
+      "run_id": "E034-20261201-003",
+      "arm": "fixed32",
+      "seed": 103,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-003/artifacts/learned_basis.npz",
+      "sha256": "7d487332a992c4f16d06bd9311e641f3142c91ee65b48de6cb8635fe7aef698a",
+      "validation_max_rho_point": 3.0793717197321704,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-003/artifacts/model.pt",
+      "model_sha256": "7b769d8bf92d42a080a6da0440f53dece73ac8d4c140e372f5b6c326d503f129",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-003/artifacts/best_directions.npz",
+      "directions_sha256": "f293a523043929b2111aaa04e25014c1e89c55dac3d206b1ff5133695868b8d9"
+    },
+    {
+      "run_id": "E034-20261201-004",
+      "arm": "fixed32",
+      "seed": 104,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-004/artifacts/learned_basis.npz",
+      "sha256": "a7d80bbaa730cb5b2bf89e028bf9a1f7f41b00c2b710a08ed98892447b21f945",
+      "validation_max_rho_point": 3.257560015649382,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-004/artifacts/model.pt",
+      "model_sha256": "5fbb55298fd46711c2783bf52840e0c4f68b15795fe9fd9569deca2c003d5660",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-004/artifacts/best_directions.npz",
+      "directions_sha256": "f293a523043929b2111aaa04e25014c1e89c55dac3d206b1ff5133695868b8d9"
+    },
+    {
+      "run_id": "E034-20261201-005",
+      "arm": "fixed32",
+      "seed": 105,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-005/artifacts/learned_basis.npz",
+      "sha256": "3a8d51298535e60a47a306d10e85cefc1a453e2155003ccd1106686c03c55960",
+      "validation_max_rho_point": 3.0273182683626843,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-005/artifacts/model.pt",
+      "model_sha256": "e1d8e455572f6edfdc0f138f2518949f0960b61c6e1adacdda5c02ce8bb813b7",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-005/artifacts/best_directions.npz",
+      "directions_sha256": "f293a523043929b2111aaa04e25014c1e89c55dac3d206b1ff5133695868b8d9"
+    },
+    {
+      "run_id": "E034-20261201-006",
+      "arm": "full",
+      "seed": 101,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/learned_basis.npz",
+      "sha256": "d5184adf2bcf3799ae9937272245a9aa2a6175f6a03cd318f203fc801796c08d",
+      "validation_max_rho_point": 1.1002334526993456,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/model.pt",
+      "model_sha256": "2969f39800d36398f893a3474a7cc5a20d9a9bbf833daab0eb0aa4e0ecd242f7",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-006/artifacts/best_directions.npz",
+      "directions_sha256": "171c6a2eb22db63f93a90d744fe71cd679bf5b1efdb6419bcf90d035ac0f4a74"
+    },
+    {
+      "run_id": "E034-20261201-007",
+      "arm": "full",
+      "seed": 102,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-007/artifacts/learned_basis.npz",
+      "sha256": "0c306017ac4f1b9f5d47eab9d48456c6287a7209db1e6e957a5d42bac39a893c",
+      "validation_max_rho_point": 1.2010151075931825,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-007/artifacts/model.pt",
+      "model_sha256": "1e85b7b5d012b727b5be7f5db79b39b5b6715f986bfba798d20cc13fbf5f28f5",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-007/artifacts/best_directions.npz",
+      "directions_sha256": "171c6a2eb22db63f93a90d744fe71cd679bf5b1efdb6419bcf90d035ac0f4a74"
+    },
+    {
+      "run_id": "E034-20261201-008",
+      "arm": "full",
+      "seed": 103,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/learned_basis.npz",
+      "sha256": "322fcd6800f2deb1867a740a932af0ad61415b30f22f0a99ca6b9690c004b889",
+      "validation_max_rho_point": 1.210076816754874,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/model.pt",
+      "model_sha256": "f8ad2612793ed558ba7de66bfec0157bf5323d805012632385a12711c5a9293b",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-008/artifacts/best_directions.npz",
+      "directions_sha256": "171c6a2eb22db63f93a90d744fe71cd679bf5b1efdb6419bcf90d035ac0f4a74"
+    },
+    {
+      "run_id": "E034-20261201-009",
+      "arm": "full",
+      "seed": 104,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-009/artifacts/learned_basis.npz",
+      "sha256": "0a4ecf8dba214cb9a651c4fb61ccfe3e8bedc2aac1a07ffb0991fbd1e0866fb4",
+      "validation_max_rho_point": 1.206747780104332,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-009/artifacts/model.pt",
+      "model_sha256": "82573689ead3207bb2755e1632333ec093a5da349bca0cca08789ef044e101c9",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-009/artifacts/best_directions.npz",
+      "directions_sha256": "171c6a2eb22db63f93a90d744fe71cd679bf5b1efdb6419bcf90d035ac0f4a74"
+    },
+    {
+      "run_id": "E034-20261201-010",
+      "arm": "full",
+      "seed": 105,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-010/artifacts/learned_basis.npz",
+      "sha256": "82576f1ecffaf9f29196802aed2d62d28fa4b77568b795aaa3b32f471509c1cb",
+      "validation_max_rho_point": 1.0518195353838693,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-010/artifacts/model.pt",
+      "model_sha256": "0de18de974dd71a93bf4aa519b5e2dbb80b54bcaf986fb91a068d1a83320820f",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-010/artifacts/best_directions.npz",
+      "directions_sha256": "171c6a2eb22db63f93a90d744fe71cd679bf5b1efdb6419bcf90d035ac0f4a74"
+    },
+    {
+      "run_id": "E034-20261201-011",
+      "arm": "adaptive",
+      "seed": 101,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-011/artifacts/learned_basis.npz",
+      "sha256": "bebd3a0ea57fd8cb1e78c7e508a7853d4bc8056e1e59ad7843484f32d76effa6",
+      "validation_max_rho_point": 1.143219768395427,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-011/artifacts/model.pt",
+      "model_sha256": "69af2f148e46880ffffba35ea356e41ead794eda97a5c803f2fe6e48aad47ebd",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-011/artifacts/best_directions.npz",
+      "directions_sha256": "4cbef98b97d9976cbf610bf99a5880b15d76ada156d5eda4e3b6e038cbe095c2"
+    },
+    {
+      "run_id": "E034-20261201-012",
+      "arm": "adaptive",
+      "seed": 102,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-012/artifacts/learned_basis.npz",
+      "sha256": "c671b80e9127887704e20fae485f207475f0bd5f49f376d4725442f390761ae2",
+      "validation_max_rho_point": 1.2220119207857343,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-012/artifacts/model.pt",
+      "model_sha256": "017a24c9d071dd45a500af0e8191e0bf270a3771d4be6f4a936b5ea681dd3ac3",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-012/artifacts/best_directions.npz",
+      "directions_sha256": "43e0dc3ab0692869a7a101790acb412f695682016fe1e1cdc1199e4eaa0b1925"
+    },
+    {
+      "run_id": "E034-20261201-013",
+      "arm": "adaptive",
+      "seed": 103,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-013/artifacts/learned_basis.npz",
+      "sha256": "5e859dc0a9844f2bfabaad23ba4b11621082287b22a40b56b05e207c22fa66bb",
+      "validation_max_rho_point": 1.2196377101361797,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-013/artifacts/model.pt",
+      "model_sha256": "84b0650b033894b5b2193ea2e739e0405d11af452eabfc01cdd736d2d3b21e68",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-013/artifacts/best_directions.npz",
+      "directions_sha256": "cab533af17388951d1acd3ae00c55ada6eb83511d6f3eccd1f733114afe454d0"
+    },
+    {
+      "run_id": "E034-20261201-014",
+      "arm": "adaptive",
+      "seed": 104,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-014/artifacts/learned_basis.npz",
+      "sha256": "52ea442eb004ab92890291003a966a0c18be632d027baf3c4aa6c851ddfd44c5",
+      "validation_max_rho_point": 1.0903709489704094,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-014/artifacts/model.pt",
+      "model_sha256": "15232c9a977c62fcd019baefbfb1d3aa1eefcb17458a84cd1be90b5b7a5a789d",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-014/artifacts/best_directions.npz",
+      "directions_sha256": "bccd5b9d887608986c868ff2ecc3a300006762fb4930b29dc6ae1c563bcde1e1"
+    },
+    {
+      "run_id": "E034-20261201-015",
+      "arm": "adaptive",
+      "seed": 105,
+      "artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-015/artifacts/learned_basis.npz",
+      "sha256": "7cbd2a332e119e96dadd53e17bacdff930871f26d9dc326026fd45e11e33eef6",
+      "validation_max_rho_point": 1.1533374921107646,
+      "model_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-015/artifacts/model.pt",
+      "model_sha256": "40fe4debb2bd09b3375dfba6bf17a41ba74f6dfcae4387b7d4044087e87432df",
+      "directions_artifact": "research/experiments/E034_coverage_training/runs/E034-20261201-015/artifacts/best_directions.npz",
+      "directions_sha256": "21793ac5f0328b10fb5c58e78bcd3535b588af77699776c46cd8bc12f4e7985a"
+    }
+  ],
+  "test_evaluated_at_freeze": false
+}

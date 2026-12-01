@@ -1,0 +1,12 @@
+full seed=103 step=0 q=288 loss=0.08773274 common=0.08773274 best_step=0
+full seed=103 step=50 q=288 loss=0.05449003 common=0.05449003 best_step=50
+full seed=103 step=100 q=288 loss=0.04423874 common=0.04423874 best_step=100
+full seed=103 step=150 q=288 loss=0.03902796 common=0.03902796 best_step=150
+full seed=103 step=200 q=288 loss=0.03587952 common=0.03587952 best_step=200
+full seed=103 step=250 q=288 loss=0.03379712 common=0.03379712 best_step=250
+full seed=103 step=300 q=288 loss=0.03238713 common=0.03238713 best_step=300
+full seed=103 step=350 q=288 loss=0.03144345 common=0.03144345 best_step=350
+full seed=103 step=400 q=288 loss=0.03082954 common=0.03082954 best_step=400
+full seed=103 step=450 q=288 loss=0.0304337 common=0.0304337 best_step=450
+full seed=103 step=500 q=288 loss=0.03014656 common=0.03014656 best_step=500
+{'arm': 'full', 'family': 'quadratic', 'seed': 103, 'parameters': 66874, 'best_training_objective': 0.030146564794849593, 'best_step': 500, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.046655779365641525, 'raw_internal_gram_condition': 13401.698707076166, 'orthogonal_basis_gram_condition': 1.0000000000000033, 'orthogonal_basis_gram_defect': 3.8846354038759974e-14, 'orthogonal_internal_trace_defect': 1.4374704694857796e-14, 'weighted_divergence_relative_defect': 1.0277147335603942e-14, 'edge_quadrature_4_8_relative_difference_X': 0.0010549924487944918, 'teacher_to_learned_subspace_gap': 0.9999090155179049, 'best_active_count': 288, 'final_active_count': 288, 'validation_max_relative_source_error_X': 1.0765048205566883, 'validation_max_rho_point': 1.210076816754874, 'validation_max_reciprocity_defect': 2.2676183335204467e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 1.5962295070021355, 'training': 68.09702252599891, 'common_scoring': 0.6965004669982591, 'direction_selection': 0.0, 'optimization_and_loop': 67.40052205900065, 'basis_diagnostics': 0.38947604399800184, 'validation': 2.004165539998212}, 'outcome': 'trained_full_rank'}

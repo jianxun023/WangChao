@@ -1,8 +1,8 @@
 # 三维色散 Maxwell 神经降阶方法研究档案
 
-版本 v0.4，更新日期 2026-12-01，时区 Asia/Shanghai。
+版本 v0.5，更新日期 2026-12-01，时区 Asia/Shanghai。
 
-本档案保存研究目标、条件式理论、开放问题和实验记录。当前累计完成 39 次独立运行，包括首轮 5 次、第二轮 17 次、第三轮 17 次。首先阅读 [第三轮报告](results/stage3_report.md)：物理残差已反向传播通过求解层，降低采样残差和部分源误差，但完整边界覆盖与谱精度不足。已有 [第二轮神经元对照](results/stage2_report.md) 和 [第一轮参考谱/POD 基线](results/stage1_report.md) 保持原样。完整 VSR、FiLM、跨网格学习及连续谱认证尚未执行。
+本档案保存研究目标、条件式理论、开放问题和完整实验记录。累计56次独立运行：首轮5次，第二、三、四轮各17次。首先阅读 [第四轮报告](results/stage4_report.md)。验证选择为full。新源测试最大X算子相对误差的五种子均值：initial 105.89%、fixed32 105.70%、full 62.82%、adaptive 107.70%、pod 12.82%；最大匹配η误差均值：fixed32 2.023%、full 1.052%、adaptive 1.278%、pod 1.475%。新增15模型中，五根全部达到0.1%且无额外根的模型为0/15。 历史 [第三轮](results/stage3_report.md)、[第二轮](results/stage2_report.md) 和 [第一轮](results/stage1_report.md) 报告保持原样。所有源/谱指标针对当前固定网格；完整VSR、FiLM、跨网格学习与连续谱认证未执行。
 
 建议按以下顺序阅读。
 
@@ -17,13 +17,15 @@
 9. [神经基方案与 N1/N2](07_neural_basis_experiment.md)、[源与谱评价及 N3](08_neural_spectral_evaluation.md) 保存第二轮全部模型、证明、冻结划分和评价规则。
 10. [物理训练与 N4/N5/N6](09_physics_training_experiment.md)、[探测覆盖限制 N7](10_probe_coverage_theory.md) 保存第三轮可微 Schur 求解、残差界、稳定性关系及覆盖非充分性的完整证明。
 
+11. [完整边界与自适应方向N8/N9](11_boundary_coverage_experiment.md) 保存第四轮精确残差压缩、贪心方向最优性的完整证明及公共检查点规则。
+
 研究暂定题目为《面向三维色散 Maxwell 传输特征值问题的结构保持神经降阶方法与条件式谱误差分析》。任务型神经元是否产生更好的逼近效率是需要验证的子问题。
 
 本文中的“已给出证明”表示文档包含在明确假设下的完整推导，不表示新定理已经过外部同行审查。“计划”“待证”与“经验假设”均不作为已成立结论使用。
 
 工程位置说明
 
-- 当前工作目录为 /workspace/publish/WangChao，分支 research/maxwell-stage3，基线为第二轮提交 3865c69。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
+- 当前工作目录为 /workspace/publish/WangChao，分支 research/maxwell-stage4，基线为第三轮提交 0ef7d9d。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
 - 参考 MATLAB 程序原样保存在 reference/，独立 Python 实现在 src/maxwell_research/，运行入口在 scripts/。
 - 核对用源代码来自此前的只读检出，其提交为 2d379f1c3981e17f0f01eebacc472bf0c9878a31。原始 3D.zip、解压文件、网格和哈希已保存。
 - 本档案随附两篇本次直接使用的 PDF。来源信息见 references/source_manifest.json。

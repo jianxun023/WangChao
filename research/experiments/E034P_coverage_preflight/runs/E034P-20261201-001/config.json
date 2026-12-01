@@ -1,0 +1,11 @@
+{
+  "seed": 20261204,
+  "warm_start_seed": 101,
+  "dtype": "float64/complex128",
+  "torch_threads": 2,
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E032P_physics_preflight/runs/E032P-20261201-001/artifacts/physics_cache.npz",
+    "research/experiments/E032_physics_training/runs/E032-20261201-011/artifacts/model.pt"
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "status": "passed",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "target_branch": "research/maxwell-stage3",
+  "base_commit": "3865c69225efe11ae4ee1ab50e79fd8f591dd097",
+  "runs": [
+    {
+      "run_id": "E000-20261201-001",
+      "checked_hash_entries": 39,
+      "status": "passed"
+    },
+    {
+      "run_id": "E010-20261201-001",
+      "checked_hash_entries": 36,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-001",
+      "checked_hash_entries": 42,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-002",
+      "checked_hash_entries": 44,
+      "status": "passed"
+    },
+    {
+      "run_id": "E020-20261201-003",
+      "checked_hash_entries": 44,
+      "status": "passed"
+    },
+    {
+      "run_id": "E029-20261201-001",
+      "checked_hash_entries": 49,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-001",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-002",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-003",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-004",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-005",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-006",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-007",
+      "checked_hash_entries": 55,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-008",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-009",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-010",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-011",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-012",
+      "checked_hash_entries": 57,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-013",
+      "checked_hash_entries": 59,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-014",
+      "checked_hash_entries": 59,
+      "status": "passed"
+    },
+    {
+      "run_id": "E030-20261201-015",
+      "checked_hash_entries": 59,
+      "status": "passed"
+    },
+    {
+      "run_id": "E031-20261201-001",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032P-20261201-001",
+      "checked_hash_entries": 66,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-001",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-002",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-003",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-004",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-005",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-006",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-007",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-008",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-009",
+      "checked_hash_entries": 74,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-010",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-011",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-012",
+      "checked_hash_entries": 76,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-013",
+      "checked_hash_entries": 78,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-014",
+      "checked_hash_entries": 78,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-015",
+      "checked_hash_entries": 78,
+      "status": "passed"
+    },
+    {
+      "run_id": "E033-20261201-001",
+      "checked_hash_entries": 99,
+      "status": "passed"
+    }
+  ],
+  "hash_entries_checked": 2470,
+  "model_reproductions": [
+    {
+      "run_id": "E032-20261201-001",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-002",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-003",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-004",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-005",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-006",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-007",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-008",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-009",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-010",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-011",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-012",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-013",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-014",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "run_id": "E032-20261201-015",
+      "edge_relative_error": 0.0,
+      "maximum_objective_absolute_error": 0.0,
+      "status": "passed"
+    }
+  ],
+  "identical_training_code": true,
+  "identical_physics_module": true,
+  "paired_initial_weights_identical": true,
+  "selection_frozen_before_test": true,
+  "reused_spectra_bytes_identical": true,
+  "previous_22_runs_modified": false,
+  "maintained_python_files_parsed": 19,
+  "maintained_links_checked": 35,
+  "scope": "Integrity, deterministic model/loss reproduction, and implementation; no continuous-spectrum certification",
+  "report_precision_revision_verified": true,
+  "maximum_artifact_bytes": 61432769,
+  "excluded": "virtual environment; bytecode; font cache; duplicate ZIP bundles",
+  "maintained_code_whitespace_check": "passed",
+  "historical_bytes_preserved_by_gitattributes": true
+}

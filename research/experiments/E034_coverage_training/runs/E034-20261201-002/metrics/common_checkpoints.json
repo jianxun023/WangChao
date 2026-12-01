@@ -1,0 +1,79 @@
+[
+  {
+    "step": 0,
+    "common_objective": 0.10732847689311223,
+    "full_residual": 0.10732847037441977,
+    "stability": 6.518692455378536e-09,
+    "active_count": 32
+  },
+  {
+    "step": 50,
+    "common_objective": 0.09604322170495612,
+    "full_residual": 0.09604322170495612,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 100,
+    "common_objective": 0.09343326774160664,
+    "full_residual": 0.09343326774160664,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 150,
+    "common_objective": 0.0916058848138409,
+    "full_residual": 0.0916058848138409,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 200,
+    "common_objective": 0.09029806052745691,
+    "full_residual": 0.09029806052745691,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 250,
+    "common_objective": 0.089454182175219,
+    "full_residual": 0.089454182175219,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 300,
+    "common_objective": 0.08894680863507189,
+    "full_residual": 0.08894680863507189,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 350,
+    "common_objective": 0.08866000261589428,
+    "full_residual": 0.08866000261589428,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 400,
+    "common_objective": 0.08850297541984958,
+    "full_residual": 0.08850297541984958,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 450,
+    "common_objective": 0.08841551430092713,
+    "full_residual": 0.08841551430092713,
+    "stability": 0.0,
+    "active_count": 32
+  },
+  {
+    "step": 500,
+    "common_objective": 0.08835937135201345,
+    "full_residual": 0.08835937135201345,
+    "stability": 0.0,
+    "active_count": 32
+  }
+]

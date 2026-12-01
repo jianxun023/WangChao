@@ -1,0 +1,79 @@
+[
+  {
+    "step": 0,
+    "common_objective": 0.06677391406459764,
+    "full_residual": 0.06677391406459764,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 50,
+    "common_objective": 0.031133288304131933,
+    "full_residual": 0.031133288304131933,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 100,
+    "common_objective": 0.024186255177006444,
+    "full_residual": 0.024186255177006444,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 150,
+    "common_objective": 0.020814014737087317,
+    "full_residual": 0.020814014737087317,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 200,
+    "common_objective": 0.01869275139162495,
+    "full_residual": 0.01869275139162495,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 250,
+    "common_objective": 0.01727125927057536,
+    "full_residual": 0.01727125927057536,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 300,
+    "common_objective": 0.016308595575409954,
+    "full_residual": 0.016308595575409954,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 350,
+    "common_objective": 0.015667204587294484,
+    "full_residual": 0.015667204587294484,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 400,
+    "common_objective": 0.015252279341698274,
+    "full_residual": 0.015252279341698274,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 450,
+    "common_objective": 0.014986027661261175,
+    "full_residual": 0.014986027661261175,
+    "stability": 0.0,
+    "active_count": 288
+  },
+  {
+    "step": 500,
+    "common_objective": 0.01479360428420285,
+    "full_residual": 0.01479360428420285,
+    "stability": 0.0,
+    "active_count": 288
+  }
+]

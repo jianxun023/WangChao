@@ -1,0 +1,12 @@
+full seed=105 step=0 q=288 loss=0.06677391 common=0.06677391 best_step=0
+full seed=105 step=50 q=288 loss=0.03113329 common=0.03113329 best_step=50
+full seed=105 step=100 q=288 loss=0.02418626 common=0.02418626 best_step=100
+full seed=105 step=150 q=288 loss=0.02081401 common=0.02081401 best_step=150
+full seed=105 step=200 q=288 loss=0.01869275 common=0.01869275 best_step=200
+full seed=105 step=250 q=288 loss=0.01727126 common=0.01727126 best_step=250
+full seed=105 step=300 q=288 loss=0.0163086 common=0.0163086 best_step=300
+full seed=105 step=350 q=288 loss=0.0156672 common=0.0156672 best_step=350
+full seed=105 step=400 q=288 loss=0.01525228 common=0.01525228 best_step=400
+full seed=105 step=450 q=288 loss=0.01498603 common=0.01498603 best_step=450
+full seed=105 step=500 q=288 loss=0.0147936 common=0.0147936 best_step=500
+{'arm': 'full', 'family': 'quadratic', 'seed': 105, 'parameters': 66874, 'best_training_objective': 0.01479360428420285, 'best_step': 500, 'internal_rank': 128, 'total_dimension': 416, 'smallest_internal_singular_value': 0.045969054673073495, 'raw_internal_gram_condition': 16145.54832731904, 'orthogonal_basis_gram_condition': 1.000000000000003, 'orthogonal_basis_gram_defect': 3.938951550535513e-14, 'orthogonal_internal_trace_defect': 1.6357172461746844e-14, 'weighted_divergence_relative_defect': 9.934782327344425e-15, 'edge_quadrature_4_8_relative_difference_X': 0.0009122531887202706, 'teacher_to_learned_subspace_gap': 0.7000465589090871, 'best_active_count': 288, 'final_active_count': 288, 'validation_max_relative_source_error_X': 0.3041328016324783, 'validation_max_rho_point': 1.0518195353838693, 'validation_max_reciprocity_defect': 2.483366179768147e-15, 'residual_bounds_cover': True, 'timing_seconds': {'preparation': 1.8553547670016997, 'training': 65.84411115599869, 'common_scoring': 0.6972832309947989, 'direction_selection': 0.0, 'optimization_and_loop': 65.14682792500389, 'basis_diagnostics': 0.5089735469991865, 'validation': 2.217669810001098}, 'outcome': 'trained_full_rank'}
