@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "scope": "Document and archive validation only; no new numerical research experiments run",
+  "checks": {
+    "local_markdown_links": "passed",
+    "display_math_and_environments": "passed",
+    "math_braces": "passed",
+    "yaml_parse": "passed",
+    "experiment_register": "8 planned entries",
+    "theorem_ids": "14 proved conditional items plus open/reference records",
+    "source_pdf_hashes": "passed"
+  },
+  "numerical_experiments": "not executed",
+  "external_peer_review": "not performed"
+}

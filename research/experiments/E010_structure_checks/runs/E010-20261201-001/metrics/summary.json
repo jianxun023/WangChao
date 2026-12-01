@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "level": 1,
+      "delta": 0.0,
+      "material": 0,
+      "linearity_defect": 7.325263825761835e-16,
+      "source_divergence_defect": 4.466771240756348e-17,
+      "beta_X": 0.7065379225472386,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.001343502554552228,
+      "effectivity": 1.3435025545522281,
+      "minimum_derivative_error": 3.7747335491558027e-10
+    },
+    {
+      "level": 1,
+      "delta": 0.0,
+      "material": 1,
+      "linearity_defect": 1.338416339665472e-15,
+      "source_divergence_defect": 1.068712604367917e-16,
+      "beta_X": 0.6207635665562844,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.0032142716869745847,
+      "effectivity": 3.214271686974585,
+      "minimum_derivative_error": 1.3920923563920757e-10
+    },
+    {
+      "level": 1,
+      "delta": 0.1,
+      "material": 0,
+      "linearity_defect": 7.325263825761835e-16,
+      "source_divergence_defect": 4.466771240756348e-17,
+      "beta_X": 0.7065379225472386,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.00134073379054549,
+      "effectivity": 1.34073379054549,
+      "minimum_derivative_error": 3.7747335491558027e-10
+    },
+    {
+      "level": 1,
+      "delta": 0.1,
+      "material": 1,
+      "linearity_defect": 1.1907142794643199e-15,
+      "source_divergence_defect": 1.1121897004973881e-16,
+      "beta_X": 0.5247814294535924,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.0037433761315831364,
+      "effectivity": 3.7433761315831364,
+      "minimum_derivative_error": 1.5251141302948256e-10
+    },
+    {
+      "level": 2,
+      "delta": 0.0,
+      "material": 0,
+      "linearity_defect": 1.4914262319421033e-15,
+      "source_divergence_defect": 4.940663951094032e-16,
+      "beta_X": 0.6996492310187041,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.0014078740236743825,
+      "effectivity": 1.4078740236743825,
+      "minimum_derivative_error": 4.97084993962265e-10
+    },
+    {
+      "level": 2,
+      "delta": 0.0,
+      "material": 1,
+      "linearity_defect": 1.307615333803358e-15,
+      "source_divergence_defect": 7.203270412498365e-17,
+      "beta_X": 0.586626133967949,
+      "actual_error_X": 0.0010000000000000002,
+      "residual_bound_X": 0.0034531600963979454,
+      "effectivity": 3.4531600963979447,
+      "minimum_derivative_error": 1.9255492600737427e-10
+    },
+    {
+      "level": 2,
+      "delta": 0.1,
+      "material": 0,
+      "linearity_defect": 1.4914262319421033e-15,
+      "source_divergence_defect": 4.940663951094032e-16,
+      "beta_X": 0.6996492310187041,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.0014077948210340216,
+      "effectivity": 1.4077948210340214,
+      "minimum_derivative_error": 4.97084993962265e-10
+    },
+    {
+      "level": 2,
+      "delta": 0.1,
+      "material": 1,
+      "linearity_defect": 1.982230836159021e-15,
+      "source_divergence_defect": 6.075485108646604e-17,
+      "beta_X": 0.49278822738005473,
+      "actual_error_X": 0.001,
+      "residual_bound_X": 0.004158921242971631,
+      "effectivity": 4.158921242971631,
+      "minimum_derivative_error": 2.47295406310337e-10
+    }
+  ],
+  "projections": [
+    {
+      "level": 1,
+      "idempotence": 1.160100199874246e-16,
+      "weighted_divergence": 8.235712746200334e-17,
+      "trace_preservation": 0.0
+    },
+    {
+      "level": 2,
+      "idempotence": 3.021318613460119e-16,
+      "weighted_divergence": 7.035985475808346e-16,
+      "trace_preservation": 0.0
+    }
+  ],
+  "elapsed_seconds": 3.4402051540000684
+}

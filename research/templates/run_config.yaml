@@ -1,0 +1,111 @@
+schema_version: "0.1"
+experiment_id: "TO_FILL"
+run_id: "TO_FILL"
+status: planned
+outcome: not_evaluated
+timezone: Asia/Shanghai
+research_plan_version: "0.1"
+theory_ledger_version: "0.1"
+theorem_ids: []
+assumptions_verified: []
+assumptions_unverified: []
+
+provenance:
+  code_commit: null
+  code_archive_sha256: null
+  uncommitted_diff_sha256: null
+  dependency_lock: null
+  hardware: null
+  working_directory: null
+  exact_command: null
+  theory_snapshot_sha256: null
+  dataset_manifest: null
+
+problem:
+  domain_formula: null
+  nondimensionalization: null
+  material_formula_file: null
+  spectral_variable: eta
+  relation: "eta = k^2"
+  sqrt_branch: principal
+  spectral_domain: null
+  source_poles_audit: null
+  parameter_mu: null
+  source_boundary_formula: null
+  eigenfield_joint_normalization: null
+
+discretization:
+  mesh_file: null
+  mesh_sha256: null
+  element_family: Nedelec_first_kind
+  element_order: 1
+  order_convention: "first_kind_lowest_order; record library convention explicitly"
+  edge_orientation_rule: null
+  volume_quadrature: null
+  boundary_quadrature: null
+  edge_quadrature: null
+  boundary_dimension_m: null
+  gradient_constraint: null
+  material_assembly_tolerance: null
+
+model:
+  representation: boundary_preserving_neural_galerkin
+  neuron_formula_file: null
+  activation: null
+  architecture: null
+  real_parameter_count: null
+  boundary_lifting_dimension: null
+  interior_basis_dimension: null
+  total_basis_dimensions: [null, null]
+  basis_depends_on_eta: false
+  film_inputs: [mu]
+  vsr_enabled: false
+  vsr_grammar: null
+  vsr_search_budget: null
+  vsr_candidate_archive: null
+
+training:
+  dtype: complex128
+  real_dtype: float64
+  seeds: []
+  random_libraries: []
+  optimizer: null
+  scheduler: null
+  max_steps: null
+  loss_formula_file: null
+  loss_weights: null
+  train_split: null
+  validation_split: null
+  test_split: null
+  selection_rule: null
+
+spectrum:
+  contour_definition: null
+  quadrature_rule: null
+  nodes: null
+  probe_columns: null
+  probe_seed: null
+  svd_threshold: null
+  residual_filter: null
+  matching_rule: null
+  matching_tolerance: null
+  reference_solution_manifest: null
+  reference_uncertainty: null
+  certificate_type: "none"
+  rho_grid: null
+  rho_cert: null
+
+acceptance:
+  preregistered_metrics: []
+  numerical_tolerances: null
+  failure_conditions: []
+  time_budget: null
+  memory_budget: null
+  search_cost_included: true
+
+outputs:
+  stdout: logs/stdout.log
+  stderr: logs/stderr.log
+  per_case_metrics: metrics/per_case.csv
+  summary_metrics: metrics/summary.json
+  raw_artifact_manifest: artifacts/manifest.json

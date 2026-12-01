@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "run": "E000-20261201-001",
+      "hash_validation": "passed",
+      "report_sha256": "71cf16963ccb40d4492941855ef234e8aec9d5c6cb645753564f8736503bf236"
+    },
+    {
+      "run": "E010-20261201-001",
+      "hash_validation": "passed",
+      "report_sha256": "414a23e7af492389a7a4ee38eac1ba06508d1158133c27c96b0726b91ce4b1cd"
+    },
+    {
+      "run": "E020-20261201-001",
+      "hash_validation": "passed",
+      "report_sha256": "9be53485c9fad3cd978766a797163fcd159dfaa6b3b2bbdc0cfa781c07afc197"
+    },
+    {
+      "run": "E020-20261201-002",
+      "hash_validation": "passed",
+      "report_sha256": "dbb9f0b5cc8f5b1cee6da79afabf0e7207aa8f7569691730cd67cc1b4cf5039e"
+    },
+    {
+      "run": "E020-20261201-003",
+      "hash_validation": "passed",
+      "report_sha256": "62b16d33ed762086bd571cf1d157e3dce15e1b0134c67dd09b9b2a8bda379acd"
+    }
+  ],
+  "plot_data": "pod_comparison.csv",
+  "report_generator_sha256": "2132e7ad9fb7f41a8c8b62c0b44003517c6750132b31e40a4d53d995c2843290"
+}

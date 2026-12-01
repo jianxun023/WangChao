@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "date": "2026-12-01",
+  "checked_markdown_documents": 48,
+  "completed_runs": 5,
+  "planned_groups": 5,
+  "snapshot_and_output_hashes": "passed",
+  "python_syntax": "passed",
+  "nonhistorical_document_links": "passed",
+  "math_delimiters": "passed",
+  "numerical_scope": "Fixed discrete and selected spectral point diagnostics",
+  "continuous_spectral_certification": false,
+  "neural_network_training": false,
+  "issues": []
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venvs/
+/Maxwell_Research_*.zip
+# Local Matplotlib cache created under a whitespace directory.
+/ /

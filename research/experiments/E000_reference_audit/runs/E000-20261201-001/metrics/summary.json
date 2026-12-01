@@ -1,0 +1,166 @@
+{
+  "assembly_checks_passed": true,
+  "spectral_crosschecks_passed": true,
+  "meshes": [
+    {
+      "level": 0,
+      "vertices": 8,
+      "tetrahedra": 6,
+      "edges": 19,
+      "boundary_edges": 18,
+      "interior_vertices": 0,
+      "volume": 0.9999999999999999,
+      "surface_area": 6.0,
+      "mass_quadrature_error": 1.7018670640666737e-16,
+      "boundary_quadrature_error": 1.6420419976791487e-16,
+      "edge_dof_error": 0.0,
+      "curl_gradient_defect": 8.682228855394198e-18,
+      "boundary_gradient_defect": 0.0,
+      "minimum_mass_eigenvalue": 0.03698593709619904,
+      "minimum_boundary_mass_eigenvalue": 0.3333333333333329,
+      "edge_set_matches": true,
+      "face_set_matches": true,
+      "boundary_vertices_missed_by_legacy_indexing": 6,
+      "target_transmission_root_count": 5,
+      "target_k_real": [
+        1.2625877664687082,
+        1.2625877664687088,
+        1.2649110640673524,
+        1.5250481947896006,
+        1.5250481947896013
+      ],
+      "max_target_pencil_residual": 9.563138983006576e-17,
+      "source_poles_in_target": {
+        "0": 0,
+        "1": 0
+      },
+      "source_0_max_imag_pole": -2.9825594044887307,
+      "source_1_max_imag_pole": -0.18723354740423412,
+      "elapsed_seconds": 0.12093743500008713
+    },
+    {
+      "level": 1,
+      "vertices": 27,
+      "tetrahedra": 48,
+      "edges": 98,
+      "boundary_edges": 72,
+      "interior_vertices": 1,
+      "volume": 1.0000000000000007,
+      "surface_area": 6.0,
+      "mass_quadrature_error": 2.5310668522583963e-16,
+      "boundary_quadrature_error": 1.6420419976791487e-16,
+      "edge_dof_error": 0.0,
+      "curl_gradient_defect": 5.740289768169621e-18,
+      "boundary_gradient_defect": 0.0,
+      "minimum_mass_eigenvalue": 0.0225556554362946,
+      "minimum_boundary_mass_eigenvalue": 0.3333333333333328,
+      "edge_set_matches": true,
+      "face_set_matches": true,
+      "boundary_vertices_missed_by_legacy_indexing": 25,
+      "target_transmission_root_count": 5,
+      "target_k_real": [
+        1.1826325028343678,
+        1.2260696718746722,
+        1.2260696718746742,
+        1.396922587149939,
+        1.3969225871499416
+      ],
+      "max_target_pencil_residual": 1.5276014228274587e-16,
+      "source_poles_in_target": {
+        "0": 0,
+        "1": 0
+      },
+      "source_0_max_imag_pole": -1.0619299390754618e-14,
+      "source_1_max_imag_pole": 2.8231150958040702e-16,
+      "elapsed_seconds": 0.4453750110005785
+    },
+    {
+      "level": 2,
+      "vertices": 125,
+      "tetrahedra": 384,
+      "edges": 604,
+      "boundary_edges": 288,
+      "interior_vertices": 27,
+      "volume": 0.9999999999999942,
+      "surface_area": 6.0,
+      "mass_quadrature_error": 2.5310668522583963e-16,
+      "boundary_quadrature_error": 1.6420419976791487e-16,
+      "edge_dof_error": 0.0,
+      "curl_gradient_defect": 2.2854269413653068e-18,
+      "boundary_gradient_defect": 0.0,
+      "minimum_mass_eigenvalue": 0.011187436064558139,
+      "minimum_boundary_mass_eigenvalue": 0.33333333333333237,
+      "edge_set_matches": true,
+      "face_set_matches": true,
+      "boundary_vertices_missed_by_legacy_indexing": 97,
+      "target_transmission_root_count": 5,
+      "target_k_real": [
+        1.1968648302202523,
+        1.2079139573316802,
+        1.2079139573317255,
+        1.4514569536936333,
+        1.4514569536936581
+      ],
+      "max_target_pencil_residual": 2.445548775991556e-16,
+      "source_poles_in_target": {
+        "0": 0,
+        "1": 0
+      },
+      "source_0_max_imag_pole": 7.874911432822657e-14,
+      "source_1_max_imag_pole": 1.3020493773309422e-14,
+      "elapsed_seconds": 27.27447989800021
+    }
+  ],
+  "contours": [
+    {
+      "level": 0,
+      "nodes": 64,
+      "sampled_winding": 5.0,
+      "direct_roots": 5,
+      "source_poles": 0,
+      "predicted_winding": 5
+    },
+    {
+      "level": 0,
+      "nodes": 128,
+      "sampled_winding": 5.0,
+      "direct_roots": 5,
+      "source_poles": 0,
+      "predicted_winding": 5
+    },
+    {
+      "level": 1,
+      "nodes": 64,
+      "sampled_winding": 5.0,
+      "direct_roots": 5,
+      "source_poles": 0,
+      "predicted_winding": 5
+    },
+    {
+      "level": 1,
+      "nodes": 128,
+      "sampled_winding": 5.0,
+      "direct_roots": 5,
+      "source_poles": 0,
+      "predicted_winding": 5
+    },
+    {
+      "level": 2,
+      "nodes": 64,
+      "sampled_winding": 1.0000000000000007,
+      "direct_roots": 5,
+      "source_poles": 0,
+      "predicted_winding": 5
+    },
+    {
+      "level": 2,
+      "nodes": 128,
+      "sampled_winding": 5.0,
+      "direct_roots": 5,
+      "source_poles": 0,
+      "predicted_winding": 5
+    }
+  ],
+  "total_seconds": 27.90403062400037,
+  "certification": "floating-point diagnostics only"
+}

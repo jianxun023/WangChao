@@ -1,0 +1,21 @@
+{
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "contour_nodes_per_side": [
+    16,
+    32
+  ],
+  "seed": null,
+  "dtype": "float64/complex128",
+  "implementation_tolerance": 1e-11,
+  "spectral_crosscheck_tolerance": 1e-08
+}

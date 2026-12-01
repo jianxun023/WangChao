@@ -1,0 +1,11 @@
+experiment_id,run_id,title,status,outcome,theory_ids,report_path,notes
+E000,E000-20261201-001,参考模型与文献源码审计,completed,validated_with_underresolved_contour_case,D1;D2;D3;D4;D5;D6,experiments/E000_reference_audit/runs/E000-20261201-001/report.md,三层参考谱完成；64节点相位绕数在细网格误判，128节点一致
+E010,E010-20261201-001,结构与导数实现核验,completed,structural_checks_passed,L1;L2;T2;D2;D6,experiments/E010_structure_checks/runs/E010-20261201-001/report.md,两层网格、两种色散参数；单点结构验证
+E020,E020-20261201-001,源问题降阶与稳定性,completed,baseline_completed,P1;P2;T1;T2;L4,experiments/E020_source_reduction/runs/E020-20261201-001/report.md,低维源误差保留；未进行神经训练
+E020,E020-20261201-002,源问题降阶与稳定性,completed,baseline_completed,P1;P2;T1;T2;L4;RCP1;RCP2;RCP3,experiments/E020_source_reduction/runs/E020-20261201-002/report.md,低维源误差保留；未进行神经训练；实值原对偶模式
+E020,E020-20261201-003,源问题降阶与稳定性,completed,baseline_completed,P1;P2;T1;T2;L4;RCP1;RCP2;RCP3,experiments/E020_source_reduction/runs/E020-20261201-003/report.md,低维源误差保留；未进行神经训练；复POD互易性对照
+E030,,任务神经元与字典消融,planned,not_evaluated,L6;T7;O5,,尚未运行
+E040,,固定离散算子与谱认证,planned,not_evaluated,L4;L5;T4;T5;T6,,尚未运行
+E050,,色散参数泛化与FiLM,planned,not_evaluated,L2;T1;T4,,尚未运行
+E060,,网格与空间维数联合加密,planned,not_evaluated,O1;O2;O3;O4,,尚未运行
+E070,,原文复杂系数与L形区域,planned,not_evaluated,O1;O2;O3;O4,,尚未运行

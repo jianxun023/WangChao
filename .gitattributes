@@ -1,0 +1,10 @@
+*.pdf binary
+*.mat binary
+*.npz binary
+*.png binary
+*.zip binary
+# Preserve exact generated data and historical evidence bytes.
+*.csv -text -whitespace
+*.svg -text -whitespace
+reference/matlab_3d/** -text -whitespace
+research/experiments/** -text -whitespace

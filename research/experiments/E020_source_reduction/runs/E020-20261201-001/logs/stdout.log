@@ -1,0 +1,9 @@
+{'snapshot_rank': 289, 'sample_seconds': 0.925993825999285, 'svd_seconds': 0.6760925210001005}
+{'basis': 'pod_0', 'dimension': 288, 'max_relative_error': 1.1479247834126987, 'max_rho_point': 3.984912903947597, 'validation_seconds': 1.2182775589999437}
+{'basis': 'pod_8', 'dimension': 296, 'max_relative_error': 1.1497635424781563, 'max_rho_point': 4.230258181444417, 'validation_seconds': 1.360911028999908}
+{'basis': 'pod_16', 'dimension': 304, 'max_relative_error': 1.1497635424781567, 'max_rho_point': 4.2505481734905874, 'validation_seconds': 1.293728089999604}
+{'basis': 'pod_32', 'dimension': 320, 'max_relative_error': 1.1498444768149862, 'max_rho_point': 4.496790713135402, 'validation_seconds': 1.2914830359995904}
+{'basis': 'pod_64', 'dimension': 352, 'max_relative_error': 1.1516098865175346, 'max_rho_point': 4.726291491227843, 'validation_seconds': 1.4294443870003306}
+{'basis': 'pod_128', 'dimension': 416, 'max_relative_error': 0.12833738913435314, 'max_rho_point': 0.41093533430058576, 'validation_seconds': 1.7087304979995679}
+{'basis': 'pod_256', 'dimension': 544, 'max_relative_error': 0.0028469551686726878, 'max_rho_point': 0.00043094102769477655, 'validation_seconds': 2.401711127999988}
+{'basis': 'full_constrained', 'dimension': 577, 'max_relative_error': 9.820084210522784e-15, 'max_rho_point': 9.785523447033052e-14, 'validation_seconds': 2.4873073560002013}
