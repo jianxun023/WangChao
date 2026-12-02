@@ -1,0 +1,144 @@
+{
+  "record_id": "L005",
+  "date_local": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "f7017e4eeffac4077d007061c1be7cdb5e993e11",
+  "status": "proposal_only_not_executed",
+  "sources": [
+    {
+      "id": "M01",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M01_reading.md",
+      "reading_sha256": "f68fa7d4c36ee6d48446b09efb19fbf0ca3afd44737cea765015d2356c047386",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M01_Monk_2012_journal.pdf",
+      "pdf_sha256": "9fd30dfcf9300e7cd18ed32f185bdd970fb49eb9af167c935a9e4432517aba4d"
+    },
+    {
+      "id": "M02",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M02_reading.md",
+      "reading_sha256": "c86d769cd76d8e602676b8ed7748ca67bb1e4c58a8b9e43b34377476c84ba99e",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M02_Huang_2015_journal.pdf",
+      "pdf_sha256": "e3c0207aacccaaa65b73bfbaabdcba6fe5d1db07ca11aedca386b45de8dab61f"
+    },
+    {
+      "id": "M03",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M03_reading.md",
+      "reading_sha256": "0820f427023de610b7c9f319acd74e077f59526a2737addd9f7e47b0bbed4848",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M03_Boffi_2017_1602.00675v1.pdf",
+      "pdf_sha256": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0"
+    },
+    {
+      "id": "M08",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M08_reading.md",
+      "reading_sha256": "f130d986066142c4b26bd12680b438b84c652e34287e59544d0c323ba653246f",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M08_Liang_2026_2603.29718v1.pdf",
+      "pdf_sha256": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4"
+    },
+    {
+      "id": "M09",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M09_reading.md",
+      "reading_sha256": "29bbc72d30086f3254f6ae043abc9871d997e8fc770e817022b6fe6ab7ead014",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M09_Jiang_2026_2411.15828v1.pdf",
+      "pdf_sha256": "bc2becb4d5acafe912c95a2c0fdf722833fb22d303ac428fb7896a5bfeef96aa"
+    },
+    {
+      "id": "M10",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M10_reading.md",
+      "reading_sha256": "1cf89265292b50c41ce492551b94785cb3089afc4a232676438044ffa6112336",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M10_Wang_2026_2610.34804v1.pdf",
+      "pdf_sha256": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9"
+    },
+    {
+      "id": "M11",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M11_reading.md",
+      "reading_sha256": "1e7facf3b026fa3acb9a22b4cda82027b79852305a9188f0e115f9a252f05d7f",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M11_Boffi_2019_1804.02377v1.pdf",
+      "pdf_sha256": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47"
+    },
+    {
+      "id": "M12",
+      "reading_path": "research/library/01_maxwell_3d_eigenpairs/M12_reading.md",
+      "reading_sha256": "3d01fdda7a36b04d77202fbfba0393b931e9006ddf6f28e0f3e46be82d1dd77a",
+      "pdf_path": "research/library/01_maxwell_3d_eigenpairs/M12_Wang_2024_doi_10.1051_m2an_2024033.pdf",
+      "pdf_sha256": "dbec39f103df1f155896d55d25f3bc55edeb3a3140538fdc69c5cb631e5242ed"
+    },
+    {
+      "id": "T11",
+      "reading_path": "research/library/02_transferable_methods/T11_reading.md",
+      "reading_sha256": "3cf8c28564e78ac1b1f50964a79520695ac32d2941580e0db348cf9448a32c32",
+      "pdf_path": "research/library/02_transferable_methods/T11_Baharlouei_2025_2410.15089v2.pdf",
+      "pdf_sha256": "eb4c04a4b157f1d1b67245a27aced6f00826d4e0fdd4339ccc72dd91f0912466"
+    },
+    {
+      "id": "T12",
+      "reading_path": "research/library/02_transferable_methods/T12_reading.md",
+      "reading_sha256": "355ff1778d91fb7623b9b14ae1c82a09ca6287ac50605c554f49a7f0757719e9",
+      "pdf_path": "research/library/02_transferable_methods/T12_Mao_2025_2509.03622v1.pdf",
+      "pdf_sha256": "78a7fc3eec0b85a5fcb97892e264b21d8e2fef572fe846d37d8ae86d4157e1d0"
+    },
+    {
+      "id": "T13",
+      "reading_path": "research/library/02_transferable_methods/T13_reading.md",
+      "reading_sha256": "d75281f27911238cd518753490062bfb2dd4a3a677b7c9d1f1df4ddbd2036294",
+      "pdf_path": "research/library/02_transferable_methods/T13_Taylor_2025_2305.09578v1.pdf",
+      "pdf_sha256": "61fbb4cd0e5b53469360bf55b21383d51662fa7da2de8ad199cdf5f73fb831f9"
+    },
+    {
+      "id": "T19",
+      "reading_path": "research/library/02_transferable_methods/T19_reading.md",
+      "reading_sha256": "b4f6b82bdb4f0c79192b7b1e1761b62239b44b5f8dae3d77d2d2b8452347c29d",
+      "pdf_path": "research/library/02_transferable_methods/T19_Yuan_2026_2506.09309v3.pdf",
+      "pdf_sha256": "8ffbd2044a801edd8299c31639692a6971d20e4a9ab4ae5f13475cb999495491"
+    },
+    {
+      "id": "T20",
+      "reading_path": "research/library/02_transferable_methods/T20_reading.md",
+      "reading_sha256": "0e463a2d7f459e615c62f6d1f0d107fe2dbaea02ab0e7a1ca27e00b1af1d6f7e",
+      "pdf_path": "research/library/02_transferable_methods/T20_Li_2026_2512.20058v2.pdf",
+      "pdf_sha256": "65f92ef6a111a899e564a858e38eed70a8979c30f6f0a2196c4b8bf2826fc855"
+    },
+    {
+      "id": "T21",
+      "reading_path": "research/library/02_transferable_methods/T21_reading.md",
+      "reading_sha256": "7ecbf3a86efa845c2e0e73e6393313aea7cba4bdc266609c0add64746153b23b",
+      "pdf_path": "research/library/02_transferable_methods/T21_Kang_2026_2611.02337v1.pdf",
+      "pdf_sha256": "04834bd46263a51420e76563233ee30e7493e06128d8aaa17b671e691bbb2b46"
+    },
+    {
+      "id": "T22",
+      "reading_path": "research/library/02_transferable_methods/T22_reading.md",
+      "reading_sha256": "cd4a0e3ef00dc7347393f1a411f7ffdc3fe6ea7632c06a916d22e9d2c4ec2ef7",
+      "pdf_path": "research/library/02_transferable_methods/T22_Guo_2026_2605.09700v1.pdf",
+      "pdf_sha256": "97aedad31e92b52d81b7d1ff74fb42b07e6b948206cbf58b4f8583c09bce0846"
+    },
+    {
+      "id": "T23",
+      "reading_path": "research/library/02_transferable_methods/T23_reading.md",
+      "reading_sha256": "67c8ff93294ac148afa01bb72ac5ea3b71f237d9321bdae43f5325b434903860",
+      "pdf_path": "research/library/02_transferable_methods/T23_Fan_2026_2405.02369v2.pdf",
+      "pdf_sha256": "0a8ba4274402821fe0e47138195b53401db9e6b603abb13b1a84d9b186dcb1dd"
+    }
+  ],
+  "documents": [
+    {
+      "path": "research/literature/L005_feasible_direction/README.md",
+      "sha256": "6c60879274ad3193eb69cc1263a46a37ecc51d83ddc627fb871ef58f135f423b"
+    },
+    {
+      "path": "research/literature/L005_feasible_direction/theory.md",
+      "sha256": "0d4c246d53779a54f154211f2905a2f0c0986a91df97e365dd4197528cde5bc9"
+    }
+  ],
+  "checks": {
+    "local_markdown_links_checked": 108,
+    "broken_links": [],
+    "historical_runs_unchanged": 109,
+    "E043": "planned / not_executed",
+    "source_code_and_library_unchanged": true,
+    "git_diff_check": "passed"
+  },
+  "theory_status": {
+    "L5-A/B/C": "Standard conditional finite-dimensional proofs; not claimed novel.",
+    "O-L5-1/2/3/4": "Open research goals; no new numerical validation."
+  },
+  "review_scope": "Proposal reviewed against existing reading notes and code; not an exhaustive new literature search or external mathematical peer review."
+}

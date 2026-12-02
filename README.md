@@ -1,5 +1,7 @@
 # 三维 Maxwell 传输特征值研究
 
+2026-12-03：[可研创新主线L005](research/literature/L005_feasible_direction/README.md)将方向收窄到根簇与双电场误差驱动的局部神经校正，先建立无网络稀疏基线并检验局部校正潜力，再训练；[理论附件](research/literature/L005_feasible_direction/theory.md)给出标准原/对偶残差恒等式及待证边界。这是方案建议，未新增实验。
+
 最新交付：[31篇文献的逐篇全文阅读总结（L004）](research/library/READING_SUMMARIES.md)。每篇独立保存为Markdown，写明研究目的、内容、方案、过程、数值实验与结论，并整理公式、定理条件、输入输出和适用局限；另2篇缺失全文已明确标记。全文阅读不等于全部证明已经独立审计，本次没有新增数值运行。
 
 已建立[两类文献库](research/library/README.md)：33条记录，31份PDF已放入仓库；另有[2篇待补全文及已核验DOI](research/library/DOWNLOAD_REQUESTS.md)。[第一类](research/library/01_maxwell_3d_eigenpairs/README.md)区分三维数值计算、直接相关理论和待核验候选；[第二类](research/library/02_transferable_methods/README.md)整理可迁移的混合方法、神经元及相关理论。每篇都有版本、来源、三维/电场证据和阅读范围。

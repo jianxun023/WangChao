@@ -2,6 +2,8 @@
 
 版本 v0.8，更新日期 2026-12-02，时区 Asia/Shanghai。
 
+2026-12-03新增[L005可研方案](literature/L005_feasible_direction/README.md)：研究根簇与双电场误差驱动的局部神经校正及内外层精度分配，先保留完整边元方程。现有稠密求解环节须先建立稀疏强基线；先做E043诊断与非神经局部校正试验，再决定训练。[理论附件](literature/L005_feasible_direction/theory.md)区分标准代数证明与待证谱/场结果。数值版本仍v0.8、109次运行，E043未执行。
+
 最新交付为[L004逐篇全文阅读总结](library/READING_SUMMARIES.md)：31份PDF共796页，每篇对应一份中文Markdown，按研究目的、内容、方案、过程、数值实验、结论展开；另2篇尚缺全文，单列待阅读记录。总结含公式、定理条件和证明思路、原文实验数据、适用边界及阅读疑点。没有完成全部证明的独立审计，也没有新增数值运行。
 
 [L003建立的文献库](library/README.md)现为v1.2：33条记录、31份实际PDF、2篇待补全文。[待下载DOI清单](library/DOWNLOAD_REQUESTS.md)、[CSV目录](library/catalog.csv)和[BibTeX](library/references.bib)可直接使用。分两类保存，第一类的三维数值、直接理论与候选分开，第二类不宣称全领域从未应用。

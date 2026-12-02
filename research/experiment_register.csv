@@ -112,4 +112,4 @@ E040,,固定离散算子与谱认证,planned,not_evaluated,L4;L5;T4;T5;T6,,尚�
 E050,,色散参数泛化与FiLM,planned,not_evaluated,L2;T1;T4,,尚未运行
 E060,,网格与空间维数联合加密,planned,not_evaluated,O1;O2;O3;O4,,尚未运行
 E070,,原文复杂系数与L形区域,planned,not_evaluated,O1;O2;O3;O4,,尚未运行
-E043,,检查根簇的误差方向与局部敏感性,planned,not_executed,T6;N15;待补簇扰动假设与证明,experiments/E043_root_sensitivity/plan.md,仅后续方向；执行前冻结完整理论和数值协议；已知根作开发数据；L001文献初查见literature/2026-12-02/README.md；未新增运行；L002选型见literature/L002_frontier_and_direction/README.md；L003全文库见library/README.md，未新增运行；L003-R1补齐3份用户PDF，未新增运行；L004完成31篇全文阅读总结，另2篇待补，见library/READING_SUMMARIES.md；仍未执行
+E043,,检查根簇的误差方向与局部敏感性,planned,not_executed,T6;N15;待补簇扰动假设与证明,experiments/E043_root_sensitivity/plan.md,仅后续方向；执行前冻结完整理论和数值协议；已知根作开发数据；L001文献初查见literature/2026-12-02/README.md；未新增运行；L002选型见literature/L002_frontier_and_direction/README.md；L003全文库见library/README.md，未新增运行；L003-R1补齐3份用户PDF，未新增运行；L004完成31篇全文阅读总结，另2篇待补，见library/READING_SUMMARIES.md；仍未执行；L005可研见literature/L005_feasible_direction/README.md，未冻结新协议或新增运行
