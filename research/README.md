@@ -2,6 +2,8 @@
 
 版本 v0.8，更新日期 2026-12-02，时区 Asia/Shanghai。
 
+最新交付为[L003文献库](library/README.md)：33条记录、28份实际PDF、5篇待补全文。[待下载DOI清单](library/DOWNLOAD_REQUESTS.md)、[CSV目录](library/catalog.csv)和[BibTeX](library/references.bib)可直接使用。分两类保存，第一类的三维数值、直接理论与候选分开，第二类不宣称全领域从未应用。未新增实验。
+
 最新方向分析见[L002报告](literature/L002_frontier_and_direction/README.md)：17篇原文重点章节核读后，推荐研究三维色散传输根簇与双场目标相关的神经局部校正，先保留完整有限元离散，再考虑局部富集。[证据](literature/L002_frontier_and_direction/evidence.md)与[理论附件](literature/L002_frontier_and_direction/theory.md)分开保存。L002是方案建议，尚未实现，不新增实验或改变v0.8数值结论。
 
 同日新增文献初查 L001：[通俗说明](literature/2026-12-02/plain_summary.md)、[完整定位报告](literature/2026-12-02/README.md)、[文献卡片](literature/2026-12-02/evidence_notes.md)和[数学说明](literature/2026-12-02/mathematical_notes.md)。降阶和神经基加物理求解已有直接先例；潜在贡献需要落实到本问题的谱、两场和可计算误差保证。初查不代替完整数据库查新，未新增数值运行或更新数值版本。
@@ -35,7 +37,7 @@
 
 工程位置说明
 
-- 当前工作目录为 /workspace/publish/WangChao，本次方向分析分支为 research/spectral-correction-plan-20261202，基于L001提交4317f64；L001基于第七轮提交f3aae6b；第七轮数值工作起点为精编报告提交 8751b31。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
+- 当前工作目录为 /workspace/publish/WangChao，本次文献库分支为 research/literature-library-20261202，基于L002提交4367c3d；L001基于第七轮提交f3aae6b；第七轮数值工作起点为精编报告提交 8751b31。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
 - 参考 MATLAB 程序原样保存在 reference/，独立 Python 实现在 src/maxwell_research/，运行入口在 scripts/。
 - 核对用源代码来自此前的只读检出，其提交为 2d379f1c3981e17f0f01eebacc472bf0c9878a31。原始 3D.zip、解压文件、网格和哈希已保存。
 - 本档案随附两篇本次直接使用的 PDF。来源信息见 references/source_manifest.json。

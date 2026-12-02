@@ -1,0 +1,42 @@
+{
+  "audit_id": "L003",
+  "date_local": "2026-12-02T16:12:27+08:00",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "4367c3d8a4796e1898e891577c0888f9d0456900",
+  "status": "passed",
+  "checks": {
+    "catalog_records_unique": 33,
+    "csv_catalog_consistent": true,
+    "bib_entries_and_dois_consistent": 33,
+    "pdf_integrity": {
+      "files": 28,
+      "unique_sha256": 28,
+      "all_parse_with_pdfinfo": true,
+      "all_have_extractable_first_pages": true,
+      "bytes_total": 129836613,
+      "largest_bytes": 33731367,
+      "original_bytes_preserved": true
+    },
+    "counts": {
+      "records": 33,
+      "pdfs": 28,
+      "needs_pdf": 5,
+      "category1_pdfs": 8,
+      "category1_confirmed_numerical_pdfs": 6,
+      "category1_direct_theory_pdfs": 2,
+      "category1_candidates_without_pdf": 4,
+      "category2_pdfs": 20,
+      "category2_without_pdf": 1
+    },
+    "beyn_correct_journal_doi": true,
+    "missing_pdf_dois_listed": 5,
+    "local_markdown_links_checked": 198,
+    "historical_runs_unchanged": 109,
+    "E043_status": "planned / not_executed",
+    "historical_reports_experiments_originals_and_code_unchanged": true,
+    "git_diff_check": "passed"
+  },
+  "warnings": [],
+  "review_scope": "Automated file/catalog/link integrity and historical-state checks; agent-assisted classification review. Not independent theorem verification, numerical reproduction, or exhaustive novelty review.",
+  "classification_review_changes": "Moved Boffi–Gastaldi and Wang–Cui–Sun from transferable-methods to direct 3D Maxwell theory; missing-PDF records remain provisional."
+}

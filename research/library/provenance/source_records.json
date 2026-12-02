@@ -1,0 +1,1943 @@
+{
+  "note": "Original curated records before library paths assigned; temporary-cache paths are provenance labels, not download links. Use catalog.json for archived PDFs. Final classification revisions are recorded in curation_revisions; catalog.json is authoritative.",
+  "records": [
+    {
+      "id": "FEM_MonkSun2012",
+      "title": "Finite Element Methods for Maxwell's Transmission Eigenvalues",
+      "authors": [
+        "Peter Monk",
+        "Jiguang Sun"
+      ],
+      "year": 2012,
+      "doi": "10.1137/110839990",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "34",
+      "pages": "B247-B264",
+      "metadata_source": "temporary-cache/MonkSun2012_crossref.json",
+      "category": 1,
+      "category_confirmed": false,
+      "arxiv_version": null,
+      "problem_type": "Maxwell transmission eigenvalues, material frequency independence to verify in full text",
+      "three_d_status": "3D ball benchmark stated in publisher abstract; full text unavailable",
+      "field_status": "electric eigenfield calculation and reporting not independently verified",
+      "evidence_pages": [],
+      "classification_reason": "第一类候选：出版商摘要有 Maxwell 传输谱、边元和球体基准；未读全文，不能计为已核验三维谱场计算论文。",
+      "read_scope": "Crossref publisher abstract/metadata only; arXiv search and publisher PDF attempt unsuccessful",
+      "pdf_path": null,
+      "source_url": "https://doi.org/10.1137/110839990",
+      "source_version": null,
+      "retrieval_method": "publisher_download_failed",
+      "classification_status": "pending_full_text",
+      "attempts": [
+        {
+          "key": "MonkSun2012",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/110839990",
+          "accessed": "2026-12-02T07:50:56.847170+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "classification_note": "第一类候选，全文尚不可得，未计入confirmed",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "FEM_Huang2015",
+      "title": "A Robust Numerical Algorithm for Computing Maxwell's Transmission Eigenvalue Problems",
+      "authors": [
+        "Tsung-Ming Huang",
+        "Wei-Qiang Huang",
+        "Wen-Wei Lin"
+      ],
+      "year": 2015,
+      "doi": "10.1137/15m1018927",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "37",
+      "pages": "A2403-A2423",
+      "metadata_source": "temporary-cache/Huang2015_crossref.json",
+      "category": 1,
+      "category_confirmed": false,
+      "arxiv_version": null,
+      "problem_type": "3D Maxwell transmission eigenvalues",
+      "three_d_status": "explicit in publisher abstract; full text unavailable",
+      "field_status": "field outputs/accuracy not independently verified",
+      "evidence_pages": [],
+      "classification_reason": "第一类候选：出版商摘要明确三维传输谱、大型二次特征值问题和 block iterative eigensolver；场结果待全文核验。",
+      "read_scope": "Crossref publisher abstract/metadata only; publisher PDF tunnel403",
+      "pdf_path": null,
+      "source_url": "https://doi.org/10.1137/15m1018927",
+      "source_version": null,
+      "retrieval_method": "publisher_download_failed",
+      "classification_status": "pending_full_text",
+      "attempts": [
+        {
+          "key": "Huang2015",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/15M1018927",
+          "accessed": "2026-12-02T07:50:56.848273+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "classification_note": "第一类候选，全文尚不可得，未计入confirmed",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "FEM_BoffiPosteriori",
+      "title": "Residual-based a posteriori error estimation for the Maxwell’s eigenvalue problem",
+      "authors": [
+        "Daniele Boffi",
+        "Lucia Gastaldi",
+        "Rodolfo Rodríguez",
+        "Ivana Šebestová"
+      ],
+      "year": 2017,
+      "doi": "10.1093/imanum/drw066",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "IMA Journal of Numerical Analysis",
+      "volume": null,
+      "pages": "drw066",
+      "metadata_source": "temporary-cache/BoffiPosteriori_crossref.json",
+      "category": 1,
+      "category_confirmed": true,
+      "arxiv_version": "1602.00675v1",
+      "preprint_year": 2016,
+      "problem_type": "3D PEC Maxwell cavity eigenproblem; not transmission",
+      "three_d_status": "verified 3D Fichera domain and tetrahedral numerical test",
+      "field_status": "edge-element eigenfunction u_h explicitly computed and its normal-jump residual used for adaptation; numerical eigenvalue/error curves reported, no electric-field component visualization verified",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            4,
+            7
+          ],
+          "finding": "Primal and discrete Maxwell eigenpair formulations"
+        },
+        {
+          "pdf_pages": [
+            16,
+            17,
+            18
+          ],
+          "finding": "Section5 solves eigenpair using edge elements/eigs, explicit3D Fichera domain, indicator built from computed eigenfunction jumps"
+        }
+      ],
+      "classification_reason": "第一类已核验（腔体）：实际三维特征对计算，电场通过边元特征向量与后验指标使用；不声称论文展示双场或电场分量误差图。",
+      "read_scope": "PDF setup,posteriori statements,numerical test; IMA journal DOI verified separately; do not merge with different JSC2019 paper",
+      "pdf_path": "temporary-cache/BoffiPosteriori.pdf",
+      "source_url": "https://arxiv.org/pdf/1602.00675",
+      "source_version": "arXiv preprint 1602.00675v1",
+      "retrieval_method": "reused_successful_prior_download",
+      "retrieval_log": {
+        "id": "1602.00675",
+        "url": "https://arxiv.org/pdf/1602.00675",
+        "status": 200,
+        "accessed": "2026-12-02T04:19:52.054192+00:00",
+        "sha256": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0",
+        "bytes": 287566
+      },
+      "pdf_sha256": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0",
+      "pdf_bytes": 287566,
+      "classification_note": "区分传输谱与标准腔体；field_status说明实际电场证据层级",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "FEM_LiangXu2023",
+      "title": "A Two-Level Preconditioned Helmholtz Subspace Iterative Method for Maxwell Eigenvalue Problems",
+      "authors": [
+        "Qigang Liang",
+        "Xuejun Xu"
+      ],
+      "year": 2023,
+      "doi": "10.1137/21m1392012",
+      "doi_status": "verified_crossref_publisher_abstract_and_metadata",
+      "journal": "SIAM Journal on Numerical Analysis",
+      "volume": "61",
+      "pages": "642–674",
+      "metadata_source": "temporary-cache/cluster_crossref.json",
+      "category": 1,
+      "category_confirmed": false,
+      "arxiv_version": null,
+      "problem_type": "Maxwell cavity eigenproblem, simple/multiple/clustered modes; not transmission",
+      "three_d_status": "not independently verified from full paper",
+      "field_status": "publisher abstract discusses eigenpairs; numerical field evidence unverified",
+      "evidence_pages": [],
+      "classification_reason": "第一类候选：已核验摘要的边元 Maxwell 根簇算法，但未取到全文，不能将题名/摘要替代三维场实验核验。",
+      "read_scope": "Crossref publisher abstract and reference in2603.29718; no full text",
+      "pdf_path": null,
+      "source_url": "https://doi.org/10.1137/21m1392012",
+      "source_version": null,
+      "retrieval_method": "publisher_download_failed",
+      "classification_status": "pending_full_text",
+      "attempts": [
+        {
+          "key": "LiangXu2023",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/21M1392012",
+          "accessed": "2026-12-02T07:50:56.877534+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "classification_note": "第一类候选，全文尚不可得，未计入confirmed",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "FEM_Liu2025",
+      "title": "A mixed finite element scheme for three-dimensional Maxwell’s transmission eigenvalue problems",
+      "authors": [
+        "Qing Liu",
+        "Tiexiang Li",
+        "Wen-Wei Lin",
+        "Shuo Zhang"
+      ],
+      "year": 2025,
+      "doi": "10.1088/1361-6420/adc597",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "Inverse Problems",
+      "volume": "41",
+      "pages": "045012",
+      "metadata_source": "temporary-cache/Liu2025_crossref.json",
+      "category": 1,
+      "category_confirmed": false,
+      "arxiv_version": null,
+      "problem_type": "3D Maxwell transmission eigenvalues",
+      "three_d_status": "explicit in publisher abstract; full text unavailable",
+      "field_status": "paired electric-field computation/reporting not independently verified",
+      "evidence_pages": [],
+      "classification_reason": "第一类候选：摘要确认三维混合有限元、稀疏广义特征值与 block Jacobi–Davidson；本文场证据未读到。",
+      "read_scope": "Crossref publisher abstract/metadata only; publisher PDF tunnel403",
+      "pdf_path": null,
+      "source_url": "https://doi.org/10.1088/1361-6420/adc597",
+      "source_version": null,
+      "retrieval_method": "publisher_download_failed",
+      "classification_status": "pending_full_text",
+      "attempts": [
+        {
+          "key": "Liu2025",
+          "url": "https://iopscience.iop.org/article/10.1088/1361-6420/adc597/pdf",
+          "accessed": "2026-12-02T07:50:56.872518+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "classification_note": "第一类候选，全文尚不可得，未计入confirmed",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "FEM_Han2026",
+      "title": "A Finite Element Method for Maxwell’s Transmission Eigenvalue Problem in Anisotropic Media",
+      "authors": [
+        "Jiayu Han"
+      ],
+      "year": 2026,
+      "doi": "10.1137/25m1741546",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "SIAM Journal on Scientific Computing",
+      "volume": "48",
+      "pages": "A1028-A1049",
+      "metadata_source": "temporary-cache/Han2026_crossref.json",
+      "category": 1,
+      "category_confirmed": true,
+      "arxiv_version": "2503.10165v1",
+      "preprint_year": 2025,
+      "problem_type": "3D anisotropic Maxwell transmission eigenvalues; frequency-independent material",
+      "three_d_status": "verified 3D unit cube and thick L-shaped numerical examples",
+      "field_status": "computed v1 and u1-v1 three Cartesian components shown, allowing paired-field reconstruction; H(curl) theoretical paired-field estimates",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "finding": "Section4 numerical verification, Tables1–4, unit cube/thick-L tetrahedral meshes"
+        },
+        {
+          "pdf_pages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "finding": "Text explicitly describes computed v1 and u1-v1; Figures1–3 show three components"
+        },
+        {
+          "pdf_pages": [
+            13
+          ],
+          "finding": "Theorem3.3 eigenvalue and paired-field error estimates"
+        }
+      ],
+      "classification_reason": "第一类已核验：本篇确实展示三维传输特征值与电场分量；附PDF为2025预印本，DOI对应2026期刊版本，版本不可混同。",
+      "read_scope": "PDF selected full-text sections: mathematical problem,Theorems3.2–3.3,Section4 and figure captions; proofs not independently rederived",
+      "pdf_path": "temporary-cache/Han2026.pdf",
+      "source_url": "https://arxiv.org/pdf/2503.10165",
+      "source_version": "arXiv preprint 2503.10165v1",
+      "retrieval_method": "reused_successful_prior_download",
+      "retrieval_log": {
+        "id": "2503.10165",
+        "url": "https://arxiv.org/pdf/2503.10165",
+        "status": 200,
+        "accessed": "2026-12-02T04:19:52.411497+00:00",
+        "sha256": "3291645f84cb065c045c201f370a3e5330b6a104b43cff7bef9e20b4fefb30d0",
+        "bytes": 2576618
+      },
+      "pdf_sha256": "3291645f84cb065c045c201f370a3e5330b6a104b43cff7bef9e20b4fefb30d0",
+      "pdf_bytes": 2576618,
+      "classification_note": "区分传输谱与标准腔体；field_status说明实际电场证据层级",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "title": "A Weyl-type law for surface-localized eigenfunctions of the Maxwell transmission problem",
+      "authors": [
+        "Yan Jiang",
+        "Hongyu Liu",
+        "Kai Zhang",
+        "Haoran Zheng"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2608.18872",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2608.18872",
+      "doi_status": "arXiv页面预印本DOI已核验；期刊DOI未核验",
+      "journal": null,
+      "pdf_path": "temporary-cache/2608.18872.pdf",
+      "arxiv_version": "2608.18872v1",
+      "source_url": "https://arxiv.org/pdf/2608.18872v1",
+      "category": 1,
+      "category_confirmed": true,
+      "subtype": "有限元数值支持与传输谱理论",
+      "problem_type": "Maxwell传输特征值及表面局域化电场",
+      "three_d_status": "§6明确三维球体、立方体和kite形区域",
+      "field_status": "§6使用边元和MATLAB稀疏特征值求解；Figure1展示特征电场E1分量",
+      "evidence_pages": "PDF pp20–23，§6，Figure1",
+      "classification_reason": "有实际三维边元特征值和电场分量计算；严格Weyl律仅球形常系数，其他几何为定性数值证据，无网格收敛证明。",
+      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "metadata_notes": [],
+      "curation_group": "root"
+    },
+    {
+      "id": "FEM_LiangXuZhang2026",
+      "title": "Adaptive Multilevel Methods for the Maxwell Eigenvalue Problem",
+      "authors": [
+        "Qigang Liang",
+        "Xuejun Xu",
+        "Qingquan Zhang"
+      ],
+      "year": 2026,
+      "doi": null,
+      "doi_status": "journal_DOI_not_independently_identified; available_arXiv_version",
+      "journal": null,
+      "category": 1,
+      "category_confirmed": true,
+      "arxiv_version": "2603.29718v1",
+      "problem_type": "3D PEC Maxwell cavity eigenproblem, mostly simple principal mode; not transmission",
+      "three_d_status": "verified 3D Fichera, multiply-connected and crack domains",
+      "field_status": "Algorithm1 computes eigenvector/electric-field coefficients; Section5 evaluates field residual/jump estimator and eigenvalue; field component visualization not verified",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            1,
+            4,
+            8,
+            9
+          ],
+          "finding": "3D Maxwell cavity equations, principal-eigenvalue assumption,Algorithm1,Theorem4.1"
+        },
+        {
+          "pdf_pages": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "finding": "Section5 explicit3D domains, eigenpair-dependent indicators, iteration/DoF/eigenvalue tables"
+        }
+      ],
+      "classification_reason": "第一类已核验（腔体）：已有三维特征对计算和电场相关残差；不能当成三维色散双场传输谱实验。",
+      "read_scope": "PDF abstract,setup,algorithm,Theorem4.1,Section5; no independent proof reproduction",
+      "pdf_path": "temporary-cache/LiangXuZhang2026.pdf",
+      "source_url": "https://arxiv.org/pdf/2603.29718",
+      "source_version": "arXiv preprint 2603.29718v1",
+      "retrieval_method": "reused_successful_prior_download",
+      "retrieval_log": {
+        "id": "2603.29718",
+        "url": "https://arxiv.org/pdf/2603.29718",
+        "status": 200,
+        "accessed": "2026-12-02T04:19:51.967080+00:00",
+        "sha256": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4",
+        "bytes": 665256
+      },
+      "pdf_sha256": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4",
+      "pdf_bytes": 665256,
+      "classification_note": "区分传输谱与标准腔体；field_status说明实际电场证据层级",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "2411.15828",
+      "title": "FieldTNN-based machine learning method for Maxwell eigenvalue problems",
+      "authors": [
+        "Jiantao Jiang",
+        "Yanli Wang",
+        "Yifan Wang",
+        "Hehu Xie"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.jcp.2025.114605",
+      "doi_status": "期刊 DOI 已通过 Crossref 题名与作者核验",
+      "doi_type": "journal",
+      "journal_doi": "10.1016/j.jcp.2025.114605",
+      "arxiv_doi": "10.48550/arXiv.2411.15828",
+      "journal": "Journal of Computational Physics, 549, 114605",
+      "journal_year": 2026,
+      "pdf_year": 2024,
+      "pdf_path": "temporary-cache/2411.15828.pdf",
+      "pdf_sha256": "bc2becb4d5acafe912c95a2c0fdf722833fb22d303ac428fb7896a5bfeef96aa",
+      "pdf_bytes": 8117317,
+      "source_url": "https://arxiv.org/pdf/2411.15828",
+      "version_pinned_url": "https://arxiv.org/pdf/2411.15828v1",
+      "arxiv_url": "https://arxiv.org/abs/2411.15828",
+      "arxiv_version": "2411.15828v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            3,
+            4
+          ],
+          "location": "§2，PEC 约束、散度条件与变分本征问题"
+        },
+        {
+          "pages": [
+            14,
+            15,
+            16
+          ],
+          "location": "§5.2–5.3，散度筛选及多特征对算法"
+        },
+        {
+          "pages": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "location": "§6.4–6.5；Tables 6.7/6.9：三维特征值和对应向量场散度"
+        }
+      ],
+      "classification_reason": "同时满足神经方法、三维 Maxwell 本征问题、实际三维特征对计算及电场诊断，故列第1类；不等于已解决双场色散传输特征值。",
+      "problem_type": "三维无损 PEC 腔体 Maxwell 单电场本征问题；非双场传输谱。",
+      "three_d_status": "§6.4 单位立方体、§6.5 三维 L 形腔体均有实际数值实验。",
+      "field_status": "网络求向量特征电场 E，Tables 6.7/6.9 对相应 E 报告散度诊断。所收版本未给这两个三维算例的完整电场图或 H(curl) 场误差表；二维场图不能当作三维证据。",
+      "read_scope": "全文 PDF 已获取；重点读§2、§5.2–5.3、§6.4–6.5与结论；未独立复现实验或全面核验证明。",
+      "category": 1,
+      "subtype": "3D Maxwell PEC cavity eigenpairs; neural Galerkin tensor basis",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "所收 PDF 为 arXiv v1，2024-11-24，稿内日期2024-11-26；期刊为2026-03，不能按 DOI 字符串写2025。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "id": "FEM_Wang2026Dispersive",
+      "title": "Numerical Approximation of Maxwell Transmission Eigenvalue Problem in Dispersive Media via Holomorphic Operator Function",
+      "authors": [
+        "Chao Wang"
+      ],
+      "year": 2026,
+      "doi": null,
+      "doi_status": "journal_DOI_not_independently_identified; available_arXiv_version",
+      "journal": null,
+      "category": 1,
+      "category_confirmed": true,
+      "arxiv_version": "2610.34804v1",
+      "problem_type": "3D dispersive/nonlinear Maxwell transmission eigenvalues and paired electric eigenfields",
+      "three_d_status": "verified3D unit cube and L-shaped domain examples",
+      "field_status": "both fields u_h,v_h computed; joint L2/H(curl) errors and component-wise field figures",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "finding": "Target coupled electric-field equations and dispersive material"
+        },
+        {
+          "pdf_pages": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "finding": "Tables3–4 eigenvalues and paired-field errors; Figures1–4 component-wise eigenfunction pairs"
+        }
+      ],
+      "classification_reason": "第一类已核验（传输谱）：与用户目标文章对应的公开预印本，具有三维谱及双场数值证据。",
+      "read_scope": "PDF intro,Theorem4.7,numerical tables/figure captions and conclusion; uploaded file not assumed byte-identical",
+      "pdf_path": "temporary-cache/Wang2026Dispersive.pdf",
+      "source_url": "https://arxiv.org/pdf/2610.34804",
+      "source_version": "arXiv preprint 2610.34804v1",
+      "retrieval_method": "reused_successful_prior_download",
+      "retrieval_log": {
+        "id": "2610.34804",
+        "url": "https://arxiv.org/pdf/2610.34804",
+        "status": 200,
+        "accessed": "2026-12-02T04:19:52.453207+00:00",
+        "sha256": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9",
+        "bytes": 1862885
+      },
+      "pdf_sha256": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9",
+      "pdf_bytes": 1862885,
+      "classification_note": "区分传输谱与标准腔体；field_status说明实际电场证据层级",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "title": "An integral method for solving nonlinear eigenvalue problems",
+      "authors": [
+        "Wolf-Jürgen Beyn"
+      ],
+      "year": 2012,
+      "doi": "10.1016/j.laa.2011.03.030",
+      "doi_type": "journal",
+      "journal_doi": "10.1016/j.laa.2011.03.030",
+      "arxiv_doi": "10.48550/arXiv.1003.1580",
+      "doi_status": "Crossref题名与作者核验（期刊）及arXiv页面核验（预印本）",
+      "journal": "Linear Algebra and its Applications 436 (2012), 3839–3863",
+      "pdf_path": "temporary-cache/1003.1580.pdf",
+      "arxiv_version": "1003.1580v1",
+      "source_url": "https://arxiv.org/pdf/1003.1580v1",
+      "category": 2,
+      "category_confirmed": true,
+      "subtype": "非线性谱轮廓求解基础（非神经混合）",
+      "problem_type": "全纯非线性矩阵特征值与特征向量",
+      "three_d_status": "未据本篇核验三维Maxwell传输双场数值",
+      "field_status": "一般特征向量，不是目标三维电场验证",
+      "evidence_pages": "摘要及方法框架；正文未逐条证明复核",
+      "classification_reason": "可借鉴轮廓积分、谱提取与根数相关算法，是神经/有限元方案的数值基础，本篇不是NN+FEM新方法。",
+      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "metadata_notes": [
+        "PDF arXiv页眉为v1 2010-03-08、稿内日期2018-10-22，两者按原样记录。",
+        "arXiv页面还出现10.1007/s10543-011-0341-5；Crossref查得该DOI对应Kruse另一篇文章，已拒绝使用；采用Crossref题名+作者匹配的LAA DOI。"
+      ],
+      "curation_group": "root"
+    },
+    {
+      "id": "transfer_Hesthaven2018",
+      "title": "Non-intrusive reduced order modeling of nonlinear problems using neural networks",
+      "authors": [
+        "J. S. Hesthaven",
+        "S. Ubbiali"
+      ],
+      "year": 2018,
+      "year_basis": "Crossref期刊发表年份",
+      "doi": "10.1016/j.jcp.2018.02.037",
+      "doi_kind": "journal",
+      "doi_status": "Crossref精确条目已核对题名、作者和年份；公开EPFL全文链接在本环境返回域名403，未取得PDF。",
+      "journal_doi": "10.1016/j.jcp.2018.02.037",
+      "arxiv_doi": null,
+      "pdf_path": null,
+      "text_path": null,
+      "source_url": "https://doi.org/10.1016/j.jcp.2018.02.037",
+      "metadata_url": "https://api.crossref.org/works/10.1016/j.jcp.2018.02.037",
+      "metadata_path": "temporary-cache/crossref_hesthaven.json",
+      "crossref_metadata_path": "temporary-cache/crossref_hesthaven.json",
+      "arxiv_version": null,
+      "arxiv_version_date": null,
+      "evidence_pages": [],
+      "classification_reason": "仅将已核验题名与出版元数据作为神经降阶背景入口，全文未取得，分类不代表核验了其全部应用对象。",
+      "problem_type": "非侵入神经降阶；具体全文范围待读",
+      "three_d_status": "未取得全文，未判断",
+      "field_status": "未取得全文，未判断",
+      "read_scope": "Crossref元数据及OpenAlex公开全文位置；正文未读。",
+      "category": 2,
+      "subtype": "神经降阶背景（DOI-only）",
+      "transferable_ideas": [
+        "作为早期神经降阶相关工作入口，取得正文后再细化比较"
+      ],
+      "limits": "不得据本记录引用正文定理、具体维数或性能结论。",
+      "pdf_sha256": null,
+      "pdf_bytes": null,
+      "pdf_page_count": null,
+      "pdf_status": "unavailable_domain_restricted",
+      "attempted_pdf_url": "https://infoscience.epfl.ch/bitstreams/986c350a-98d5-4229-a4a2-aae017ac0a72/download",
+      "curation_group": "transfer"
+    },
+    {
+      "id": "FEM_BoffiAdaptive2019",
+      "title": "Adaptive Finite Element Method for the Maxwell Eigenvalue Problem",
+      "authors": [
+        "Daniele Boffi",
+        "Lucia Gastaldi"
+      ],
+      "year": 2019,
+      "doi": "10.1137/18m1179389",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "SIAM Journal on Numerical Analysis",
+      "volume": "57",
+      "pages": "478-494",
+      "metadata_source": "temporary-cache/BoffiAdaptive2019_crossref.json",
+      "category": 2,
+      "category_confirmed": true,
+      "arxiv_version": "1804.02377v1",
+      "category_subtype": "Maxwell相关有限元理论（非神经混合）",
+      "preprint_year": 2018,
+      "problem_type": "3D Maxwell cavity adaptive-FEM convergence theory",
+      "three_d_status": "3D theory explicitly stated; no numerical experiment section in inspected paper",
+      "field_status": "H(curl) eigenspace error theory; no new computational field demonstration in this paper",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "finding": "3D adaptive theory, simple-eigenvalue scope and prior numerical work cited"
+        },
+        {
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ],
+          "finding": "Theorems2/4, estimator,quasiorthogonality/contraction"
+        },
+        {
+          "pdf_pages": [
+            18
+          ],
+          "finding": "Conclusions summarise3D theoretical result, no newnumerical section"
+        }
+      ],
+      "classification_reason": "第二类理论支撑：用于建立自适应算法收敛依据；本篇未展示3D谱场数值，不意味着自适应边元未用于3D。",
+      "read_scope": "PDF introduction,section3 and selectedproof setup,conclusion; journalDOIverified in Crossref",
+      "pdf_path": "temporary-cache/BoffiAdaptive2019.pdf",
+      "source_url": "https://arxiv.org/pdf/1804.02377",
+      "source_version": "arXiv preprint 1804.02377v1",
+      "retrieval_method": "reused_successful_prior_download",
+      "retrieval_log": {
+        "id": "1804.02377",
+        "url": "https://arxiv.org/pdf/1804.02377",
+        "status": 200,
+        "accessed": "2026-12-02T04:19:52.003421+00:00",
+        "sha256": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47",
+        "bytes": 287936
+      },
+      "pdf_sha256": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47",
+      "pdf_bytes": 287936,
+      "classification_note": "不意味着该方法从未用于3D；本篇未展示3D谱场数值",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "transfer_2105.14094",
+      "title": "Galerkin Neural Networks: A Framework for Approximating Variational Equations with Error Control",
+      "authors": [
+        "Mark Ainsworth",
+        "Justin Dong"
+      ],
+      "year": 2021,
+      "year_basis": "Crossref期刊发表年份",
+      "doi": "10.1137/20m1366587",
+      "doi_kind": "journal",
+      "doi_status": "期刊 DOI 已由 Crossref 精确条目核对题名与作者；下载的是注明版本的公开 arXiv 预印本，不冒充期刊排版版。",
+      "journal_doi": "10.1137/20m1366587",
+      "arxiv_doi": "10.48550/arXiv.2105.14094",
+      "pdf_path": "temporary-cache/2105.14094v1.pdf",
+      "text_path": "temporary-cache/2105.14094v1.txt",
+      "source_url": "https://arxiv.org/pdf/2105.14094v1",
+      "metadata_url": "https://arxiv.org/abs/2105.14094",
+      "metadata_path": "temporary-cache/arxiv_2105.14094.html",
+      "crossref_metadata_path": "temporary-cache/crossref_exact_2105.14094.json",
+      "arxiv_version": "2105.14094v1",
+      "arxiv_version_date": "2021-05-28",
+      "arxiv_first_date": "2021-05-28",
+      "evidence_pages": [
+        1,
+        2,
+        3,
+        11,
+        12,
+        13,
+        15,
+        18,
+        21,
+        23
+      ],
+      "classification_reason": "正文§2建立神经校正基与Galerkin系数求解；§3明确列出一维、二维算例，因此归为可迁移的神经变分/校正方法，并非三维Maxwell特征值与电场实验证据。",
+      "problem_type": "变分源问题，函数拟合、Poisson和biharmonic算例",
+      "three_d_status": "§3（PDF第13页）明确为一维和二维；所读算例不提供三维Maxwell验证。",
+      "field_status": "求解标量函数、弦/膜/梁的位移等；所核对部分不是电磁场特征对。",
+      "read_scope": "已读摘要、§2框架与算法相关页、§3问题和代表算例；未逐条独立复核全部收敛证明。",
+      "category": 2,
+      "subtype": "神经校正基与Galerkin求解",
+      "transferable_ideas": [
+        "从剩余误差逐步学习校正基，而非一次训练一个巨大网络",
+        "用变分方程选择已有校正的线性组合",
+        "误差指示与停止准则应对应所选稳定变分问题"
+      ],
+      "limits": "主要基础框架依赖SPD/稳定变分结构；不能直接移用到非自伴、色散、双场传输谱。",
+      "pdf_sha256": "cf35e963f254c86c244ac60f964614f82e56eb10a6a208faeaba18710ee923bc",
+      "pdf_bytes": 5674745,
+      "pdf_page_count": 29,
+      "pdf_status": "downloaded_public_preprint",
+      "curation_group": "transfer"
+    },
+    {
+      "id": "1909.04275",
+      "title": "Recurrent neural networks as optimal mesh refinement strategies",
+      "authors": [
+        "Jan Bohn",
+        "Michael Feischl"
+      ],
+      "year": 2021,
+      "doi": "10.1016/j.camwa.2021.05.018",
+      "doi_status": "期刊 DOI 已通过 Crossref 题名与作者核验",
+      "doi_type": "journal",
+      "journal_doi": "10.1016/j.camwa.2021.05.018",
+      "arxiv_doi": "10.48550/arXiv.1909.04275",
+      "journal": "Computers & Mathematics with Applications, 97, 61–76",
+      "journal_year": 2021,
+      "pdf_year": 2020,
+      "pdf_path": "temporary-cache/1909.04275.pdf",
+      "pdf_sha256": "40200aecf6c8a81f6ffc3a8eaa98617f6c1b62950dcc11f7b142cd9337e43f2b",
+      "pdf_bytes": 736218,
+      "source_url": "https://arxiv.org/pdf/1909.04275",
+      "version_pinned_url": "https://arxiv.org/pdf/1909.04275v2",
+      "arxiv_url": "https://arxiv.org/abs/1909.04275",
+      "arxiv_version": "1909.04275v2",
+      "evidence_pages": [
+        {
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "location": "问题背景、solve-estimate-mark-refine及模型"
+        },
+        {
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "location": "Theorem2.3、Corollary2.5、Theorem2.8"
+        }
+      ],
+      "classification_reason": "可迁移的神经细化策略理论；本篇没有三维Maxwell特征对实证。",
+      "problem_type": "RNN近似estimate→mark步骤，二阶椭圆问题及可近似解假设下的最优细化存在性。",
+      "three_d_status": "没有三维 Maxwell 本征与电场实验。",
+      "field_status": "不计算Maxwell特征电场；主要是自适应策略的可表示性/最优性理论。",
+      "read_scope": "重点读模型、主要定理陈述和解释；没有把存在性定理当作实际训练成功保证。",
+      "category": 2,
+      "subtype": "neural adaptive FEM mesh refinement; elliptic theory",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "所收预印本v2日期2020-08-07、首页作者顺序Michael Feischl and Jan Bohn；正式元数据顺序Jan Bohn and Michael Feischl，2021-09。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "id": "transfer_2107.12146",
+      "title": "Physics-informed graph neural Galerkin networks: A unified framework for solving PDE-governed forward and inverse problems",
+      "authors": [
+        "Han Gao",
+        "Matthew J. Zahr",
+        "Jian-Xun Wang"
+      ],
+      "year": 2022,
+      "year_basis": "Crossref期刊发表年份",
+      "doi": "10.1016/j.cma.2021.114502",
+      "doi_kind": "journal",
+      "doi_status": "期刊 DOI 已由 Crossref 精确条目核对题名与作者；下载的是注明版本的公开 arXiv 预印本，不冒充期刊排版版。",
+      "journal_doi": "10.1016/j.cma.2021.114502",
+      "arxiv_doi": "10.48550/arXiv.2107.12146",
+      "pdf_path": "temporary-cache/2107.12146v1.pdf",
+      "text_path": "temporary-cache/2107.12146v1.txt",
+      "source_url": "https://arxiv.org/pdf/2107.12146v1",
+      "metadata_url": "https://arxiv.org/abs/2107.12146",
+      "metadata_path": "temporary-cache/arxiv_2107.12146.html",
+      "crossref_metadata_path": "temporary-cache/crossref_graph.json",
+      "arxiv_version": "2107.12146v1",
+      "arxiv_version_date": "2021-07-16",
+      "arxiv_first_date": "2021-07-16",
+      "evidence_pages": [
+        1,
+        8,
+        12,
+        13,
+        17,
+        19,
+        20
+      ],
+      "classification_reason": "图网络与有限元式分片多项式/变分残差有机结合；正文有三维线弹性位移算例，但问题类型不是Maxwell特征谱，所以归为可迁移NN/FEM方法。",
+      "problem_type": "Poisson、线弹性和稳态Navier–Stokes正反问题",
+      "three_d_status": "PDF第17页§3.2.1明确三维空心圆柱线弹性算例（40个二阶六面体，440节点）；必须保留其三维性质。",
+      "field_status": "输出扩散标量、固体位移、速度和压力；不将这些向量场称为电磁场。",
+      "read_scope": "已读摘要、§2.3变分损失、§3问题与二维/三维代表算例，未独立复现或复核全部结论。",
+      "category": 2,
+      "subtype": "图神经网络与有限元变分结构",
+      "transferable_ideas": [
+        "把网络输出限制在有限维分片多项式空间",
+        "用图结构处理非结构网格与不规则几何",
+        "在表示中严格施加边界条件并使用变分残差"
+      ],
+      "limits": "原方法的节点/位移空间不自动提供Nédélec边元的离散复形、切向迹或无伪谱保证；期刊2022，预印本2021。",
+      "pdf_sha256": "99e2ab3b424492fe5b9a0c721d2da096de242fa2666ad59be6a5aff7394013d6",
+      "pdf_bytes": 7654490,
+      "pdf_page_count": 27,
+      "pdf_status": "downloaded_public_preprint",
+      "curation_group": "transfer"
+    },
+    {
+      "title": "Learning robust marking policies for adaptive mesh refinement",
+      "authors": [
+        "Andrew Gillette",
+        "Brendan Keith",
+        "Socratis Petrides"
+      ],
+      "year": 2023,
+      "doi": "10.48550/arXiv.2207.06339",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2207.06339",
+      "doi_status": "arXiv页面预印本DOI已核验；期刊DOI未核验",
+      "journal": null,
+      "pdf_path": "temporary-cache/2207.06339.pdf",
+      "arxiv_version": "2207.06339v2",
+      "source_url": "https://arxiv.org/pdf/2207.06339v2",
+      "category": 2,
+      "category_confirmed": true,
+      "subtype": "学习自适应有限元标记",
+      "problem_type": "Poisson等源问题的h/hp自适应策略",
+      "three_d_status": "包含向复杂二维/三维区域的经验迁移，但不是三维Maxwell谱问题",
+      "field_status": "不是Maxwell特征电场",
+      "evidence_pages": "摘要、§2标记规则、§3–5学习策略与实验",
+      "classification_reason": "借鉴误差估计—标记—加密中的学习策略；不能把有三维实验等同于已完成三维Maxwell特征场。",
+      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "metadata_notes": [],
+      "curation_group": "root"
+    },
+    {
+      "id": "FEM_WangCuiSun2024",
+      "title": "Error estimates for a mixed finite element method for the Maxwell’s transmission eigenvalue problem",
+      "authors": [
+        "Chao Wang",
+        "Jintao Cui",
+        "Jiguang Sun"
+      ],
+      "year": 2024,
+      "doi": "10.1051/m2an/2024033",
+      "doi_status": "verified_crossref_title_authors_metadata",
+      "journal": "ESAIM: Mathematical Modelling and Numerical Analysis",
+      "volume": "58",
+      "pages": "1185-1200",
+      "metadata_source": "temporary-cache/WangCuiSun2024_crossref.json",
+      "category": 2,
+      "category_confirmed": true,
+      "arxiv_version": null,
+      "category_subtype": "Maxwell相关有限元理论/二维方法（非神经混合）",
+      "problem_type": "Maxwell real transmission eigenvalue FEM convergence analysis",
+      "three_d_status": "3D mathematical setting; this paper explicitly refers numerical experiments to previous work",
+      "field_status": "electric-field pair in formulation and analysis; no new3D field experiment in this paper",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "finding": "Electric-field transmission equations"
+        },
+        {
+          "pdf_pages": [
+            15
+          ],
+          "finding": "p1199 explicitly says numerical experiments already carried out in previous work; conclusion limits method to real roots"
+        }
+      ],
+      "classification_reason": "第二类理论支撑：本篇主要分析已有混合有限元/迭代方法，未展示新的三维谱场数值；不意味着该方法从未用于3D。",
+      "read_scope": "Existing published PDF firstpage,formulation,error estimates scope,conclusion; DOI verified in PDF and Crossref",
+      "pdf_path": "temporary-cache/WangCuiSun2024.pdf",
+      "source_url": "https://doi.org/10.1051/m2an/2024033",
+      "source_version": "published PDF already present in user repository",
+      "retrieval_method": "reused_existing_repository_pdf",
+      "original_local_path": "/workspace/publish/WangChao/m2an230305.pdf",
+      "source_note": "DOI is bibliographic source URL, not a claim that this PDF was downloaded from the DOI link.",
+      "pdf_sha256": "dbec39f103df1f155896d55d25f3bc55edeb3a3140538fdc69c5cb631e5242ed",
+      "pdf_bytes": 478853,
+      "classification_note": "不意味着该方法从未用于3D；本篇未展示3D谱场数值",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem",
+      "subtype": "三维Maxwell混合有限元理论"
+    },
+    {
+      "id": "transfer_2303.14878",
+      "title": "GPT-PINN: Generative Pre-Trained Physics-Informed Neural Networks toward non-intrusive Meta-learning of parametric PDEs",
+      "authors": [
+        "Yanlai Chen",
+        "Shawn Koohy"
+      ],
+      "year": 2024,
+      "year_basis": "Crossref期刊发表年份",
+      "doi": "10.1016/j.finel.2023.104047",
+      "doi_kind": "journal",
+      "doi_status": "期刊 DOI 已由 Crossref 精确条目核对题名与作者；下载的是注明版本的公开 arXiv 预印本，不冒充期刊排版版。",
+      "journal_doi": "10.1016/j.finel.2023.104047",
+      "arxiv_doi": "10.48550/arXiv.2303.14878",
+      "pdf_path": "temporary-cache/2303.14878v3.pdf",
+      "text_path": "temporary-cache/2303.14878v3.txt",
+      "source_url": "https://arxiv.org/pdf/2303.14878v3",
+      "metadata_url": "https://arxiv.org/abs/2303.14878",
+      "metadata_path": "temporary-cache/arxiv_2303.14878.html",
+      "crossref_metadata_path": "temporary-cache/crossref_exact_2303.14878.json",
+      "arxiv_version": "2303.14878v3",
+      "arxiv_version_date": "2023-06-08",
+      "arxiv_first_date": "2023-03-27",
+      "evidence_pages": [
+        1,
+        3,
+        4,
+        10,
+        12,
+        16
+      ],
+      "classification_reason": "正文研究参数化PDE的PINN基和在线组合，§4为Klein–Gordon、Burgers、Allen–Cahn；归为可迁移神经降阶思路。",
+      "problem_type": "参数化非线性时变PDE源问题",
+      "three_d_status": "核对算例为一维空间加时间；时间维不能计作三维物理空间。",
+      "field_status": "求解标量PDE解，所核对方法与算例不是Maxwell特征电场。",
+      "read_scope": "已读摘要、降阶背景、方法说明及§4问题设置和代表结果；作者性能结果未独立复现。",
+      "category": 2,
+      "subtype": "PINN基函数与参数降阶",
+      "transferable_ideas": [
+        "将已训练的物理网络作为基函数/激活",
+        "用贪心参数选择构造小型网络的网络",
+        "离线教师训练和在线系数优化必须分别核算成本"
+      ],
+      "limits": "并非对Maxwell谱/重根的保证；arXiv v3是2023-06-08，期刊发表年份2024。",
+      "pdf_sha256": "8963ba8c6c3f30b605be064d5dc6a5e26c43a55c12a3acdcbda7986666856258",
+      "pdf_bytes": 5410679,
+      "pdf_page_count": 22,
+      "pdf_status": "downloaded_public_preprint",
+      "curation_group": "transfer"
+    },
+    {
+      "id": "transfer_2403.03459",
+      "title": "TGPT-PINN: Nonlinear model reduction with transformed GPT-PINNs",
+      "authors": [
+        "Yanlai Chen",
+        "Yajie Ji",
+        "Akil Narayan",
+        "Zhenli Xu"
+      ],
+      "year": 2024,
+      "year_basis": "Crossref期刊发表年份",
+      "doi": "10.1016/j.cma.2024.117198",
+      "doi_kind": "journal",
+      "doi_status": "期刊 DOI 已由 Crossref 精确条目核对题名与作者；下载的是注明版本的公开 arXiv 预印本，不冒充期刊排版版。",
+      "journal_doi": "10.1016/j.cma.2024.117198",
+      "arxiv_doi": "10.48550/arXiv.2403.03459",
+      "pdf_path": "temporary-cache/2403.03459v1.pdf",
+      "text_path": "temporary-cache/2403.03459v1.txt",
+      "source_url": "https://arxiv.org/pdf/2403.03459v1",
+      "metadata_url": "https://arxiv.org/abs/2403.03459",
+      "metadata_path": "temporary-cache/arxiv_2403.03459.html",
+      "crossref_metadata_path": "temporary-cache/crossref_exact_2403.03459.json",
+      "arxiv_version": "2403.03459v1",
+      "arxiv_version_date": "2024-03-06",
+      "arxiv_first_date": "2024-03-06",
+      "evidence_pages": [
+        1,
+        3,
+        4,
+        9,
+        12,
+        14,
+        15,
+        17,
+        19
+      ],
+      "classification_reason": "正文重点是含移动间断的输运型参数解，利用可学习变换进行非线性降阶；不是所需三维Maxwell谱计算的直接实验。",
+      "problem_type": "输运、反应、反应扩散参数化PDE与函数逼近",
+      "three_d_status": "所读§4含二维函数拟合及一维空间加时间PDE；不是三维向量Maxwell实验。",
+      "field_status": "输出标量解；不提供目标传输问题两个电场的数值验证。",
+      "read_scope": "已读摘要、变换快照动机、算法结构和§4.1/4.2代表设置；未独立复现结果或审查全部证明。",
+      "category": 2,
+      "subtype": "变换快照与非线性神经降阶",
+      "transferable_ideas": [
+        "对随参数移动的局部结构先做对齐再组合",
+        "线性降阶的低效率可能来自解流形几何而非网络宽度",
+        "比较是否需要变换表示而非单纯增加基数"
+      ],
+      "limits": "迁移到H(curl)向量场须处理几何变换、Piola映射/迹和材料；标量坐标变换不能直接照搬。",
+      "pdf_sha256": "569325dafac159e8b484551e5f289ea472b0c82b1c26a9cf6e7e0d0c0e80c20e",
+      "pdf_bytes": 10407834,
+      "pdf_page_count": 23,
+      "pdf_status": "downloaded_public_preprint",
+      "curation_group": "transfer"
+    },
+    {
+      "id": "2410.15089",
+      "title": "A Least-Squares-Based Neural Network (LS-Net) for Solving Linear Parametric PDEs",
+      "authors": [
+        "Shima Baharlouei",
+        "Jamie M. Taylor",
+        "Carlos Uriarte",
+        "David Pardo"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.cma.2025.117757",
+      "doi_status": "期刊 DOI 已通过 Crossref 题名与作者核验",
+      "doi_type": "journal",
+      "journal_doi": "10.1016/j.cma.2025.117757",
+      "arxiv_doi": "10.48550/arXiv.2410.15089",
+      "journal": "Computer Methods in Applied Mechanics and Engineering",
+      "journal_year": 2025,
+      "pdf_year": 2025,
+      "pdf_path": "temporary-cache/2410.15089.pdf",
+      "pdf_sha256": "eb4c04a4b157f1d1b67245a27aced6f00826d4e0fdd4339ccc72dd91f0912466",
+      "pdf_bytes": 2166253,
+      "source_url": "https://arxiv.org/pdf/2410.15089",
+      "version_pinned_url": "https://arxiv.org/pdf/2410.15089v2",
+      "arxiv_url": "https://arxiv.org/abs/2410.15089",
+      "arxiv_version": "2410.15089v2",
+      "evidence_pages": [
+        {
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "location": "§2.1–2.2、Theorem2.2：参数紧性、统一inf-sup等条件"
+        },
+        {
+          "pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "location": "§3三个低维源问题实验"
+        },
+        {
+          "pages": [
+            18,
+            19,
+            20
+          ],
+          "location": "逼近理论与附录，非本征值奇异系统保证"
+        }
+      ],
+      "classification_reason": "训练神经基并由物理最小二乘求系数与项目相关，但本文未验证三维 Maxwell 特征对。",
+      "problem_type": "线性参数化源问题：神经基函数+最小二乘系数层；实验1D振子、1D Helmholtz、2D标量界面。",
+      "three_d_status": "所收版本只给一维、二维数值例；无三维 Maxwell 本征算例。",
+      "field_status": "计算参数化标量解，不是 Maxwell 特征电场；2D transmission 指材料界面源问题，不是传输特征值。",
+      "read_scope": "重点读§2、三个算例的问题定义、附录理论假设；未独立核验全证明。",
+      "category": 2,
+      "subtype": "parametric scalar source PDE; learned basis plus least-squares solve",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "实际所收arXiv版本为v2，2025-02-12；初稿2024-10-19。期刊信息经Crossref题名和作者匹配，所收PDF不是正式期刊排版版。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "id": "2509.03622",
+      "title": "Accurate and scalable deep Maxwell solvers using multilevel iterative methods",
+      "authors": [
+        "Chenkai Mao",
+        "Jonathan A. Fan"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arXiv.2509.03622",
+      "doi_status": "arXiv 预印本 DOI 已在 arXiv 页面核验；未据此声称已正式发表",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2509.03622",
+      "journal": null,
+      "journal_year": null,
+      "pdf_year": 2025,
+      "pdf_path": "temporary-cache/2509.03622.pdf",
+      "pdf_sha256": "78a7fc3eec0b85a5fcb97892e264b21d8e2fef572fe846d37d8ae86d4157e1d0",
+      "pdf_bytes": 14671727,
+      "source_url": "https://arxiv.org/pdf/2509.03622",
+      "version_pinned_url": "https://arxiv.org/pdf/2509.03622v1",
+      "arxiv_url": "https://arxiv.org/abs/2509.03622",
+      "arxiv_version": "2509.03622v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "location": "§2.1 residual→error与F-GMRES"
+        },
+        {
+          "pages": [
+            10,
+            11,
+            12
+          ],
+          "location": "Fig5子域谱及粗空间"
+        },
+        {
+          "pages": [
+            13,
+            14
+          ],
+          "location": "§3二维规模、PARDISO比较和未来三维验证"
+        }
+      ],
+      "classification_reason": "有Maxwell电场和辅助子域特征问题，但既不是三维实证，也不是全局未知频率Maxwell特征对。",
+      "problem_type": "二维TE偏振时谐Maxwell，频域有限差分、神经局部误差校正、F-GMRES及两层Schwarz。",
+      "three_d_status": "数值为二维；Discussion把更大三维优势作为待验证预期。",
+      "field_status": "计算二维受迫电磁场；子域Robin算子辅助谱用于粗空间，不是未知物理频率本征求解。",
+      "read_scope": "重点读§2.1–2.2、§3和Methods问题定义；未复现实验。",
+      "category": 2,
+      "subtype": "2D Maxwell source solver; neural preconditioning and spectral coarse spaces",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "正文p14：测试规模下单张A6000方案比80核PARDISO约慢两倍，不能将少迭代次数写成总成本优于最佳传统方法。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "id": "2305.09578",
+      "title": "Deep Fourier Residual method for solving time-harmonic Maxwell's equations",
+      "authors": [
+        "Jamie M. Taylor",
+        "Manuela Bastidas",
+        "David Pardo",
+        "Ignacio Muga"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.jcp.2024.113623",
+      "doi_status": "期刊 DOI 已通过 Crossref 题名与作者核验",
+      "doi_type": "journal",
+      "journal_doi": "10.1016/j.jcp.2024.113623",
+      "arxiv_doi": "10.48550/arXiv.2305.09578",
+      "journal": "Journal of Computational Physics",
+      "journal_year": 2025,
+      "pdf_year": 2023,
+      "pdf_path": "temporary-cache/2305.09578.pdf",
+      "pdf_sha256": "61fbb4cd0e5b53469360bf55b21383d51662fa7da2de8ad199cdf5f73fb831f9",
+      "pdf_bytes": 586039,
+      "source_url": "https://arxiv.org/pdf/2305.09578",
+      "version_pinned_url": "https://arxiv.org/pdf/2305.09578v1",
+      "arxiv_url": "https://arxiv.org/abs/2305.09578",
+      "arxiv_version": "2305.09578v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            4,
+            5
+          ],
+          "location": "§2.3源问题可逆性、非共振频率和残差—误差常数"
+        },
+        {
+          "pages": [
+            14,
+            15,
+            16
+          ],
+          "location": "§5.5 Case3三维光滑源场与结论"
+        }
+      ],
+      "classification_reason": "满足三维电场计算但不满足特征值计算；按任务合取标准列第2类，而非说此方法未用于三维Maxwell。",
+      "problem_type": "H0(curl)时谐 Maxwell 源问题：以弱残差对偶范数构造训练损失，频率给定。",
+      "three_d_status": "§5.5确有三维光滑制造解源问题实验；不求未知本征频率。",
+      "field_status": "确实计算三维电场并讨论H(curl)误差，但没有联合求解特征值与其电场。",
+      "read_scope": "重点读§2.3、§3测试空间、§5.5三维案例和§6；未逐条复核全部证明。",
+      "category": 2,
+      "subtype": "3D Maxwell source fields at prescribed frequency; not eigenvalues",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "所收PDF为2023-05-16 arXiv v1，期刊Crossref published为2025-02；DOI含2024不代表正式出版年。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "id": "transfer_2405.00815",
+      "title": "Extended Galerkin neural network approximation of singular variational problems with error control",
+      "authors": [
+        "Mark Ainsworth",
+        "Justin Dong"
+      ],
+      "year": 2025,
+      "year_basis": "Crossref期刊发表年份",
+      "doi": "10.1137/24m1658279",
+      "doi_kind": "journal",
+      "doi_status": "期刊 DOI 已由 Crossref 精确条目核对题名与作者；下载的是注明版本的公开 arXiv 预印本，不冒充期刊排版版。",
+      "journal_doi": "10.1137/24m1658279",
+      "arxiv_doi": "10.48550/arXiv.2405.00815",
+      "pdf_path": "temporary-cache/2405.00815v2.pdf",
+      "text_path": "temporary-cache/2405.00815v2.txt",
+      "source_url": "https://arxiv.org/pdf/2405.00815v2",
+      "metadata_url": "https://arxiv.org/abs/2405.00815",
+      "metadata_path": "temporary-cache/arxiv_2405.00815.html",
+      "crossref_metadata_path": "temporary-cache/crossref_exact_2405.00815.json",
+      "arxiv_version": "2405.00815v2",
+      "arxiv_version_date": "2024-12-03",
+      "arxiv_first_date": "2024-05-01",
+      "evidence_pages": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        18,
+        22,
+        23,
+        24
+      ],
+      "classification_reason": "正文扩展神经Galerkin框架至一般边值问题，采用适配正则性的加权最小二乘并学习奇异结构；所核对为二维多边形Poisson和Stokes场，因此归可迁移方法。",
+      "problem_type": "非正定/非自伴边值问题，加权最小二乘、Poisson与稳态Stokes流",
+      "three_d_status": "所核对§3–4为二维多边形/角点算例；没有据此认定三维Maxwell传输谱已完成。",
+      "field_status": "标量解、速度和压力场；角点谱参数为Stokes奇异结构，不是Maxwell传输特征频率。",
+      "read_scope": "已读摘要、§2方法起点、§3应用设置、§4奇异结构学习与相关图文；未独立复核全部定理。",
+      "category": 2,
+      "subtype": "神经富集、低正则性与后验误差",
+      "transferable_ideas": [
+        "损失范数须由连续问题稳定性和正则性决定",
+        "用已知或可学习的局部奇异结构富集普通网络",
+        "区分不适定强残差损失与适当加权弱/最小二乘框架"
+      ],
+      "limits": "其角点及加权空间理论不能直接视为H(curl)传输谱保证；本文期刊年份2025，下载的v2为2024-12-03。",
+      "pdf_sha256": "1e17f8c970b441aa257ebb54b9deb71685b7df9055e630bf2f9e765de3ad934c",
+      "pdf_bytes": 33731367,
+      "pdf_page_count": 31,
+      "pdf_status": "downloaded_public_preprint",
+      "curation_group": "transfer"
+    },
+    {
+      "id": "2510.26962",
+      "title": "Finite Element Representation Network (FERN) for Operator Learning with a Localized Trainable Basis",
+      "authors": [
+        "Zecheng Zhang",
+        "Hao Liu",
+        "Guosheng Fu",
+        "Hayden Schaeffer",
+        "Guang Lin"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arXiv.2510.26962",
+      "doi_status": "arXiv 预印本 DOI 已在 arXiv 页面核验；未据此声称已正式发表",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2510.26962",
+      "journal": null,
+      "journal_year": null,
+      "pdf_year": 2025,
+      "pdf_path": "temporary-cache/2510.26962.pdf",
+      "pdf_sha256": "23ac764e41fb7a8dd84fa7dc25cc38b90fd1114347f1715fef521b78e2e114dc",
+      "pdf_bytes": 1925851,
+      "source_url": "https://arxiv.org/pdf/2510.26962",
+      "version_pinned_url": "https://arxiv.org/pdf/2510.26962v1",
+      "arxiv_url": "https://arxiv.org/abs/2510.26962",
+      "arxiv_version": "2510.26962v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            4,
+            5,
+            6
+          ],
+          "location": "§2.1–2.4 branch/trunk、FEM与局部hat基构造"
+        },
+        {
+          "pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "location": "§3测试问题范围；未以Maxwell特征问题作为测试"
+        }
+      ],
+      "classification_reason": "局部可学习有限元表示可以迁移，但该篇不是三维 Maxwell 特征对方法。",
+      "problem_type": "以ReLU精确构造局部hat基，学习支撑中心/宽度和展开系数的PDE算子学习。",
+      "three_d_status": "未展示三维 Maxwell 本征问题；所述自适应局部基的表达不能替代三维电磁验证。",
+      "field_status": "输出所测试PDE的解函数，不是本征频率和 Maxwell 特征电场。",
+      "read_scope": "重点读§2方法和§3算例目录/设置；没有复现性能。",
+      "category": 2,
+      "subtype": "operator learning with local trainable FEM hat basis",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [],
+      "curation_group": "neural"
+    },
+    {
+      "id": "transfer_2408.11924",
+      "title": "On reduced basis methods for eigenvalue problems, and on its coupling with perturbation theory",
+      "authors": [
+        "Louis Garrigue",
+        "Benjamin Stamm"
+      ],
+      "year": 2025,
+      "year_basis": "所下载arXiv版本年份",
+      "doi": "10.48550/arXiv.2408.11924",
+      "doi_kind": "arxiv_preprint",
+      "doi_status": "arXiv/DataCite DOI 已在 arXiv 摘要页核对；未核验到期刊 DOI，Crossref 题名检索的不同论文结果未采用。",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2408.11924",
+      "pdf_path": "temporary-cache/2408.11924v3.pdf",
+      "text_path": "temporary-cache/2408.11924v3.txt",
+      "source_url": "https://arxiv.org/pdf/2408.11924v3",
+      "metadata_url": "https://arxiv.org/abs/2408.11924",
+      "metadata_path": "temporary-cache/arxiv_2408.11924.html",
+      "crossref_metadata_path": null,
+      "arxiv_version": "2408.11924v3",
+      "arxiv_version_date": "2025-06-13",
+      "arxiv_first_date": "2024-08-21",
+      "evidence_pages": [
+        1,
+        2,
+        5,
+        16,
+        17
+      ],
+      "classification_reason": "摘要与引言明确为自伴算子特征值降阶理论，包含重根/近重根；§6为一维周期Schrödinger数值实验，故归为可迁移谱理论背景而不是神经Maxwell论文。",
+      "problem_type": "自伴算子特征值、降阶投影及参数扰动理论",
+      "three_d_status": "第5页用三维Schrödinger作抽象范数说明；§6实算为一维周期Schrödinger，不能当成三维Maxwell数值证据。",
+      "field_status": "研究特征函数/量子态与根簇密度矩阵，不是电场；属于非神经网络理论背景。",
+      "read_scope": "已读摘要、§1问题/贡献、§2部分空间设定和§6数值对象；未逐条复核59页全文证明。",
+      "category": 2,
+      "subtype": "特征值降阶与根簇扰动理论（非神经论文）",
+      "transferable_ideas": [
+        "用簇的投影/密度矩阵避免逐特征向量的不唯一性",
+        "把参数导数加入降阶空间",
+        "区分自伴先验界与非自伴传输谱所需的新假设"
+      ],
+      "limits": "不能把自伴结论直接转移到非自伴色散传输算子；期刊DOI未核验，采用摘要页明确给出的arXiv DOI。",
+      "pdf_sha256": "02008536a78eaed580c4d74fc151a7f46af8be327b77ecf1f49683055852381e",
+      "pdf_bytes": 1041839,
+      "pdf_page_count": 59,
+      "pdf_status": "downloaded_public_preprint",
+      "curation_group": "transfer"
+    },
+    {
+      "id": "2509.09611",
+      "title": "ReBaNO: Reduced Basis Neural Operator Mitigating Generalization Gaps and Achieving Discretization Invariance",
+      "authors": [
+        "Haolan Zheng",
+        "Yanlai Chen",
+        "Jiequn Han",
+        "Yue Yu"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arXiv.2509.09611",
+      "doi_status": "arXiv 预印本 DOI 已在 arXiv 页面核验；未据此声称已正式发表",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2509.09611",
+      "journal": null,
+      "journal_year": null,
+      "pdf_year": 2025,
+      "pdf_path": "temporary-cache/2509.09611.pdf",
+      "pdf_sha256": "6c5a1296ce9a1ee1702f2a06dd3d6ed656b5bb3fdcc76736f493c59f90e11257",
+      "pdf_bytes": 7496103,
+      "source_url": "https://arxiv.org/pdf/2509.09611",
+      "version_pinned_url": "https://arxiv.org/pdf/2509.09611v1",
+      "arxiv_url": "https://arxiv.org/abs/2509.09611",
+      "arxiv_version": "2509.09611v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "location": "降阶神经算子框架与算法"
+        },
+        {
+          "pages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "location": "§5低维Poisson/Darcy/Navier–Stokes实验与§6结论"
+        }
+      ],
+      "classification_reason": "神经降阶算子路线可借鉴，但本文未计算三维 Maxwell 特征值和电场。",
+      "problem_type": "离线PINN基的贪心构造、在线物理残差系数求解，测试1D Poisson、2D Darcy、2D Navier–Stokes。",
+      "three_d_status": "没有三维 Maxwell 本征算例。",
+      "field_status": "所算场为标量/流体相关场，不是 Maxwell 本征电场。",
+      "read_scope": "重点读算法、§5问题设置与§6；未复核作者跨分辨率性能或证明。",
+      "category": 2,
+      "subtype": "reduced basis neural operator; source/time-evolution PDE",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "所收v1和更新中的GitHub README并非同一版本，README后加的LS-Net对照不能追溯为v1正文已有。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "id": "FEM_WangCuiSunJCAM2026",
+      "title": "A mixed method for Maxwell’s transmission eigenvalue problem using H(curl^2) conforming finite elements",
+      "authors": [
+        "Chao Wang",
+        "Jintao Cui",
+        "Jiguang Sun"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.cam.2025.117198",
+      "doi_status": "verified_printed_PDF_and_Crossref_metadata",
+      "journal": "Journal of Computational and Applied Mathematics",
+      "volume": "477",
+      "pages": "117198",
+      "metadata_source": "temporary-cache/JCAM_crossref.json",
+      "category": 2,
+      "category_confirmed": true,
+      "arxiv_version": null,
+      "category_subtype": "Maxwell相关有限元理论/二维方法（非神经混合）",
+      "problem_type": "Maxwell transmission eigenvalues, H(curl²)+H(curl) mixed FEM; demonstrated2D",
+      "three_d_status": "not demonstrated; Section4 explicitly2D,conclusion says future3D implementation",
+      "field_status": "eigenfunction theory and numerical eigenvalues; inspected numerical section is2D, not3D electric eigenfields",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            8
+          ],
+          "finding": "Section4 states numerical examples in two dimensions"
+        },
+        {
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ],
+          "finding": "unit square and L-shaped domain eigenvalue tables"
+        },
+        {
+          "pdf_pages": [
+            10
+          ],
+          "finding": "conclusion:3D H(curl²) elements produce over millionDoFs at coarseh; future3D implementation"
+        }
+      ],
+      "classification_reason": "第二类可借鉴二维/理论方法：包含3D理论空间讨论，但本篇明确未实现3D数值，不能放入已验证三维谱场文献；不意味着该方法从未用于3D。",
+      "read_scope": "Existing published PDF abstract,problem,FEspace,Section4,conclusion; DOI printed and Crossref matched",
+      "pdf_path": "temporary-cache/WangCuiSunJCAM2026.pdf",
+      "source_url": "https://doi.org/10.1016/j.cam.2025.117198",
+      "source_version": "published PDF already present in user repository",
+      "retrieval_method": "reused_existing_repository_pdf",
+      "original_local_path": "/workspace/publish/WangChao/JCAM MTEP.pdf",
+      "source_note": "DOI is bibliographic source URL, not a claim that this PDF was downloaded from the DOI link.",
+      "pdf_sha256": "208c354f853b68923afc40a79dbb4f84bc52f2c683f284b20ad80823d45692eb",
+      "pdf_bytes": 1012481,
+      "classification_note": "不意味着该方法从未用于3D；本篇未展示3D谱场数值",
+      "curation_date": "2026-12-02",
+      "timezone": "Asia/Shanghai",
+      "curation_group": "fem"
+    },
+    {
+      "id": "2506.09309",
+      "title": "An unconditionally convergent discontinuous Galerkin neural network method activated by plane waves for Helmholtz equation and Maxwell’s equations",
+      "authors": [
+        "Long Yuan",
+        "Menghui Wu",
+        "Xiaoqiang Yue"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2506.09309",
+      "doi_status": "arXiv 预印本 DOI 已在 arXiv 页面核验；未据此声称已正式发表",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2506.09309",
+      "journal": null,
+      "journal_year": null,
+      "pdf_year": 2026,
+      "pdf_path": "temporary-cache/2506.09309.pdf",
+      "pdf_sha256": "8ffbd2044a801edd8299c31639692a6971d20e4a9ab4ae5f13475cb999495491",
+      "pdf_bytes": 11502975,
+      "source_url": "https://arxiv.org/pdf/2506.09309",
+      "version_pinned_url": "https://arxiv.org/pdf/2506.09309v3",
+      "arxiv_url": "https://arxiv.org/abs/2506.09309",
+      "arxiv_version": "2506.09309v3",
+      "evidence_pages": [
+        {
+          "pages": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "location": "§5 Maxwell吸收边界源问题、局部平面波、Theorem5.1条件"
+        },
+        {
+          "pages": [
+            31,
+            32,
+            33
+          ],
+          "location": "§6.3三维电偶极子例；Figures13–14电场误差"
+        }
+      ],
+      "classification_reason": "很贴合任务相关神经元及物理嵌入，但本文的频率预先给定，不属于三维Maxwell特征值与电场联合计算。",
+      "problem_type": "给定频率的Helmholtz/Maxwell边值问题，局部复指数平面波神经元、递归残差富集与DG/最小二乘框架。",
+      "three_d_status": "§6.3实际计算三维Maxwell偶极子源电场，但未求未知特征频率。",
+      "field_status": "三维电场和误差结果见§6.3、Figures13–14；不是三维Maxwell特征电场求解。",
+      "read_scope": "重点读摘要、§5模型/平面波构造/Theorem5.1陈述、§6.3算例；未全面独立复核收敛证明。",
+      "category": 2,
+      "subtype": "3D Maxwell source problem; task-specific plane-wave DG neurons",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "原arXiv标识为2025年，实际下载最新版为2506.09309v3（2026-10-14）；不能把v3内容和2025初稿混写。",
+        "标题的unconditionally有正文限定：适当传播方向初始化和准极大化条件等，不能解释为任意网络或训练均无条件收敛。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "title": "Deep Eigenspace Network for Parametric Non-self-adjoint Eigenvalue Problems",
+      "authors": [
+        "Haoqian Li",
+        "Jiguang Sun",
+        "Zhiwen Zhang"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2512.20058",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2512.20058",
+      "doi_status": "arXiv页面预印本DOI已核验；期刊DOI未核验",
+      "journal": null,
+      "pdf_path": "temporary-cache/2512.20058.pdf",
+      "arxiv_version": "2512.20058v2",
+      "source_url": "https://arxiv.org/pdf/2512.20058v2",
+      "category": 2,
+      "category_confirmed": true,
+      "subtype": "非自伴特征子空间学习",
+      "problem_type": "参数化非自伴Steklov特征值问题",
+      "three_d_status": "该篇不是三维Maxwell特征问题的验证",
+      "field_status": "学习特征子空间，非Maxwell电场对",
+      "evidence_pages": "PDF pp1–2、§3、§4 pp12–18",
+      "classification_reason": "可借鉴簇子空间学习、Grassmann目标与敏感性分析；不代表该类思想在其他工作从未用于Maxwell。",
+      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "metadata_notes": [],
+      "curation_group": "root"
+    },
+    {
+      "id": "2611.02337",
+      "title": "Embedding a de Rham Complex Structure into Eig-PIELM for Maxwell Eigenvalue Problems",
+      "authors": [
+        "Hao Kang",
+        "Liang Li",
+        "Xing Li"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2611.02337",
+      "doi_status": "arXiv 预印本 DOI 已在 arXiv 页面核验；未据此声称已正式发表",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2611.02337",
+      "journal": null,
+      "journal_year": null,
+      "pdf_year": 2026,
+      "pdf_path": "temporary-cache/2611.02337.pdf",
+      "pdf_sha256": "04834bd46263a51420e76563233ee30e7493e06128d8aaa17b671e691bbb2b46",
+      "pdf_bytes": 741617,
+      "source_url": "https://arxiv.org/pdf/2611.02337",
+      "version_pinned_url": "https://arxiv.org/pdf/2611.02337v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.02337",
+      "arxiv_version": "2611.02337v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            11,
+            12,
+            13
+          ],
+          "location": "Theorem4.2、Corollary4.3、采样正性/单射性条件；固定阶二维/三维理论"
+        },
+        {
+          "pages": [
+            13,
+            14,
+            16,
+            18,
+            19
+          ],
+          "location": "§5.1–5.3全部数值场景为二维或二维横截面"
+        },
+        {
+          "pages": [
+            20
+          ],
+          "location": "§6把实用三维稀疏局部构造和完整谱收敛列未来工作"
+        }
+      ],
+      "classification_reason": "虽直接研究 Maxwell 特征场，并有三维空间定理，但没有实证三维 Maxwell 特征对与电场，按严格收录标准列第2类。",
+      "problem_type": "PEC 腔体/波导 Maxwell 单场本征问题，grad–curl 相容结构、边界约束及质量正交去梯度。",
+      "three_d_status": "理论包含矩形/长方体 d=2,3；§5数值仅二维单位方形、二维矩形、二维环扇形波导横截面；没有实际三维特征值+场计算展示。",
+      "field_status": "二维特征场及模式图已展示，Fig.1 p14 与 Fig.4 p18；三维电场的实证缺失。",
+      "read_scope": "重点读§2–4、§5全部算例设置与§6；未独立复现实验。",
+      "category": 2,
+      "subtype": "2D Maxwell eigenproblem; compatible neural trial spaces; 3D theory only",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [],
+      "curation_group": "neural"
+    },
+    {
+      "id": "2605.09700",
+      "title": "Neural Enrichment Finite Element Method: A Hybrid Method for Problems with Strong Oscillations and Interface Problems",
+      "authors": [
+        "Shihan Guo",
+        "Thomas Richter"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2605.09700",
+      "doi_status": "arXiv 预印本 DOI 已在 arXiv 页面核验；未据此声称已正式发表",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2605.09700",
+      "journal": null,
+      "journal_year": null,
+      "pdf_year": 2026,
+      "pdf_path": "temporary-cache/2605.09700.pdf",
+      "pdf_sha256": "97aedad31e92b52d81b7d1ff74fb42b07e6b948206cbf58b4f8583c09bce0846",
+      "pdf_bytes": 2748608,
+      "source_url": "https://arxiv.org/pdf/2605.09700",
+      "version_pinned_url": "https://arxiv.org/pdf/2605.09700v1",
+      "arxiv_url": "https://arxiv.org/abs/2605.09700",
+      "arxiv_version": "2605.09700v1",
+      "evidence_pages": [
+        {
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "location": "§2问题、局部富集与Algorithm2.2自适应"
+        },
+        {
+          "pages": [
+            8,
+            12
+          ],
+          "location": "Theorems3.1/3.9残差可靠性与有条件局部效率"
+        },
+        {
+          "pages": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "location": "§4标量数值实验"
+        }
+      ],
+      "classification_reason": "局部神经富集与后验误差理论对拟议研究可迁移，但本篇不计算 Maxwell 特征对。",
+      "problem_type": "标量椭圆/界面源问题的稳定广义有限元与局部神经富集；Ritz 训练。",
+      "three_d_status": "没有三维 Maxwell 本征求解；标量理论中的维数条件不作为 Maxwell 三维实证。",
+      "field_status": "计算标量解，不是 Maxwell 特征电场。",
+      "read_scope": "重点读§2、§3.1关键定理及假设、§4算例类别；证明未逐条独立复核。",
+      "category": 2,
+      "subtype": "scalar elliptic/interface problems; adaptive local neural FEM enrichment",
+      "classification_scope": "第2类仅表示该篇所收版本未展示三维 Maxwell 特征值及其电场的联合求解，绝非宣称这类方法在全球尚未用于该问题。",
+      "metadata_notes": [
+        "arXiv页面题名为“Neural enrichment finite element method: A hybrid framework for problems with strong oscillations or interface problems”，本记录主标题依所收PDF首页；作者及标识一致。"
+      ],
+      "curation_group": "neural"
+    },
+    {
+      "title": "No One-Size-Fits-All Neurons: Task-based Neurons for Artificial Neural Networks",
+      "authors": [
+        "Feng-Lei Fan",
+        "Meng Wang",
+        "Hang-Cheng Dong",
+        "Jianwei Ma",
+        "Tieyong Zeng"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2405.02369",
+      "doi_type": "arxiv_preprint",
+      "journal_doi": null,
+      "arxiv_doi": "10.48550/arXiv.2405.02369",
+      "doi_status": "arXiv页面预印本DOI已核验；期刊DOI未核验",
+      "journal": null,
+      "pdf_path": "/workspace/publish/WangChao/research/references/R02_task_based_neurons.pdf",
+      "arxiv_version": "2405.02369v2",
+      "source_url": "https://arxiv.org/pdf/2405.02369v2",
+      "category": 2,
+      "category_confirmed": true,
+      "subtype": "任务型神经元与公式搜索思想",
+      "problem_type": "通用人工神经元聚合公式设计；非有限元实现",
+      "three_d_status": "未展示三维Maxwell特征对求解",
+      "field_status": "不计算目标电场",
+      "evidence_pages": "§3 VSR设计，补充材料相关公式扩展",
+      "classification_reason": "可借鉴任务型聚合和符号回归；不是已实现的神经有限元算法。",
+      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "metadata_notes": [
+        "PDF为用户已提供版本，复用已有文件；v2 2026-06-15，初稿2024。"
+      ],
+      "curation_group": "root"
+    }
+  ],
+  "source_mapping": {
+    "M01": {
+      "source_url": "https://doi.org/10.1137/110839990",
+      "attempts": [
+        {
+          "key": "MonkSun2012",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/110839990",
+          "accessed": "2026-12-02T07:50:56.847170+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "status": "全文未取得；不据此判断付费状态"
+    },
+    "M02": {
+      "source_url": "https://doi.org/10.1137/15m1018927",
+      "attempts": [
+        {
+          "key": "Huang2015",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/15M1018927",
+          "accessed": "2026-12-02T07:50:56.848273+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "status": "全文未取得；不据此判断付费状态"
+    },
+    "M03": {
+      "source_basename": "BoffiPosteriori.pdf",
+      "source_hash": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0",
+      "source_url": "https://arxiv.org/pdf/1602.00675"
+    },
+    "M04": {
+      "source_url": "https://doi.org/10.1137/21m1392012",
+      "attempts": [
+        {
+          "key": "LiangXu2023",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/21M1392012",
+          "accessed": "2026-12-02T07:50:56.877534+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "status": "全文未取得；不据此判断付费状态"
+    },
+    "M05": {
+      "source_url": "https://doi.org/10.1088/1361-6420/adc597",
+      "attempts": [
+        {
+          "key": "Liu2025",
+          "url": "https://iopscience.iop.org/article/10.1088/1361-6420/adc597/pdf",
+          "accessed": "2026-12-02T07:50:56.872518+00:00",
+          "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "status": "全文未取得；不据此判断付费状态"
+    },
+    "M06": {
+      "source_basename": "Han2026.pdf",
+      "source_hash": "3291645f84cb065c045c201f370a3e5330b6a104b43cff7bef9e20b4fefb30d0",
+      "source_url": "https://arxiv.org/pdf/2503.10165"
+    },
+    "M07": {
+      "source_basename": "2608.18872.pdf",
+      "source_hash": "78179c49b91738c1ec32d5204c6af87bd8285f5f6e0c12dc8a3fc83e1509e208",
+      "source_url": "https://arxiv.org/pdf/2608.18872v1"
+    },
+    "M08": {
+      "source_basename": "LiangXuZhang2026.pdf",
+      "source_hash": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4",
+      "source_url": "https://arxiv.org/pdf/2603.29718"
+    },
+    "M09": {
+      "source_basename": "2411.15828.pdf",
+      "source_hash": "bc2becb4d5acafe912c95a2c0fdf722833fb22d303ac428fb7896a5bfeef96aa",
+      "source_url": "https://arxiv.org/pdf/2411.15828"
+    },
+    "M10": {
+      "source_basename": "Wang2026Dispersive.pdf",
+      "source_hash": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9",
+      "source_url": "https://arxiv.org/pdf/2610.34804"
+    },
+    "T01": {
+      "source_basename": "1003.1580.pdf",
+      "source_hash": "f0226f0c73d3d52ba5c84afd3cbf11c6301eb89d51a45a711db7d9fa5a51517e",
+      "source_url": "https://arxiv.org/pdf/1003.1580v1"
+    },
+    "T02": {
+      "source_url": "https://doi.org/10.1016/j.jcp.2018.02.037",
+      "attempts": [],
+      "status": "全文未取得；不据此判断付费状态"
+    },
+    "T04": {
+      "source_basename": "2105.14094v1.pdf",
+      "source_hash": "cf35e963f254c86c244ac60f964614f82e56eb10a6a208faeaba18710ee923bc",
+      "source_url": "https://arxiv.org/pdf/2105.14094v1"
+    },
+    "T05": {
+      "source_basename": "1909.04275.pdf",
+      "source_hash": "40200aecf6c8a81f6ffc3a8eaa98617f6c1b62950dcc11f7b142cd9337e43f2b",
+      "source_url": "https://arxiv.org/pdf/1909.04275"
+    },
+    "T06": {
+      "source_basename": "2107.12146v1.pdf",
+      "source_hash": "99e2ab3b424492fe5b9a0c721d2da096de242fa2666ad59be6a5aff7394013d6",
+      "source_url": "https://arxiv.org/pdf/2107.12146v1"
+    },
+    "T07": {
+      "source_basename": "2207.06339.pdf",
+      "source_hash": "edc3d9d919749d3cae3da69a0bd7357ed8b481aeaae8eb48faa1ebd75fe26d27",
+      "source_url": "https://arxiv.org/pdf/2207.06339v2"
+    },
+    "T09": {
+      "source_basename": "2303.14878v3.pdf",
+      "source_hash": "8963ba8c6c3f30b605be064d5dc6a5e26c43a55c12a3acdcbda7986666856258",
+      "source_url": "https://arxiv.org/pdf/2303.14878v3"
+    },
+    "T10": {
+      "source_basename": "2403.03459v1.pdf",
+      "source_hash": "569325dafac159e8b484551e5f289ea472b0c82b1c26a9cf6e7e0d0c0e80c20e",
+      "source_url": "https://arxiv.org/pdf/2403.03459v1"
+    },
+    "T11": {
+      "source_basename": "2410.15089.pdf",
+      "source_hash": "eb4c04a4b157f1d1b67245a27aced6f00826d4e0fdd4339ccc72dd91f0912466",
+      "source_url": "https://arxiv.org/pdf/2410.15089"
+    },
+    "T12": {
+      "source_basename": "2509.03622.pdf",
+      "source_hash": "78a7fc3eec0b85a5fcb97892e264b21d8e2fef572fe846d37d8ae86d4157e1d0",
+      "source_url": "https://arxiv.org/pdf/2509.03622"
+    },
+    "T13": {
+      "source_basename": "2305.09578.pdf",
+      "source_hash": "61fbb4cd0e5b53469360bf55b21383d51662fa7da2de8ad199cdf5f73fb831f9",
+      "source_url": "https://arxiv.org/pdf/2305.09578"
+    },
+    "T14": {
+      "source_basename": "2405.00815v2.pdf",
+      "source_hash": "1e17f8c970b441aa257ebb54b9deb71685b7df9055e630bf2f9e765de3ad934c",
+      "source_url": "https://arxiv.org/pdf/2405.00815v2"
+    },
+    "T15": {
+      "source_basename": "2510.26962.pdf",
+      "source_hash": "23ac764e41fb7a8dd84fa7dc25cc38b90fd1114347f1715fef521b78e2e114dc",
+      "source_url": "https://arxiv.org/pdf/2510.26962"
+    },
+    "T16": {
+      "source_basename": "2408.11924v3.pdf",
+      "source_hash": "02008536a78eaed580c4d74fc151a7f46af8be327b77ecf1f49683055852381e",
+      "source_url": "https://arxiv.org/pdf/2408.11924v3"
+    },
+    "T17": {
+      "source_basename": "2509.09611.pdf",
+      "source_hash": "6c5a1296ce9a1ee1702f2a06dd3d6ed656b5bb3fdcc76736f493c59f90e11257",
+      "source_url": "https://arxiv.org/pdf/2509.09611"
+    },
+    "T18": {
+      "source_basename": "WangCuiSunJCAM2026.pdf",
+      "source_hash": "208c354f853b68923afc40a79dbb4f84bc52f2c683f284b20ad80823d45692eb",
+      "source_url": "https://doi.org/10.1016/j.cam.2025.117198"
+    },
+    "T19": {
+      "source_basename": "2506.09309.pdf",
+      "source_hash": "8ffbd2044a801edd8299c31639692a6971d20e4a9ab4ae5f13475cb999495491",
+      "source_url": "https://arxiv.org/pdf/2506.09309"
+    },
+    "T20": {
+      "source_basename": "2512.20058.pdf",
+      "source_hash": "65f92ef6a111a899e564a858e38eed70a8979c30f6f0a2196c4b8bf2826fc855",
+      "source_url": "https://arxiv.org/pdf/2512.20058v2"
+    },
+    "T21": {
+      "source_basename": "2611.02337.pdf",
+      "source_hash": "04834bd46263a51420e76563233ee30e7493e06128d8aaa17b671e691bbb2b46",
+      "source_url": "https://arxiv.org/pdf/2611.02337"
+    },
+    "T22": {
+      "source_basename": "2605.09700.pdf",
+      "source_hash": "97aedad31e92b52d81b7d1ff74fb42b07e6b948206cbf58b4f8583c09bce0846",
+      "source_url": "https://arxiv.org/pdf/2605.09700"
+    },
+    "T23": {
+      "source_basename": "R02_task_based_neurons.pdf",
+      "source_hash": "0a8ba4274402821fe0e47138195b53401db9e6b603abb13b1a84d9b186dcb1dd",
+      "source_url": "https://arxiv.org/pdf/2405.02369v2"
+    },
+    "M11": {
+      "source_basename": "BoffiAdaptive2019.pdf",
+      "source_hash": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47",
+      "source_url": "https://arxiv.org/pdf/1804.02377"
+    },
+    "M12": {
+      "source_basename": "WangCuiSun2024.pdf",
+      "source_hash": "dbec39f103df1f155896d55d25f3bc55edeb3a3140538fdc69c5cb631e5242ed",
+      "source_url": "https://doi.org/10.1051/m2an/2024033"
+    }
+  },
+  "curation_revisions": [
+    {
+      "old_id": "T03",
+      "new_id": "M11",
+      "old_category": 2,
+      "new_category": 1,
+      "reason": "直接针对三维 Maxwell 特征值和特征场空间的自适应有限元理论，归入第一类理论依据；本篇没有新增三维数值算例，不计入6篇数值验证。"
+    },
+    {
+      "old_id": "T08",
+      "new_id": "M12",
+      "old_category": 2,
+      "new_category": 1,
+      "reason": "直接针对三维 Maxwell 传输特征值和两个电场，分析已有混合有限元方法并引用既有数值工作；归入第一类理论依据，本篇未新增三维数值验证。"
+    }
+  ]
+}

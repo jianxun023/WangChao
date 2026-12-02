@@ -1,5 +1,7 @@
 # 三维 Maxwell 传输特征值研究
 
+已建立[两类文献库](research/library/README.md)：33条记录，28份PDF已放入仓库；另有[5篇待补全文及已核验DOI](research/library/DOWNLOAD_REQUESTS.md)。[第一类](research/library/01_maxwell_3d_eigenpairs/README.md)区分三维数值计算、直接相关理论和待核验候选；[第二类](research/library/02_transferable_methods/README.md)整理可迁移的混合方法、神经元及相关理论。每篇都有版本、来源、三维/电场证据和阅读范围。
+
 我们用神经网络学习低维空间，再通过Maxwell方程计算传输特征值和两组向量场。最终目标包括谱精度、漏根/额外根、场质量和完整计算成本。
 
 最新[文献深化与方向建议 L002](research/literature/L002_frontier_and_direction/README.md)：已取得17篇原文并核读重点章节，建议研究“面向三维色散传输根簇和两个电场的神经局部校正”。第一阶段保留完整有限元方程，让网络辅助校正；第二阶段再研究局部加密/富集。方案尚未实施，不能把已有神经富集、非自伴子空间学习或Maxwell重根算法单独称为原创。[理论附件](research/literature/L002_frontier_and_direction/theory.md)和[证据卡片](research/literature/L002_frontier_and_direction/evidence.md)写明假设及待证内容。
@@ -14,4 +16,4 @@
 
 [研究档案](research/README.md)保存全部方程、证明、方案、运行记录与原始文件；[本轮完整方案](research/14_inverse_weighted_goal_experiment.md)包含N14/N15的假设、证明和有限点反例。普通线性代数结果不宣称原创。
 
-前六轮报告和96次原始运行不改动。完整复现及发布范围见[发布说明](research/PUBLICATION.md)。本次方向分析分支为 `research/spectral-correction-plan-20261202`，基于L001提交 `4317f64`；第七轮数值工作起点为 `8751b31`。不把历史教师、POD和暖启动训练计为零成本，也未宣称整体加速或全轮廓认证。
+前六轮报告和96次原始运行不改动。完整复现及发布范围见[发布说明](research/PUBLICATION.md)。本次文献库分支为 `research/literature-library-20261202`，基于L002提交 `4367c3d`；第七轮数值工作起点为 `8751b31`。不把历史教师、POD和暖启动训练计为零成本，也未宣称整体加速或全轮廓认证。
