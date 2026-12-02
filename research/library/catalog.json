@@ -1,26 +1,26 @@
 {
-  "library_version": "1.0",
+  "library_version": "1.1",
   "audit_id": "L003",
   "date_local": "2026-12-02",
   "timezone": "Asia/Shanghai",
-  "baseline_commit": "4367c3d8a4796e1898e891577c0888f9d0456900",
+  "baseline_commit": "93337b18a602fb3e4c9c009704bab1b2f7cac9f1",
   "classification_rule": "类1收录三维Maxwell特征值/电场方法，分实际3D数值证据、直接相关3D理论、待全文候选三个子组；类2为可迁移方法/思想及通用基础，逐篇说明已核对版本的应用范围，不声称全领域没有应用。",
   "counts": {
     "records": 33,
-    "pdfs": 28,
-    "needs_pdf": 5,
-    "category1_pdfs": 8,
-    "category1_confirmed_numerical_pdfs": 6,
+    "pdfs": 31,
+    "needs_pdf": 2,
+    "category1_pdfs": 10,
+    "category1_confirmed_numerical_pdfs": 8,
     "category1_direct_theory_pdfs": 2,
-    "category1_candidates_without_pdf": 4,
-    "category2_pdfs": 20,
-    "category2_without_pdf": 1
+    "category1_candidates_without_pdf": 2,
+    "category2_pdfs": 21,
+    "category2_without_pdf": 0
   },
   "records": [
     {
       "library_id": "M01",
       "category": 1,
-      "category_confirmed": false,
+      "category_confirmed": true,
       "title": "Finite Element Methods for Maxwell's Transmission Eigenvalues",
       "authors": [
         "Peter Monk",
@@ -30,36 +30,42 @@
       "journal": "SIAM Journal on Scientific Computing",
       "journal_doi": "10.1137/110839990",
       "preprint_doi": null,
-      "doi_status": "verified_crossref_title_authors_metadata",
+      "doi_status": "此前已核验期刊元数据；本次再以用户PDF首页的题名、作者与DOI匹配。",
       "arxiv_version": null,
-      "pdf_year": null,
+      "pdf_year": 2012,
       "pdf_version_date": null,
       "source_url": "https://doi.org/10.1137/110839990",
       "version_pinned_url": null,
       "subtype": "有限元/经典谱计算",
-      "problem_type": "Maxwell transmission eigenvalues, material frequency independence to verify in full text",
-      "three_d_status": "3D ball benchmark stated in publisher abstract; full text unavailable",
-      "field_status": "electric eigenfield calculation and reporting not independently verified",
-      "evidence_pages": [],
-      "classification_reason": "第一类候选：出版商摘要有 Maxwell 传输谱、边元和球体基准；未读全文，不能计为已核验三维谱场计算论文。",
-      "read_scope": "Crossref publisher abstract/metadata only; arXiv search and publisher PDF attempt unsuccessful",
-      "metadata_notes": [],
-      "limits": null,
+      "problem_type": "三维 Maxwell 内部传输特征值及配对电场 E、E0；最低阶 Nédélec 棱元与 Arnoldi 求解；材料不随频率变化。",
+      "three_d_status": "已核实实际三维计算：§6 使用单位球、单位立方体 [0,1]³ 和四面体网格。",
+      "field_status": "电场证据为有限元特征向量：双场内部与共同边界系数构成矩阵未知量，算法返回 [V,D]。数值结果未提供 E/E0 分量图或 L²/H(curl) 场误差。",
+      "evidence_pages": "PDF p1（印刷 B247）：题名、作者、DOI；p4（B250）：双电场方程；p9–11（B255–B257）：场系数与特征向量对应；p13（B259）：算法返回 [V,D]、§6 三维域及 Fig.6.1；p14–17（B260–B263）：三维数值结果、特征值误差和计算时间。",
+      "classification_reason": "可列第一类的三维传输有限元特征对计算文献，并注明场证据限于有限元特征向量；不能标成已展示配对电场精度验证。",
+      "read_scope": "核读首页、双场定义、有限元离散、求解算法与全部数值结果；未逐条复核理论证明。",
+      "metadata_notes": [
+        "2026-12-02由用户补充期刊PDF，保留原始字节与原文件名来源记录。",
+        "从待补全文更新为已取得；仅核验书目信息及所列研究范围，未独立复核证明或复现实验。"
+      ],
+      "limits": "无神经网络；无频率依赖材料；未报告双电场图或场范数误差。adaptive 指搜索区间调整，不能据此称为后验自适应网格。",
       "transferable_ideas": null,
-      "download_status": "needs_user_pdf",
+      "download_status": "available",
       "notes_path": "01_maxwell_3d_eigenpairs/M01.md",
-      "pdf_path": null,
-      "sha256": null,
-      "bytes": null,
-      "pages": null,
+      "pdf_path": "01_maxwell_3d_eigenpairs/M01_Monk_2012_journal.pdf",
+      "sha256": "9fd30dfcf9300e7cd18ed32f185bdd970fb49eb9af167c935a9e4432517aba4d",
+      "bytes": 788971,
+      "pages": 18,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "metadata_only_pending_pdf"
+      "evidence_level": "numerical_3d",
+      "pdf_version_label": "期刊排版版（用户提供）",
+      "source_type": "user_upload",
+      "original_filename": "monk2012.pdf"
     },
     {
       "library_id": "M02",
       "category": 1,
-      "category_confirmed": false,
+      "category_confirmed": true,
       "title": "A Robust Numerical Algorithm for Computing Maxwell's Transmission Eigenvalue Problems",
       "authors": [
         "Tsung-Ming Huang",
@@ -70,31 +76,37 @@
       "journal": "SIAM Journal on Scientific Computing",
       "journal_doi": "10.1137/15m1018927",
       "preprint_doi": null,
-      "doi_status": "verified_crossref_title_authors_metadata",
+      "doi_status": "此前已核验期刊元数据；本次再以用户PDF首页的题名、作者与DOI匹配。",
       "arxiv_version": null,
-      "pdf_year": null,
+      "pdf_year": 2015,
       "pdf_version_date": null,
       "source_url": "https://doi.org/10.1137/15m1018927",
       "version_pinned_url": null,
       "subtype": "有限元/经典谱计算",
-      "problem_type": "3D Maxwell transmission eigenvalues",
-      "three_d_status": "explicit in publisher abstract; full text unavailable",
-      "field_status": "field outputs/accuracy not independently verified",
-      "evidence_pages": [],
-      "classification_reason": "第一类候选：出版商摘要明确三维传输谱、大型二次特征值问题和 block iterative eigensolver；场结果待全文核验。",
-      "read_scope": "Crossref publisher abstract/metadata only; publisher PDF tunnel403",
-      "metadata_notes": [],
-      "limits": null,
+      "problem_type": "三维 Maxwell 内部传输特征值问题；Nédélec 棱元离散为广义/二次特征值问题，割线型迭代结合不定 LOBPCG 求最小正特征对；材料不随频率变化。",
+      "three_d_status": "已核实实际三维计算：§6 使用单位球、单位立方体 [0,1]³ 和四面体网格；球算例 h≈0.05。",
+      "field_status": "Algorithm 3 明确输出 (λd,pd)；p 为变换后的有限元特征向量，原广义问题的系数对应 E/E0。Fig.3 给出特征对代数残差；未展示独立恢复的双电场分量图或 L²/H(curl) 场误差。",
+      "evidence_pages": "PDF p1（印刷 A2403）：题名、作者、DOI；p3–5（A2405–A2407）：三维双场定义、棱元离散与场系数；p6–7（A2408–A2409）：广义/二次问题变换；p14（A2416）：特征向量及 NRes 定义；p15–16（A2417–A2418）：三维数值域、Algorithm 3 特征对输出；p18（A2420）：Fig.3 的 Ritz 值和代数残差。",
+      "classification_reason": "可列第一类的三维传输有限元特征对计算文献，并注明场证据为变换后特征向量和代数残差；不能标成配对电场误差已验证。",
+      "read_scope": "核读首页、双场离散与矩阵变换、特征向量/残差定义、Algorithm 3 和 §6 数值结果；未逐条复核理论证明。",
+      "metadata_notes": [
+        "2026-12-02由用户补充期刊PDF，保留原始字节与原文件名来源记录。",
+        "从待补全文更新为已取得；仅核验书目信息及所列研究范围，未独立复核证明或复现实验。"
+      ],
+      "limits": "无神经网络；无频率依赖材料；代数残差不等于连续场误差。p3 概述写 unit square，但实际 §6 p15 明确为三维 unit cube [0,1]³。",
       "transferable_ideas": null,
-      "download_status": "needs_user_pdf",
+      "download_status": "available",
       "notes_path": "01_maxwell_3d_eigenpairs/M02.md",
-      "pdf_path": null,
-      "sha256": null,
-      "bytes": null,
-      "pages": null,
+      "pdf_path": "01_maxwell_3d_eigenpairs/M02_Huang_2015_journal.pdf",
+      "sha256": "e3c0207aacccaaa65b73bfbaabdcba6fe5d1db07ca11aedca386b45de8dab61f",
+      "bytes": 1312174,
+      "pages": 21,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "metadata_only_pending_pdf"
+      "evidence_level": "numerical_3d",
+      "pdf_version_label": "期刊排版版（用户提供）",
+      "source_type": "user_upload",
+      "original_filename": "huang2015.pdf"
     },
     {
       "library_id": "M03",
@@ -569,7 +581,7 @@
           "finding": "Conclusions summarise3D theoretical result, no newnumerical section"
         }
       ],
-      "classification_reason": "直接针对三维 Maxwell 特征值和特征场空间的自适应有限元理论，归入第一类理论依据；本篇没有新增三维数值算例，不计入6篇数值验证。",
+      "classification_reason": "直接针对三维 Maxwell 特征值和特征场空间的自适应有限元理论，归入第一类理论依据；本篇没有新增三维数值算例，不计入数值验证篇数。",
       "read_scope": "PDF introduction,section3 and selectedproof setup,conclusion; journalDOIverified in Crossref",
       "metadata_notes": [],
       "limits": null,
@@ -682,7 +694,7 @@
     {
       "library_id": "T02",
       "category": 2,
-      "category_confirmed": false,
+      "category_confirmed": true,
       "title": "Non-intrusive reduced order modeling of nonlinear problems using neural networks",
       "authors": [
         "J. S. Hesthaven",
@@ -692,33 +704,57 @@
       "journal": null,
       "journal_doi": "10.1016/j.jcp.2018.02.037",
       "preprint_doi": null,
-      "doi_status": "Crossref精确条目已核对题名、作者和年份；公开EPFL全文链接在本环境返回域名403，未取得PDF。",
+      "doi_status": "此前已核验期刊元数据；本次再以用户PDF首页的题名、作者与DOI匹配。",
       "arxiv_version": null,
-      "pdf_year": null,
+      "pdf_year": 2018,
       "pdf_version_date": null,
       "source_url": "https://doi.org/10.1016/j.jcp.2018.02.037",
       "version_pinned_url": null,
       "subtype": "神经降阶背景（DOI-only）",
-      "problem_type": "非侵入神经降阶；具体全文范围待读",
-      "three_d_status": "未取得全文，未判断",
-      "field_status": "未取得全文，未判断",
-      "evidence_pages": [],
-      "classification_reason": "仅将已核验题名与出版元数据作为神经降阶背景入口，全文未取得，分类不代表核验了其全部应用对象。",
-      "read_scope": "Crossref元数据及OpenAlex公开全文位置；正文未读。",
-      "metadata_notes": [],
-      "limits": "不得据本记录引用正文定理、具体维数或性能结论。",
-      "transferable_ideas": [
-        "作为早期神经降阶相关工作入口，取得正文后再细化比较"
+      "problem_type": "参数化稳态非线性PDE的非侵入式POD-NN降阶：有限元生成快照，POD提取基，多层感知器预测降阶系数。",
+      "three_d_status": "§6明确为一维、二维非线性Poisson及二维稳态不可压Navier–Stokes算例；没有三维Maxwell特征值实验。",
+      "field_status": "计算标量解和流体速度等状态场；不是Maxwell电场，也不是未知特征频率求解。",
+      "evidence_pages": [
+        {
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "finding": "题名、作者、DOI、方法摘要与应用范围"
+        },
+        {
+          "pdf_pages": [
+            11
+          ],
+          "finding": "§6 Numerical results列明一/二维Poisson与二维Navier–Stokes"
+        },
+        {
+          "pdf_pages": [
+            23
+          ],
+          "finding": "§7 Conclusion概述POD-NN及离线/在线成本条件"
+        }
       ],
-      "download_status": "needs_user_pdf",
+      "classification_reason": "有限元快照、POD降阶和神经系数预测的直接先例，可借鉴于我们的混合方法；该文数值对象为其他方程，列第二类。",
+      "read_scope": "本次为入库与范围核验：读首页、引言、§6实验概述和§7结论；未逐条复核证明或复现实验。",
+      "metadata_notes": [
+        "2026-12-02由用户补充期刊PDF，保留原始字节与原文件名来源记录。",
+        "从待补全文更新为已取得；仅核验书目信息及所列研究范围，未独立复核证明或复现实验。"
+      ],
+      "limits": "本文没有验证三维Maxwell传输特征值、双电场、漏根或非自伴谱稳定性；不可把其在线加速结论直接作为本项目结果。",
+      "transferable_ideas": "用有限元高保真快照建立低维基，由网络学习参数到降阶系数的映射；比较在线误差与成本时同时保留离线采样和训练成本。",
+      "download_status": "available",
       "notes_path": "02_transferable_methods/T02.md",
-      "pdf_path": null,
-      "sha256": null,
-      "bytes": null,
-      "pages": null,
+      "pdf_path": "02_transferable_methods/T02_Hesthaven_2018_journal.pdf",
+      "sha256": "aceef452f1c03b25972bdf5362667f05d1a1a4ef46d8b738de049b6a6cf39d5a",
+      "bytes": 2666269,
+      "pages": 24,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "metadata_only_pending_pdf"
+      "evidence_level": "transferable_full_text",
+      "pdf_version_label": "期刊排版版（用户提供）",
+      "source_type": "user_upload",
+      "original_filename": "1-s2.0-S0021999118301190-main.pdf"
     },
     {
       "library_id": "T04",
@@ -1821,5 +1857,6 @@
       "curation_date": "2026-12-02",
       "evidence_level": "transferable_full_text"
     }
-  ]
+  ],
+  "revision_id": "L003-R1"
 }

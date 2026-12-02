@@ -1,15 +1,15 @@
 # Maxwell三维特征值与电场研究文献库
 
-首版 L003，2026-12-02（北京时间）。**33条文献，28份PDF已入库，5篇待补全文。** 所有PDF保持原始字节，附版本、来源、SHA-256和分类证据。当前PDF总大小约123.8 MiB。
+L003 v1.1，2026-12-02（北京时间），补入用户提供的3份期刊PDF。**33条文献，31份PDF已入库，2篇待补全文。** 所有PDF保持原始字节，附版本、来源、SHA-256和分类证据。当前PDF总大小约128.4 MiB。
 
 ## 两类入口
 
 | 分类 | 收录范围 | 当前数量 |
 |---|---|---|
-| [1. 三维Maxwell特征值与电场计算](01_maxwell_3d_eigenpairs/README.md) | 有限元、经典谱算法或神经方法，以及直接相关三维理论；区分PEC腔体单场与传输双场 | 8份PDF（6篇数值、2篇理论）；另4篇待全文候选 |
-| [2. 可借鉴的方法和思想](02_transferable_methods/README.md) | NN/FEM混合、局部神经校正、任务型神经元、子空间学习、自适应及相关谱/有限元理论 | 20份PDF；另1篇待全文 |
+| [1. 三维Maxwell特征值与电场计算](01_maxwell_3d_eigenpairs/README.md) | 有限元、经典谱算法或神经方法，以及直接相关三维理论；区分PEC腔体单场与传输双场 | 10份PDF（8篇数值、2篇理论）；另2篇待全文候选 |
+| [2. 可借鉴的方法和思想](02_transferable_methods/README.md) | NN/FEM混合、局部神经校正、任务型神经元、子空间学习、自适应及相关谱/有限元理论 | 21份PDF，已全部取得全文 |
 
-[请用户补充的5篇及DOI](DOWNLOAD_REQUESTS.md) · [Excel/CSV目录](catalog.csv) · [完整JSON目录](catalog.json) · [BibTeX](references.bib)
+[请用户补充的2篇及DOI](DOWNLOAD_REQUESTS.md) · [Excel/CSV目录](catalog.csv) · [完整JSON目录](catalog.json) · [BibTeX](references.bib)
 
 ## 分类怎样理解
 
@@ -34,8 +34,8 @@
 
 ## 后续使用
 
-先从每篇的证据卡阅读“问题、三维证据、电场证据、分类理由”，再打开PDF。下载不了的5篇已单列DOI，不需要再次检索题名。补齐后新增版本记录、核对文件和页码，再更新分类，不覆盖历史版本。
+先从每篇的证据卡阅读“问题、三维证据、电场证据、分类理由”，再打开PDF。尚缺的2篇已单列DOI，不需要再次检索题名。补齐后新增版本记录、核对文件和页码，再更新分类，不覆盖历史版本。
 
-[阅读建议](READING_GUIDE.md) · [来源记录](provenance/source_records.json) · [验证结果](validation.json) · [哈希清单](manifest.json)
+[本次用户补充记录](provenance/user_uploads_2026-12-02.json) · [阅读建议](READING_GUIDE.md) · [来源记录](provenance/source_records.json) · [验证结果](validation.json) · [哈希清单](manifest.json)
 
 本次仅建文献库，没有新增数值实验；109次运行与E043未执行状态保持不变。文献库不是完整的系统综述，也不凭第二类分类宣称新方法具有原创优先权。

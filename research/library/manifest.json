@@ -1,19 +1,29 @@
 {
   "audit_id": "L003",
-  "date_local": "2026-12-02T16:12:27+08:00",
-  "baseline_commit": "4367c3d8a4796e1898e891577c0888f9d0456900",
+  "date_local": "2026-12-02T17:40:41+08:00",
+  "baseline_commit": "93337b18a602fb3e4c9c009704bab1b2f7cac9f1",
   "hash_algorithm": "SHA-256",
   "scope": "Every file in research/library except manifest.json itself; paths relative to this directory.",
   "files": [
     {
       "path": "01_maxwell_3d_eigenpairs/M01.md",
-      "bytes": 1424,
-      "sha256": "2bb2a62483e0e9a835caeb32f2294b889bdb3b9b386fffa3b730fdece7564b6e"
+      "bytes": 2171,
+      "sha256": "0f92f73b6f5aa6371d56d3448c204ddcc75da6282755a1685b22b6af119eceef"
+    },
+    {
+      "path": "01_maxwell_3d_eigenpairs/M01_Monk_2012_journal.pdf",
+      "bytes": 788971,
+      "sha256": "9fd30dfcf9300e7cd18ed32f185bdd970fb49eb9af167c935a9e4432517aba4d"
     },
     {
       "path": "01_maxwell_3d_eigenpairs/M02.md",
-      "bytes": 1355,
-      "sha256": "1d10496d5acf2ea0f0a3f5ddf8f4fae3bd2635e7fbbe6b4af32ba69607c3fc1a"
+      "bytes": 2442,
+      "sha256": "aca70155b0979e5181d825632920641b1cee45524ac6f95a641a3b520baa8aa0"
+    },
+    {
+      "path": "01_maxwell_3d_eigenpairs/M02_Huang_2015_journal.pdf",
+      "bytes": 1312174,
+      "sha256": "e3c0207aacccaaa65b73bfbaabdcba6fe5d1db07ca11aedca386b45de8dab61f"
     },
     {
       "path": "01_maxwell_3d_eigenpairs/M03.md",
@@ -87,8 +97,8 @@
     },
     {
       "path": "01_maxwell_3d_eigenpairs/M11.md",
-      "bytes": 1794,
-      "sha256": "346b9b27b7d38a1bdd9cd679eac23f6ec5f52284c4914bc43ee384f12f69825c"
+      "bytes": 1798,
+      "sha256": "a0883e69345ff469dbcab51e4e865fefe02ecdf7ae7c1408f57e04f91daec396"
     },
     {
       "path": "01_maxwell_3d_eigenpairs/M11_Boffi_2019_1804.02377v1.pdf",
@@ -97,8 +107,8 @@
     },
     {
       "path": "01_maxwell_3d_eigenpairs/M12.md",
-      "bytes": 1841,
-      "sha256": "a7897a90e5ae36d2d7e9f174408471c948641e8f5904cd10b491fa45bb968ebb"
+      "bytes": 1843,
+      "sha256": "66c6f6d0f7f5ee8d2eb1d3790cf6f6545ec97ca641078e6afa11eadd96bf1bbb"
     },
     {
       "path": "01_maxwell_3d_eigenpairs/M12_Wang_2024_doi_10.1051_m2an_2024033.pdf",
@@ -107,13 +117,13 @@
     },
     {
       "path": "01_maxwell_3d_eigenpairs/README.md",
-      "bytes": 3884,
-      "sha256": "9ca7153f2402979bf9c37cc2f156f62ebf1fdf003b635f55503e16726327578c"
+      "bytes": 4207,
+      "sha256": "b620756bde736f21a18aa8ca4f493858f604b9385d4c62b89db5341ba3758ebd"
     },
     {
       "path": "02_transferable_methods/README.md",
-      "bytes": 7244,
-      "sha256": "3ecc7d714b9687a86707fd6ebf1999868059cc71b1d3d4d4fca193c364beae33"
+      "bytes": 7147,
+      "sha256": "78d3e27024ff68503ca619d0482a31556178a0753e45670b4ef44da8e3dbe0fb"
     },
     {
       "path": "02_transferable_methods/T01.md",
@@ -127,8 +137,13 @@
     },
     {
       "path": "02_transferable_methods/T02.md",
-      "bytes": 1526,
-      "sha256": "dcdc17191eb49aa5ca3f8f06ccb4839476daaaecf86b2c89fe8be85bde302f06"
+      "bytes": 2350,
+      "sha256": "3e3786418596f85e0bd9d19ec8ae2e455b833d17963b555c8754e693e8bcc6f8"
+    },
+    {
+      "path": "02_transferable_methods/T02_Hesthaven_2018_journal.pdf",
+      "bytes": 2666269,
+      "sha256": "aceef452f1c03b25972bdf5362667f05d1a1a4ef46d8b738de049b6a6cf39d5a"
     },
     {
       "path": "02_transferable_methods/T04.md",
@@ -322,28 +337,28 @@
     },
     {
       "path": "DOWNLOAD_REQUESTS.md",
-      "bytes": 1629,
-      "sha256": "39286cc1dc09b8653856cb71dbdc7235611d4763f8e560273722c8fcc2205ea3"
+      "bytes": 1001,
+      "sha256": "69b0d15361a5297cc1135d98fe0bce662179c61c9612736742ea29f7d71ef5fe"
     },
     {
       "path": "READING_GUIDE.md",
-      "bytes": 4091,
-      "sha256": "9ac6f76dd1e98e88f7e07ef5fd425f7384850a5de940dd89652766d46aa3fe3d"
+      "bytes": 4256,
+      "sha256": "53632169b30fc51c62d27877e1931ce1f1729345b060ec702c3d968535427e44"
     },
     {
       "path": "README.md",
-      "bytes": 3730,
-      "sha256": "7e9e997241a3e607ad2d4859dc76941f0883b404a0f567cf0e4231ee9bce6381"
+      "bytes": 3836,
+      "sha256": "bc484fd27997be317904d8d794069f38b0b644fb2711efe7ae8ffd928c684aca"
     },
     {
       "path": "catalog.csv",
-      "bytes": 32398,
-      "sha256": "ae82b3ad4ae44f3933c8326c40dab6f311e3397fbd9b938acc02d24ecab6053b"
+      "bytes": 34650,
+      "sha256": "c77edd586659584110214e24a5ca8bed37e6d190bd16e06fd1ab6b164ab834be"
     },
     {
       "path": "catalog.json",
-      "bytes": 77756,
-      "sha256": "d7b702649f725aeb30cc3c25b232cacc0abaf921b8d149d0849eb482f855007b"
+      "bytes": 81955,
+      "sha256": "c418dee1471c8e93d3a8fb963b0be5ae3b79460879c7c548eca1a4ad0ff6e74f"
     },
     {
       "path": "provenance/retrieval_logs.json",
@@ -356,14 +371,19 @@
       "sha256": "aba6cda16465c6644b9fb6c7a8637087ff8af713276fb1cdc3760250a672c33e"
     },
     {
+      "path": "provenance/user_uploads_2026-12-02.json",
+      "bytes": 1786,
+      "sha256": "0cbabf40e0b27e580d5913c1c8c729c354e47125ba51bd7d21503ab6d482ae2c"
+    },
+    {
       "path": "references.bib",
-      "bytes": 16782,
-      "sha256": "38dd8e52861abe1e4566e1cc60e34aaeec94b3161dffeb5b97e37dd69d3e23bc"
+      "bytes": 16994,
+      "sha256": "3ecdbb455a440ee665cdaa56b7b0b9077decd1e1507f4a8e7acef57287b90c5b"
     },
     {
       "path": "validation.json",
-      "bytes": 1604,
-      "sha256": "9ad907833fe7faa9c123b14f4a1dc79bde85c93c778358a0f7603ef8189c9733"
+      "bytes": 1830,
+      "sha256": "41719d8371de666df6817bc7efd4eb2ad3d587763c9de0484de511079b7126d1"
     }
   ]
 }

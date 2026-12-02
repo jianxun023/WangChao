@@ -1,12 +1,13 @@
 # 第2类：可借鉴的有限元/神经方法、谱理论与神经元思想
 
-已核对全文的20篇分别涉及混合方法、二维/源问题Maxwell、其他方程、神经元设计及通用谱理论。它们各有可借鉴之处，不把所有论文都称为NN/FEM混合方法；第21篇尚待补全文。分类不证明这些思想在全领域从未用于三维Maxwell谱问题。
+21篇均已取得全文，分别涉及混合方法、二维/源问题Maxwell、其他方程、神经元设计及通用谱理论。分类不证明这些思想在全领域从未用于三维Maxwell谱问题。
 
-## 已收全文（20篇）
+## 已收全文（21篇）
 
 | 编号与论文 | 类型/问题 | PDF及说明 | DOI |
 |---|---|---|---|
 | T01 An integral method for solving nonlinear eigenvalue problems | 全纯非线性矩阵特征值与特征向量 | [PDF](T01_Beyn_2012_1003.1580v1.pdf) · [证据卡](T01.md) | [10.1016/j.laa.2011.03.030](https://doi.org/10.1016/j.laa.2011.03.030) |
+| T02 Non-intrusive reduced order modeling of nonlinear problems using neural networks | 参数化稳态非线性PDE的非侵入式POD-NN降阶：有限元生成快照，POD提取基，多层感知器预测降阶系数。 | [PDF](T02_Hesthaven_2018_journal.pdf) · [证据卡](T02.md) | [10.1016/j.jcp.2018.02.037](https://doi.org/10.1016/j.jcp.2018.02.037) |
 | T04 Galerkin Neural Networks: A Framework for Approximating Variational Equations with Error Control | 变分源问题，函数拟合、Poisson和biharmonic算例 | [PDF](T04_Ainsworth_2021_2105.14094v1.pdf) · [证据卡](T04.md) | [10.1137/20m1366587](https://doi.org/10.1137/20m1366587) |
 | T05 Recurrent neural networks as optimal mesh refinement strategies | RNN近似estimate→mark步骤，二阶椭圆问题及可近似解假设下的最优细化存在性。 | [PDF](T05_Bohn_2021_1909.04275v2.pdf) · [证据卡](T05.md) | [10.1016/j.camwa.2021.05.018](https://doi.org/10.1016/j.camwa.2021.05.018) |
 | T06 Physics-informed graph neural Galerkin networks: A unified framework for solving PDE-governed forward and inverse problems | Poisson、线弹性和稳态Navier–Stokes正反问题 | [PDF](T06_Gao_2022_2107.12146v1.pdf) · [证据卡](T06.md) | [10.1016/j.cma.2021.114502](https://doi.org/10.1016/j.cma.2021.114502) |
@@ -26,11 +27,5 @@
 | T21 Embedding a de Rham Complex Structure into Eig-PIELM for Maxwell Eigenvalue Problems | PEC 腔体/波导 Maxwell 单场本征问题，grad–curl 相容结构、边界约束及质量正交去梯度。 | [PDF](T21_Kang_2026_2611.02337v1.pdf) · [证据卡](T21.md) | [10.48550/arXiv.2611.02337](https://doi.org/10.48550/arXiv.2611.02337) |
 | T22 Neural Enrichment Finite Element Method: A Hybrid Method for Problems with Strong Oscillations and Interface Problems | 标量椭圆/界面源问题的稳定广义有限元与局部神经富集；Ritz 训练。 | [PDF](T22_Guo_2026_2605.09700v1.pdf) · [证据卡](T22.md) | [10.48550/arXiv.2605.09700](https://doi.org/10.48550/arXiv.2605.09700) |
 | T23 No One-Size-Fits-All Neurons: Task-based Neurons for Artificial Neural Networks | 通用人工神经元聚合公式设计；非有限元实现 | [PDF](T23_Fan_2026_2405.02369v2.pdf) · [证据卡](T23.md) | [10.48550/arXiv.2405.02369](https://doi.org/10.48550/arXiv.2405.02369) |
-
-## 待补全文（1篇，范围待核验）
-
-| 编号与论文 | 类型/问题 | PDF及说明 | DOI |
-|---|---|---|---|
-| T02 Non-intrusive reduced order modeling of nonlinear problems using neural networks | 非侵入神经降阶；具体全文范围待读 | [证据卡](T02.md) | [10.1016/j.jcp.2018.02.037](https://doi.org/10.1016/j.jcp.2018.02.037) |
 
 [返回文献库](../README.md)

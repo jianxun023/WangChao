@@ -2,7 +2,7 @@
 
 版本 v0.8，更新日期 2026-12-02，时区 Asia/Shanghai。
 
-最新交付为[L003文献库](library/README.md)：33条记录、28份实际PDF、5篇待补全文。[待下载DOI清单](library/DOWNLOAD_REQUESTS.md)、[CSV目录](library/catalog.csv)和[BibTeX](library/references.bib)可直接使用。分两类保存，第一类的三维数值、直接理论与候选分开，第二类不宣称全领域从未应用。未新增实验。
+最新交付为[L003文献库](library/README.md)：33条记录、31份实际PDF、2篇待补全文。[待下载DOI清单](library/DOWNLOAD_REQUESTS.md)、[CSV目录](library/catalog.csv)和[BibTeX](library/references.bib)可直接使用。分两类保存，第一类的三维数值、直接理论与候选分开，第二类不宣称全领域从未应用。未新增实验。
 
 最新方向分析见[L002报告](literature/L002_frontier_and_direction/README.md)：17篇原文重点章节核读后，推荐研究三维色散传输根簇与双场目标相关的神经局部校正，先保留完整有限元离散，再考虑局部富集。[证据](literature/L002_frontier_and_direction/evidence.md)与[理论附件](literature/L002_frontier_and_direction/theory.md)分开保存。L002是方案建议，尚未实现，不新增实验或改变v0.8数值结论。
 

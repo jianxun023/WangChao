@@ -1,0 +1,45 @@
+{
+  "revision_id": "L003-R1",
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "93337b18a602fb3e4c9c009704bab1b2f7cac9f1",
+  "note": "User-provided publisher PDFs supplement the existing library. Original retrieval failure logs are historical and unchanged.",
+  "files": [
+    {
+      "library_id": "M01",
+      "original_filename": "monk2012.pdf",
+      "source_type": "user_upload",
+      "sediment_file_id": "file_000000004af482098b88982bb4e76d41",
+      "pdf_path": "01_maxwell_3d_eigenpairs/M01_Monk_2012_journal.pdf",
+      "journal_doi": "10.1137/110839990",
+      "sha256": "9fd30dfcf9300e7cd18ed32f185bdd970fb49eb9af167c935a9e4432517aba4d",
+      "bytes": 788971,
+      "pages": 18,
+      "version": "期刊排版版（用户提供）"
+    },
+    {
+      "library_id": "M02",
+      "original_filename": "huang2015.pdf",
+      "source_type": "user_upload",
+      "sediment_file_id": "file_00000000b554821198420f93484f897d",
+      "pdf_path": "01_maxwell_3d_eigenpairs/M02_Huang_2015_journal.pdf",
+      "journal_doi": "10.1137/15m1018927",
+      "sha256": "e3c0207aacccaaa65b73bfbaabdcba6fe5d1db07ca11aedca386b45de8dab61f",
+      "bytes": 1312174,
+      "pages": 21,
+      "version": "期刊排版版（用户提供）"
+    },
+    {
+      "library_id": "T02",
+      "original_filename": "1-s2.0-S0021999118301190-main.pdf",
+      "source_type": "user_upload",
+      "sediment_file_id": "file_000000001448821196422a683b02e579",
+      "pdf_path": "02_transferable_methods/T02_Hesthaven_2018_journal.pdf",
+      "journal_doi": "10.1016/j.jcp.2018.02.037",
+      "sha256": "aceef452f1c03b25972bdf5362667f05d1a1a4ef46d8b738de049b6a6cf39d5a",
+      "bytes": 2666269,
+      "pages": 24,
+      "version": "期刊排版版（用户提供）"
+    }
+  ]
+}
