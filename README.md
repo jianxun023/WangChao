@@ -2,6 +2,8 @@
 
 我们用神经网络学习低维空间，再通过Maxwell方程计算传输特征值和两组向量场。最终目标包括谱精度、漏根/额外根、场质量和完整计算成本。
 
+最新[文献深化与方向建议 L002](research/literature/L002_frontier_and_direction/README.md)：已取得17篇原文并核读重点章节，建议研究“面向三维色散传输根簇和两个电场的神经局部校正”。第一阶段保留完整有限元方程，让网络辅助校正；第二阶段再研究局部加密/富集。方案尚未实施，不能把已有神经富集、非自伴子空间学习或Maxwell重根算法单独称为原创。[理论附件](research/literature/L002_frontier_and_direction/theory.md)和[证据卡片](research/literature/L002_frontier_and_direction/evidence.md)写明假设及待证内容。
+
 2026-12-02 新增[文献初查的通俗说明](research/literature/2026-12-02/plain_summary.md)和[完整分析](research/literature/2026-12-02/README.md)。降阶、神经基加物理系数求解已有直接先例；目前不能把这些组合或固定二次公式本身称为原创。初查记录了 31 条文献与线索，明确区分正文、作者仓库说明和待核验引用。下一步优先解释根簇与两场误差，再决定具体算法改动。本次没有新增数值运行，E043 仍未执行。
 
 当前先看[第七轮通俗总结](research/results/stage7_plain_summary.md)，完整数据与解释见[第七轮报告](research/results/stage7_report.md)。本轮没有得到整体更好的方案。新验证按原定规则选择逆加权组。直接边界拟合：平均最大源误差59.059%，最大匹配η误差1.126%；逆加权边界拟合：分别为67.299%和1.103%。五根全部达到0.1%且无额外根的模型为0/10；有额外根的模型为0/10。逆加权虽在五个种子上都减小有限点逆扰动，但相对历史残差模型，五个种子的源误差和两场H(curl)空间距离都更大。
@@ -12,4 +14,4 @@
 
 [研究档案](research/README.md)保存全部方程、证明、方案、运行记录与原始文件；[本轮完整方案](research/14_inverse_weighted_goal_experiment.md)包含N14/N15的假设、证明和有限点反例。普通线性代数结果不宣称原创。
 
-前六轮报告和96次原始运行不改动。完整复现及发布范围见[发布说明](research/PUBLICATION.md)。本次文献分支为 `research/literature-audit-20261202`，基于第七轮提交 `f3aae6b`；第七轮数值工作起点为 `8751b31`。不把历史教师、POD和暖启动训练计为零成本，也未宣称整体加速或全轮廓认证。
+前六轮报告和96次原始运行不改动。完整复现及发布范围见[发布说明](research/PUBLICATION.md)。本次方向分析分支为 `research/spectral-correction-plan-20261202`，基于L001提交 `4317f64`；第七轮数值工作起点为 `8751b31`。不把历史教师、POD和暖启动训练计为零成本，也未宣称整体加速或全轮廓认证。

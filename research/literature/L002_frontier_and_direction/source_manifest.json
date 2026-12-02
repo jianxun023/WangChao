@@ -1,0 +1,325 @@
+{
+  "audit_id": "L002",
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "4317f64221adf244cc2603a4fca024893acdaea3",
+  "scope": "17 distinct primary PDFs acquired and selected sections read; publisher abstract for Liang-Xu2023. Not exhaustive priority search. No cited numerical claims reproduced.",
+  "network_observation": "Runtime revision6 reported enforced scholarly domains; arxiv.org PDFs and Crossref requests returned200. Some requests hit429 and export.arxiv API remained403.",
+  "pdfs": [
+    {
+      "arxiv_version": "1602.00675v1",
+      "url": "https://arxiv.org/abs/1602.00675v1",
+      "pdf_sha256": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0",
+      "bytes": 287566,
+      "text_sha256": "f6641080c7a126f3849fa040712cbf91e627a7e8d9b0bc57f04c8b96bfdbca05",
+      "original_download_name": "1602.00675.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "1804.02377v1",
+      "url": "https://arxiv.org/abs/1804.02377v1",
+      "pdf_sha256": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47",
+      "bytes": 287936,
+      "text_sha256": "c4d2839467d9dd32ae31f9b208bb8cb3d0d9ab916c1a2b549f06a585b0385cc1",
+      "original_download_name": "1804.02377.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2603.29718v1",
+      "url": "https://arxiv.org/abs/2603.29718v1",
+      "pdf_sha256": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4",
+      "bytes": 665256,
+      "text_sha256": "7ed55c29af67b99b578685ca54689d383e6bc1514322922dee733943df1cd7a2",
+      "original_download_name": "2603.29718.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2503.10165v1",
+      "url": "https://arxiv.org/abs/2503.10165v1",
+      "pdf_sha256": "3291645f84cb065c045c201f370a3e5330b6a104b43cff7bef9e20b4fefb30d0",
+      "bytes": 2576618,
+      "text_sha256": "e5ca2123cdaf2419f5fd27b4c4319f8850969ef0b9787ea4387374405e726b9a",
+      "original_download_name": "2503.10165.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2610.34804v1",
+      "url": "https://arxiv.org/abs/2610.34804v1",
+      "pdf_sha256": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9",
+      "bytes": 1862885,
+      "text_sha256": "1abc2355999e813e2228a54049b7f0f107e9c2203c49fee9b98e459bcf3bbd45",
+      "original_download_name": "2610.34804.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2608.18872v1",
+      "url": "https://arxiv.org/abs/2608.18872v1",
+      "pdf_sha256": "78179c49b91738c1ec32d5204c6af87bd8285f5f6e0c12dc8a3fc83e1509e208",
+      "bytes": 631255,
+      "text_sha256": "19aa88788802a18f7a98d2341e7e67ce825b90db5121ec1873ffd93d02927da5",
+      "original_download_name": "2608.18872.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2207.06339v2",
+      "url": "https://arxiv.org/abs/2207.06339v2",
+      "pdf_sha256": "edc3d9d919749d3cae3da69a0bd7357ed8b481aeaae8eb48faa1ebd75fe26d27",
+      "bytes": 2497628,
+      "text_sha256": "5fb6a8f4298bce02aa597996736a774bba9b1e6ce2b1a844864e1e00b605fe0a",
+      "original_download_name": "2207.06339.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2410.15089v2",
+      "url": "https://arxiv.org/abs/2410.15089v2",
+      "pdf_sha256": "eb4c04a4b157f1d1b67245a27aced6f00826d4e0fdd4339ccc72dd91f0912466",
+      "bytes": 2166253,
+      "text_sha256": "39f823143c0d1992d4bc60d8285e0b132629ab7a9df38ac27b0cc5ca51891197",
+      "original_download_name": "2410.15089.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "1909.04275v2",
+      "url": "https://arxiv.org/abs/1909.04275v2",
+      "pdf_sha256": "40200aecf6c8a81f6ffc3a8eaa98617f6c1b62950dcc11f7b142cd9337e43f2b",
+      "bytes": 736218,
+      "text_sha256": "5c5abe675092f4d209d1502563c2ebb852db0dc72877486fd8a6653e5f65c486",
+      "original_download_name": "1909.04275.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2605.09700v1",
+      "url": "https://arxiv.org/abs/2605.09700v1",
+      "pdf_sha256": "97aedad31e92b52d81b7d1ff74fb42b07e6b948206cbf58b4f8583c09bce0846",
+      "bytes": 2748608,
+      "text_sha256": "0329266f9c009bf1a1358a9b73676b0c60dbde54530aa82f4a772d73fff40e53",
+      "original_download_name": "2605.09700.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2510.26962v1",
+      "url": "https://arxiv.org/abs/2510.26962v1",
+      "pdf_sha256": "23ac764e41fb7a8dd84fa7dc25cc38b90fd1114347f1715fef521b78e2e114dc",
+      "bytes": 1925851,
+      "text_sha256": "6b3a0a186c9cdbff6025eb0f1f8f81c3411ed1c8af6449cb7a13c944874274ca",
+      "original_download_name": "2510.26962.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2509.03622v1",
+      "url": "https://arxiv.org/abs/2509.03622v1",
+      "pdf_sha256": "78a7fc3eec0b85a5fcb97892e264b21d8e2fef572fe846d37d8ae86d4157e1d0",
+      "bytes": 14671727,
+      "text_sha256": "dc8ac05320c53098cf90e6555fa0eb382a6d0dbcee3e35de8d32dbece4a72c93",
+      "original_download_name": "2509.03622.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2509.09611v1",
+      "url": "https://arxiv.org/abs/2509.09611v1",
+      "pdf_sha256": "6c5a1296ce9a1ee1702f2a06dd3d6ed656b5bb3fdcc76736f493c59f90e11257",
+      "bytes": 7496103,
+      "text_sha256": "732fa9a3a0dcd6354184fa99d2bcb893580506779ecc33bcd8d4b510c13af513",
+      "original_download_name": "2509.09611.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2305.09578v1",
+      "url": "https://arxiv.org/abs/2305.09578v1",
+      "pdf_sha256": "61fbb4cd0e5b53469360bf55b21383d51662fa7da2de8ad199cdf5f73fb831f9",
+      "bytes": 586039,
+      "text_sha256": "4cf6e19f28a2c2d267b729bc89ede2ba89e8a9b20e1a87467fe73053cd1871de",
+      "original_download_name": "2305.09578.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2411.15828v1",
+      "url": "https://arxiv.org/abs/2411.15828v1",
+      "pdf_sha256": "bc2becb4d5acafe912c95a2c0fdf722833fb22d303ac428fb7896a5bfeef96aa",
+      "bytes": 8117317,
+      "text_sha256": "538b9818e686de5ebdcadf1fb8213aec952831181565319959d83021c2ce1b0f",
+      "original_download_name": "2411.15828.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2611.02337v1",
+      "url": "https://arxiv.org/abs/2611.02337v1",
+      "pdf_sha256": "04834bd46263a51420e76563233ee30e7493e06128d8aaa17b671e691bbb2b46",
+      "bytes": 741617,
+      "text_sha256": "821ad8e0baa7f8a01b7401b300d8f59d39e5777e1cdab4b71787fbc0d8b60334",
+      "original_download_name": "2611.02337.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    },
+    {
+      "arxiv_version": "2512.20058v2",
+      "url": "https://arxiv.org/abs/2512.20058v2",
+      "pdf_sha256": "65f92ef6a111a899e564a858e38eed70a8979c30f6f0a2196c4b8bf2826fc855",
+      "bytes": 3078923,
+      "text_sha256": "6751d829bf340fca6af76e46971f3fa18af7db3d07b51207e48f81854368f340",
+      "original_download_name": "2512.20058.pdf",
+      "read_scope": "See evidence.md; selected sections, not all proofs independently verified",
+      "pdf_republished": false
+    }
+  ],
+  "fetch_logs": [
+    {
+      "id": "2509.03622",
+      "url": "https://arxiv.org/pdf/2509.03622",
+      "status": 200,
+      "bytes": 14671727,
+      "sha256": "78a7fc3eec0b85a5fcb97892e264b21d8e2fef572fe846d37d8ae86d4157e1d0",
+      "accessed_at_utc": "2026-12-02T04:18:09.266458+00:00"
+    },
+    {
+      "id": "2305.09578",
+      "url": "https://arxiv.org/pdf/2305.09578",
+      "status": 200,
+      "bytes": 586039,
+      "sha256": "61fbb4cd0e5b53469360bf55b21383d51662fa7da2de8ad199cdf5f73fb831f9",
+      "accessed_at_utc": "2026-12-02T04:18:09.267411+00:00"
+    },
+    {
+      "id": "2410.15089",
+      "url": "https://arxiv.org/pdf/2410.15089",
+      "status": 200,
+      "bytes": 2166253,
+      "sha256": "eb4c04a4b157f1d1b67245a27aced6f00826d4e0fdd4339ccc72dd91f0912466",
+      "accessed_at_utc": "2026-12-02T04:18:09.268479+00:00"
+    },
+    {
+      "id": "2509.09611",
+      "url": "https://arxiv.org/pdf/2509.09611",
+      "status": 200,
+      "bytes": 7496103,
+      "sha256": "6c5a1296ce9a1ee1702f2a06dd3d6ed656b5bb3fdcc76736f493c59f90e11257",
+      "accessed_at_utc": "2026-12-02T04:18:09.269157+00:00"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.15828",
+      "accessed_at_utc": "2026-12-02T04:19:17.916742+00:00",
+      "status": 200,
+      "sha256": "bc2becb4d5acafe912c95a2c0fdf722833fb22d303ac428fb7896a5bfeef96aa",
+      "bytes": 8117317
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.02337",
+      "accessed_at_utc": "2026-12-02T04:19:17.917714+00:00",
+      "status": 200,
+      "sha256": "04834bd46263a51420e76563233ee30e7493e06128d8aaa17b671e691bbb2b46",
+      "bytes": 741617
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.camwa.2021.05.018",
+      "accessed_at_utc": "2026-12-02T04:19:17.918374+00:00",
+      "status": 200,
+      "sha256": "38d7ff3158f5bf617397d1b2dfe2aa99f93cc43cda1ffedca671e3e3370968ad",
+      "bytes": 16239
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.jcp.2025.114605",
+      "accessed_at_utc": "2026-12-02T04:19:18.229206+00:00",
+      "status": 200,
+      "sha256": "16aa45db7f9991393cc6389f446c9e61c1ef9b3c91a57b479cbe23dca16174cc",
+      "bytes": 16459
+    },
+    {
+      "id": "2605.09700",
+      "url": "https://arxiv.org/pdf/2605.09700",
+      "status": 200,
+      "accessed_at_utc": "2026-12-02T04:20:14.350317+00:00",
+      "sha256": "97aedad31e92b52d81b7d1ff74fb42b07e6b948206cbf58b4f8583c09bce0846",
+      "bytes": 2748608
+    },
+    {
+      "id": "2510.26962",
+      "url": "https://arxiv.org/pdf/2510.26962",
+      "status": 200,
+      "accessed_at_utc": "2026-12-02T04:20:14.351059+00:00",
+      "sha256": "23ac764e41fb7a8dd84fa7dc25cc38b90fd1114347f1715fef521b78e2e114dc",
+      "bytes": 1925851
+    },
+    {
+      "url": "https://arxiv.org/pdf/1909.04275",
+      "status": 200,
+      "accessed_at_utc": "2026-12-02T04:19:58.368596+00:00",
+      "sha256": "40200aecf6c8a81f6ffc3a8eaa98617f6c1b62950dcc11f7b142cd9337e43f2b",
+      "bytes": 736218
+    },
+    {
+      "id": "2603.29718",
+      "url": "https://arxiv.org/pdf/2603.29718",
+      "status": 200,
+      "accessed": "2026-12-02T04:19:51.967080+00:00",
+      "sha256": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4",
+      "bytes": 665256
+    },
+    {
+      "id": "1804.02377",
+      "url": "https://arxiv.org/pdf/1804.02377",
+      "status": 200,
+      "accessed": "2026-12-02T04:19:52.003421+00:00",
+      "sha256": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47",
+      "bytes": 287936
+    },
+    {
+      "id": "1602.00675",
+      "url": "https://arxiv.org/pdf/1602.00675",
+      "status": 200,
+      "accessed": "2026-12-02T04:19:52.054192+00:00",
+      "sha256": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0",
+      "bytes": 287566
+    },
+    {
+      "id": "2503.10165",
+      "url": "https://arxiv.org/pdf/2503.10165",
+      "status": 200,
+      "accessed": "2026-12-02T04:19:52.411497+00:00",
+      "sha256": "3291645f84cb065c045c201f370a3e5330b6a104b43cff7bef9e20b4fefb30d0",
+      "bytes": 2576618
+    },
+    {
+      "id": "2610.34804",
+      "url": "https://arxiv.org/pdf/2610.34804",
+      "status": 200,
+      "accessed": "2026-12-02T04:19:52.453207+00:00",
+      "sha256": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9",
+      "bytes": 1862885
+    },
+    {
+      "id": "2608.18872",
+      "url": "https://arxiv.org/pdf/2608.18872",
+      "status": 200,
+      "accessed": "2026-12-02T04:19:52.457284+00:00",
+      "sha256": "78179c49b91738c1ec32d5204c6af87bd8285f5f6e0c12dc8a3fc83e1509e208",
+      "bytes": 631255
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.20058",
+      "accessed_at_utc": "2026-12-02T04:24:13.580995+00:00",
+      "status": 200,
+      "sha256": "65f92ef6a111a899e564a858e38eed70a8979c30f6f0a2196c4b8bf2826fc855",
+      "bytes": 3078923
+    }
+  ],
+  "crossref_abstract_source": {
+    "doi": "10.1137/21M1392012",
+    "response_sha256": "5d20d9f93fcaa2ec70f8900c1b77a8a0c8ea69c3f056c944efe5ea54ca306275",
+    "reading": "publisher abstract and bibliographic metadata only"
+  }
+}

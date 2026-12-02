@@ -1,0 +1,138 @@
+{
+  "frontier_sources": [
+    {
+      "id": "F01",
+      "title": "Residual-based a posteriori error estimation for the Maxwell’s eigenvalue problem",
+      "authors": [
+        "Daniele Boffi",
+        "Lucia Gastaldi",
+        "Rodolfo Rodríguez",
+        "Ivana Šebestová"
+      ],
+      "arxiv": "1602.00675v1",
+      "date": "2016-02-01",
+      "read": "PDF abstract, problem setup, simple eigenvalue assumption and estimator/result sections, numerical example; proofs not independently verified",
+      "location": "PDF pp.1–3,9,14–17",
+      "verified_claim": "Nédélec cavity eigenproblem; L2 eigenfield residual estimator using Helmholtz decomposition and superconvergence; reliability up to higher order terms, local efficiency. Analysis explicitly restricts a simple eigenvalue.",
+      "limit": "Not dispersive/nonselfadjoint transmission pair; not unconditional computable constant-one certification.",
+      "url": "https://arxiv.org/abs/1602.00675v1",
+      "pdf_sha256": "d0633a66fc2cb34318394ef8291b032ce6a0e42979a364782c4800ddb318bab0"
+    },
+    {
+      "id": "F02",
+      "title": "Adaptive finite element method for the Maxwell eigenvalue problem",
+      "authors": [
+        "Daniele Boffi",
+        "Lucia Gastaldi"
+      ],
+      "arxiv": "1804.02377v1",
+      "date": "2018-04-06",
+      "journal_note": "2026 PHJD bibliography cites SIAM J Numer Anal57(2019)478–494; read preprint, not independently verified journal metadata",
+      "read": "PDF abstract, sections1–3, theorem2 and properties1–3, selected proof setup",
+      "location": "PDF p.2 scope discussion; pp.6–8 Theorem2,Proposition1,Properties1–3",
+      "verified_claim": "Optimal adaptive edge-FEM convergence under sufficiently fine initial mesh/sufficiently small bulk parameter and approximation-class assumptions. Uses discrete reliability, quasiorthogonality, contraction. Paper develops simple-eigenvalue case, notes cluster extension is needed for proper adaptivity.",
+      "limit": "Standard selfadjoint cavity, simplifying epsilon=mu=1 in analysis; not Maxwell TE/dispersion. Cannot claim cluster awareness new merely because this proof focuses simple eigenvalues.",
+      "url": "https://arxiv.org/abs/1804.02377v1",
+      "pdf_sha256": "cffb8fe2b281ebb5b6a847647f3abb183fde0ffbeccdf83aab402b2f2308fe47"
+    },
+    {
+      "id": "F03",
+      "title": "A Two-Level Preconditioned Helmholtz Subspace Iterative Method for Maxwell Eigenvalue Problems",
+      "authors": [
+        "Qigang Liang",
+        "Xuejun Xu"
+      ],
+      "doi": "10.1137/21M1392012",
+      "date": "2023-03-28",
+      "read": "Crossref publisher abstract + cited by 2026 PHJD; full paper not read",
+      "location": "cluster_crossref.json first result; 2603.29718 bibliography ref18",
+      "verified_claim": "Author/publisher abstract explicitly handles simple,multiple,clustered eigenpairs; domain decomposition, parallel preconditioned systems and Helmholtz projection; claims error reduction constant independent of h and internal gaps.",
+      "limit": "Math formula partly omitted in Crossref XML. Do not recreate constants or import cavity theorem to transmission/nonlinear spectra. Strong prior art against generic cluster-robust Maxwell correction novelty.",
+      "url": "https://doi.org/10.1137/21M1392012"
+    },
+    {
+      "id": "F04",
+      "title": "Adaptive Multilevel Methods for the Maxwell Eigenvalue Problem",
+      "authors": [
+        "Qigang Liang",
+        "Xuejun Xu",
+        "Qingquan Zhang"
+      ],
+      "arxiv": "2603.29718v1",
+      "date": "2026-03-31",
+      "read": "PDF abstract, sections1–2, algorithm,Theorem4.1 and numerical setup",
+      "location": "PDF p.4 principal eigenvalue simple; p.9 Theorem4.1; section5 adaptive tests",
+      "verified_claim": "Local multilevel preconditioned Helmholtz–Jacobi–Davidson (PHJD), addresses singular cavity fields on adaptive meshes; convergence factor independent of h and number of levels for sufficiently fine coarse mesh, as claimed/proved under paper conditions.",
+      "limit": "Homogeneous isotropic PEC cavity with simple principal eigenvalue. Shows classical FEM frontier already includes scalable solvers; compare neural against strong baseline, not dense eigensolve.",
+      "url": "https://arxiv.org/abs/2603.29718v1",
+      "pdf_sha256": "fc07d847188d95ecb1cf347e58098874cad25e1c5b94d71469f9a828b45c58d4"
+    },
+    {
+      "id": "F05",
+      "title": "A finite element method for Maxwell’s transmission eigenvalue problem in anisotropic media",
+      "authors": [
+        "Jiayu Han"
+      ],
+      "arxiv": "2503.10165v1",
+      "date": "2025-03-13",
+      "read": "PDF abstract, introduction, problem and source setup,Lemma3.3,Theorems3.2–3.3",
+      "location": "PDF p.9 Lemma3.3; pp.12–13 Theorems3.2–3.3",
+      "verified_claim": "Nédélec scheme for anisotropic Maxwell transmission eigenvalues. Uses weak divergence constraint,T-coercivity,discrete compactness and collectively compact convergence. Thm3.3 error rates contain regularity and ascent alpha: eigenvalue O(h^(2 min(s,k+1)/alpha)),paired-field O(h^(min(s,k+1)/alpha)) under stated assumptions.",
+      "limit": "Frequency-independent coefficients; alpha is ascent/Jordan-chain length, not automatically algebraic multiplicity; semisimple multiple eigenvalues can have alpha=1. Cannot say all double roots halve rates.",
+      "url": "https://arxiv.org/abs/2503.10165v1",
+      "pdf_sha256": "3291645f84cb065c045c201f370a3e5330b6a104b43cff7bef9e20b4fefb30d0"
+    },
+    {
+      "id": "F06",
+      "title": "Numerical Approximation of Maxwell Transmission Eigenvalue Problem in Dispersive Media via Holomorphic Operator Function",
+      "authors": [
+        "Chao Wang"
+      ],
+      "arxiv": "2610.34804v1",
+      "date": "2026-10-26",
+      "read": "PDF abstract,intro,Theorem4.7,conclusions; supplied manuscript previously available",
+      "location": "PDF p.13 Theorem4.7; conclusion pp.19–20",
+      "verified_claim": "Publicly verifies title/author of supplied target manuscript. Holomorphic Fredholm operator + Nédélec discretization + parallel multistep contour integral. Thm4.7 assumes extra Fredholm/trace-space conditions, rates depend on kappa(T,lambda), maximum Jordan chain length. Conclusion explicitly calls for more efficient preconditioned solvers and more general dispersive material models/Fredholm theory.",
+      "limit": "Downloaded arXiv PDF is a separate file/version; not asserted byte-identical to supplied PDF. This is preprint, not verified journal publication. No generic unconditional nonlinear spectral convergence.",
+      "url": "https://arxiv.org/abs/2610.34804v1",
+      "pdf_sha256": "12250ae1fd18cf7dc0843689039dc32d4697fb8046cc130357d941da74027dc9"
+    },
+    {
+      "id": "F07",
+      "title": "A Weyl-type law for surface-localized eigenfunctions of the Maxwell transmission problem",
+      "authors": [
+        "Yan Jiang",
+        "Hongyu Liu",
+        "Kai Zhang",
+        "Haoran Zheng"
+      ],
+      "arxiv": "2608.18872v1",
+      "date": "2026-08-19",
+      "read": "PDF abstract,scope,Theorems2.2–2.4, numerical-scope caveat",
+      "location": "PDF p.1 constant permittivity; pp.3–4 main theorems; section6 numerical extensions",
+      "verified_claim": "Quantifies full and surface-localized TE/TM counting functions with cubic R-growth, giving localized modes non-negligible asymptotic fraction in its setting.",
+      "limit": "Rigorous theory for unit ball,constant radial/isotropic refractive index; cube and kite are numerical evidence only, not general theorem. Does not prove localization on current low-frequency A=2I,N=16I case.",
+      "url": "https://arxiv.org/abs/2608.18872v1",
+      "pdf_sha256": "78179c49b91738c1ec32d5204c6af87bd8285f5f6e0c12dc8a3fc83e1509e208"
+    },
+    {
+      "id": "F08",
+      "title": "Learning robust marking policies for adaptive mesh refinement",
+      "authors": [
+        "Andrew Gillette",
+        "Brendan Keith",
+        "Socratis Petrides"
+      ],
+      "arxiv": "2207.06339v2",
+      "date": "2023-12-26",
+      "read": "PDF abstract,introduction,marking rules and training design",
+      "location": "PDF pp.1–2 motivation; section2 greedy/Dörfler; sections3–5 learned policies",
+      "verified_claim": "RL optimizes marking parameters in classical SOLVE–ESTIMATE–MARK–REFINE; Poisson h/hp benchmarks; shows empirical transfer from simple2D domains to complicated2D/3D domains.",
+      "limit": "Learning mesh marking and balancing error reduction/DoF/iteration cost already exists. This is not Maxwell nonselfadjoint transmission eigenspace certification. Do not claim generic neural marking novelty or theoretical universal generalization.",
+      "url": "https://arxiv.org/abs/2207.06339v2",
+      "pdf_sha256": "edc3d9d919749d3cae3da69a0bd7357ed8b481aeaae8eb48faa1ebd75fe26d27"
+    }
+  ],
+  "neural_and_DEN_cards": "evidence.md",
+  "note": "Current paper versions differ from historic L001 README versions. Do not mix them."
+}

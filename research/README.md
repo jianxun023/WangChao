@@ -2,6 +2,8 @@
 
 版本 v0.8，更新日期 2026-12-02，时区 Asia/Shanghai。
 
+最新方向分析见[L002报告](literature/L002_frontier_and_direction/README.md)：17篇原文重点章节核读后，推荐研究三维色散传输根簇与双场目标相关的神经局部校正，先保留完整有限元离散，再考虑局部富集。[证据](literature/L002_frontier_and_direction/evidence.md)与[理论附件](literature/L002_frontier_and_direction/theory.md)分开保存。L002是方案建议，尚未实现，不新增实验或改变v0.8数值结论。
+
 同日新增文献初查 L001：[通俗说明](literature/2026-12-02/plain_summary.md)、[完整定位报告](literature/2026-12-02/README.md)、[文献卡片](literature/2026-12-02/evidence_notes.md)和[数学说明](literature/2026-12-02/mathematical_notes.md)。降阶和神经基加物理求解已有直接先例；潜在贡献需要落实到本问题的谱、两场和可计算误差保证。初查不代替完整数据库查新，未新增数值运行或更新数值版本。
 
 本档案保存全部研究目标、数学证明和实验记录。累计109次运行，先读[第七轮通俗总结](results/stage7_plain_summary.md)，再读[完整报告](results/stage7_report.md)。本轮没有得到整体更好的方案。新验证按原定规则选择逆加权组。直接边界拟合：平均最大源误差59.059%，最大匹配η误差1.126%；逆加权边界拟合：分别为67.299%和1.103%。五根全部达到0.1%且无额外根的模型为0/10；有额外根的模型为0/10。逆加权虽在五个种子上都减小有限点逆扰动，但相对历史残差模型，五个种子的源误差和两场H(curl)空间距离都更大。 本轮首次加入同网格两场子空间比较；前六轮报告与96次运行保持原样。
@@ -33,7 +35,7 @@
 
 工程位置说明
 
-- 当前工作目录为 /workspace/publish/WangChao，本次文献分支为 research/literature-audit-20261202，基于第七轮提交 f3aae6b；第七轮数值工作起点为精编报告提交 8751b31。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
+- 当前工作目录为 /workspace/publish/WangChao，本次方向分析分支为 research/spectral-correction-plan-20261202，基于L001提交4317f64；L001基于第七轮提交f3aae6b；第七轮数值工作起点为精编报告提交 8751b31。首轮最初在未提交工作区运行，之后上传为 8cd4fac；全部历史 provenance 保持原样。
 - 参考 MATLAB 程序原样保存在 reference/，独立 Python 实现在 src/maxwell_research/，运行入口在 scripts/。
 - 核对用源代码来自此前的只读检出，其提交为 2d379f1c3981e17f0f01eebacc472bf0c9878a31。原始 3D.zip、解压文件、网格和哈希已保存。
 - 本档案随附两篇本次直接使用的 PDF。来源信息见 references/source_manifest.json。

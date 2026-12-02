@@ -1,0 +1,4521 @@
+{
+  "audit_id": "L002",
+  "date_local": "2026-12-02",
+  "scope": "Targeted searches and citation chasing; failures and reading limits retained; not exhaustive",
+  "logs": [
+    {
+      "log_name": "maxwell-neural-agent/openalex_queries.json",
+      "data": [
+        {
+          "query": "learned adaptive mesh refinement",
+          "url": "https://api.openalex.org/works?search=learned+adaptive+mesh+refinement&per-page=6&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index",
+          "accessed_at_utc": "2026-12-02T04:18:54.112381+00:00",
+          "status": 200,
+          "sha256": "36bb597083e3a07bf444b34c351e1e76878655d91d181697c4d4c994638850aa",
+          "data": [
+            {
+              "id": "https://openalex.org/W4362598681",
+              "title": "Swarm Reinforcement Learning For Adaptive Mesh Refinement",
+              "publication_year": 2023,
+              "doi": "https://doi.org/10.48550/arxiv.2304.00818",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5009347823",
+                    "display_name": "Niklas Freymuth",
+                    "type": null,
+                    "orcid": "https://orcid.org/0009-0001-7755-6811",
+                    "observed_orcids": [
+                      "https://orcid.org/0009-0001-7755-6811"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I102335020",
+                      "display_name": "Karlsruhe Institute of Technology",
+                      "ror": "https://ror.org/04t3en479",
+                      "country_code": "DE",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I102335020",
+                        "https://openalex.org/I1305996414"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "DE"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Freymuth, Niklas",
+                  "raw_affiliation_strings": [
+                    "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe",
+                      "institution_ids": [
+                        "https://openalex.org/I102335020"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5058870245",
+                    "display_name": "Philipp Dahlinger",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I102335020",
+                      "display_name": "Karlsruhe Institute of Technology",
+                      "ror": "https://ror.org/04t3en479",
+                      "country_code": "DE",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I102335020",
+                        "https://openalex.org/I1305996414"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "DE"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Dahlinger, Philipp",
+                  "raw_affiliation_strings": [
+                    "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe",
+                      "institution_ids": [
+                        "https://openalex.org/I102335020"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5071534698",
+                    "display_name": "Tobias Würth",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0003-0671-6133",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-0671-6133"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Würth, Tobias",
+                  "raw_affiliation_strings": [],
+                  "raw_orcid": null,
+                  "affiliations": []
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5099124224",
+                    "display_name": "Simon Reisch",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I102335020",
+                      "display_name": "Karlsruhe Institute of Technology",
+                      "ror": "https://ror.org/04t3en479",
+                      "country_code": "DE",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I102335020",
+                        "https://openalex.org/I1305996414"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "DE"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Reisch, Simon",
+                  "raw_affiliation_strings": [
+                    "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe",
+                      "institution_ids": [
+                        "https://openalex.org/I102335020"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5036360265",
+                    "display_name": "Luise Kärger",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-6534-6518",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-6534-6518"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Kärger, Luise",
+                  "raw_affiliation_strings": [],
+                  "raw_orcid": null,
+                  "affiliations": []
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5110467801",
+                    "display_name": "Gerhard M. Neumann",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-5483-4225",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-5483-4225"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I102335020",
+                      "display_name": "Karlsruhe Institute of Technology",
+                      "ror": "https://ror.org/04t3en479",
+                      "country_code": "DE",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I102335020",
+                        "https://openalex.org/I1305996414"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "DE"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Neumann, Gerhard",
+                  "raw_affiliation_strings": [
+                    "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Autonomous Learning Robots , Karlsruhe Institute of Technology , Karlsruhe",
+                      "institution_ids": [
+                        "https://openalex.org/I102335020"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "pmh:oai:EVASTAR-Karlsruhe.de:1000169027",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000169027",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306401992",
+                  "display_name": "Repository KITopen (Karlsruhe Institute of Technology)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I102335020",
+                  "host_organization_name": "Karlsruhe Institute of Technology",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I102335020"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": null,
+                "raw_type": "info:eu-repo/semantics/book"
+              }
+            },
+            {
+              "id": "https://openalex.org/W7214712650",
+              "title": "Learned Localized Mesh Refinement",
+              "publication_year": 2026,
+              "doi": "https://doi.org/10.1145/3829340.3842280",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5146861728",
+                    "display_name": "Xiao Zhan",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0003-1375-180X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-1375-180X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I63966007",
+                      "display_name": "Massachusetts Institute of Technology",
+                      "ror": "https://ror.org/042nb2s44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Xiao Zhan",
+                  "raw_affiliation_strings": [
+                    "Massachusetts Institute of Technology, Cambridge, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0003-1375-180X",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, USA",
+                      "institution_ids": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5153428714",
+                    "display_name": "Chrystiano Araújo",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-8237-9426",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-8237-9426"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Chrystiano Araújo",
+                  "raw_affiliation_strings": [
+                    "Roblox, San Mateo, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-8237-9426",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Roblox, San Mateo, USA",
+                      "institution_ids": []
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5003411321",
+                    "display_name": "Kangle Deng",
+                    "type": null,
+                    "orcid": "https://orcid.org/0009-0000-0565-4255",
+                    "observed_orcids": [
+                      "https://orcid.org/0009-0000-0565-4255"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Kangle Deng",
+                  "raw_affiliation_strings": [
+                    "Roblox, San Mateo, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0009-0000-0565-4255",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Roblox, San Mateo, USA",
+                      "institution_ids": []
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5045835385",
+                    "display_name": "Maneesh Agrawala",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-8996-7327",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-8996-7327"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I97018004",
+                      "display_name": "Stanford University",
+                      "ror": "https://ror.org/00f54p054",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I97018004"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Maneesh Agrawala",
+                  "raw_affiliation_strings": [
+                    "Stanford University, Stanford, USA and Roblox, San Mateo, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-8996-7327",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Stanford University, Stanford, USA and Roblox, San Mateo, USA",
+                      "institution_ids": [
+                        "https://openalex.org/I97018004"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5153445177",
+                    "display_name": "Hsueh-Ti Derek Liu",
+                    "type": null,
+                    "orcid": "https://orcid.org/0009-0001-1753-4485",
+                    "observed_orcids": [
+                      "https://orcid.org/0009-0001-1753-4485"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Hsueh-Ti Derek Liu",
+                  "raw_affiliation_strings": [
+                    "Roblox, San Mateo, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0009-0001-1753-4485",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Roblox, San Mateo, USA",
+                      "institution_ids": []
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5026996925",
+                    "display_name": "Mina Konaković Luković",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-2895-0206",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-2895-0206"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I63966007",
+                      "display_name": "Massachusetts Institute of Technology",
+                      "ror": "https://ror.org/042nb2s44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Mina Konaković Luković",
+                  "raw_affiliation_strings": [
+                    "Massachusetts Institute of Technology, Cambridge, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-2895-0206",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, USA",
+                      "institution_ids": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "doi:10.1145/3829340.3842280",
+                "doi": "https://doi.org/10.1145/3829340.3842280",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.1145/3829340.3842280",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S7407088278",
+                  "display_name": "SIGGRAPH Asia Conference Papers",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/P4310319798",
+                  "host_organization_name": "Association for Computing Machinery",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310319798"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Association for Computing Machinery"
+                  ],
+                  "type": "conference"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Proceedings of the SIGGRAPH Asia 2026 Conference Papers",
+                "raw_type": "proceedings-article"
+              }
+            },
+            {
+              "id": "https://openalex.org/W3135385338",
+              "title": "Reinforcement Learning for Adaptive Mesh Refinement",
+              "publication_year": 2023,
+              "doi": "https://doi.org/10.48550/arxiv.2103.01342",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5101850988",
+                    "display_name": "Jiachen Yang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0003-2234-6224",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-2234-6224"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Yang, Jiachen",
+                  "raw_affiliation_strings": [
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5062624864",
+                    "display_name": "Tarik Dzanic",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0003-3791-1134",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-3791-1134"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Dzanic, Tarik",
+                  "raw_affiliation_strings": [
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5055746866",
+                    "display_name": "Brenden K. Petersen",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1841-3888",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1841-3888"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Petersen, Brenden",
+                  "raw_affiliation_strings": [
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": null,
+                    "display_name": "Kudo, Jun",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I130701444",
+                      "display_name": "Georgia Institute of Technology",
+                      "ror": "https://ror.org/01zkghx44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Kudo, Jun",
+                  "raw_affiliation_strings": [
+                    "LLNL Georgia Tech Georgia Tech LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Georgia Tech Georgia Tech LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5048231712",
+                    "display_name": "Ketan Mittal",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-2062-852X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-2062-852X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I130701444",
+                      "display_name": "Georgia Institute of Technology",
+                      "ror": "https://ror.org/01zkghx44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Mittal, Ketan",
+                  "raw_affiliation_strings": [
+                    "LLNL Georgia Tech Georgia Tech LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Georgia Tech Georgia Tech LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5056525853",
+                    "display_name": "Vladimir Tomov",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1846-6816",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1846-6816"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Tomov, Vladimir",
+                  "raw_affiliation_strings": [
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5050967111",
+                    "display_name": "Jean‐Sylvain Camier",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0003-2421-1999",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-2421-1999"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Camier, Jean-Sylvain",
+                  "raw_affiliation_strings": [
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5028930379",
+                    "display_name": "Tuo Zhao",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-6004-8602",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-6004-8602"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Zhao, Tuo",
+                  "raw_affiliation_strings": [
+                    "LLNL LLNL",
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5046703129",
+                    "display_name": "Hongyuan Zha",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-7493-0911",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-7493-0911"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I130701444",
+                      "display_name": "Georgia Institute of Technology",
+                      "ror": "https://ror.org/01zkghx44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Zha, Hongyuan",
+                  "raw_affiliation_strings": [
+                    "LLNL Georgia Tech Georgia Tech LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Georgia Tech Georgia Tech LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5003911272",
+                    "display_name": "Tzanio Kolev",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-2810-3090",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-2810-3090"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I130701444",
+                      "display_name": "Georgia Institute of Technology",
+                      "ror": "https://ror.org/01zkghx44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Kolev, Tzanio",
+                  "raw_affiliation_strings": [
+                    "LLNL Georgia Tech Georgia Tech LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Georgia Tech Georgia Tech LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5077188109",
+                    "display_name": "Robert W. Anderson",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-3508-9944",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-3508-9944"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I91045830",
+                      "display_name": "Texas A&M University",
+                      "ror": "https://ror.org/01f5ytq51",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Anderson, Robert",
+                  "raw_affiliation_strings": [
+                    "LLNL Texas A&M University LLNL LLNL LLNL"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Texas A&M University LLNL LLNL LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I91045830"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5087736344",
+                    "display_name": "Daniel Faissol",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-6965-983X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-6965-983X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I1282311441",
+                      "display_name": "Lawrence Livermore National Laboratory",
+                      "ror": "https://ror.org/041nk4h53",
+                      "country_code": "US",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I1330989302",
+                        "https://openalex.org/I198811213",
+                        "https://openalex.org/I4210138311"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I130701444",
+                      "display_name": "Georgia Institute of Technology",
+                      "ror": "https://ror.org/01zkghx44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I130701444"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Faissol, Daniel",
+                  "raw_affiliation_strings": [
+                    "LLNL Georgia Tech Georgia Tech LLNL",
+                    "Lawrence livermore National Laboratory"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LLNL Georgia Tech Georgia Tech LLNL",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441",
+                        "https://openalex.org/I130701444"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "Lawrence livermore National Laboratory",
+                      "institution_ids": [
+                        "https://openalex.org/I1282311441"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "pmh:oai:proceedings.mlr.press:v206/yang23e",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://proceedings.mlr.press/v206/yang23e.html",
+                "pdf_url": "https://proceedings.mlr.press/v206/yang23e/yang23e.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306419146",
+                  "display_name": "International Conference on Artificial Intelligence and Statistics",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "conference"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Proceedings of The 26th International Conference on Artificial Intelligence and Statistics",
+                "raw_type": "info:eu-repo/semantics/conferenceObject"
+              }
+            },
+            {
+              "id": "https://openalex.org/W4385146907",
+              "title": "Deep reinforcement learning for adaptive mesh refinement",
+              "publication_year": 2023,
+              "doi": "https://doi.org/10.1016/j.jcp.2023.112381",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5012176034",
+                    "display_name": "Corbin Foucart",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I63966007",
+                      "display_name": "Massachusetts Institute of Technology",
+                      "ror": "https://ror.org/042nb2s44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Corbin Foucart",
+                  "raw_affiliation_strings": [
+                    "Department of Mechanical Engineering, Center for Computational Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, 02139, MA, USA"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Mechanical Engineering, Center for Computational Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, 02139, MA, USA",
+                      "institution_ids": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5059179310",
+                    "display_name": "Aaron Charous",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-8421-3027",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-8421-3027"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I63966007",
+                      "display_name": "Massachusetts Institute of Technology",
+                      "ror": "https://ror.org/042nb2s44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Aaron Charous",
+                  "raw_affiliation_strings": [
+                    "Department of Mechanical Engineering, Center for Computational Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, 02139, MA, USA"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Mechanical Engineering, Center for Computational Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, 02139, MA, USA",
+                      "institution_ids": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5062670983",
+                    "display_name": "Pierre F. J. Lermusiaux",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1869-3883",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1869-3883"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I63966007",
+                      "display_name": "Massachusetts Institute of Technology",
+                      "ror": "https://ror.org/042nb2s44",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Pierre F.J. Lermusiaux",
+                  "raw_affiliation_strings": [
+                    "Department of Mechanical Engineering, Center for Computational Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, 02139, MA, USA"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-1869-3883",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Mechanical Engineering, Center for Computational Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, 02139, MA, USA",
+                      "institution_ids": [
+                        "https://openalex.org/I63966007"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "doi:10.1016/j.jcp.2023.112381",
+                "doi": "https://doi.org/10.1016/j.jcp.2023.112381",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.1016/j.jcp.2023.112381",
+                "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S002199912300476X",
+                "source": {
+                  "id": "https://openalex.org/S148709879",
+                  "display_name": "Journal of Computational Physics",
+                  "issn_l": "0021-9991",
+                  "issn": [
+                    "0021-9991",
+                    "1090-2716"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "listed_in": [
+                    "anvur-scientific",
+                    "cwts-core",
+                    "dongbi-a",
+                    "jufo-2",
+                    "ki-jl-2",
+                    "norway-2",
+                    "poland-140",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310320990",
+                  "host_organization_name": "Elsevier BV",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310320990"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Elsevier BV"
+                  ],
+                  "type": "journal"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "acceptedVersion",
+                "is_accepted": true,
+                "is_published": false,
+                "raw_source_name": "Journal of Computational Physics",
+                "raw_type": "journal-article"
+              }
+            },
+            {
+              "id": "https://openalex.org/W4280549243",
+              "title": "Lessons for adaptive mesh refinement in numerical relativity",
+              "publication_year": 2022,
+              "doi": "https://doi.org/10.1088/1361-6382/ac6fa9",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5047939594",
+                    "display_name": "Miren Radia",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-8861-2025",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-8861-2025"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I241749",
+                      "display_name": "University of Cambridge",
+                      "ror": "https://ror.org/013meh722",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Miren Radia",
+                  "raw_affiliation_strings": [
+                    "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-8861-2025",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5086544703",
+                    "display_name": "Ulrich Sperhake",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-3134-7088",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-3134-7088"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I122411786",
+                      "display_name": "California Institute of Technology",
+                      "ror": "https://ror.org/05dxps055",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I122411786"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I145311948",
+                      "display_name": "Johns Hopkins University",
+                      "ror": "https://ror.org/00za53h95",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I145311948"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I241749",
+                      "display_name": "University of Cambridge",
+                      "ror": "https://ror.org/013meh722",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB",
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Ulrich Sperhake",
+                  "raw_affiliation_strings": [
+                    "California Institute of Technology, Pasadena, CA 91125, United States of America",
+                    "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom",
+                    "Department of Physics and Astronomy, Johns Hopkins University, 3400 N. Charles Street, Baltimore, MD 21218, United States of America"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-3134-7088",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "California Institute of Technology, Pasadena, CA 91125, United States of America",
+                      "institution_ids": [
+                        "https://openalex.org/I122411786"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I241749"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "Department of Physics and Astronomy, Johns Hopkins University, 3400 N. Charles Street, Baltimore, MD 21218, United States of America",
+                      "institution_ids": [
+                        "https://openalex.org/I145311948"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5087994637",
+                    "display_name": "Amelia Drew",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-8252-602X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-8252-602X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I241749",
+                      "display_name": "University of Cambridge",
+                      "ror": "https://ror.org/013meh722",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Amelia Drew",
+                  "raw_affiliation_strings": [
+                    "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-8252-602X",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5055355512",
+                    "display_name": "Katy Clough",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-8841-1522",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-8841-1522"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I166337079",
+                      "display_name": "Queen Mary University of London",
+                      "ror": "https://ror.org/026zzn846",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I124357947",
+                        "https://openalex.org/I166337079"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Katy Clough",
+                  "raw_affiliation_strings": [
+                    "Geometry, Analysis and Gravitation, School of Mathematical Sciences, Queen Mary University of London, Mile End Road, London E1 4NS, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-8841-1522",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Geometry, Analysis and Gravitation, School of Mathematical Sciences, Queen Mary University of London, Mile End Road, London E1 4NS, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I166337079"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5024949293",
+                    "display_name": "Pau Figueras",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-6438-315X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-6438-315X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I166337079",
+                      "display_name": "Queen Mary University of London",
+                      "ror": "https://ror.org/026zzn846",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I124357947",
+                        "https://openalex.org/I166337079"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Pau Figueras",
+                  "raw_affiliation_strings": [
+                    "Geometry, Analysis and Gravitation, School of Mathematical Sciences, Queen Mary University of London, Mile End Road, London E1 4NS, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-6438-315X",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Geometry, Analysis and Gravitation, School of Mathematical Sciences, Queen Mary University of London, Mile End Road, London E1 4NS, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I166337079"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5070175966",
+                    "display_name": "Eugene A. Lim",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-6227-9540",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-6227-9540"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I183935753",
+                      "display_name": "King's College London",
+                      "ror": "https://ror.org/0220mzb33",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I124357947",
+                        "https://openalex.org/I183935753"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Eugene A Lim",
+                  "raw_affiliation_strings": [
+                    "Theoretical Particle Physics and Cosmology Group, Physics Department, Kings College London, Strand, London WC2R 2LS, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-6227-9540",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Theoretical Particle Physics and Cosmology Group, Physics Department, Kings College London, Strand, London WC2R 2LS, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I183935753"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5055665419",
+                    "display_name": "Justin L. Ripley",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-7192-0021",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-7192-0021"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I241749",
+                      "display_name": "University of Cambridge",
+                      "ror": "https://ror.org/013meh722",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Justin L Ripley",
+                  "raw_affiliation_strings": [
+                    "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-7192-0021",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Applied Mathematics and Theoretical Physics, Center for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I241749"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5003191009",
+                    "display_name": "Josu C. Aurrekoetxea",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-9584-5791",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-9584-5791"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I40120149",
+                      "display_name": "University of Oxford",
+                      "ror": "https://ror.org/052gg0110",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I40120149"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Josu C Aurrekoetxea",
+                  "raw_affiliation_strings": [
+                    "Astrophysics, Denys Wilkinson Building, University of Oxford, Keble Road, Oxford OX1 3RH, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-9584-5791",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Astrophysics, Denys Wilkinson Building, University of Oxford, Keble Road, Oxford OX1 3RH, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I40120149"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5084946196",
+                    "display_name": "Tiago França",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1718-151X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1718-151X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I166337079",
+                      "display_name": "Queen Mary University of London",
+                      "ror": "https://ror.org/026zzn846",
+                      "country_code": "GB",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I124357947",
+                        "https://openalex.org/I166337079"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "GB"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Tiago França",
+                  "raw_affiliation_strings": [
+                    "Geometry, Analysis and Gravitation, School of Mathematical Sciences, Queen Mary University of London, Mile End Road, London E1 4NS, United Kingdom"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-1718-151X",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Geometry, Analysis and Gravitation, School of Mathematical Sciences, Queen Mary University of London, Mile End Road, London E1 4NS, United Kingdom",
+                      "institution_ids": [
+                        "https://openalex.org/I166337079"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5017333828",
+                    "display_name": "Thomas Helfer",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-6880-1005",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-6880-1005"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I145311948",
+                      "display_name": "Johns Hopkins University",
+                      "ror": "https://ror.org/00za53h95",
+                      "country_code": "US",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I145311948"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "US"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Thomas Helfer",
+                  "raw_affiliation_strings": [
+                    "Department of Physics and Astronomy, Johns Hopkins University, 3400 N. Charles Street, Baltimore, MD 21218, United States of America"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0001-6880-1005",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Department of Physics and Astronomy, Johns Hopkins University, 3400 N. Charles Street, Baltimore, MD 21218, United States of America",
+                      "institution_ids": [
+                        "https://openalex.org/I145311948"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "doi:10.1088/1361-6382/ac6fa9",
+                "doi": "https://doi.org/10.1088/1361-6382/ac6fa9",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.1088/1361-6382/ac6fa9",
+                "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6382/ac6fa9/pdf",
+                "source": {
+                  "id": "https://openalex.org/S171172751",
+                  "display_name": "Classical and Quantum Gravity",
+                  "issn_l": "0264-9381",
+                  "issn": [
+                    "0264-9381",
+                    "1361-6382"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "listed_in": [
+                    "anvur-scientific",
+                    "cwts-core",
+                    "dongbi-c",
+                    "jufo-1",
+                    "ki-jl-1",
+                    "norway-1",
+                    "poland-140",
+                    "russia-white-list-1",
+                    "vabb-shw"
+                  ],
+                  "host_organization": "https://openalex.org/P4310320083",
+                  "host_organization_name": "IOP Publishing",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310320083",
+                    "https://openalex.org/P4310311669"
+                  ],
+                  "host_organization_lineage_names": [
+                    "IOP Publishing",
+                    "Institute of Physics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Classical and Quantum Gravity",
+                "raw_type": "journal-article"
+              }
+            },
+            {
+              "id": "https://openalex.org/W2972494225",
+              "title": "Recurrent neural networks as optimal mesh refinement strategies",
+              "publication_year": 2021,
+              "doi": "https://doi.org/10.1016/j.camwa.2021.05.018",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": null,
+                    "display_name": "Jan Bohn",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I102335020",
+                      "display_name": "Karlsruhe Institute of Technology",
+                      "ror": "https://ror.org/04t3en479",
+                      "country_code": "DE",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I102335020",
+                        "https://openalex.org/I1305996414"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "DE"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Jan Bohn",
+                  "raw_affiliation_strings": [
+                    "Institute for Applied and Numerical Mathematics, KIT, Englerstr. 2, 76131 Karlsruhe, Germany"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Institute for Applied and Numerical Mathematics, KIT, Englerstr. 2, 76131 Karlsruhe, Germany",
+                      "institution_ids": [
+                        "https://openalex.org/I102335020"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5035803720",
+                    "display_name": "Michael Feischl",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-7206-1652",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-7206-1652"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I145847075",
+                      "display_name": "TU Wien",
+                      "ror": "https://ror.org/04d836q62",
+                      "country_code": "AT",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I145847075"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "AT"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Michael Feischl",
+                  "raw_affiliation_strings": [
+                    "Institute of Analysis and Scientific Computing, TU Wien, Wiedner Hauptstraße 8–10, 1040 Vienna, Austria"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Institute of Analysis and Scientific Computing, TU Wien, Wiedner Hauptstraße 8–10, 1040 Vienna, Austria",
+                      "institution_ids": [
+                        "https://openalex.org/I145847075"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "doi:10.1016/j.camwa.2021.05.018",
+                "doi": "https://doi.org/10.1016/j.camwa.2021.05.018",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.1016/j.camwa.2021.05.018",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4210205691",
+                  "display_name": "Computers & Mathematics with Applications",
+                  "issn_l": "0898-1221",
+                  "issn": [
+                    "0898-1221",
+                    "1873-7668"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "listed_in": [
+                    "anvur-class-a",
+                    "anvur-scientific",
+                    "cwts-core",
+                    "dongbi-d",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-140",
+                    "russia-white-list-1",
+                    "vabb-shw"
+                  ],
+                  "host_organization": "https://openalex.org/P4310320990",
+                  "host_organization_name": "Elsevier BV",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310320990"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Elsevier BV"
+                  ],
+                  "type": "journal"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Computers &amp; Mathematics with Applications",
+                "raw_type": "journal-article"
+              }
+            }
+          ]
+        },
+        {
+          "query": "neural finite element eigenvalue Maxwell",
+          "url": "https://api.openalex.org/works?search=neural+finite+element+eigenvalue+Maxwell&per-page=6&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index",
+          "accessed_at_utc": "2026-12-02T04:18:54.113520+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "query": "FieldTNN Maxwell eigenvalue",
+          "url": "https://api.openalex.org/works?search=FieldTNN+Maxwell+eigenvalue&per-page=6&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index",
+          "accessed_at_utc": "2026-12-02T04:18:54.114120+00:00",
+          "status": 200,
+          "sha256": "98d91b1355cb9c6a7ad1f87f6aa854c4788c6c46f8b5c58ecbcd4a00a04fed4b",
+          "data": [
+            {
+              "id": "https://openalex.org/W4404986709",
+              "title": "FieldTNN-based machine learning method for Maxwell eigenvalue problems",
+              "publication_year": 2024,
+              "doi": "https://doi.org/10.48550/arxiv.2411.15828",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5033305831",
+                    "display_name": "Jiantao Jiang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-4407-6985",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-4407-6985"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Jiang, Jiantao",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center , Beijing 100193 , China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center , Beijing 100193 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5100413378",
+                    "display_name": "Yanli Wang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-7576-3235",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-7576-3235"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I20231570",
+                      "display_name": "Peking University",
+                      "ror": "https://ror.org/02v51f717",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210165038",
+                      "display_name": "University of Chinese Academy of Sciences",
+                      "ror": "https://ror.org/05qbk4x57",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210165038"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Wang, Yanli",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center , Beijing 100193 , China",
+                    "School of Mathematical Sciences , Peking University , Beijing 100871 , China",
+                    "School of Mathematical Sciences , University of Chinese Academy of Sciences , Beijing 100049 , China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center , Beijing 100193 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , Peking University , Beijing 100871 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , University of Chinese Academy of Sciences , Beijing 100049 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210165038"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5100398543",
+                    "display_name": "Yifan Wang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-9966-682X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-9966-682X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I20231570",
+                      "display_name": "Peking University",
+                      "ror": "https://ror.org/02v51f717",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210165038",
+                      "display_name": "University of Chinese Academy of Sciences",
+                      "ror": "https://ror.org/05qbk4x57",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210165038"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Wang, Yifan",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center , Beijing 100193 , China",
+                    "School of Mathematical Sciences , Peking University , Beijing 100871 , China",
+                    "School of Mathematical Sciences , University of Chinese Academy of Sciences , Beijing 100049 , China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center , Beijing 100193 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , Peking University , Beijing 100871 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , University of Chinese Academy of Sciences , Beijing 100049 , China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210165038"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5052078853",
+                    "display_name": "Hehu Xie",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1947-9256",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1947-9256"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I19820366",
+                      "display_name": "Chinese Academy of Sciences",
+                      "ror": "https://ror.org/034t30j35",
+                      "country_code": "CN",
+                      "type": "government",
+                      "lineage": [
+                        "https://openalex.org/I19820366"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210095018",
+                      "display_name": "National Center for Mathematics and Interdisciplinary Sciences",
+                      "ror": "https://ror.org/00s97k668",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210095018"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210120485",
+                      "display_name": "Academy of Mathematics and Systems Science",
+                      "ror": "https://ror.org/02jkmyk67",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210120485"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Xie, Hehu",
+                  "raw_affiliation_strings": [
+                    "LSEC , NCMIS , Institute of Computational Mathematics , Academy of Mathematics and Systems Science , Chinese Academy of Sciences , Beijing 100190 , China, and"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "LSEC , NCMIS , Institute of Computational Mathematics , Academy of Mathematics and Systems Science , Chinese Academy of Sciences , Beijing 100190 , China, and",
+                      "institution_ids": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210095018",
+                        "https://openalex.org/I4210120485"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "pmh:oai:arXiv.org:2411.15828",
+                "doi": "https://doi.org/10.48550/arxiv.2411.15828",
+                "is_oa": true,
+                "landing_page_url": "http://arxiv.org/abs/2411.15828",
+                "pdf_url": "https://arxiv.org/pdf/2411.15828",
+                "source": {
+                  "id": "https://openalex.org/S4306400194",
+                  "display_name": "arXiv",
+                  "issn_l": "2331-8422",
+                  "issn": [
+                    "2331-8422"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4402554005",
+                  "host_organization_name": "arXiv",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4402554005"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              }
+            },
+            {
+              "id": "https://openalex.org/W7117307390",
+              "title": "FieldTNN-based machine learning method for Maxwell eigenvalue problems",
+              "publication_year": 2025,
+              "doi": "https://doi.org/10.1016/j.jcp.2025.114605",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5033305831",
+                    "display_name": "Jiantao Jiang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-4407-6985",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-4407-6985"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Jiantao Jiang",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center, Beijing, 100193, China",
+                    "organization=Beijing Computational Science Research Center, city=Beijing, postcode=100193, country=China"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-4407-6985",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center, Beijing, 100193, China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "organization=Beijing Computational Science Research Center, city=Beijing, postcode=100193, country=China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5057999369",
+                    "display_name": "Yanli Wang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0009-0004-0075-3712",
+                    "observed_orcids": [
+                      "https://orcid.org/0009-0004-0075-3712"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Yanli Wang",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center, Beijing, 100193, China",
+                    "organization=Beijing Computational Science Research Center, city=Beijing, postcode=100193, country=China"
+                  ],
+                  "raw_orcid": "https://orcid.org/0009-0004-0075-3712",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center, Beijing, 100193, China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "organization=Beijing Computational Science Research Center, city=Beijing, postcode=100193, country=China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5121305745",
+                    "display_name": "Yifan Wang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0009-0005-8862-6925",
+                    "observed_orcids": [
+                      "https://orcid.org/0009-0005-8862-6925"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I20231570",
+                      "display_name": "Peking University",
+                      "ror": "https://ror.org/02v51f717",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Yifan Wang",
+                  "raw_affiliation_strings": [
+                    "School of Mathematical Sciences, Peking University, Beijing, 100871, China",
+                    "organization=School of Mathematical Sciences, Peking University, city=Beijing, postcode=100871, country=China"
+                  ],
+                  "raw_orcid": "https://orcid.org/0009-0005-8862-6925",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences, Peking University, Beijing, 100871, China",
+                      "institution_ids": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "organization=School of Mathematical Sciences, Peking University, city=Beijing, postcode=100871, country=China",
+                      "institution_ids": [
+                        "https://openalex.org/I20231570"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5052078853",
+                    "display_name": "Hehu Xie",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1947-9256",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1947-9256"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I19820366",
+                      "display_name": "Chinese Academy of Sciences",
+                      "ror": "https://ror.org/034t30j35",
+                      "country_code": "CN",
+                      "type": "government",
+                      "lineage": [
+                        "https://openalex.org/I19820366"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210095018",
+                      "display_name": "National Center for Mathematics and Interdisciplinary Sciences",
+                      "ror": "https://ror.org/00s97k668",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210095018"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210120485",
+                      "display_name": "Academy of Mathematics and Systems Science",
+                      "ror": "https://ror.org/02jkmyk67",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210120485"
+                      ]
+                    },
+                    {
+                      "id": "https://openalex.org/I4210165038",
+                      "display_name": "University of Chinese Academy of Sciences",
+                      "ror": "https://ror.org/05qbk4x57",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210165038"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Hehu Xie",
+                  "raw_affiliation_strings": [
+                    "SKLMS, ICMSEC, NCMIS, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, 100190, China",
+                    "School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, 100049, China",
+                    "organization=LSEC, NCMIS, Institute of Computational Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, city=Beijing, postcode=100190, country=China",
+                    "organization=School of Mathematical Sciences, University of Chinese Academy of Sciences, city=Beijing, postcode=100049, country=China"
+                  ],
+                  "raw_orcid": "https://orcid.org/0000-0002-1947-9256",
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "SKLMS, ICMSEC, NCMIS, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, 100190, China",
+                      "institution_ids": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210095018",
+                        "https://openalex.org/I4210120485"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, 100049, China",
+                      "institution_ids": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210165038"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "organization=LSEC, NCMIS, Institute of Computational Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, city=Beijing, postcode=100190, country=China",
+                      "institution_ids": [
+                        "https://openalex.org/I19820366",
+                        "https://openalex.org/I4210095018",
+                        "https://openalex.org/I4210120485"
+                      ]
+                    },
+                    {
+                      "raw_affiliation_string": "organization=School of Mathematical Sciences, University of Chinese Academy of Sciences, city=Beijing, postcode=100049, country=China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210165038"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "doi:10.1016/j.jcp.2025.114605",
+                "doi": "https://doi.org/10.1016/j.jcp.2025.114605",
+                "is_oa": false,
+                "landing_page_url": "https://doi.org/10.1016/j.jcp.2025.114605",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S148709879",
+                  "display_name": "Journal of Computational Physics",
+                  "issn_l": "0021-9991",
+                  "issn": [
+                    "0021-9991",
+                    "1090-2716"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "listed_in": [
+                    "anvur-scientific",
+                    "cwts-core",
+                    "dongbi-a",
+                    "jufo-2",
+                    "ki-jl-2",
+                    "norway-2",
+                    "poland-140",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310320990",
+                  "host_organization_name": "Elsevier BV",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310320990"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Elsevier BV"
+                  ],
+                  "type": "journal"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Journal of Computational Physics",
+                "raw_type": "journal-article"
+              }
+            },
+            {
+              "id": "https://openalex.org/W4405022062",
+              "title": "Fieldtnn-Based Machine Learning Method for Maxwell Eigenvalue Problems",
+              "publication_year": 2024,
+              "doi": "https://doi.org/10.2139/ssrn.5044360",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5033305831",
+                    "display_name": "Jiantao Jiang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-4407-6985",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-4407-6985"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Jiantao Jiang",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center, Beijing, 100193, China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center, Beijing, 100193, China",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5100413378",
+                    "display_name": "Yanli Wang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-7576-3235",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-7576-3235"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I4210139958",
+                      "display_name": "Beijing Computational Science Research Center",
+                      "ror": "https://ror.org/04tavf782",
+                      "country_code": "CN",
+                      "type": "facility",
+                      "lineage": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Yanli Wang",
+                  "raw_affiliation_strings": [
+                    "Beijing Computational Science Research Center"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Beijing Computational Science Research Center",
+                      "institution_ids": [
+                        "https://openalex.org/I4210139958"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5100398543",
+                    "display_name": "Yifan Wang",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-9966-682X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-9966-682X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Yifan Wang",
+                  "raw_affiliation_strings": [],
+                  "raw_orcid": null,
+                  "affiliations": []
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5052078853",
+                    "display_name": "Hehu Xie",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-1947-9256",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-1947-9256"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [],
+                  "countries": [],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Hehu Xie",
+                  "raw_affiliation_strings": [],
+                  "raw_orcid": null,
+                  "affiliations": []
+                }
+              ],
+              "primary_location": {
+                "id": "doi:10.2139/ssrn.5044360",
+                "doi": "https://doi.org/10.2139/ssrn.5044360",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.2139/ssrn.5044360",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4210172589",
+                  "display_name": "SSRN Electronic Journal",
+                  "issn_l": "1556-5068",
+                  "issn": [
+                    "1556-5068"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I1318003438",
+                  "host_organization_name": "RELX Group (Netherlands)",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I1318003438"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "posted-content"
+              }
+            },
+            {
+              "id": "https://openalex.org/W7225169663",
+              "title": "Embedding a de Rham Complex Structure into Eig-PIELM for Maxwell Eigenvalue Problems",
+              "publication_year": 2026,
+              "doi": "https://doi.org/10.48550/arxiv.2611.02337",
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5160466222",
+                    "display_name": "Hao Kang",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I150229711",
+                      "display_name": "University of Electronic Science and Technology of China",
+                      "ror": "https://ror.org/04qr3zq92",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I150229711"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Kang, Hao",
+                  "raw_affiliation_strings": [
+                    "School of Mathematical Sciences , University of Electronic Science and Technology of China (UESTC) , Chengdu , China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , University of Electronic Science and Technology of China (UESTC) , Chengdu , China",
+                      "institution_ids": [
+                        "https://openalex.org/I150229711"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5160530209",
+                    "display_name": "Liang Li",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I150229711",
+                      "display_name": "University of Electronic Science and Technology of China",
+                      "ror": "https://ror.org/04qr3zq92",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I150229711"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Li, Liang",
+                  "raw_affiliation_strings": [
+                    "School of Mathematical Sciences , University of Electronic Science and Technology of China (UESTC) , Chengdu , China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , University of Electronic Science and Technology of China (UESTC) , Chengdu , China",
+                      "institution_ids": [
+                        "https://openalex.org/I150229711"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5160411021",
+                    "display_name": "Xing Li",
+                    "type": null,
+                    "orcid": null,
+                    "observed_orcids": []
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I150229711",
+                      "display_name": "University of Electronic Science and Technology of China",
+                      "ror": "https://ror.org/04qr3zq92",
+                      "country_code": "CN",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I150229711"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "CN"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Li, Xing",
+                  "raw_affiliation_strings": [
+                    "School of Mathematical Sciences , University of Electronic Science and Technology of China (UESTC) , Chengdu , China"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "School of Mathematical Sciences , University of Electronic Science and Technology of China (UESTC) , Chengdu , China",
+                      "institution_ids": [
+                        "https://openalex.org/I150229711"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "primary_location": {
+                "id": "pmh:oai:arXiv.org:2611.02337",
+                "doi": "https://doi.org/10.48550/arxiv.2611.02337",
+                "is_oa": true,
+                "landing_page_url": "https://arxiv.org/abs/2611.02337",
+                "pdf_url": "https://arxiv.org/pdf/2611.02337",
+                "source": {
+                  "id": "https://openalex.org/S4306400194",
+                  "display_name": "arXiv",
+                  "issn_l": "2331-8422",
+                  "issn": [
+                    "2331-8422"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4402554005",
+                  "host_organization_name": "arXiv",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4402554005"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "log_name": "maxwell-neural-agent/crossref_queries.json",
+      "data": [
+        {
+          "query": "learning adaptive mesh refinement finite element eigenvalue",
+          "url": "https://api.crossref.org/works?query=learning+adaptive+mesh+refinement+finite+element+eigenvalue&rows=6&select=title%2Cauthor%2Cpublished%2CDOI%2Cabstract%2Ctype",
+          "accessed_at_utc": "2026-12-02T04:18:23.063620+00:00",
+          "status": 200,
+          "sha256": "6caff873dbb9978b8e400aec2779178919268c24792848c591c48369c0ed3572",
+          "data": [
+            {
+              "title": [
+                "Modelling gravity anomalies from topography using the finite element method with adaptive mesh refinement"
+              ],
+              "author": [
+                {
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "ORCID": "https://orcid.org/0000-0001-8907-1849",
+                  "authenticated-orcid": true,
+                  "given": "Zhi",
+                  "family": "Li",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "DOI": "10.14264/5cee441",
+              "type": "dissertation"
+            },
+            {
+              "title": [
+                "Adaptive Mesh Refinement Algorithms for Parallel Unstructured Finite Element Codes"
+              ],
+              "author": [
+                {
+                  "given": "I",
+                  "family": "Parsons",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "J",
+                  "family": "Solberg",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2006,
+                    2,
+                    3
+                  ]
+                ]
+              },
+              "DOI": "10.2172/899100",
+              "type": "report"
+            },
+            {
+              "title": [
+                "Adaptive Mesh Refinement and Large Problem Solvers"
+              ],
+              "author": [
+                {
+                  "given": "O.P.",
+                  "family": "Gupta",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2022,
+                    3,
+                    24
+                  ]
+                ]
+              },
+              "DOI": "10.1201/9780203756041-13",
+              "type": "book-chapter"
+            },
+            {
+              "title": [
+                "Finite element algorithm with adaptive quadtree-octree mesh refinement"
+              ],
+              "author": [
+                {
+                  "given": "G. P.",
+                  "family": "Nikishkov",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2005,
+                    3,
+                    8
+                  ]
+                ]
+              },
+              "DOI": "10.21914/anziamj.v46i0.944",
+              "type": "journal-article"
+            },
+            {
+              "title": [
+                "Adaptive Finite Element Approximations"
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              },
+              "DOI": "10.1201/9781315372419-15",
+              "type": "book-chapter"
+            },
+            {
+              "title": [
+                "A Posteriori Error Estimation and Mesh Adaptivity for Finite Volume and Finite Element Methods"
+              ],
+              "author": [
+                {
+                  "given": "Timothy J.",
+                  "family": "Barth",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "DOI": "10.1007/3-540-27039-6_13",
+              "type": "book-chapter"
+            }
+          ]
+        },
+        {
+          "query": "neural finite element error estimator adaptive mesh refinement",
+          "url": "https://api.crossref.org/works?query=neural+finite+element+error+estimator+adaptive+mesh+refinement&rows=6&select=title%2Cauthor%2Cpublished%2CDOI%2Cabstract%2Ctype",
+          "accessed_at_utc": "2026-12-02T04:18:23.064513+00:00",
+          "status": 200,
+          "sha256": "b8d039e7eb2f59ba6f5b7093c455fa9fb9856ab1cc6806ad6b69fa57188a5674",
+          "data": [
+            {
+              "title": [
+                "An enhanced error estimator procedure for finite element field computation with adaptive mesh refinement"
+              ],
+              "author": [
+                {
+                  "given": "P.",
+                  "family": "Fernandes",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "P.",
+                  "family": "Girdinio",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "P.",
+                  "family": "Molfino",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "M.",
+                  "family": "Repetto",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    1990
+                  ]
+                ]
+              },
+              "DOI": "10.1109/intmag.1990.734626",
+              "type": "proceedings-article"
+            },
+            {
+              "title": [
+                "An element-level error estimator for mesh refinement of finite element models"
+              ],
+              "author": [
+                {
+                  "given": "Scott",
+                  "family": "Keating",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Carlos",
+                  "family": "Felippa",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "K",
+                  "family": "Park",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    1995,
+                    4,
+                    10
+                  ]
+                ]
+              },
+              "DOI": "10.2514/6.1995-1305",
+              "type": "proceedings-article"
+            },
+            {
+              "title": [
+                "Optimal Finite Element Mesh Refinement Based on A-posteriori Error Estimator and the Quality of Mesh"
+              ],
+              "author": [
+                {
+                  "given": "Xuan",
+                  "family": "Zc",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2011,
+                    11
+                  ]
+                ]
+              },
+              "DOI": "10.1109/icinis.2011.33",
+              "type": "proceedings-article"
+            },
+            {
+              "title": [
+                "An enhanced error estimator procedure for finite element field computation with adaptive mesh refinement"
+              ],
+              "author": [
+                {
+                  "given": "P.",
+                  "family": "Fernandes",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "P.",
+                  "family": "Girdinio",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "P.",
+                  "family": "Molfino",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "M.",
+                  "family": "Repetto",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    1990
+                  ]
+                ]
+              },
+              "DOI": "10.1109/20.104664",
+              "type": "journal-article"
+            },
+            {
+              "title": [
+                "A Posteriori Error Estimation and Mesh Adaptivity for Finite Volume and Finite Element Methods"
+              ],
+              "author": [
+                {
+                  "given": "Timothy J.",
+                  "family": "Barth",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "DOI": "10.1007/3-540-27039-6_13",
+              "type": "book-chapter"
+            },
+            {
+              "title": [
+                "Error criteria and adaptive refinement techniques for finite element and boundary element meshes"
+              ],
+              "author": [
+                {
+                  "given": "Sivagnanasampanthar",
+                  "family": "Jayakumaran",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "DOI": "10.17918/00008928",
+              "type": "dissertation"
+            }
+          ]
+        },
+        {
+          "query": "learning preconditioners Maxwell eigenvalue",
+          "url": "https://api.crossref.org/works?query=learning+preconditioners+Maxwell+eigenvalue&rows=6&select=title%2Cauthor%2Cpublished%2CDOI%2Cabstract%2Ctype",
+          "accessed_at_utc": "2026-12-02T04:18:23.065160+00:00",
+          "status": 200,
+          "sha256": "6a5bfa53892441a1a7277e55803d24ab69a491bc8bbe23c868b409c3f91b7f9a",
+          "data": [
+            {
+              "title": [
+                "Fieldtnn-Based Machine Learning Method for Maxwell Eigenvalue Problems"
+              ],
+              "author": [
+                {
+                  "given": "Jiantao",
+                  "family": "Jiang",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Yanli",
+                  "family": "Wang",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Yifan",
+                  "family": "Wang",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Hehu",
+                  "family": "Xie",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2024
+                  ]
+                ]
+              },
+              "DOI": "10.2139/ssrn.5044360",
+              "type": "posted-content"
+            },
+            {
+              "title": [
+                "Eigenvalue Bounds for Symmetric, Multiple Saddle-Point Matrices with SPD Preconditioners"
+              ],
+              "author": [
+                {
+                  "given": "Luca",
+                  "family": "Bergamaschi",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Michele",
+                  "family": "Bergamaschi",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2026,
+                    2,
+                    6
+                  ]
+                ]
+              },
+              "DOI": "10.20944/preprints202602.0162.v1",
+              "type": "posted-content"
+            },
+            {
+              "title": [
+                "Maxwell Eigenvalue Problem"
+              ],
+              "author": [
+                {
+                  "given": "Jiguang",
+                  "family": "Sun",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "Aihui",
+                  "family": "Zhou",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              },
+              "DOI": "10.1201/9781003597988-5",
+              "type": "book-chapter"
+            },
+            {
+              "title": [
+                "Eigenvalue Bounds for Symmetric, Multiple Saddle-Point Matrices with SPD Preconditioners"
+              ],
+              "author": [
+                {
+                  "ORCID": "https://orcid.org/0000-0001-8273-9674",
+                  "authenticated-orcid": false,
+                  "given": "Luca",
+                  "family": "Bergamaschi",
+                  "sequence": "first",
+                  "affiliation": [
+                    {
+                      "name": "Department of Civil Environmental and Architectural Engineering, University of Padua, Via Marzolo, 9, 35100 Padua, Italy"
+                    }
+                  ],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "Michele",
+                  "family": "Bergamaschi",
+                  "sequence": "additional",
+                  "affiliation": [
+                    {
+                      "name": "Department of Civil Environmental and Architectural Engineering, University of Padua, Via Marzolo, 9, 35100 Padua, Italy"
+                    }
+                  ],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2026,
+                    5,
+                    4
+                  ]
+                ]
+              },
+              "DOI": "10.3390/a19050359",
+              "type": "journal-article"
+            },
+            {
+              "title": [
+                "The eigenvalue spectrum of domain decomposed preconditioners"
+              ],
+              "author": [
+                {
+                  "given": "D.",
+                  "family": "Goovaerts",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "T.F.",
+                  "family": "Chan",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "Robert",
+                  "family": "Piessens",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    1991,
+                    11
+                  ]
+                ]
+              },
+              "DOI": "10.1016/0168-9274(91)90076-c",
+              "type": "journal-article"
+            },
+            {
+              "title": [
+                "An Adaptive Anisotropic hp-Refinement Algorithm for the 2D Maxwell Eigenvalue Problem"
+              ],
+              "author": [
+                {
+                  "given": "Jeremiah",
+                  "family": "Corrado",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Jake",
+                  "family": "Harmon",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                },
+                {
+                  "given": "Branislav",
+                  "family": "Notaros",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "role": "author",
+                      "vocabulary": "crossref"
+                    }
+                  ]
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2022,
+                    4,
+                    27
+                  ]
+                ]
+              },
+              "DOI": "10.36227/techrxiv.19636770",
+              "type": "posted-content"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "log_name": "maxwell-frontier-agent/queries.json",
+      "data": [
+        {
+          "query": "Maxwell transmission eigenvalue adaptive finite element a posteriori",
+          "url": "https://api.crossref.org/works?query=Maxwell+transmission+eigenvalue+adaptive+finite+element+a+posteriori&rows=12&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cabstract%2CURL",
+          "accessed": "2026-12-02T04:18:01.386877+00:00",
+          "status": 200,
+          "sha256": "276a1c1d2c685d783814b9b4037b785de72bb9b3898faef65309062ff30271a2",
+          "rows": [
+            {
+              "title": [
+                "Maxwell Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781003597988-5",
+              "date": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adaptive Finite Element Approximations"
+              ],
+              "doi": "10.1201/9781315372419-15",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "The Transmission Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-13",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adaptive Finite Element Approximations"
+              ],
+              "doi": "10.1201/9781003597988-9",
+              "date": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Transmission Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781003597988-7",
+              "date": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adaptive finite element methods for systems of reaction-diffusion equations"
+              ],
+              "doi": "10.1201/9780203756034-17",
+              "date": {
+                "date-parts": [
+                  [
+                    2017,
+                    11,
+                    22
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adaptive finite element algorithms for eigenvalue problems based on local averaging type a posteriori error estimates"
+              ],
+              "doi": "10.1007/s10444-004-7617-0",
+              "date": {
+                "date-parts": [
+                  [
+                    2006,
+                    7
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adaptive Vector Finite Element Methods for the Maxwell Equations"
+              ],
+              "doi": "10.3990/1.9789036525084",
+              "date": null
+            },
+            {
+              "title": [
+                "A Posteriori Error Estimates in Adini Finite Element for Eigenvalue Problems"
+              ],
+              "doi": "10.4208/jcm.v18.n4.p413",
+              "date": {
+                "date-parts": [
+                  [
+                    2000,
+                    8,
+                    2
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Chapter 6 The Transmission Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-7",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    7,
+                    14
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Eigenvalue Problems"
+              ],
+              "doi": "10.1007/978-3-0348-7605-6_7",
+              "date": {
+                "date-parts": [
+                  [
+                    2003
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "A posteriori error estimation and adaptive control for a finite element solver framework with dynamic remeshing : application to quenching process"
+              ],
+              "doi": "10.70675/4ce311f5za982z41c1za771z0b1016e1e070",
+              "date": null
+            }
+          ]
+        },
+        {
+          "query": "Maxwell eigenvalue clusters adaptive finite element",
+          "url": "https://api.crossref.org/works?query=Maxwell+eigenvalue+clusters+adaptive+finite+element&rows=12&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cabstract%2CURL",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "query": "neural adaptive finite element eigenvalue",
+          "url": "https://api.crossref.org/works?query=neural+adaptive+finite+element+eigenvalue&rows=12&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cabstract%2CURL",
+          "accessed": "2026-12-02T04:18:01.388525+00:00",
+          "status": 200,
+          "sha256": "c99d1b6b0d9a172df14959601a30c4109b753a3f347e9f713b9a1cdc570e27fd",
+          "rows": [
+            {
+              "title": [
+                "Adaptive Finite Element Approximations"
+              ],
+              "doi": "10.1201/9781315372419-15",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adaptive Finite Element Approximations"
+              ],
+              "doi": "10.1201/9781003597988-9",
+              "date": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Eigenvalue Problems"
+              ],
+              "doi": "10.1007/978-3-0348-7605-6_7",
+              "date": {
+                "date-parts": [
+                  [
+                    2003
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Matrix Eigenvalue Problems"
+              ],
+              "doi": "10.1201/9781315372419-16",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "The Laplace Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-10",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "The Schrödinger Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-14",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "The Biharmonic Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-11",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "The Maxwell’s Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-12",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Finite Elements"
+              ],
+              "doi": "10.1201/9781315372419-9",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "The Transmission Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781315372419-13",
+              "date": {
+                "date-parts": [
+                  [
+                    2016,
+                    8,
+                    19
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Maxwell Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781003597988-5",
+              "date": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              }
+            },
+            {
+              "title": [
+                "Laplace Eigenvalue Problem"
+              ],
+              "doi": "10.1201/9781003597988-3",
+              "date": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    15
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "query": "Maxwell transmission eigenvalue dispersive media",
+          "url": "https://api.crossref.org/works?query=Maxwell+transmission+eigenvalue+dispersive+media&rows=12&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cabstract%2CURL",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
+    },
+    {
+      "log_name": "maxwell-frontier-agent/arxiv_queries.json",
+      "data": [
+        {
+          "query": "all:\"Maxwell\" AND all:\"adaptive\" AND all:\"eigenvalue\"",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Maxwell%22+AND+all%3A%22adaptive%22+AND+all%3A%22eigenvalue%22&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "query": "all:\"Maxwell\" AND all:\"transmission\" AND all:\"eigenvalue\"",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Maxwell%22+AND+all%3A%22transmission%22+AND+all%3A%22eigenvalue%22&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "query": "all:\"neural\" AND all:\"adaptive\" AND all:\"finite element\"",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3A%22neural%22+AND+all%3A%22adaptive%22+AND+all%3A%22finite+element%22&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "log_name": "maxwell-frontier-agent/arxiv_html_searches.json",
+      "data": [
+        {
+          "query": "Maxwell eigenvalue adaptive",
+          "url": "https://arxiv.org/search/?query=Maxwell+eigenvalue+adaptive&searchtype=all&order=-announced_date_first&size=50",
+          "status": 200,
+          "accessed": "2026-12-02T04:19:33.142733+00:00",
+          "sha256": "82653289b2ebea14ab784c591e0e526c1a15cb4add561670296088654f7acc8c",
+          "file": "search_0.html",
+          "results": [
+            {
+              "id": "2609.03461",
+              "title": "Adaptively -refinable polar-spline discrete differential forms: hierarchical construction, exactness, and applications"
+            },
+            {
+              "id": "2606.23703",
+              "title": "FEM-Based Dispersion and Mode Analysis of Rectangular, Circular, and Ridge Waveguide Geometries"
+            },
+            {
+              "id": "2603.29718",
+              "title": "Adaptive  Multilevel Methods for the  Maxwell   Eigenvalue  Problem"
+            },
+            {
+              "id": "2602.11449",
+              "title": "Adapting  the Lanczos algorithm to matrices with almost continuous spectra"
+            },
+            {
+              "id": "2512.01580",
+              "title": "Tree-cotree gauging for two-dimensional hierarchical splines"
+            },
+            {
+              "id": "2502.19542",
+              "title": "Construction of exact refinements for the two-dimensional hierarchical B-spline de Rham complex"
+            },
+            {
+              "id": "2410.19960",
+              "title": "Shape Derivatives of the  Eigenvalues  of the De Rham Complex for Lipschitz Deformations and Variable Coefficients: Part I"
+            },
+            {
+              "id": "2406.10523",
+              "title": "An hp- Adaptive  Sampling Algorithm for Dispersion Relation Reconstruction of 3D Photonic Crystals"
+            },
+            {
+              "id": "1906.09151",
+              "title": "Uncertainty Modeling and Analysis of the European X-ray Free Electron Laser Cavities Manufacturing Process"
+            },
+            {
+              "id": "1804.02377",
+              "title": "Adaptive  finite element method for the  Maxwell   eigenvalue  problem"
+            },
+            {
+              "id": "1101.2394",
+              "title": "Analysis of optical waveguides with arbitrary index profile using an immersed interface method"
+            },
+            {
+              "id": "physics/0504060",
+              "title": "FEM Modelling of 3D Photonic Crystals and Photonic Crystal Waveguides"
+            }
+          ]
+        },
+        {
+          "query": "Maxwell eigenvalue cluster",
+          "url": "https://arxiv.org/search/?query=Maxwell+eigenvalue+cluster&searchtype=all&order=-announced_date_first&size=50",
+          "status": 200,
+          "accessed": "2026-12-02T04:19:33.002822+00:00",
+          "sha256": "bce1041c880a82c7d9375f136fc2504bea86ee83805aea246e84f17fe2003bae",
+          "file": "search_1.html",
+          "results": [
+            {
+              "id": "2009.11986",
+              "title": "Spectrum of the Dirac Hamiltonian for Hydrogenic atoms on spacetimes with mild singularities"
+            }
+          ]
+        },
+        {
+          "query": "neural adaptive finite element",
+          "url": "https://arxiv.org/search/?query=neural+adaptive+finite+element&searchtype=all&order=-announced_date_first&size=50",
+          "status": 200,
+          "accessed": "2026-12-02T04:19:33.675212+00:00",
+          "sha256": "6ec005edff544acd1103ff3de15cc4f3437428593adb16b93ba457ccc6c8f546",
+          "file": "search_2.html",
+          "results": [
+            {
+              "id": "2611.34805",
+              "title": "Barron Smoothness for Layers in Deep  Neural  Networks"
+            },
+            {
+              "id": "2611.31542",
+              "title": "Neural -operator acceleration of bidirectional phonon Boltzmann-Fourier coupling for multiscale heat transport in silicon fin arrays"
+            },
+            {
+              "id": "2611.17630",
+              "title": "A mesh-free deep energy method for phase-field modeling of thermally driven brittle fracture"
+            },
+            {
+              "id": "2611.03485",
+              "title": "Identifying the Shear Piezoelectric Coefficient using Physics-Informed  Neural  Networks under Exact Boundary and Initial Constraints"
+            },
+            {
+              "id": "2610.37880",
+              "title": "Interpretable  neural  equation learning for high-dimensional materials data"
+            },
+            {
+              "id": "2610.31322",
+              "title": "Hyperreduction accelerates  finite   element  model updating for the discovery of  neural  materials"
+            },
+            {
+              "id": "2609.33978",
+              "title": "Adapting   neural  operators for mechanics decisions under changing operating conditions"
+            },
+            {
+              "id": "2609.23299",
+              "title": "Sparsely connected  neural  network representation of Lagrange  finite   element  function"
+            },
+            {
+              "id": "2609.10983",
+              "title": "A variational physics-informed graph  neural  network for heterogeneous solid mechanics"
+            },
+            {
+              "id": "2608.24733",
+              "title": "Multiscale Modelling of Ferroelectrics using a Physics-Informed  Neural  Network Driven by Molecular Dynamics Data: Parameter Identification and Field Reconstruction"
+            },
+            {
+              "id": "2607.25150",
+              "title": "Fourier Feature Physics-Informed  Neural  Networks for Elasto-Plastic Analysis of Geomaterials with a Non-Associative Mohr-Coulomb Model"
+            },
+            {
+              "id": "2607.17318",
+              "title": "FEVessel: Mesh-Independent Analysis of 3D Pressure Vessels with the Label-Free Pretrained  Finite   Element  Method"
+            },
+            {
+              "id": "2607.15291",
+              "title": "A Physics-Informed  Neural  Network with a Modified Lorentzian Activation for Nonlocal Gradient-Flow Equations in Dynamic Density Functional Theory"
+            },
+            {
+              "id": "2607.07637",
+              "title": "An optimal control approach for  neural  network architecture  adaptation  with a posteriori error estimation"
+            },
+            {
+              "id": "2606.29874",
+              "title": "Implementation of Hyperelastic Physics-Augmented  Neural  Networks in the Explicit  Finite   Element  Codes Simcenter Radioss and OpenRadioss with Applications to Impact Events"
+            },
+            {
+              "id": "2606.28220",
+              "title": "Physics-Informed  Neural  Network with Transfer Learning for State Estimation in Lithium-Ion Batteries using the Single Particle Model with Electrolyte"
+            },
+            {
+              "id": "2606.12348",
+              "title": "MATLAB-Based Layerwise Self- Adaptive  Physics-Informed  Neural  Network in Applications to Multidimensional Coupled Burgers' Equations with High Reynolds Numbers"
+            },
+            {
+              "id": "2606.11963",
+              "title": "HAMNO: A Hierarchical  Adaptive  Multi-scale  Neural  Operator with Physics-Informed Learning for Dynamical Systems"
+            },
+            {
+              "id": "2606.01572",
+              "title": "PINNOCHIO: Physics-Informed  Neural  Network for Coupled Hyperelastic Interface-Volume Simulation in Orthognathic Surgery"
+            },
+            {
+              "id": "2606.01259",
+              "title": "MsFEM-Inspired CNNs with Transfer Learning for Multiscale Model Reduction"
+            },
+            {
+              "id": "2605.30659",
+              "title": "Neural -Network-based Viscosity Closure for Non-Newtonian Multiphase Flows"
+            },
+            {
+              "id": "2605.22663",
+              "title": "Therm-FM: Foundation Model is ALL YOU NEED for 3D-ICs Thermal Simulation"
+            },
+            {
+              "id": "2605.19057",
+              "title": "Magnetohydrodynamics Simulations"
+            },
+            {
+              "id": "2605.09700",
+              "title": "Neural  enrichment  finite   element  method: A hybrid framework for problems with strong oscillations or interface problems"
+            },
+            {
+              "id": "2605.02280",
+              "title": "Variational Matrix-Learning Fourier Networks for Parametric Multiphysics Surrogates"
+            },
+            {
+              "id": "2604.21058",
+              "title": "Data-Driven Surrogate Models for Agromaritime Applications:  Finite   Element - Neural  Network Integration"
+            },
+            {
+              "id": "2603.19561",
+              "title": "An  Adaptive  Machine Learning Framework for Fluid Flow in Dual-Network Porous Media"
+            },
+            {
+              "id": "2603.03259",
+              "title": "Physics-informed post-processing of stabilized  finite   element  solutions for transient convection-dominated problems"
+            },
+            {
+              "id": "2602.23703",
+              "title": "A Boundary Integral-based  Neural  Operator for Mesh Deformation"
+            },
+            {
+              "id": "2602.22256",
+              "title": "Seamlessly joining length scales: From atomistic thermal graphs to anisotropic continuum conductivity"
+            },
+            {
+              "id": "2602.21908",
+              "title": "Deep Learning-Enabled Invisible Electromagnetic Scattering Amplifier"
+            },
+            {
+              "id": "2602.13257",
+              "title": "A Multi-Fidelity Bayesian  Neural  Operator for Mechanics of Spinodal Metamaterial"
+            },
+            {
+              "id": "2602.02788",
+              "title": "Structure-Preserving Learning Improves Geometry Generalization in  Neural  PDEs"
+            },
+            {
+              "id": "2602.00870",
+              "title": "Finite   Element  Eigenfunction Network (FEENet): A Hybrid Framework for Solving PDEs on Complex Geometries"
+            },
+            {
+              "id": "2601.04476",
+              "title": "Memory-Guided Unified Hardware Accelerator for Mixed-Precision Scientific Computing"
+            },
+            {
+              "id": "2601.00834",
+              "title": "Intrinsic-Metric Physics-Informed  Neural  Networks (IM-PINN) for Reaction-Diffusion Dynamics on Complex Riemannian Manifolds"
+            },
+            {
+              "id": "2512.14941",
+              "title": "Boundary condition enforcement with PINNs: a survey, critical comparison, and verification on 3D geometries"
+            },
+            {
+              "id": "2512.10439",
+              "title": "HypeR  Adaptivity : Joint $hr$- Adaptive  Meshing via Hypergraph Multi-Agent Deep Reinforcement Learning"
+            },
+            {
+              "id": "2511.20594",
+              "title": "Variational bagging: a robust approach for Bayesian uncertainty quantification"
+            },
+            {
+              "id": "2511.03743",
+              "title": "A convolutional  neural  network deep learning method for model class selection"
+            },
+            {
+              "id": "2510.26962",
+              "title": "Finite   Element  Representation Network (FERN) for Operator Learning with a Localized Trainable Basis"
+            },
+            {
+              "id": "2510.13461",
+              "title": "Physics-Informed  Neural  Network Modeling of Vehicle Collision Dynamics in Precision Immobilization Technique Maneuvers"
+            },
+            {
+              "id": "2510.04187",
+              "title": "A Complement to  Neural  Networks for Anisotropic Inelasticity at  Finite  Strains"
+            },
+            {
+              "id": "2510.03261",
+              "title": "Data-Driven Temperature Modelling of Machine Tools by  Neural  Networks: A Benchmark"
+            },
+            {
+              "id": "2510.02872",
+              "title": "A physics-informed  neural  network approach to the point defect model for electrochemical oxide film growth"
+            },
+            {
+              "id": "2510.02009",
+              "title": "ShapeGen3DCP: A Deep Learning Framework for Layer Shape Prediction in 3D Concrete Printing"
+            },
+            {
+              "id": "2509.10363",
+              "title": "Physics-informed sensor coverage through structure preserving machine learning"
+            },
+            {
+              "id": "2509.02435",
+              "title": "A Convolutional Hierarchical Deep-learning  Neural  Network (C-HiDeNN) Framework for Non-linear  Finite   Element  Analysis"
+            },
+            {
+              "id": "2508.16590",
+              "title": "FDTRImageEnhancer: Combining Physics-Informed Deconvolution and Microstructure-Aware Deep Learning to Enhance Thermal Images"
+            },
+            {
+              "id": "2508.07469",
+              "title": "A hybrid electromechanical phase-field and deep learning framework for predicting fracture in dielectric nanocomposites"
+            }
+          ]
+        },
+        {
+          "query": "Maxwell a posteriori eigenvalue",
+          "url": "https://arxiv.org/search/?query=Maxwell+a+posteriori+eigenvalue&searchtype=all&order=-announced_date_first&size=50",
+          "status": 200,
+          "accessed": "2026-12-02T04:19:33.448102+00:00",
+          "sha256": "baca82b81bdcf21d189aa8ee30763f84125f86dac269ff3b657f9f60db6920c8",
+          "file": "search_3.html",
+          "results": [
+            {
+              "id": "1602.00675",
+              "title": "Residual-based a  posteriori  error estimation for the  Maxwell's   eigenvalue  problem"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "archive_note": "Search-result abstracts, metadata blobs and reference lists omitted from this compact log; primary-source notes and response hashes retained separately."
+}

@@ -1,0 +1,79 @@
+{
+  "audit_id": "L002",
+  "baseline_commit": "4317f64221adf244cc2603a4fca024893acdaea3",
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "research/literature/L002_frontier_and_direction/README.md",
+      "sha256": "9ca159e98479896624f5aa754d10044204a7cf01f3dc480d3dd7c396b4fea072",
+      "bytes": 17940
+    },
+    {
+      "path": "research/literature/L002_frontier_and_direction/evidence.md",
+      "sha256": "48462a310ed5ddb07052a5a1c65eb93520a012cae648cfb370b4a1055efe0493",
+      "bytes": 19019
+    },
+    {
+      "path": "research/literature/L002_frontier_and_direction/search_log.json",
+      "sha256": "052b0e8e571eae83e846c737f8ee5ea28087cd81d03b7f0a769efa131d9cfedd",
+      "bytes": 183712
+    },
+    {
+      "path": "research/literature/L002_frontier_and_direction/source_cards.json",
+      "sha256": "808badc952696866074c3cfffba15c3222fbae5a0085872399709f09a94a66b5",
+      "bytes": 9028
+    },
+    {
+      "path": "research/literature/L002_frontier_and_direction/source_manifest.json",
+      "sha256": "b6d5c29f918eab880b8b3f6afd35fc4e4df8d9dc80a2c9a826bec68ddac5604a",
+      "bytes": 13805
+    },
+    {
+      "path": "research/literature/L002_frontier_and_direction/theory.md",
+      "sha256": "1be72f9276b3f7ea47c427579ebbe1def0a4e75bd94b3b4548ba5b0c2c1e743b",
+      "bytes": 9987
+    },
+    {
+      "path": "research/literature/L002_frontier_and_direction/validation.json",
+      "sha256": "0008253e547d8e19f20bda1b6fd47d76577653b45a3d0b7e0d97a5089d971d48",
+      "bytes": 675
+    }
+  ],
+  "integration": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "b9420ac980c44a4d7d7a094f00cd40333ff335a6cdceebbdf690c15533f5ec50",
+      "bytes": 5113
+    },
+    {
+      "path": "README.md",
+      "sha256": "ea6f36e5b56ab6f0a42ca9e2798855b3cc8702dcae136cf8d8c575abc2e5132f",
+      "bytes": 3224
+    },
+    {
+      "path": "research/README.md",
+      "sha256": "8475d6cd83df435c73615fe63c7440e90d17052fda784c553d6f814b24c628c2",
+      "bytes": 5472
+    },
+    {
+      "path": "research/01_research_plan.md",
+      "sha256": "cb9b37489b045c2755f1fc7ab70f5aa4ecbe74feb34dce63732e6b16063716cd",
+      "bytes": 21923
+    },
+    {
+      "path": "research/02_theory_ledger.md",
+      "sha256": "eaf9b66bb00cb105c64724b4ae0fedffc75780be08118c10dd162c04016439b3",
+      "bytes": 29846
+    },
+    {
+      "path": "research/CHANGELOG.md",
+      "sha256": "ac54ce6d4d877fbb8ab0a05ea95c3350c220e3269826230ed8bb651050899fd4",
+      "bytes": 9002
+    },
+    {
+      "path": "research/experiment_register.csv",
+      "sha256": "5b70d46973c3c1203f0af9289286a2a270a5bb14a7048e3f4e240aac51b0d3c0",
+      "bytes": 26555
+    }
+  ]
+}
