@@ -1,0 +1,37 @@
+{
+  "audit_id": "L004",
+  "date_local": "2026-12-02T20:45:33+08:00",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "bf9b8684d5a42765bb72f475cb12bf8c64f76677",
+  "status": "passed",
+  "checks": {
+    "catalog_records_unique": 33,
+    "reading_files_one_per_record": 33,
+    "six_required_sections_nonempty": 33,
+    "full_text_summaries": 31,
+    "pending_full_text_records": [
+      "M04",
+      "M05"
+    ],
+    "csv_json_reading_fields_consistent": true,
+    "prior_metadata_and_reading_scopes_preserved": true,
+    "pdf_original_sha256_and_size_match": 31,
+    "pdfinfo_page_counts_match": 31,
+    "pdf_pages_total": 796,
+    "summary_characters_total": 83917,
+    "direct_pdf_links_present": 31,
+    "local_markdown_links_checked": 569,
+    "broken_local_links": [],
+    "bibliography_unchanged": true,
+    "L003_validation_and_manifest_preserved": true,
+    "historical_registered_runs_unchanged": 109,
+    "historical_experiments_reports_sources_code_unchanged": true,
+    "E043_status": "planned / not_executed; only literature reference and register note appended",
+    "git_diff_check": "passed"
+  },
+  "review_limitations": [
+    "These automated checks concern file association, metadata, links, hashes and preservation; they do not validate mathematical claims or replicate numerical tables.",
+    "Full-text reading and selected formula/table inspections were performed by the assistant; all literature theorems retain the status of cited results pending independent complete proof verification.",
+    "M04 and M05 remain without full text and are excluded from the 31 completed summaries."
+  ]
+}

@@ -609,3 +609,20 @@ O1–O4 完成后 → 连续 Maxwell 谱结论
 ~~~
 
 所有命题更改编号、假设或结论时均须增加版本并记录影响实验。已完成实验引用其理论快照，不随主文自动升级。
+
+## L004：全文阅读后的理论引用说明（2026-12-02）
+
+本节是新增的阅读与适用性记录，不改变上文命题或历史实验快照。31篇可用PDF的逐篇总结见[总索引](library/READING_SUMMARIES.md)，M04/M05仍缺全文。所有引用继续按“文献引用，证明待独立完整复核”处理；阅读中整理证明思路不等于完成逐条证明审计。
+
+| 理论来源 | 可以据此研究什么 | 引用前必须核对什么 |
+| --- | --- | --- |
+| [M10 色散传输](library/01_maxwell_3d_eigenpairs/M10_reading.md) | 双场边界算子与条件式谱逼近框架 | 系数、迹空间、Fredholm性与正则收敛；阅读记录中的正则性/强制性疑点；其数值表的误差含义 |
+| [M03 后验估计](library/01_maxwell_3d_eigenpairs/M03_reading.md)、[M11 自适应理论](library/01_maxwell_3d_eigenpairs/M11_reading.md) | 三维腔体误差估计、标记与收敛 | 简单模态、初始网格、正则性和自伴结构；不能直接换成色散传输根簇 |
+| [M12 混合误差](library/01_maxwell_3d_eigenpairs/M12_reading.md)、[T18 H(curl²)混合方法](library/02_transferable_methods/T18_reading.md) | 辅助变量拆分、源谱到根误差的分析路径 | 材料对比、无散约束、紧性、根的横截性/代数结构；文中指出的证明缺口需另核 |
+| [T11 LS-Net](library/02_transferable_methods/T11_reading.md)、[T13 DFR](library/02_transferable_methods/T13_reading.md) | 稳定源问题中弱残差与场误差的联系 | inf-sup下界、测试空间与积分误差；特征频率处源问题稳定性可能失效 |
+| [T16 谱扰动](library/02_transferable_methods/T16_reading.md)、[T20 DEN](library/02_transferable_methods/T20_reading.md) | 子空间误差、参数导数、整个根簇的学习 | 自伴与非自伴假设分别检查；非正规resolvent不能只用几何谱间隔控制；DEN当前版本的具体扰动界需修正核查 |
+| [T19 平面波DGNN](library/02_transferable_methods/T19_reading.md)、[T21 dR-Eig-PIELM](library/02_transferable_methods/T21_reading.md) | 方程相关基、梯度核和相容空间 | 给定频率源场与谱问题的差别；固定离散核结构不自动证明渐近谱收敛；优化和积分假设另计 |
+| [T04 Galerkin NN](library/02_transferable_methods/T04_reading.md)、[T14 xGNN](library/02_transferable_methods/T14_reading.md)、[T22 NEFEM](library/02_transferable_methods/T22_reading.md) | 学习校正方向、局部丰富与误差指标 | 正定/强制性、近最优训练、神经函数导数与积分控制；NEFEM效率和界面证明中的疑点需复核 |
+| [T23 任务型神经元](library/02_transferable_methods/T23_reading.md) | 从任务数据选择聚合公式，设计受约束字典 | 最佳逼近存在性不等于优化成功，也不保证跨神经元家族排序；当前固定二次公式未执行完整VSR |
+
+目前尚无由这些文献直接拼接而得、已经验证适用于本项目的“三维色散非自伴根簇＋两场＋神经局部丰富”完整定理。O1–O6仍为待证问题，E043仍未执行。后续实验若依赖某个结果，应抄录完整假设、公式、结论和证明，逐项匹配本项目，并保存当时版本。阅读总结中的公式疑点是研究者的可复查意见，不等于已经发表的作者勘误。

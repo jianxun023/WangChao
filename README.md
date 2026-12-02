@@ -1,5 +1,7 @@
 # 三维 Maxwell 传输特征值研究
 
+最新交付：[31篇文献的逐篇全文阅读总结（L004）](research/library/READING_SUMMARIES.md)。每篇独立保存为Markdown，写明研究目的、内容、方案、过程、数值实验与结论，并整理公式、定理条件、输入输出和适用局限；另2篇缺失全文已明确标记。全文阅读不等于全部证明已经独立审计，本次没有新增数值运行。
+
 已建立[两类文献库](research/library/README.md)：33条记录，31份PDF已放入仓库；另有[2篇待补全文及已核验DOI](research/library/DOWNLOAD_REQUESTS.md)。[第一类](research/library/01_maxwell_3d_eigenpairs/README.md)区分三维数值计算、直接相关理论和待核验候选；[第二类](research/library/02_transferable_methods/README.md)整理可迁移的混合方法、神经元及相关理论。每篇都有版本、来源、三维/电场证据和阅读范围。
 
 我们用神经网络学习低维空间，再通过Maxwell方程计算传输特征值和两组向量场。最终目标包括谱精度、漏根/额外根、场质量和完整计算成本。

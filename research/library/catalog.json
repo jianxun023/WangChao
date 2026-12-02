@@ -1,5 +1,5 @@
 {
-  "library_version": "1.1",
+  "library_version": "1.2",
   "audit_id": "L003",
   "date_local": "2026-12-02",
   "timezone": "Asia/Shanghai",
@@ -42,7 +42,7 @@
       "field_status": "电场证据为有限元特征向量：双场内部与共同边界系数构成矩阵未知量，算法返回 [V,D]。数值结果未提供 E/E0 分量图或 L²/H(curl) 场误差。",
       "evidence_pages": "PDF p1（印刷 B247）：题名、作者、DOI；p4（B250）：双电场方程；p9–11（B255–B257）：场系数与特征向量对应；p13（B259）：算法返回 [V,D]、§6 三维域及 Fig.6.1；p14–17（B260–B263）：三维数值结果、特征值误差和计算时间。",
       "classification_reason": "可列第一类的三维传输有限元特征对计算文献，并注明场证据限于有限元特征向量；不能标成已展示配对电场精度验证。",
-      "read_scope": "核读首页、双场定义、有限元离散、求解算法与全部数值结果；未逐条复核理论证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "2026-12-02由用户补充期刊PDF，保留原始字节与原文件名来源记录。",
         "从待补全文更新为已取得；仅核验书目信息及所列研究范围，未独立复核证明或复现实验。"
@@ -60,7 +60,12 @@
       "evidence_level": "numerical_3d",
       "pdf_version_label": "期刊排版版（用户提供）",
       "source_type": "user_upload",
-      "original_filename": "monk2012.pdf"
+      "original_filename": "monk2012.pdf",
+      "prior_read_scope": "核读首页、双场定义、有限元离散、求解算法与全部数值结果；未逐条复核理论证明。",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M01_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M02",
@@ -88,7 +93,7 @@
       "field_status": "Algorithm 3 明确输出 (λd,pd)；p 为变换后的有限元特征向量，原广义问题的系数对应 E/E0。Fig.3 给出特征对代数残差；未展示独立恢复的双电场分量图或 L²/H(curl) 场误差。",
       "evidence_pages": "PDF p1（印刷 A2403）：题名、作者、DOI；p3–5（A2405–A2407）：三维双场定义、棱元离散与场系数；p6–7（A2408–A2409）：广义/二次问题变换；p14（A2416）：特征向量及 NRes 定义；p15–16（A2417–A2418）：三维数值域、Algorithm 3 特征对输出；p18（A2420）：Fig.3 的 Ritz 值和代数残差。",
       "classification_reason": "可列第一类的三维传输有限元特征对计算文献，并注明场证据为变换后特征向量和代数残差；不能标成配对电场误差已验证。",
-      "read_scope": "核读首页、双场离散与矩阵变换、特征向量/残差定义、Algorithm 3 和 §6 数值结果；未逐条复核理论证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "2026-12-02由用户补充期刊PDF，保留原始字节与原文件名来源记录。",
         "从待补全文更新为已取得；仅核验书目信息及所列研究范围，未独立复核证明或复现实验。"
@@ -106,7 +111,12 @@
       "evidence_level": "numerical_3d",
       "pdf_version_label": "期刊排版版（用户提供）",
       "source_type": "user_upload",
-      "original_filename": "huang2015.pdf"
+      "original_filename": "huang2015.pdf",
+      "prior_read_scope": "核读首页、双场离散与矩阵变换、特征向量/残差定义、Algorithm 3 和 §6 数值结果；未逐条复核理论证明。",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M02_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M03",
@@ -151,7 +161,7 @@
         }
       ],
       "classification_reason": "第一类已核验（腔体）：实际三维特征对计算，电场通过边元特征向量与后验指标使用；不声称论文展示双场或电场分量误差图。",
-      "read_scope": "PDF setup,posteriori statements,numerical test; IMA journal DOI verified separately; do not merge with different JSC2019 paper",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -163,7 +173,12 @@
       "pages": 21,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "numerical_3d"
+      "evidence_level": "numerical_3d",
+      "prior_read_scope": "PDF setup,posteriori statements,numerical test; IMA journal DOI verified separately; do not merge with different JSC2019 paper",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M03_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M04",
@@ -202,7 +217,12 @@
       "pages": null,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "metadata_only_pending_pdf"
+      "evidence_level": "metadata_only_pending_pdf",
+      "prior_read_scope": "Crossref publisher abstract and reference in2603.29718; no full text",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M04_reading.md",
+      "reading_status": "pending_full_text",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M05",
@@ -243,7 +263,12 @@
       "pages": null,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "metadata_only_pending_pdf"
+      "evidence_level": "metadata_only_pending_pdf",
+      "prior_read_scope": "Crossref publisher abstract/metadata only; publisher PDF tunnel403",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M05_reading.md",
+      "reading_status": "pending_full_text",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M06",
@@ -294,7 +319,7 @@
         }
       ],
       "classification_reason": "第一类已核验：本篇确实展示三维传输特征值与电场分量；附PDF为2025预印本，DOI对应2026期刊版本，版本不可混同。",
-      "read_scope": "PDF selected full-text sections: mathematical problem,Theorems3.2–3.3,Section4 and figure captions; proofs not independently rederived",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -306,7 +331,12 @@
       "pages": 22,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "numerical_3d"
+      "evidence_level": "numerical_3d",
+      "prior_read_scope": "PDF selected full-text sections: mathematical problem,Theorems3.2–3.3,Section4 and figure captions; proofs not independently rederived",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M06_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M07",
@@ -335,7 +365,7 @@
       "field_status": "§6使用边元和MATLAB稀疏特征值求解；Figure1展示特征电场E1分量",
       "evidence_pages": "PDF pp20–23，§6，Figure1",
       "classification_reason": "有实际三维边元特征值和电场分量计算；严格Weyl律仅球形常系数，其他几何为定性数值证据，无网格收敛证明。",
-      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -347,7 +377,12 @@
       "pages": 24,
       "curation_group": "root",
       "curation_date": "2026-12-02",
-      "evidence_level": "numerical_3d"
+      "evidence_level": "numerical_3d",
+      "prior_read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M07_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M08",
@@ -397,7 +432,7 @@
         }
       ],
       "classification_reason": "第一类已核验（腔体）：已有三维特征对计算和电场相关残差；不能当成三维色散双场传输谱实验。",
-      "read_scope": "PDF abstract,setup,algorithm,Theorem4.1,Section5; no independent proof reproduction",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -409,7 +444,12 @@
       "pages": 23,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "numerical_3d"
+      "evidence_level": "numerical_3d",
+      "prior_read_scope": "PDF abstract,setup,algorithm,Theorem4.1,Section5; no independent proof reproduction",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M08_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M09",
@@ -463,7 +503,7 @@
         }
       ],
       "classification_reason": "同时满足神经方法、三维 Maxwell 本征问题、实际三维特征对计算及电场诊断，故列第1类；不等于已解决双场色散传输特征值。",
-      "read_scope": "全文 PDF 已获取；重点读§2、§5.2–5.3、§6.4–6.5与结论；未独立复现实验或全面核验证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "所收 PDF 为 arXiv v1，2024-11-24，稿内日期2024-11-26；期刊为2026-03，不能按 DOI 字符串写2025。"
       ],
@@ -477,7 +517,12 @@
       "pages": 27,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "numerical_3d"
+      "evidence_level": "numerical_3d",
+      "prior_read_scope": "全文 PDF 已获取；重点读§2、§5.2–5.3、§6.4–6.5与结论；未独立复现实验或全面核验证明。",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M09_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M10",
@@ -521,7 +566,7 @@
         }
       ],
       "classification_reason": "第一类已核验（传输谱）：与用户目标文章对应的公开预印本，具有三维谱及双场数值证据。",
-      "read_scope": "PDF intro,Theorem4.7,numerical tables/figure captions and conclusion; uploaded file not assumed byte-identical",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -533,7 +578,12 @@
       "pages": 23,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "numerical_3d"
+      "evidence_level": "numerical_3d",
+      "prior_read_scope": "PDF intro,Theorem4.7,numerical tables/figure captions and conclusion; uploaded file not assumed byte-identical",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M10_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M11",
@@ -582,7 +632,7 @@
         }
       ],
       "classification_reason": "直接针对三维 Maxwell 特征值和特征场空间的自适应有限元理论，归入第一类理论依据；本篇没有新增三维数值算例，不计入数值验证篇数。",
-      "read_scope": "PDF introduction,section3 and selectedproof setup,conclusion; journalDOIverified in Crossref",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -594,7 +644,12 @@
       "pages": 20,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "direct_3d_theory"
+      "evidence_level": "direct_3d_theory",
+      "prior_read_scope": "PDF introduction,section3 and selectedproof setup,conclusion; journalDOIverified in Crossref",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M11_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "M12",
@@ -636,7 +691,7 @@
         }
       ],
       "classification_reason": "直接针对三维 Maxwell 传输特征值和两个电场，分析已有混合有限元方法并引用既有数值工作；归入第一类理论依据，本篇未新增三维数值验证。",
-      "read_scope": "Existing published PDF firstpage,formulation,error estimates scope,conclusion; DOI verified in PDF and Crossref",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -648,7 +703,12 @@
       "pages": 16,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "direct_3d_theory"
+      "evidence_level": "direct_3d_theory",
+      "prior_read_scope": "Existing published PDF firstpage,formulation,error estimates scope,conclusion; DOI verified in PDF and Crossref",
+      "reading_summary_path": "01_maxwell_3d_eigenpairs/M12_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T01",
@@ -674,7 +734,7 @@
       "field_status": "一般特征向量，不是目标三维电场验证",
       "evidence_pages": "摘要及方法框架；正文未逐条证明复核",
       "classification_reason": "可借鉴轮廓积分、谱提取与根数相关算法，是神经/有限元方案的数值基础，本篇不是NN+FEM新方法。",
-      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "PDF arXiv页眉为v1 2010-03-08、稿内日期2018-10-22，两者按原样记录。",
         "arXiv页面还出现10.1007/s10543-011-0341-5；Crossref查得该DOI对应Kruse另一篇文章，已拒绝使用；采用Crossref题名+作者匹配的LAA DOI。"
@@ -689,7 +749,12 @@
       "pages": 31,
       "curation_group": "root",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "reading_summary_path": "02_transferable_methods/T01_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T02",
@@ -736,7 +801,7 @@
         }
       ],
       "classification_reason": "有限元快照、POD降阶和神经系数预测的直接先例，可借鉴于我们的混合方法；该文数值对象为其他方程，列第二类。",
-      "read_scope": "本次为入库与范围核验：读首页、引言、§6实验概述和§7结论；未逐条复核证明或复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "2026-12-02由用户补充期刊PDF，保留原始字节与原文件名来源记录。",
         "从待补全文更新为已取得；仅核验书目信息及所列研究范围，未独立复核证明或复现实验。"
@@ -754,7 +819,12 @@
       "evidence_level": "transferable_full_text",
       "pdf_version_label": "期刊排版版（用户提供）",
       "source_type": "user_upload",
-      "original_filename": "1-s2.0-S0021999118301190-main.pdf"
+      "original_filename": "1-s2.0-S0021999118301190-main.pdf",
+      "prior_read_scope": "本次为入库与范围核验：读首页、引言、§6实验概述和§7结论；未逐条复核证明或复现实验。",
+      "reading_summary_path": "02_transferable_methods/T02_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T04",
@@ -792,7 +862,7 @@
         23
       ],
       "classification_reason": "正文§2建立神经校正基与Galerkin系数求解；§3明确列出一维、二维算例，因此归为可迁移的神经变分/校正方法，并非三维Maxwell特征值与电场实验证据。",
-      "read_scope": "已读摘要、§2框架与算法相关页、§3问题和代表算例；未逐条独立复核全部收敛证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": "主要基础框架依赖SPD/稳定变分结构；不能直接移用到非自伴、色散、双场传输谱。",
       "transferable_ideas": [
@@ -808,7 +878,12 @@
       "pages": 29,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已读摘要、§2框架与算法相关页、§3问题和代表算例；未逐条独立复核全部收敛证明。",
+      "reading_summary_path": "02_transferable_methods/T04_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T05",
@@ -852,7 +927,7 @@
         }
       ],
       "classification_reason": "可迁移的神经细化策略理论；本篇没有三维Maxwell特征对实证。",
-      "read_scope": "重点读模型、主要定理陈述和解释；没有把存在性定理当作实际训练成功保证。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "所收预印本v2日期2020-08-07、首页作者顺序Michael Feischl and Jan Bohn；正式元数据顺序Jan Bohn and Michael Feischl，2021-09。"
       ],
@@ -866,7 +941,12 @@
       "pages": 27,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读模型、主要定理陈述和解释；没有把存在性定理当作实际训练成功保证。",
+      "reading_summary_path": "02_transferable_methods/T05_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T06",
@@ -902,7 +982,7 @@
         20
       ],
       "classification_reason": "图网络与有限元式分片多项式/变分残差有机结合；正文有三维线弹性位移算例，但问题类型不是Maxwell特征谱，所以归为可迁移NN/FEM方法。",
-      "read_scope": "已读摘要、§2.3变分损失、§3问题与二维/三维代表算例，未独立复现或复核全部结论。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": "原方法的节点/位移空间不自动提供Nédélec边元的离散复形、切向迹或无伪谱保证；期刊2022，预印本2021。",
       "transferable_ideas": [
@@ -918,7 +998,12 @@
       "pages": 27,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已读摘要、§2.3变分损失、§3问题与二维/三维代表算例，未独立复现或复核全部结论。",
+      "reading_summary_path": "02_transferable_methods/T06_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T07",
@@ -946,7 +1031,7 @@
       "field_status": "不是Maxwell特征电场",
       "evidence_pages": "摘要、§2标记规则、§3–5学习策略与实验",
       "classification_reason": "借鉴误差估计—标记—加密中的学习策略；不能把有三维实验等同于已完成三维Maxwell特征场。",
-      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -958,7 +1043,12 @@
       "pages": 27,
       "curation_group": "root",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "reading_summary_path": "02_transferable_methods/T07_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T09",
@@ -992,7 +1082,7 @@
         16
       ],
       "classification_reason": "正文研究参数化PDE的PINN基和在线组合，§4为Klein–Gordon、Burgers、Allen–Cahn；归为可迁移神经降阶思路。",
-      "read_scope": "已读摘要、降阶背景、方法说明及§4问题设置和代表结果；作者性能结果未独立复现。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": "并非对Maxwell谱/重根的保证；arXiv v3是2023-06-08，期刊发表年份2024。",
       "transferable_ideas": [
@@ -1008,7 +1098,12 @@
       "pages": 22,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已读摘要、降阶背景、方法说明及§4问题设置和代表结果；作者性能结果未独立复现。",
+      "reading_summary_path": "02_transferable_methods/T09_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T10",
@@ -1047,7 +1142,7 @@
         19
       ],
       "classification_reason": "正文重点是含移动间断的输运型参数解，利用可学习变换进行非线性降阶；不是所需三维Maxwell谱计算的直接实验。",
-      "read_scope": "已读摘要、变换快照动机、算法结构和§4.1/4.2代表设置；未独立复现结果或审查全部证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": "迁移到H(curl)向量场须处理几何变换、Piola映射/迹和材料；标量坐标变换不能直接照搬。",
       "transferable_ideas": [
@@ -1063,7 +1158,12 @@
       "pages": 23,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已读摘要、变换快照动机、算法结构和§4.1/4.2代表设置；未独立复现结果或审查全部证明。",
+      "reading_summary_path": "02_transferable_methods/T10_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T11",
@@ -1125,7 +1225,7 @@
         }
       ],
       "classification_reason": "训练神经基并由物理最小二乘求系数与项目相关，但本文未验证三维 Maxwell 特征对。",
-      "read_scope": "重点读§2、三个算例的问题定义、附录理论假设；未独立核验全证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "实际所收arXiv版本为v2，2025-02-12；初稿2024-10-19。期刊信息经Crossref题名和作者匹配，所收PDF不是正式期刊排版版。"
       ],
@@ -1139,7 +1239,12 @@
       "pages": 22,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读§2、三个算例的问题定义、附录理论假设；未独立核验全证明。",
+      "reading_summary_path": "02_transferable_methods/T11_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T12",
@@ -1191,7 +1296,7 @@
         }
       ],
       "classification_reason": "有Maxwell电场和辅助子域特征问题，但既不是三维实证，也不是全局未知频率Maxwell特征对。",
-      "read_scope": "重点读§2.1–2.2、§3和Methods问题定义；未复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "正文p14：测试规模下单张A6000方案比80核PARDISO约慢两倍，不能将少迭代次数写成总成本优于最佳传统方法。"
       ],
@@ -1205,7 +1310,12 @@
       "pages": 23,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读§2.1–2.2、§3和Methods问题定义；未复现实验。",
+      "reading_summary_path": "02_transferable_methods/T12_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T13",
@@ -1250,7 +1360,7 @@
         }
       ],
       "classification_reason": "满足三维电场计算但不满足特征值计算；按任务合取标准列第2类，而非说此方法未用于三维Maxwell。",
-      "read_scope": "重点读§2.3、§3测试空间、§5.5三维案例和§6；未逐条复核全部证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "所收PDF为2023-05-16 arXiv v1，期刊Crossref published为2025-02；DOI含2024不代表正式出版年。"
       ],
@@ -1264,7 +1374,12 @@
       "pages": 22,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读§2.3、§3测试空间、§5.5三维案例和§6；未逐条复核全部证明。",
+      "reading_summary_path": "02_transferable_methods/T13_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T14",
@@ -1301,7 +1416,7 @@
         24
       ],
       "classification_reason": "正文扩展神经Galerkin框架至一般边值问题，采用适配正则性的加权最小二乘并学习奇异结构；所核对为二维多边形Poisson和Stokes场，因此归可迁移方法。",
-      "read_scope": "已读摘要、§2方法起点、§3应用设置、§4奇异结构学习与相关图文；未独立复核全部定理。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": "其角点及加权空间理论不能直接视为H(curl)传输谱保证；本文期刊年份2025，下载的v2为2024-12-03。",
       "transferable_ideas": [
@@ -1317,7 +1432,12 @@
       "pages": 31,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已读摘要、§2方法起点、§3应用设置、§4奇异结构学习与相关图文；未独立复核全部定理。",
+      "reading_summary_path": "02_transferable_methods/T14_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T15",
@@ -1384,7 +1504,7 @@
         }
       ],
       "classification_reason": "局部可学习有限元表示可以迁移，但该篇不是三维 Maxwell 特征对方法。",
-      "read_scope": "重点读§2方法和§3算例目录/设置；没有复现性能。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -1396,7 +1516,12 @@
       "pages": 35,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读§2方法和§3算例目录/设置；没有复现性能。",
+      "reading_summary_path": "02_transferable_methods/T15_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T16",
@@ -1429,7 +1554,7 @@
         17
       ],
       "classification_reason": "摘要与引言明确为自伴算子特征值降阶理论，包含重根/近重根；§6为一维周期Schrödinger数值实验，故归为可迁移谱理论背景而不是神经Maxwell论文。",
-      "read_scope": "已读摘要、§1问题/贡献、§2部分空间设定和§6数值对象；未逐条复核59页全文证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": "不能把自伴结论直接转移到非自伴色散传输算子；期刊DOI未核验，采用摘要页明确给出的arXiv DOI。",
       "transferable_ideas": [
@@ -1445,7 +1570,12 @@
       "pages": 59,
       "curation_group": "transfer",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已读摘要、§1问题/贡献、§2部分空间设定和§6数值对象；未逐条复核59页全文证明。",
+      "reading_summary_path": "02_transferable_methods/T16_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T17",
@@ -1499,7 +1629,7 @@
         }
       ],
       "classification_reason": "神经降阶算子路线可借鉴，但本文未计算三维 Maxwell 特征值和电场。",
-      "read_scope": "重点读算法、§5问题设置与§6；未复核作者跨分辨率性能或证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "所收v1和更新中的GitHub README并非同一版本，README后加的LS-Net对照不能追溯为v1正文已有。"
       ],
@@ -1513,7 +1643,12 @@
       "pages": 32,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读算法、§5问题设置与§6；未复核作者跨分辨率性能或证明。",
+      "reading_summary_path": "02_transferable_methods/T17_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T18",
@@ -1562,7 +1697,7 @@
         }
       ],
       "classification_reason": "第二类可借鉴二维/理论方法：包含3D理论空间讨论，但本篇明确未实现3D数值，不能放入已验证三维谱场文献；不意味着该方法从未用于3D。",
-      "read_scope": "Existing published PDF abstract,problem,FEspace,Section4,conclusion; DOI printed and Crossref matched",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -1574,7 +1709,12 @@
       "pages": 11,
       "curation_group": "fem",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "Existing published PDF abstract,problem,FEspace,Section4,conclusion; DOI printed and Crossref matched",
+      "reading_summary_path": "02_transferable_methods/T18_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T19",
@@ -1620,7 +1760,7 @@
         }
       ],
       "classification_reason": "很贴合任务相关神经元及物理嵌入，但本文的频率预先给定，不属于三维Maxwell特征值与电场联合计算。",
-      "read_scope": "重点读摘要、§5模型/平面波构造/Theorem5.1陈述、§6.3算例；未全面独立复核收敛证明。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "原arXiv标识为2025年，实际下载最新版为2506.09309v3（2026-10-14）；不能把v3内容和2025初稿混写。",
         "标题的unconditionally有正文限定：适当传播方向初始化和准极大化条件等，不能解释为任意网络或训练均无条件收敛。"
@@ -1635,7 +1775,12 @@
       "pages": 36,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读摘要、§5模型/平面波构造/Theorem5.1陈述、§6.3算例；未全面独立复核收敛证明。",
+      "reading_summary_path": "02_transferable_methods/T19_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T20",
@@ -1663,7 +1808,7 @@
       "field_status": "学习特征子空间，非Maxwell电场对",
       "evidence_pages": "PDF pp1–2、§3、§4 pp12–18",
       "classification_reason": "可借鉴簇子空间学习、Grassmann目标与敏感性分析；不代表该类思想在其他工作从未用于Maxwell。",
-      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -1675,7 +1820,12 @@
       "pages": 26,
       "curation_group": "root",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "reading_summary_path": "02_transferable_methods/T20_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T21",
@@ -1728,7 +1878,7 @@
         }
       ],
       "classification_reason": "虽直接研究 Maxwell 特征场，并有三维空间定理，但没有实证三维 Maxwell 特征对与电场，按严格收录标准列第2类。",
-      "read_scope": "重点读§2–4、§5全部算例设置与§6；未独立复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [],
       "limits": null,
       "transferable_ideas": null,
@@ -1740,7 +1890,12 @@
       "pages": 25,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读§2–4、§5全部算例设置与§6；未独立复现实验。",
+      "reading_summary_path": "02_transferable_methods/T21_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T22",
@@ -1797,7 +1952,7 @@
         }
       ],
       "classification_reason": "局部神经富集与后验误差理论对拟议研究可迁移，但本篇不计算 Maxwell 特征对。",
-      "read_scope": "重点读§2、§3.1关键定理及假设、§4算例类别；证明未逐条独立复核。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "arXiv页面题名为“Neural enrichment finite element method: A hybrid framework for problems with strong oscillations or interface problems”，本记录主标题依所收PDF首页；作者及标识一致。"
       ],
@@ -1811,7 +1966,12 @@
       "pages": 24,
       "curation_group": "neural",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "重点读§2、§3.1关键定理及假设、§4算例类别；证明未逐条独立复核。",
+      "reading_summary_path": "02_transferable_methods/T22_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     },
     {
       "library_id": "T23",
@@ -1841,7 +2001,7 @@
       "field_status": "不计算目标电场",
       "evidence_pages": "§3 VSR设计，补充材料相关公式扩展",
       "classification_reason": "可借鉴任务型聚合和符号回归；不是已实现的神经有限元算法。",
-      "read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "read_scope": "通读库内指定版本的正文、理论与算法、数值结果及所附附录/补充材料（如有）；参考文献用于追溯来源。逐篇总结记录主要公式、定理条件、证明思路、实验和局限；未完成全部证明的独立审计，未复现实验。L004，2026-12-02。",
       "metadata_notes": [
         "PDF为用户已提供版本，复用已有文件；v2 2026-06-15，初稿2024。"
       ],
@@ -1855,8 +2015,20 @@
       "pages": 25,
       "curation_group": "root",
       "curation_date": "2026-12-02",
-      "evidence_level": "transferable_full_text"
+      "evidence_level": "transferable_full_text",
+      "prior_read_scope": "已取得完整PDF，阅读列明章节；未独立复核全部证明或复现实验。",
+      "reading_summary_path": "02_transferable_methods/T23_reading.md",
+      "reading_status": "full_text_read",
+      "reading_date": "2026-12-02",
+      "reading_audit_id": "L004"
     }
   ],
-  "revision_id": "L003-R1"
+  "revision_id": "L004-R1",
+  "reading_audit_id": "L004",
+  "reading_baseline_commit": "bf9b8684d5a42765bb72f475cb12bf8c64f76677",
+  "reading_counts": {
+    "full_text_read": 31,
+    "pending_full_text": 2,
+    "pdf_pages": 796
+  }
 }
