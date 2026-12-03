@@ -1,0 +1,172 @@
+[
+  {
+    "id": "2502.04947v5",
+    "title": "Enriching continuous Lagrange finite element approximation spaces using neural networks",
+    "authors": [
+      "Hélène Barucq",
+      "Michel Duprez",
+      "Florian Faucher",
+      "Emmanuel Franck",
+      "Frédérique Lecourtier",
+      "Vanessa Lleras",
+      "Victor Michel-Dansac",
+      "Nicolas Victorion"
+    ],
+    "summary": "In this work, we present a study combining two approaches in the context of solving PDEs: the continuous finite element method (FEM) and more recent techniques based on neural networks. In recent years, physics-informed neural networks (PINNs) have become particularly interesting for rapidly solving PDEs, especially in high dimensions. However, their lack of accuracy can be a significant drawback in this context, hence the interest in combining them with FEM, for which error estimates are already known. The complete pipeline proposed here consists in modifying the classical FEM approximation spaces by taking information from a prior, chosen as the prediction of a neural network. On the one hand, this combination improves and certifies the prediction of neural networks, to obtain a fast and accurate solution. On the other hand, error estimates are proven, showing that such strategies outperform classical ones by a factor that depends only on the quality of the prior. We validate our approach with numerical results performed on parametric problems with 1D, 2D and 3D geometries. These experiments demonstrate that to achieve a given accuracy, a coarser mesh can be used with our enriched FEM compared to the standard FEM, leading to reduced computational time, particularly for parametric problems.",
+    "doi": "10.1051/m2an/2026007",
+    "journal_ref": null,
+    "updated": "2026-02-16T13:34:46Z",
+    "doi_verification": "Crossref exact-title query matched; raw response retained",
+    "download": {
+      "id": "2502.04947v5",
+      "url": "https://arxiv.org/pdf/2502.04947v5",
+      "utc": "2026-12-03T06:31:25.446222+00:00",
+      "status": 200,
+      "path": "/tmp/L006_neural_basis/2502.04947v5.pdf",
+      "size": 4438592,
+      "sha256": "f53ef428e4f202c14ce6d09014ed6d4730a547a2dc3ca732c26be1e7e4214bdd"
+    },
+    "reading_path": "/tmp/L006_neural_basis/2502.04947v5_reading.md",
+    "scope": "神经先验+粗Lagrange校正；1D/2D/3D标量源问题；三维为立方体，部分大规模计时是外推",
+    "read_scope": "重点/部分章节核读，详见reading文件；未声称全文通读、未复现实验",
+    "journal_year": 2026,
+    "journal": "ESAIM: Mathematical Modelling and Numerical Analysis 60(2), 541–603",
+    "geometry": "1D；2D square/annulus；3D cube Poisson。未核实任意复杂三维体域",
+    "dof_evidence": "p7：加法先验uθ+Vh与同粗网格Vh同维，通过更粗h减少系数数；p51 Table29大FEM规模和括号耗时含外推。p50离线训练707.84秒；p52 N=20/40测试50参数的误差改善",
+    "evidence_pages": [
+      5,
+      6,
+      7,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "critical_limit": "标量椭圆源问题，先验高阶导数准确度决定误差常数；不能把外推1471倍在线速度写成实测总收益。"
+  },
+  {
+    "id": "2401.08544v1",
+    "title": "N-Adaptive Ritz Method: A Neural Network Enriched Partition of Unity for Boundary Value Problems",
+    "authors": [
+      "Jonghyuk Baek",
+      "Yanran Wang",
+      "J. S. Chen"
+    ],
+    "summary": "Conventional finite element methods are known to be tedious in adaptive refinements due to their conformal regularity requirements. Further, the enrichment functions for adaptive refinements are often not readily available in general applications. This work introduces a novel neural network-enriched Partition of Unity (NN-PU) approach for solving boundary value problems via artificial neural networks with a potential energy-based loss function minimization. The flexibility and adaptivity of the NN function space are utilized to capture complex solution patterns that the conventional Galerkin methods fail to capture. The NN enrichment is constructed by combining pre-trained feature-encoded NN blocks with an additional untrained NN block. The pre-trained NN blocks learn specific local features during the offline stage, enabling efficient enrichment of the approximation space during the online stage through the Ritz-type energy minimization. The NN enrichment is introduced under the Partition of Unity (PU) framework, ensuring convergence of the proposed method. The proposed NN-PU approximation and feature-encoded transfer learning forms an adaptive approximation framework, termed the neural-refinement (n-refinement), for solving boundary value problems. Demonstrated by solving various elasticity problems, the proposed method offers accurate solutions while notably reducing the computational cost compared to the conventional adaptive refinement in the mesh-based methods.",
+    "doi": "10.1016/j.cma.2024.117070",
+    "journal_ref": null,
+    "updated": "2024-01-16T18:11:14Z",
+    "doi_verification": "Crossref exact-title query matched; raw response retained",
+    "download": {
+      "id": "2401.08544v1",
+      "url": "https://arxiv.org/pdf/2401.08544v1",
+      "utc": "2026-12-03T06:31:25.447178+00:00",
+      "status": 200,
+      "path": "/tmp/L006_neural_basis/2401.08544v1.pdf",
+      "size": 14478297,
+      "sha256": "7b45ae382cf9596984f1300d4e99f9d3e0c659cbcca605c581ae0df6c3146388"
+    },
+    "reading_path": "/tmp/L006_neural_basis/2401.08544v1_reading.md",
+    "scope": "二维弹性、可迁移神经局部基+单位分解、复杂孔洞/凹角几何；无Maxwell特征值",
+    "read_scope": "重点/部分章节核读，详见reading文件；未声称全文通读、未复现实验",
+    "journal_year": 2024,
+    "journal": "Computer Methods in Applied Mechanics and Engineering 428, 117070",
+    "geometry": "二维板：圆孔、不同凹角、双孔及四孔；通过局部基/参数映射跨几何转移，不是任意三维体域证明",
+    "dof_evidence": "p36：一个迁移例在线317个神经变量、合计1254未知量，参考细FEM约155万自由度；冻结的离线神经基权重、训练和积分成本须另计",
+    "evidence_pages": [
+      6,
+      7,
+      16,
+      17,
+      20,
+      21,
+      22,
+      34,
+      36,
+      48,
+      54,
+      58
+    ],
+    "critical_limit": "实际背景是RK单位分解，在线采用势能最小化；不是标准Maxwell边元谱小矩阵。accuracy常以势能/应力图比较，计时不包含母问题训练。"
+  },
+  {
+    "id": "2405.06488v2",
+    "title": "Can Neural Networks learn Finite Elements?",
+    "authors": [
+      "Julia Novo",
+      "Eduardo Terrés"
+    ],
+    "summary": "The aim of this note is to construct a neural network for which the linear finite element approximation of a simple one dimensional boundary value problem is a minimum of the cost function to find out if the neural network is able to reproduce the finite element approximation. The deepest goal is to shed some light on the problems one encounters when trying to use neural networks to approximate partial differential equations",
+    "doi": "10.1016/j.cam.2024.116168",
+    "journal_ref": null,
+    "updated": "2024-05-17T13:37:40Z",
+    "doi_verification": "Crossref exact-title query matched; raw response retained",
+    "download": {
+      "id": "2405.06488v2",
+      "url": "https://arxiv.org/pdf/2405.06488v2",
+      "utc": "2026-12-03T06:31:25.447778+00:00",
+      "status": 200,
+      "path": "/tmp/L006_neural_basis/2405.06488v2.pdf",
+      "size": 1481558,
+      "sha256": "0e779bc1ff8fdb0f94e9a495d76f359e01929f09d9779f4055fde74c791b872c"
+    },
+    "reading_path": "/tmp/L006_neural_basis/2405.06488v2_reading.md",
+    "scope": "1D网络重现FEM训练困难；不是自由度压缩或复杂几何实验",
+    "read_scope": "重点/部分章节核读，详见reading文件；未声称全文通读、未复现实验",
+    "journal_year": 2025,
+    "journal": "Journal of Computational and Applied Mathematics 453, 116168",
+    "geometry": "一维区间的扩散/对流边值问题",
+    "dof_evidence": "p7 N=20/40/100；理论上网络可表达FEM解，但N=100的H1误差2.60e−1高于FEM6.45e−2；没有减少自由度的实证",
+    "evidence_pages": [
+      1,
+      2,
+      3,
+      4,
+      7
+    ],
+    "critical_limit": "用于提示表达能力不等于优化可达性；不是复杂几何或Maxwell谱方法。"
+  },
+  {
+    "id": "2411.04591v2",
+    "title": "Compatible finite element interpolated neural networks",
+    "authors": [
+      "Santiago Badia",
+      "Wei Li",
+      "Alberto F. Martín"
+    ],
+    "summary": "We extend the finite element interpolated neural network (FEINN) framework from partial differential equations (PDEs) with weak solutions in $H^1$ to PDEs with weak solutions in $H(\\textbf{curl})$ or $H(\\textbf{div})$. To this end, we consider interpolation trial spaces that satisfy the de Rham Hilbert subcomplex, providing stable and structure-preserving neural network discretisations for a wide variety of PDEs. This approach, coined compatible FEINNs, has been used to accurately approximate the $H(\\textbf{curl})$ inner product. We numerically observe that the trained network outperforms finite element solutions by several orders of magnitude for smooth analytical solutions. Furthermore, to showcase the versatility of the method, we demonstrate that compatible FEINNs achieve high accuracy in solving surface PDEs such as the Darcy equation on a sphere. Additionally, the framework can integrate adaptive mesh refinements to effectively solve problems with localised features. We use an adaptive training strategy to train the network on a sequence of progressively adapted meshes. Finally, we compare compatible FEINNs with the adjoint neural network method for solving inverse problems. We consider a one-loop algorithm that trains the neural networks for unknowns and missing parameters using a loss function that includes PDE residual and data misfit terms. The algorithm is applied to identify space-varying physical parameters for the $H(\\textbf{curl})$ model problem from partial or noisy observations. We find that compatible FEINNs achieve accuracy and robustness comparable to, if not exceeding, the adjoint method in these scenarios.",
+    "doi": "10.1016/j.cma.2025.117889",
+    "journal_ref": null,
+    "updated": "2025-03-14T00:16:19Z",
+    "doi_verification": "Crossref exact-title query matched; raw response retained",
+    "download": {
+      "id": "2411.04591v2",
+      "url": "https://arxiv.org/pdf/2411.04591v2",
+      "utc": "2026-12-03T06:31:25.448975+00:00",
+      "status": 200,
+      "path": "/tmp/L006_neural_basis/2411.04591v2.pdf",
+      "size": 2880102,
+      "sha256": "41259869284945cb3083860baedbae17639b7907a625a4e0146c1ba1d6e086bf"
+    },
+    "reading_path": "/tmp/L006_neural_basis/2411.04591v2_reading.md",
+    "scope": "网络解插值到相容FE空间；二维正定H(curl)源/反问题及二维球面Darcy；非小r基谱求解",
+    "read_scope": "重点/部分章节核读，详见reading文件；未声称全文通读、未复现实验",
+    "journal_year": 2025,
+    "journal": "Computer Methods in Applied Mechanics and Engineering 439, 117889",
+    "geometry": "H(curl)实验二维单位方形；另有嵌入三维的二维球面Darcy，不是三维体域Maxwell",
+    "dof_evidence": "pp8、11：网络输出解并用边/面矩插值至完整相容FE空间，不是r维神经基压缩。p16初网格16×16、7次每次10%自适应细化；p17奇性例20×20初网格",
+    "evidence_pages": [
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17,
+      24
+    ],
+    "critical_limit": "正定curl-curl+κ源问题；无未知特征频率/双场。p24作者明确正问题一般仍比同精度FEM成本高。"
+  }
+]

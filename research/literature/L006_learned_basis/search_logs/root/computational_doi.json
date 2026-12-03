@@ -1,0 +1,560 @@
+{
+  "url": "https://api.crossref.org/works?query.bibliographic=Computational+homogenization+of+time-harmonic+Maxwell+equations+Henning+Persson&rows=2",
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 3315340,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                16
+              ]
+            ],
+            "date-time": "2026-10-16T20:58:29Z",
+            "timestamp": 1792184309761,
+            "version": "4.4.0"
+          },
+          "reference-count": 41,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "3",
+          "funder": [
+            {
+              "name": "Brummer and Partners MathDataLab"
+            },
+            {
+              "DOI": "10.13039/501100003426",
+              "name": "Göran Gustafssons Stiftelse för Naturvetenskaplig och Medicinsk Forskning",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/501100003426",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001862",
+              "name": "Svenska Forskningsrådet Formas",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "2016-03339"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "2016-03339"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001862",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "SIAM J. Sci. Comput."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:p>In this paper we consider a numerical homogenization technique for curl-curl problems that is based on the framework of the localized orthogonal decomposition and which was proposed in [D. Gallistl, P. Henning, and B. Verfürth, SIAM J. Numer. Anal., 56 (2018), pp. 1570--1596] for problems with essential boundary conditions. The findings of the aforementioned work establish quantitative homogenization results for the time-harmonic Maxwell's equations that hold beyond assumptions of periodicity; however, a practical realization of the approach was left open. In this paper, we transfer the findings from essential boundary conditions to natural boundary conditions, and we demonstrate that the approach yields a computable numerical method. We also investigate how boundary values of the source term can affect the computational complexity and accuracy. Our findings will be supported by various numerical experiments, both in 2D and 3D.</jats:p>",
+          "DOI": "10.1137/19m1293818",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                11
+              ]
+            ],
+            "date-time": "2020-05-11T14:52:06Z",
+            "timestamp": 1589208726000
+          },
+          "page": "B581-B607",
+          "source": "Crossref",
+          "is-referenced-by-count": 17,
+          "title": [
+            "Computational Homogenization of Time-Harmonic Maxwell's Equations"
+          ],
+          "prefix": "10.1137",
+          "volume": "42",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0002-6432-5504",
+              "authenticated-orcid": true,
+              "given": "Patrick",
+              "family": "Henning",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0003-3159-8239",
+              "authenticated-orcid": true,
+              "given": "Anna",
+              "family": "Persson",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                11
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "atypb2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3114"
+            },
+            {
+              "key": "atypb3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492906210018"
+            },
+            {
+              "key": "atypb4",
+              "first-page": "281",
+              "volume": "47",
+              "author": "Arnold D. N.",
+              "year": "2010",
+              "journal-title": "S.)"
+            },
+            {
+              "key": "atypb5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF02165003"
+            },
+            {
+              "key": "atypb6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jmaa.2013.06.018"
+            },
+            {
+              "key": "atypb7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-51954-8_6"
+            },
+            {
+              "key": "atypb8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/080741276"
+            },
+            {
+              "key": "atypb9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.camwa.2017.02.043"
+            },
+            {
+              "key": "atypb10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.crma.2014.07.006"
+            },
+            {
+              "key": "atypb11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/mma.1670120406"
+            },
+            {
+              "key": "atypb12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an:1999155"
+            },
+            {
+              "key": "atypb13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-016-0862-6"
+            },
+            {
+              "key": "atypb14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02827-5"
+            },
+            {
+              "key": "atypb15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/num.21922"
+            },
+            {
+              "key": "atypb16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1108/03321640510615724"
+            },
+            {
+              "key": "atypb17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1133932"
+            },
+            {
+              "key": "atypb18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/dcdss.2016051"
+            },
+            {
+              "key": "atypb19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/130933198"
+            },
+            {
+              "key": "atypb20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1039225"
+            },
+            {
+              "key": "atypb21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2016.06.034"
+            },
+            {
+              "key": "atypb22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492902000041"
+            },
+            {
+              "key": "atypb23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/060660588"
+            },
+            {
+              "key": "atypb24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/18M1234072"
+            },
+            {
+              "key": "atypb25",
+              "first-page": "269",
+              "volume-title": "Spectral and High Order Methods for Partial Differential Equations---ICOSAHOM",
+              "author": "Hochbruck M.",
+              "year": "2016"
+            },
+            {
+              "key": "atypb26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/16M1064246"
+            },
+            {
+              "key": "atypb27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00205-018-1237-1"
+            },
+            {
+              "key": "atypb28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-642-23099-8"
+            },
+            {
+              "key": "atypb29",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2016054"
+            },
+            {
+              "key": "atypb30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-017-0905-7"
+            },
+            {
+              "key": "atypb31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1134500"
+            },
+            {
+              "key": "atypb32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02868-8"
+            },
+            {
+              "key": "atypb33",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2016019"
+            },
+            {
+              "key": "atypb34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1093/acprof:oso/9780198508885.001.0001"
+            },
+            {
+              "key": "atypb35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/16M1108820"
+            },
+            {
+              "key": "atypb36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-41640-3_11"
+            },
+            {
+              "key": "atypb37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3156"
+            },
+            {
+              "key": "atypb38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/TMAG.2019.2917400"
+            },
+            {
+              "key": "atypb39",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-07-02030-3"
+            },
+            {
+              "key": "atypb40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1365/s13291-016-0153-2"
+            },
+            {
+              "key": "atypb41",
+              "first-page": "137",
+              "volume-title": "Proceedings of Equadiff 2017 Conference, K. Mikula, D. Ševčovič, and J. Urbán, eds., Spektrum STU",
+              "author": "Verfürth B.",
+              "year": "2017"
+            },
+            {
+              "key": "atypb42",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2018064"
+            }
+          ],
+          "container-title": [
+            "SIAM Journal on Scientific Computing"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/19M1293818",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T17:27:44Z",
+            "timestamp": 1787333264000
+          },
+          "score": 51.610405,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/19M1293818"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "references-count": 41,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2020,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/19M1293818"
+          ],
+          "URL": "https://doi.org/10.1137/19m1293818",
+          "ISSN": [
+            "1064-8275",
+            "1095-7197"
+          ],
+          "issn-type": [
+            {
+              "value": "1064-8275",
+              "type": "print"
+            },
+            {
+              "value": "1095-7197",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2022,
+                4,
+                3
+              ]
+            ],
+            "date-time": "2022-04-03T12:18:53Z",
+            "timestamp": 1648988333488
+          },
+          "reference-count": 0,
+          "publisher": "Publishing House SB RAS",
+          "issue": "4",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "PMTF"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2019
+              ]
+            ]
+          },
+          "DOI": "10.15372/pmtf20190401",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2019,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2019-10-07T17:35:57Z",
+            "timestamp": 1570469757000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Homogenization of Harmonic Maxwell Equations with Allowance for Interphase Surface Currents: Layered Structure"
+          ],
+          "prefix": "10.15372",
+          "member": "6171",
+          "published-online": {
+            "date-parts": [
+              [
+                2019
+              ]
+            ]
+          },
+          "container-title": [
+            "Прикладная механика и техническая физика"
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2019,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2019-10-07T17:35:58Z",
+            "timestamp": 1570469758000
+          },
+          "score": 34.419975,
+          "resource": {
+            "primary": {
+              "URL": "http://sibran.ru/journals/issue.php?ID=177070&ARTICLE_ID=177071"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2019
+              ]
+            ]
+          },
+          "references-count": 0,
+          "journal-issue": {
+            "issue": "4",
+            "published-online": {
+              "date-parts": [
+                [
+                  2019
+                ]
+              ]
+            },
+            "published-print": {
+              "date-parts": [
+                [
+                  2019
+                ]
+              ]
+            }
+          },
+          "URL": "https://doi.org/10.15372/pmtf20190401",
+          "ISSN": [
+            "0869-5032"
+          ],
+          "issn-type": [
+            {
+              "value": "0869-5032",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2019
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 2,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

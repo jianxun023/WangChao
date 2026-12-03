@@ -1,0 +1,2562 @@
+{
+  "query": "A Multiscale Finite Element Method for Elliptic Problems in Composite Materials and Porous Media",
+  "url": "https://api.crossref.org/works?query.bibliographic=A+Multiscale+Finite+Element+Method+for+Elliptic+Problems+in+Composite+Materials+and+Porous+Media&rows=5",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 627492,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                28
+              ]
+            ],
+            "date-time": "2026-11-28T21:53:19Z",
+            "timestamp": 1795902799794,
+            "version": "4.11.3"
+          },
+          "reference-count": 27,
+          "publisher": "Elsevier BV",
+          "issue": "1",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    1997,
+                    6,
+                    1
+                  ]
+                ],
+                "date-time": "1997-06-01T00:00:00Z",
+                "timestamp": 865123200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Journal of Computational Physics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                1997,
+                6
+              ]
+            ]
+          },
+          "DOI": "10.1006/jcph.1997.5682",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2002,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2002-10-07T07:41:44Z",
+            "timestamp": 1033976504000
+          },
+          "page": "169-189",
+          "source": "Crossref",
+          "is-referenced-by-count": 1577,
+          "title": [
+            "A Multiscale Finite Element Method for Elliptic Problems in Composite Materials and Porous Media"
+          ],
+          "prefix": "10.1006",
+          "volume": "134",
+          "author": [
+            {
+              "given": "Thomas Y.",
+              "family": "Hou",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Xiao-Hui",
+              "family": "Wu",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF1",
+              "doi-asserted-by": "crossref",
+              "first-page": "549",
+              "DOI": "10.1007/BF00223627",
+              "article-title": "Numerical simulation of three-dimensional saturated flow in randomly heterogeneous porous media",
+              "volume": "4",
+              "author": "Ababou",
+              "year": "1989",
+              "journal-title": "Transport in Porous Media"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF2",
+              "doi-asserted-by": "crossref",
+              "first-page": "693",
+              "DOI": "10.1051/m2an/1991250606931",
+              "article-title": "Finite difference approximations for partial differential equations with rapidly oscillating coefficients",
+              "volume": "25",
+              "author": "Avellaneda",
+              "year": "1991",
+              "journal-title": "Math. Modelling Numer. Anal."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF3",
+              "doi-asserted-by": "crossref",
+              "first-page": "93",
+              "DOI": "10.1007/BF01442648",
+              "article-title": "Homogenization of elliptic problems withLpboundary data",
+              "volume": "15",
+              "author": "Avellaneda",
+              "year": "1987",
+              "journal-title": "Appl. Math. Optim."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF4",
+              "doi-asserted-by": "crossref",
+              "first-page": "945",
+              "DOI": "10.1137/0731051",
+              "article-title": "Special finite element methods for a class of second order elliptic problems with rough coefficients",
+              "volume": "31",
+              "author": "Babuška",
+              "year": "1994",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF5",
+              "doi-asserted-by": "crossref",
+              "first-page": "510",
+              "DOI": "10.1137/0720034",
+              "article-title": "Generalized finite element methods: Their performance and their relation to mixed methods",
+              "volume": "20",
+              "author": "Babuška",
+              "year": "1983",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF6",
+              "doi-asserted-by": "crossref",
+              "first-page": "19",
+              "DOI": "10.1016/0045-7825(82)90044-5",
+              "article-title": "An error analysis for the finite element method applied to convection-diffusion problems",
+              "volume": "31",
+              "author": "Babuška",
+              "year": "1982",
+              "journal-title": "Comput. Methods Appl. Math. Engrg."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF7",
+              "series-title": "Transport and Reactive Processes in Aquifers",
+              "article-title": "Use of models in decision making",
+              "author": "Bear",
+              "year": "1994"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF8",
+              "series-title": "Asymptotic Analysis for Periodic Structure",
+              "volume": "5",
+              "author": "Bensoussan",
+              "year": "1978"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF9",
+              "doi-asserted-by": "crossref",
+              "first-page": "791",
+              "DOI": "10.1029/93WR02946",
+              "article-title": "Nonreactive and reactive solute transport in 3-dimensional heterogeneous porous media—mean displacement, plume spreading, and uncertainty",
+              "volume": "30",
+              "author": "Burr",
+              "year": "1994",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF10",
+              "doi-asserted-by": "crossref",
+              "first-page": "1087",
+              "DOI": "10.1002/nme.1620380703",
+              "article-title": "A parallel Monte-Carlo finite-element procedure for the analysis of multicomponent random media",
+              "volume": "38",
+              "author": "Cruz",
+              "year": "1995",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF11",
+              "doi-asserted-by": "crossref",
+              "first-page": "366",
+              "DOI": "10.1016/0021-9991(82)90057-2",
+              "article-title": "Black box multigrid",
+              "volume": "48",
+              "author": "Dendy",
+              "year": "1982",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF12",
+              "doi-asserted-by": "crossref",
+              "first-page": "699",
+              "DOI": "10.1029/91WR00107",
+              "article-title": "Numerical-calculation of equivalent grid block permeability tensors for heterogeneous porous media",
+              "volume": "27",
+              "author": "Durlofsky",
+              "year": "1991",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF13",
+              "doi-asserted-by": "crossref",
+              "first-page": "1791",
+              "DOI": "10.1029/92WR00541",
+              "article-title": "Representation of grid block permeability in coarse scale models of randomly heterogeneous porous-media",
+              "volume": "28",
+              "author": "Durlofsky",
+              "year": "1992",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF14",
+              "doi-asserted-by": "crossref",
+              "first-page": "1155",
+              "DOI": "10.1029/91WR03084",
+              "article-title": "Determination of the effective hydraulic conductivity for heterogeneous porous media using a numerical spectral approach: 1. method",
+              "volume": "28",
+              "author": "Dykaar",
+              "year": "1992",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF15",
+              "doi-asserted-by": "crossref",
+              "first-page": "821",
+              "DOI": "10.1002/cpa.3160430702",
+              "article-title": "Homogenization and convergence of the vortex method for 2-d euler equations with oscillatory vorticity fields",
+              "volume": "43",
+              "author": "E",
+              "year": "1990",
+              "journal-title": "Comm. Pure and Appl. Math."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF16",
+              "unstructured": "Y. Efendiev, T. Y. Hou, X. H. Wu, A multiscale finite element method for problems with highly oscillatory coefficients"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF17",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1137/0726016",
+              "article-title": "Particle method approximation of oscillatory solutions to hyperbolic differential equations",
+              "volume": "26",
+              "author": "Engquist",
+              "year": "1989",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF18",
+              "unstructured": "B. Engquist, E. Luo, 1993, Multigrid methods for differential equations with highly oscillatory coefficients, Proceedings of the Sixth Copper Mountain Conference on Multigrid Method, 1993"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF19",
+              "series-title": "der Methode der finiten Elemente",
+              "first-page": "92",
+              "article-title": "Einel1",
+              "author": "Frehse",
+              "year": "1975"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF20",
+              "doi-asserted-by": "crossref",
+              "first-page": "1607",
+              "DOI": "10.1103/PhysRevE.50.1607",
+              "article-title": "Pseudorandom number generator for massively-parallel molecular-dynamics simulations",
+              "volume": "50",
+              "author": "Holian",
+              "year": "1994",
+              "journal-title": "Phys. Rev. E"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF21",
+              "unstructured": "T. Y. Hou, X. H. Wu, Z. Cai, Convergence of a multiscale finite element method for elliptic problems with rapidly oscillating coefficients, Math. Comput."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF22",
+              "doi-asserted-by": "crossref",
+              "first-page": "1819",
+              "DOI": "10.1029/94WR00163",
+              "article-title": "Transport modeling in heterogeneous aquifers. 2. 3-dimensional transport model and stochastic numerical tracer experiments",
+              "volume": "30",
+              "author": "Jussel",
+              "year": "1994",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF23",
+              "doi-asserted-by": "crossref",
+              "first-page": "123",
+              "DOI": "10.1007/BF00626662",
+              "article-title": "Comparison of fast algorithms for estimating large-scale permeabilities of heterogeneous media",
+              "volume": "19",
+              "author": "McCarthy",
+              "year": "1995",
+              "journal-title": "Transport in Porous Media"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF24",
+              "first-page": "681",
+              "article-title": "Optimall∞",
+              "volume": "30",
+              "author": "Scott",
+              "year": "1976",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF25",
+              "doi-asserted-by": "crossref",
+              "first-page": "3709",
+              "DOI": "10.1029/93WR01526",
+              "article-title": "Numerical-simulation of chemical migration in physically and chemically heterogeneous porous-media",
+              "volume": "29",
+              "author": "Tompson",
+              "year": "1993",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF26",
+              "series-title": "Fractals in the Earth Sciences",
+              "first-page": "1",
+              "article-title": "Fractal distributions in geology, scale invariance, and deterministic chaos",
+              "author": "Turcote",
+              "year": "1995"
+            },
+            {
+              "key": "10.1006/jcph.1997.5682_CP975682RF27",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/0377-0427(90)90252-U",
+              "article-title": "Matrix-dependent prolongation and restrictions in a blackbox multigrid solver",
+              "volume": "33",
+              "author": "De Zeeuw",
+              "year": "1990",
+              "journal-title": "J. Comput. Applied Math."
+            }
+          ],
+          "container-title": [
+            "Journal of Computational Physics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999197956825?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999197956825?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                6
+              ]
+            ],
+            "date-time": "2019-05-06T19:50:17Z",
+            "timestamp": 1557172217000
+          },
+          "score": 57.224464,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0021999197956825"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                1997,
+                6
+              ]
+            ]
+          },
+          "references-count": 27,
+          "journal-issue": {
+            "issue": "1",
+            "published-print": {
+              "date-parts": [
+                [
+                  1997,
+                  6
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "S0021999197956825"
+          ],
+          "URL": "https://doi.org/10.1006/jcph.1997.5682",
+          "ISSN": [
+            "0021-9991"
+          ],
+          "issn-type": [
+            {
+              "value": "0021-9991",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                1997,
+                6
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T13:26:51Z",
+            "timestamp": 1787232411201,
+            "version": "build-2736575974"
+          },
+          "reference-count": 64,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "4",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Multiscale Model. Simul."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2014,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:p>The oversampling multiscale finite element method (MsFEM) is one of the most popular methods for simulating composite materials and flows in porous media which may have many scales. But the method may be inefficient in some portions of the computational domain, e.g., near long narrow channels inside the domain due to the fact that the high-conductivity features cannot be localized within a coarse-grid block, or in a near-well region since the solution behaves like the Green function there. In this paper we develop a combined finite element and multiscale finite element method (FE-MsFEM), which deals with such portions by using the standard finite element method on a fine mesh and the other portions by the oversampling MsFEM. The transmission conditions across the FE-MSFE interface is treated by the penalty technique. To illustrate this idea, a rigorous error analysis for this FE-MsFEM is given under the assumption that the diffusion coefficient is periodic. Numerical experiments are carried out for the elliptic equations with periodic and random highly oscillating coefficients, as well as multiscale problems with high contrast channels or well singularities, to demonstrate the accuracy and efficiency of the proposed method.</jats:p>",
+          "DOI": "10.1137/120898279",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2014,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2014-10-09T10:44:54Z",
+            "timestamp": 1412851494000
+          },
+          "page": "1424-1457",
+          "source": "Crossref",
+          "is-referenced-by-count": 10,
+          "title": [
+            "A Combined Finite Element and Multiscale Finite Element Method for the Multiscale Elliptic Problems"
+          ],
+          "prefix": "10.1137",
+          "volume": "12",
+          "author": [
+            {
+              "given": "Weibing",
+              "family": "Deng",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Haijun",
+              "family": "Wu",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2014,
+                10,
+                9
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "atypb1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/030600655"
+            },
+            {
+              "key": "atypb2",
+              "first-page": "35",
+              "author": "Arbogast T.",
+              "year": "2000",
+              "journal-title": "New York"
+            },
+            {
+              "key": "atypb3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1021295215383"
+            },
+            {
+              "key": "atypb4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/060662587"
+            },
+            {
+              "key": "atypb5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0719052"
+            },
+            {
+              "key": "atypb6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142901384162"
+            },
+            {
+              "key": "atypb7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/cpa.3160400607"
+            },
+            {
+              "key": "atypb8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0731051"
+            },
+            {
+              "key": "atypb9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0720034"
+            },
+            {
+              "key": "atypb10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0710071"
+            },
+            {
+              "key": "atypb11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-1977-0431742-5"
+            },
+            {
+              "key": "atypb12",
+              "unstructured": "A. Bensoussan, J. L. Lions, and G. Papanicolaou,\n                      Asymptotic Analysis for Periodic Structure\n                      , Stud. Math. Appl. 5, North-Holland, Amsterdam, 1978."
+            },
+            {
+              "key": "atypb13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "S. C. Brenner and L. R. Scott,\n                      The Mathematical Theory of Finite Element Methods\n                      , Springer-Verlag, New York, 2002.",
+              "DOI": "10.1007/978-1-4757-3658-8"
+            },
+            {
+              "key": "atypb14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(96)01221-2"
+            },
+            {
+              "key": "atypb15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-02-01441-2"
+            },
+            {
+              "key": "atypb16",
+              "unstructured": "Z. Chen and H. Wu,\n                      Selected Topics in Finite Element Method\n                      , Science Press, Beijing, 2010."
+            },
+            {
+              "key": "atypb17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S1540345902413322"
+            },
+            {
+              "key": "atypb18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2014.05.007"
+            },
+            {
+              "key": "atypb19",
+              "doi-asserted-by": "crossref",
+              "unstructured": "P. G. Ciarlet,\n                      The Finite Element Method for Elliptic Problems\n                      , North Holland, Amsterdam, 1978.",
+              "DOI": "10.1115/1.3424474"
+            },
+            {
+              "key": "atypb20",
+              "doi-asserted-by": "crossref",
+              "unstructured": "M. Dauge,\n                      Elliptic Boundary Value Problems in Corner Domains: Smoothness and Asymptotics of Solutions\n                      , Lecture Notes in Math. 1341, Springer-Verlag, Berlin, 1988.",
+              "DOI": "10.1007/BFb0086682"
+            },
+            {
+              "key": "atypb21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142996298880"
+            },
+            {
+              "key": "atypb22",
+              "unstructured": "J. Douglas, Jr., and T. Dupont,\n                      Interior Penalty Procedures for Elliptic and Parabolic Galerkin Methods\n                      , Lecture Notes in Phys. 58, Springer-Verlag, Berlin, 1976."
+            },
+            {
+              "key": "atypb23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/91WR00107"
+            },
+            {
+              "key": "atypb24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2003.v1.n1.a8"
+            },
+            {
+              "key": "atypb25",
+              "first-page": "1062",
+              "volume": "50",
+              "author": "Engquist W.",
+              "year": "2003",
+              "journal-title": "Notices Amer. Math. Soc."
+            },
+            {
+              "key": "atypb26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0894-0347-04-00469-2"
+            },
+            {
+              "key": "atypb27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2010.09.026"
+            },
+            {
+              "key": "atypb28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2006.05.015"
+            },
+            {
+              "key": "atypb29",
+              "unstructured": "Y. Efendiev and T. Y. Hou,\n                      Multiscale Finite Element Methods Theory and Applications\n                      , Springer, Lexington, KY, 2009."
+            },
+            {
+              "key": "atypb30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2004.v2.n4.a2"
+            },
+            {
+              "key": "atypb31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142997330329"
+            },
+            {
+              "key": "atypb32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/030600266"
+            },
+            {
+              "key": "atypb33",
+              "first-page": "97",
+              "author": "Engquist B.",
+              "year": "2002",
+              "journal-title": "Berlin"
+            },
+            {
+              "key": "atypb34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(01)00232-8"
+            },
+            {
+              "key": "atypb35",
+              "unstructured": "C. L. Farmer,\n                      Upscaling: A review\n                      , in Proceedings of the Institute of Computational Fluid Dynamics Conference on Numerical Methods for Fluid Dynamics, Oxford, UK, 2001."
+            },
+            {
+              "key": "atypb36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/080737538"
+            },
+            {
+              "key": "atypb37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2011-02475-0"
+            },
+            {
+              "key": "atypb38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0045-7825(95)00812-F"
+            },
+            {
+              "key": "atypb39",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1230"
+            },
+            {
+              "key": "atypb40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0893-9659(96)00078-X"
+            },
+            {
+              "key": "atypb41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/090751190"
+            },
+            {
+              "key": "atypb42",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100790112"
+            },
+            {
+              "key": "atypb43",
+              "doi-asserted-by": "crossref",
+              "unstructured": "D. Gilbarg and N. Trudinger,\n                      Elliptic Partial Differential Equations of Second Order\n                      , Springer-Verlag, Berlin, 2001.",
+              "DOI": "10.1007/978-3-642-61798-0"
+            },
+            {
+              "key": "atypb44",
+              "unstructured": "P. Grisvard,\n                      Elliptic Problems on Nonsmooth Domains\n                      , Pitman, Boston, 1985."
+            },
+            {
+              "key": "atypb45",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/120886856"
+            },
+            {
+              "key": "atypb46",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1997.5682"
+            },
+            {
+              "key": "atypb47",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-99-01077-7"
+            },
+            {
+              "key": "atypb48",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2004.v2.n2.a3"
+            },
+            {
+              "key": "atypb49",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0045-7825(95)00844-9"
+            },
+            {
+              "key": "atypb50",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0021-9991(03)00075-5"
+            },
+            {
+              "key": "atypb51",
+              "doi-asserted-by": "crossref",
+              "unstructured": "V. V. Jikov, S. M. Kozlov, and O. A. Oleinik,\n                      Homogenization of Differential Operators and Integral Functionals\n                      , Springer-Verlag, Berlin, 1994.",
+              "DOI": "10.1007/978-3-642-84659-5"
+            },
+            {
+              "key": "atypb52",
+              "unstructured": "O. A. Ladyzhenskaia and N. N. Uraltseva,\n                      Linear and Quasilinear Elliptic Equations\n                      , Academic Press, New York, 1968."
+            },
+            {
+              "key": "atypb53",
+              "unstructured": "R. Massjung,\n                      An $hp$-Error Estimate for an Unfitted Discontinuous Galerkin Method Applied to Elliptic Interface Problems\n                      , RWTH 300, IGPM Report, 2009."
+            },
+            {
+              "key": "atypb54",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0308210500027050"
+            },
+            {
+              "key": "atypb55",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1998.5900"
+            },
+            {
+              "key": "atypb56",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/cpa.20163"
+            },
+            {
+              "key": "atypb57",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100813968"
+            },
+            {
+              "key": "atypb58",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1016529113809"
+            },
+            {
+              "key": "atypb59",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S1540345902411402"
+            },
+            {
+              "key": "atypb60",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-1990-1011446-7"
+            },
+            {
+              "key": "atypb61",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0715010"
+            },
+            {
+              "key": "atypb62",
+              "doi-asserted-by": "crossref",
+              "unstructured": "H. Wu,\n                      Pre-asymptotic error analysis of CIP-FEM and FEM for Helmholtz equation with high wave number. Part I: Linear version\n                      , IMA J. Numer. Anal., 2013; http://imajna.oxfordjournals.org/content/early/2013/10/10/imanum.drt033 doi:10.1093/imanum/drt033.",
+              "DOI": "10.1093/imanum/drt033"
+            },
+            {
+              "key": "atypb64",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/dcdsb.2002.2.185"
+            },
+            {
+              "key": "atypb65",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/120874643"
+            }
+          ],
+          "container-title": [
+            "Multiscale Modeling &amp; Simulation"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/120898279",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T12:48:20Z",
+            "timestamp": 1787230100000
+          },
+          "score": 47.358795,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/120898279"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2014,
+                1
+              ]
+            ]
+          },
+          "references-count": 64,
+          "journal-issue": {
+            "issue": "4",
+            "published-print": {
+              "date-parts": [
+                [
+                  2014,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/120898279"
+          ],
+          "URL": "https://doi.org/10.1137/120898279",
+          "ISSN": [
+            "1540-3459",
+            "1540-3467"
+          ],
+          "issn-type": [
+            {
+              "value": "1540-3459",
+              "type": "print"
+            },
+            {
+              "value": "1540-3467",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2014,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                5
+              ]
+            ],
+            "date-time": "2026-11-05T20:11:13Z",
+            "timestamp": 1793909473008,
+            "version": "4.8.0"
+          },
+          "reference-count": 47,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2019,
+                    7,
+                    1
+                  ]
+                ],
+                "date-time": "2019-07-01T00:00:00Z",
+                "timestamp": 1561939200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100001809",
+              "name": "National Natural Science Foundation of China",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "11871378"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "11871378"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001809",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100004735",
+              "name": "Natural Science Foundation of Hunan Province",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "2018JJ2028"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "2018JJ2028"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100004735",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Journal of Computational Physics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2019,
+                7
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.jcp.2019.03.031",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2019,
+                3,
+                22
+              ]
+            ],
+            "date-time": "2019-03-22T16:03:02Z",
+            "timestamp": 1553270582000
+          },
+          "page": "394-415",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 7,
+          "special_numbering": "C",
+          "title": [
+            "A multiscale virtual element method for elliptic problems in heterogeneous porous media"
+          ],
+          "prefix": "10.1016",
+          "volume": "388",
+          "author": [
+            {
+              "given": "Qiuqi",
+              "family": "Li",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Lijian",
+              "family": "Jiang",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "790",
+              "DOI": "10.1137/040611239",
+              "article-title": "A multiscale finite element methods for numerical homogenization",
+              "volume": "4",
+              "author": "Allaire",
+              "year": "2005",
+              "journal-title": "Multiscale Model. Simul."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0020",
+              "doi-asserted-by": "crossref",
+              "first-page": "14",
+              "DOI": "10.1007/s10915-012-9659-7",
+              "article-title": "Mimetic discretizations of elliptic control problems",
+              "volume": "56",
+              "author": "Antonietti",
+              "year": "2013",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0030",
+              "doi-asserted-by": "crossref",
+              "first-page": "386",
+              "DOI": "10.1137/13091141X",
+              "article-title": "A stream Virtual Element formulation of the Stokes problem on polygonal meshes",
+              "volume": "52",
+              "author": "Antonietti",
+              "year": "2014",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0040",
+              "doi-asserted-by": "crossref",
+              "first-page": "34",
+              "DOI": "10.1137/15M1008117",
+              "article-title": "A C1 Virtual Element Method for the Cahn-Hilliard equation with polygonal meshes",
+              "volume": "54",
+              "author": "Antonietti",
+              "year": "2016",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0050",
+              "doi-asserted-by": "crossref",
+              "first-page": "1091",
+              "DOI": "10.1016/j.camwa.2017.05.025",
+              "article-title": "On the Virtual Element Method for Topology Optimization on polygonal meshes: a numerical study",
+              "volume": "74",
+              "author": "Antonietti",
+              "year": "2017",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0060",
+              "doi-asserted-by": "crossref",
+              "first-page": "64",
+              "DOI": "10.1214/009053607000000631",
+              "article-title": "Approximation and learning by greedy algorithms",
+              "volume": "36",
+              "author": "Barron",
+              "year": "2008",
+              "journal-title": "Ann. Stat."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0070",
+              "doi-asserted-by": "crossref",
+              "first-page": "199",
+              "DOI": "10.1142/S0218202512500492",
+              "article-title": "Basic principles of virtual element methods",
+              "volume": "23",
+              "author": "Beirão da Veiga",
+              "year": "2013",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0080",
+              "doi-asserted-by": "crossref",
+              "first-page": "794",
+              "DOI": "10.1137/120874746",
+              "article-title": "Virtual elements for linear elasticity problems",
+              "volume": "51",
+              "author": "Beirão da Veiga",
+              "year": "2013",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0090",
+              "doi-asserted-by": "crossref",
+              "first-page": "1541",
+              "DOI": "10.1142/S021820251440003X",
+              "article-title": "The hitchhiker's guide to the virtual element method",
+              "volume": "24",
+              "author": "Beirão da Veiga",
+              "year": "2014",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0100",
+              "doi-asserted-by": "crossref",
+              "first-page": "2110",
+              "DOI": "10.1002/num.21982",
+              "article-title": "Virtual Element Methods for parabolic problems on polygonal meshes",
+              "volume": "31",
+              "author": "Beirão da Veiga",
+              "year": "2015",
+              "journal-title": "Numer. Methods Partial Differ. Equ."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0110",
+              "first-page": "303",
+              "article-title": "H(div) and H(curl)-conforming Virtual Element Methods",
+              "volume": "133",
+              "author": "Beirão da Veiga",
+              "year": "2016",
+              "journal-title": "Numer. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0120",
+              "doi-asserted-by": "crossref",
+              "first-page": "510",
+              "DOI": "10.1137/0720034",
+              "article-title": "Generalized finite element methods: their performance and their relation to mixed methods",
+              "volume": "20",
+              "author": "Babuška",
+              "year": "1983",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0130",
+              "doi-asserted-by": "crossref",
+              "first-page": "945",
+              "DOI": "10.1137/0731051",
+              "article-title": "Special finite element methods for a class of second order elliptic problems with rough coefficients",
+              "volume": "31",
+              "author": "Babuška",
+              "year": "1994",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0140",
+              "doi-asserted-by": "crossref",
+              "first-page": "135",
+              "DOI": "10.1016/j.cma.2014.07.016",
+              "article-title": "The Virtual Element Method for discrete fracture network simulations",
+              "volume": "280",
+              "author": "Benedetto",
+              "year": "2014",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0150",
+              "series-title": "Advances in Discretization Methods",
+              "article-title": "The virtual element method for underground flow simulations in fractured media",
+              "volume": "vol. 12",
+              "author": "Benedetto",
+              "year": "2016"
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0160",
+              "doi-asserted-by": "crossref",
+              "first-page": "1872",
+              "DOI": "10.1137/040613950",
+              "article-title": "Convergence of mimetic finite difference method for diffusion problems on polyhedral meshes",
+              "volume": "43",
+              "author": "Brezzi",
+              "year": "2005",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0170",
+              "doi-asserted-by": "crossref",
+              "first-page": "455",
+              "DOI": "10.1016/j.cma.2012.09.012",
+              "article-title": "Virtual Element Methods for plate bending problems",
+              "volume": "253",
+              "author": "Brezzi",
+              "year": "2013",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0180",
+              "doi-asserted-by": "crossref",
+              "first-page": "1227",
+              "DOI": "10.1051/m2an/2013138",
+              "article-title": "Basic principles of mixed Virtual Element Methods",
+              "volume": "48",
+              "author": "Brezzi",
+              "year": "2014",
+              "journal-title": "ESAIM: Math. Model. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0190",
+              "doi-asserted-by": "crossref",
+              "first-page": "337",
+              "DOI": "10.1002/fld.1650040404",
+              "article-title": "Modeling fluid flow in fractured porous rock masses by finite element techniques",
+              "volume": "4",
+              "author": "Baca",
+              "year": "1984",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0200",
+              "doi-asserted-by": "crossref",
+              "first-page": "3411",
+              "DOI": "10.1137/15M1049531",
+              "article-title": "The nonconforming Virtual Element Method for the Stokes equations",
+              "volume": "54",
+              "author": "Cangiani",
+              "year": "2016",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0210",
+              "doi-asserted-by": "crossref",
+              "first-page": "338",
+              "DOI": "10.1137/140970574",
+              "article-title": "Mixed generalized multiscale finite element methods and applications",
+              "volume": "13",
+              "author": "Chung",
+              "year": "2015",
+              "journal-title": "Multiscale Model. Simul."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0220",
+              "doi-asserted-by": "crossref",
+              "first-page": "54",
+              "DOI": "10.1016/j.jcp.2014.05.007",
+              "article-title": "An adaptive GMsFEM for high-contrast flow problems",
+              "volume": "273",
+              "author": "Chung",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0230",
+              "doi-asserted-by": "crossref",
+              "first-page": "699",
+              "DOI": "10.1029/91WR00107",
+              "article-title": "Numerical calculation of equivalent grid block permeability tensors for heterogeneous porous media",
+              "volume": "27",
+              "author": "Durlofsky",
+              "year": "1991",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0240",
+              "doi-asserted-by": "crossref",
+              "first-page": "211",
+              "DOI": "10.1007/BF02288367",
+              "article-title": "The approximation of one matrix by another of low rank",
+              "volume": "1",
+              "author": "Eckart",
+              "year": "1936",
+              "journal-title": "Psychometrika"
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0250",
+              "series-title": "Multiscale Finite Element Methods: Theory and Applications",
+              "author": "Efendiev",
+              "year": "2009"
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0260",
+              "doi-asserted-by": "crossref",
+              "first-page": "937",
+              "DOI": "10.1016/j.jcp.2010.09.026",
+              "article-title": "Multiscale finite element methods for high-contrast problems using local spectral basis functions",
+              "volume": "230",
+              "author": "Efendiev",
+              "year": "2011",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0270",
+              "doi-asserted-by": "crossref",
+              "first-page": "116",
+              "DOI": "10.1016/j.jcp.2013.04.045",
+              "article-title": "Generalized multiscale finite element methods",
+              "volume": "251",
+              "author": "Efendiev",
+              "year": "2013",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0280",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.jcp.2013.07.028",
+              "article-title": "Generalized multiscale finite element methods. Symmetric interior penalty coupling",
+              "volume": "255",
+              "author": "Efendiev",
+              "year": "2013",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0290",
+              "doi-asserted-by": "crossref",
+              "first-page": "87",
+              "DOI": "10.4310/CMS.2003.v1.n1.a8",
+              "article-title": "The heterogeneous multiscale methods",
+              "volume": "1",
+              "author": "E",
+              "year": "2003",
+              "journal-title": "Commun. Math. Sci."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0300",
+              "doi-asserted-by": "crossref",
+              "first-page": "311",
+              "DOI": "10.1007/s10444-004-7611-6",
+              "article-title": "A general construction of barycentric coordinates over convex polygons",
+              "volume": "24",
+              "author": "Floater",
+              "year": "2006",
+              "journal-title": "Adv. Comput. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0310",
+              "doi-asserted-by": "crossref",
+              "first-page": "253",
+              "DOI": "10.1002/nme.2914",
+              "article-title": "The extended/generalized finite element method: an overview of the method and its applications",
+              "volume": "84",
+              "author": "Fries",
+              "year": "2010",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0320",
+              "doi-asserted-by": "crossref",
+              "first-page": "132",
+              "DOI": "10.1016/j.cma.2014.05.005",
+              "article-title": "On the Virtual Element Method for three-dimensional linear elasticity problems on arbitrary polyhedral meshes",
+              "volume": "282",
+              "author": "Gain",
+              "year": "2014",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0330",
+              "doi-asserted-by": "crossref",
+              "first-page": "447",
+              "DOI": "10.1007/s002110050248",
+              "article-title": "Composite finite elements for the approximation of PDEs on domains with complicated micro-structures",
+              "volume": "75",
+              "author": "Hackbusch",
+              "year": "1997",
+              "journal-title": "Numer. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0340",
+              "doi-asserted-by": "crossref",
+              "first-page": "788",
+              "DOI": "10.1137/S0036142996314044",
+              "article-title": "The orthogonal decomposition theorems for mimetic finite difference methods",
+              "volume": "36",
+              "author": "Hyman",
+              "year": "1999",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0350",
+              "doi-asserted-by": "crossref",
+              "first-page": "169",
+              "DOI": "10.1006/jcph.1997.5682",
+              "article-title": "A multiscale finite element method for elliptic problems in composite materials and porous media",
+              "volume": "134",
+              "author": "Hou",
+              "year": "1997",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0360",
+              "doi-asserted-by": "crossref",
+              "first-page": "285",
+              "DOI": "10.1016/j.jcp.2017.02.055",
+              "article-title": "Model's sparse representation based on reduced mixed GMsFE basis methods",
+              "volume": "338",
+              "author": "Jiang",
+              "year": "2017",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0370",
+              "doi-asserted-by": "crossref",
+              "first-page": "531",
+              "DOI": "10.1198/1061860032148",
+              "article-title": "A modified principal component technique based on the lasso",
+              "volume": "12",
+              "author": "Jolliffe",
+              "year": "2003",
+              "journal-title": "J. Comput. Graph. Stat."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0380",
+              "first-page": "305",
+              "article-title": "Greedy approximation with regard to bases and general minimal systems",
+              "volume": "28",
+              "author": "Konyagin",
+              "year": "2002",
+              "journal-title": "Serdica Math. J."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0390",
+              "doi-asserted-by": "crossref",
+              "first-page": "1163",
+              "DOI": "10.1016/j.jcp.2013.07.031",
+              "article-title": "Mimetic finite difference method",
+              "volume": "257",
+              "author": "Lipnikov",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0400",
+              "doi-asserted-by": "crossref",
+              "first-page": "535",
+              "DOI": "10.1007/s00466-010-0562-5",
+              "article-title": "Numerical integration of polynomials and discontinuous functions on irregular convex polygons and polyhedrons",
+              "volume": "47",
+              "author": "Mousavi",
+              "year": "2011",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0410",
+              "doi-asserted-by": "crossref",
+              "first-page": "783",
+              "DOI": "10.1051/m2an/2015066",
+              "article-title": "A plane wave Virtual Element Method for the Helmholtz problem",
+              "volume": "50",
+              "author": "Perugia",
+              "year": "2016",
+              "journal-title": "ESAIM: Math. Model. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0420",
+              "doi-asserted-by": "crossref",
+              "first-page": "2045",
+              "DOI": "10.1002/nme.1141",
+              "article-title": "Conforming polygonal finite elements",
+              "volume": "61",
+              "author": "Sukumar",
+              "year": "2004",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0430",
+              "doi-asserted-by": "crossref",
+              "first-page": "425",
+              "DOI": "10.1016/j.cma.2007.08.013",
+              "article-title": "Extended finite element method on polygonal and quadtree meshes",
+              "volume": "197",
+              "author": "Tabarraei",
+              "year": "2008",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0440",
+              "doi-asserted-by": "crossref",
+              "first-page": "3319",
+              "DOI": "10.1016/j.camwa.2011.04.032",
+              "article-title": "Barycentric coordinates for polytopes",
+              "volume": "61",
+              "author": "Wachspress",
+              "year": "2011",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0450",
+              "doi-asserted-by": "crossref",
+              "first-page": "515",
+              "DOI": "10.1093/biostatistics/kxp008",
+              "article-title": "A penalized matrix decomposition, with applications to sparse principal components and canonical correlation analysis",
+              "volume": "10",
+              "author": "Witten",
+              "year": "2009",
+              "journal-title": "Biostatistics"
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0460",
+              "doi-asserted-by": "crossref",
+              "first-page": "158",
+              "DOI": "10.3934/dcdsb.2002.2.185",
+              "article-title": "Analysis of upscaling absolute permeability",
+              "volume": "2",
+              "author": "Wu",
+              "year": "2002",
+              "journal-title": "Discrete Contin. Dyn. Syst., Ser. B"
+            },
+            {
+              "key": "10.1016/j.jcp.2019.03.031_br0470",
+              "doi-asserted-by": "crossref",
+              "first-page": "1671",
+              "DOI": "10.1142/S021820251650041X",
+              "article-title": "The nonconforming Virtual Element Method for plate bending problems",
+              "volume": "26",
+              "author": "Zhao",
+              "year": "2016",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            }
+          ],
+          "container-title": [
+            "Journal of Computational Physics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999119302141?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999119302141?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2020-12-02T23:29:17Z",
+            "timestamp": 1606951757000
+          },
+          "score": 44.48867,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0021999119302141"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2019,
+                7
+              ]
+            ]
+          },
+          "references-count": 47,
+          "alternative-id": [
+            "S0021999119302141"
+          ],
+          "URL": "https://doi.org/10.1016/j.jcp.2019.03.031",
+          "ISSN": [
+            "0021-9991"
+          ],
+          "issn-type": [
+            {
+              "value": "0021-9991",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2019,
+                7
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "A multiscale virtual element method for elliptic problems in heterogeneous porous media",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Journal of Computational Physics",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.jcp.2019.03.031",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2019 Elsevier Inc. All rights reserved.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ]
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                29
+              ]
+            ],
+            "date-time": "2026-04-29T18:33:48Z",
+            "timestamp": 1777487628508,
+            "version": "3.51.4"
+          },
+          "reference-count": 24,
+          "publisher": "Springer Science and Business Media LLC",
+          "issue": "2",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2016,
+                    3,
+                    1
+                  ]
+                ],
+                "date-time": "2016-03-01T00:00:00Z",
+                "timestamp": 1456790400000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "http://www.springer.com/tdm"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100001809",
+              "name": "National Natural Science Foundation of China (CN)",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "41030746"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "41030746"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001809",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "name": "National Natural Science Foundation of China Xinjiang Project",
+              "award": [
+                "U1503282"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "U1503282"
+                  ]
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "link.springer.com"
+            ],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Transp Porous Med"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2016,
+                3
+              ]
+            ]
+          },
+          "DOI": "10.1007/s11242-016-0650-x",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2016,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2016-03-01T05:02:44Z",
+            "timestamp": 1456808564000
+          },
+          "page": "361-380",
+          "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 5,
+          "title": [
+            "Efficient Triple-Grid Multiscale Finite Element Method for Solving Groundwater Flow Problems in Heterogeneous Porous Media"
+          ],
+          "prefix": "10.1007",
+          "volume": "112",
+          "author": [
+            {
+              "given": "Yifan",
+              "family": "Xie",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Jichun",
+              "family": "Wu",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Yuqun",
+              "family": "Xue",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Chunhong",
+              "family": "Xie",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                2016,
+                3,
+                1
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "issue": "3",
+              "key": "650_CR1",
+              "doi-asserted-by": "crossref",
+              "first-page": "421",
+              "DOI": "10.1137/030600655",
+              "volume": "2",
+              "author": "JE Aarnes",
+              "year": "2004",
+              "unstructured": "Aarnes, J.E.: On the use of a mixed multiscale finite element method for greaterflexibility and increased speed or improved accuracy in reservoir simulation. Multiscale Model Simul. 2(3), 421–439 (2004)",
+              "journal-title": "Multiscale Model Simul."
+            },
+            {
+              "key": "650_CR2",
+              "doi-asserted-by": "crossref",
+              "first-page": "21",
+              "DOI": "10.1090/conm/329/05838",
+              "volume": "329",
+              "author": "T Arbogast",
+              "year": "2003",
+              "unstructured": "Arbogast, T.: An overview of subgrid upscaling for elliptic problems in mixed form. Contemp. Math. 329, 21–32 (2003)",
+              "journal-title": "Contemp. Math."
+            },
+            {
+              "key": "650_CR3",
+              "doi-asserted-by": "crossref",
+              "first-page": "43",
+              "DOI": "10.1016/j.advwatres.2012.06.016",
+              "volume": "47",
+              "author": "O Cainelli",
+              "year": "2012",
+              "unstructured": "Cainelli, O., Bellin, A., Putti, M.: On the accuracy of classic numerical schemes for modeling flow in saturated heterogeneous formations. Adv. Water Resour. 47, 43–55 (2012)",
+              "journal-title": "Adv. Water Resour."
+            },
+            {
+              "issue": "242",
+              "key": "650_CR4",
+              "doi-asserted-by": "crossref",
+              "first-page": "541",
+              "DOI": "10.1090/S0025-5718-02-01441-2",
+              "volume": "72",
+              "author": "Z Chen",
+              "year": "2003",
+              "unstructured": "Chen, Z., Hou, T.: A mixed multiscale finite element method for elliptic problems with oscillating coefficients. Math. Comput. 72(242), 541–576 (2003)",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "issue": "1",
+              "key": "650_CR5",
+              "doi-asserted-by": "crossref",
+              "first-page": "155",
+              "DOI": "10.1016/j.jcp.2006.05.015",
+              "volume": "220",
+              "author": "Y Efendiev",
+              "year": "2006",
+              "unstructured": "Efendiev, Y., Ginting, V., Hou, T., Ewing, R.: Accurate multiscale finite element methods for two-phase flow simulations. J. Comput. Phys. 220(1), 155–174 (2006)",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "650_CR6",
+              "doi-asserted-by": "crossref",
+              "first-page": "116",
+              "DOI": "10.1016/j.jcp.2013.04.045",
+              "volume": "251",
+              "author": "Y Efendiev",
+              "year": "2013",
+              "unstructured": "Efendiev, Y., Galvis, J., Hou, T.Y.: Generalized multiscale finite element methods (GMsFEM). J. Comput. Phys. 251, 116–135 (2013)",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "650_CR7",
+              "doi-asserted-by": "crossref",
+              "first-page": "927",
+              "DOI": "10.1007/s11242-011-9824-8",
+              "volume": "90",
+              "author": "F Furtado",
+              "year": "2011",
+              "unstructured": "Furtado, F., Ginting, V., Pereira, F., Presho, M.: Operator splitting multiscale finite volume element method for two-phase flow with capillary pressure. Transp Porous Media 90(3), 927–947 (2011)",
+              "journal-title": "Transp Porous Media"
+            },
+            {
+              "issue": "10",
+              "key": "650_CR8",
+              "first-page": "W10417",
+              "volume": "41",
+              "author": "X He",
+              "year": "2005",
+              "unstructured": "He, X., Ren, L.: Finite volume multiscale finite element method for solving the groundwater flow problems in heterogeneous porous media. Water Resour. Res. 41(10), W10417 (2005)",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "650_CR9",
+              "volume-title": "Efficient Numerical Methods and Information-Processing Techniques for Modeling Hydro- and Environmental Systems",
+              "author": "R Hinkelmann",
+              "year": "2005",
+              "unstructured": "Hinkelmann, R.: Efficient Numerical Methods and Information-Processing Techniques for Modeling Hydro- and Environmental Systems. Springer, Berlin (2005)"
+            },
+            {
+              "issue": "1",
+              "key": "650_CR10",
+              "doi-asserted-by": "crossref",
+              "first-page": "169",
+              "DOI": "10.1006/jcph.1997.5682",
+              "volume": "134",
+              "author": "TY Hou",
+              "year": "1997",
+              "unstructured": "Hou, T.Y., Wu, X.H.: A multiscale finite element method for elliptic problems in composite materials and porous media. J. Comput. Phys. 134(1), 169–189 (1997)",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "227",
+              "key": "650_CR11",
+              "doi-asserted-by": "crossref",
+              "first-page": "913",
+              "DOI": "10.1090/S0025-5718-99-01077-7",
+              "volume": "68",
+              "author": "T Hou",
+              "year": "1999",
+              "unstructured": "Hou, T., Wu, X.H., Cai, Z.: Convergence of a multiscale finite element method for elliptic problems with rapidly oscillating coefficients. Math. Comput. 68(227), 913–943 (1999)",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "issue": "1",
+              "key": "650_CR12",
+              "doi-asserted-by": "crossref",
+              "first-page": "47",
+              "DOI": "10.1016/S0021-9991(03)00075-5",
+              "volume": "187",
+              "author": "P Jenny",
+              "year": "2003",
+              "unstructured": "Jenny, P., Lee, S.H., Tchelepi, H.A.: Multi-scale finite-volume method for elliptic problems in subsurface flow simulation. J. Comput. Phys. 187(1), 47–67 (2003)",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "650_CR13",
+              "doi-asserted-by": "crossref",
+              "first-page": "377",
+              "DOI": "10.1007/s10596-007-9074-6",
+              "volume": "12",
+              "author": "V Kippe",
+              "year": "2008",
+              "unstructured": "Kippe, V., Aarnes, J.E., Lie, K.A.: A comparison of multiscale methods for elliptic problems in porous media flow. Comput. Geosci. 12(3), 377–398 (2008)",
+              "journal-title": "Comput. Geosci."
+            },
+            {
+              "issue": "15",
+              "key": "650_CR14",
+              "doi-asserted-by": "crossref",
+              "first-page": "5837",
+              "DOI": "10.1021/es803590a",
+              "volume": "43",
+              "author": "MC Kundu",
+              "year": "2009",
+              "unstructured": "Kundu, M.C., Mandal, B.: Nitrate enrichment in groundwater from long-term intensive agriculture: its mechanistic pathways and prediction through modeling. Environ. Sci. Technol. 43(15), 5837–5843 (2009)",
+              "journal-title": "Environ. Sci. Technol."
+            },
+            {
+              "issue": "1",
+              "key": "650_CR15",
+              "first-page": "W01513",
+              "volume": "46",
+              "author": "D Ortiz Zamora",
+              "year": "2010",
+              "unstructured": "Ortiz Zamora, D., Ortega Guerrero, A.: Evolution of long term land subsidence near Mexico City: review, field investigations, and predictive simulations. Water Resour. Res. 46(1), W01513 (2010)",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "650_CR16",
+              "doi-asserted-by": "crossref",
+              "first-page": "111",
+              "DOI": "10.1007/s12583-013-0310-9",
+              "volume": "24",
+              "author": "Z Pang",
+              "year": "2013",
+              "unstructured": "Pang, Z., Yuan, L., Huang, T., Kong, Y., Liu, J., Li, Y.: Impacts of human activities on the occurrence of groundwater nitrate in an alluvial plain: a multiple isotopic tracers approach. J. Earth Sci. 24, 111–124 (2013)",
+              "journal-title": "J. Earth Sci."
+            },
+            {
+              "issue": "4",
+              "key": "650_CR17",
+              "doi-asserted-by": "crossref",
+              "first-page": "412",
+              "DOI": "10.1007/BF02959452",
+              "volume": "43",
+              "author": "Y Shi",
+              "year": "2000",
+              "unstructured": "Shi, Y., Zhu, J., Xie, Z., Ji, Z., Jiang, Z., Yang, G.: Prediction and prevention of the impacts of sea level rise on the Yangtze River Delta and its adjacent areas. Sci. China Ser. D Earth Sci. 43(4), 412–422 (2000)",
+              "journal-title": "Sci. China Ser. D Earth Sci."
+            },
+            {
+              "issue": "2",
+              "key": "650_CR18",
+              "first-page": "125",
+              "volume": "18",
+              "author": "NP Theodossiou",
+              "year": "2004",
+              "unstructured": "Theodossiou, N.P.: Application of non-linear simulation and optimisation models in groundwater aquifer management. Water Resour. Res. 18(2), 125–141 (2004)",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "issue": "2",
+              "key": "650_CR19",
+              "doi-asserted-by": "crossref",
+              "first-page": "525",
+              "DOI": "10.1007/s11242-011-9882-y",
+              "volume": "94",
+              "author": "CD Tsakiroglou",
+              "year": "2012",
+              "unstructured": "Tsakiroglou, C.D.: A multi-scale approach to model two-phase flow in heterogeneous porous media. Transp. Porous Media 94(2), 525–536 (2012)",
+              "journal-title": "Transp. Porous Media"
+            },
+            {
+              "issue": "3",
+              "key": "650_CR20",
+              "doi-asserted-by": "crossref",
+              "first-page": "243",
+              "DOI": "10.1016/S0309-1708(02)00006-4",
+              "volume": "25",
+              "author": "YS Wu",
+              "year": "2002",
+              "unstructured": "Wu, Y.S., Zhang, K., Ding, C., Pruess, K., Elmroth, E., Bodvarsson, G.S.: An efficient parallel-computing method for modeling nonisothermal multiphase flow and multicomponent transport in porous and fractured media. Adv. Water Resour. 25(3), 243–261 (2002)",
+              "journal-title": "Adv. Water Resour."
+            },
+            {
+              "issue": "8",
+              "key": "650_CR21",
+              "doi-asserted-by": "crossref",
+              "first-page": "04014004",
+              "DOI": "10.1061/(ASCE)HE.1943-5584.0000968",
+              "volume": "19",
+              "author": "Y Xie",
+              "year": "2014",
+              "unstructured": "Xie, Y., Wu, J., Xue, Y., Xie, C.: Modified multiscale finite-element method for solving groundwater flow problem in heterogeneous porous media. J. Hydrol. Eng. 19(8), 04014004 (2014)",
+              "journal-title": "J. Hydrol. Eng."
+            },
+            {
+              "issue": "11",
+              "key": "650_CR22",
+              "doi-asserted-by": "crossref",
+              "first-page": "04015030",
+              "DOI": "10.1061/(ASCE)HE.1943-5584.0001222",
+              "volume": "20",
+              "author": "Y Xie",
+              "year": "2015",
+              "unstructured": "Xie, Y., Wu, J., Xie, C.: Cubic-spline multiscale finite element method for solving nodal Darcian velocities in porous media. J. Hydrol. Eng. 20(11), 04015030 (2015)",
+              "journal-title": "J. Hydrol. Eng."
+            },
+            {
+              "issue": "9",
+              "key": "650_CR23",
+              "first-page": "W09202",
+              "volume": "40",
+              "author": "S Ye",
+              "year": "2004",
+              "unstructured": "Ye, S., Xue, Y., Xie, C.: Application of the multiscale finite element method to flow in heterogeneous porous media. Water Resour. Res. 40(9), W09202 (2004)",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "issue": "6",
+              "key": "650_CR24",
+              "doi-asserted-by": "crossref",
+              "first-page": "713",
+              "DOI": "10.1007/s00254-005-0010-6",
+              "volume": "48",
+              "author": "YQ Xue",
+              "year": "2005",
+              "unstructured": "Xue, Y.Q., Zhang, Y., Ye, S.J., Wu, J.C., Li, Q.F.: Land subsidence in China. Environ. Geol. 48(6), 713–720 (2005)",
+              "journal-title": "Environ. Geol."
+            }
+          ],
+          "container-title": [
+            "Transport in Porous Media"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/s11242-016-0650-x.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/article/10.1007/s11242-016-0650-x/fulltext.html",
+              "content-type": "text/html",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/s11242-016-0650-x",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2019-06-01T07:18:52Z",
+            "timestamp": 1559373532000
+          },
+          "score": 44.04464,
+          "resource": {
+            "primary": {
+              "URL": "http://link.springer.com/10.1007/s11242-016-0650-x"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2016,
+                3
+              ]
+            ]
+          },
+          "references-count": 24,
+          "journal-issue": {
+            "issue": "2",
+            "published-print": {
+              "date-parts": [
+                [
+                  2016,
+                  3
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "650"
+          ],
+          "URL": "https://doi.org/10.1007/s11242-016-0650-x",
+          "ISSN": [
+            "0169-3913",
+            "1573-1634"
+          ],
+          "issn-type": [
+            {
+              "value": "0169-3913",
+              "type": "print"
+            },
+            {
+              "value": "1573-1634",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2016,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                13
+              ]
+            ],
+            "date-time": "2026-07-13T23:06:52Z",
+            "timestamp": 1783984012699,
+            "version": "3.55.0"
+          },
+          "reference-count": 23,
+          "publisher": "American Geophysical Union (AGU)",
+          "issue": "10",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2005,
+                    10,
+                    25
+                  ]
+                ],
+                "date-time": "2005-10-25T00:00:00Z",
+                "timestamp": 1130198400000
+              },
+              "content-version": "vor",
+              "delay-in-days": 24,
+              "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Water Resources Research"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2005,
+                10
+              ]
+            ]
+          },
+          "abstract": "<jats:p>In this paper we present a numerical method, the finite volume multiscale finite element method (FVMSFEM), for solving the groundwater flow problems in heterogeneous porous media spanning over many scales. This method is based on an efficient coupling between the finite volume discretization and the multiscale finite element base functions. It can efficiently capture the large‐scale structure of the solution on a coarse grid without resolving all the small‐scale features and is locally conservative. The underlying idea is to estimate the macroscopic fluxes across the finite control volume interface segments, which bring the local small‐scale information of the medium property to the large scales, by employing the multiscale finite element base functions. We describe the strategy for constructing such a method on the basis of the transient flow problems in porous media. Numerical experiments are carried out for groundwater flow in porous media with a random lognormal conductivity field to demonstrate the efficiency and accuracy of the developed method.</jats:p>",
+          "DOI": "10.1029/2004wr003934",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2005,
+                10,
+                24
+              ]
+            ],
+            "date-time": "2005-10-24T20:43:07Z",
+            "timestamp": 1130186587000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 31,
+          "title": [
+            "Finite volume multiscale finite element method for solving the groundwater flow problems in heterogeneous porous media"
+          ],
+          "prefix": "10.1029",
+          "volume": "41",
+          "author": [
+            {
+              "given": "Xinguang",
+              "family": "He",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Department of Soil and Water Sciences China Agricultural University, and Key Laboratory of Plant‐Soil Interactions, MOE  Beijing China"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Li",
+              "family": "Ren",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Department of Soil and Water Sciences China Agricultural University, and Key Laboratory of Plant‐Soil Interactions, MOE  Beijing China"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "13",
+          "published-online": {
+            "date-parts": [
+              [
+                2005,
+                10,
+                25
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "e_1_2_7_2_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0021-9991(03)00303-6"
+            },
+            {
+              "key": "e_1_2_7_3_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1021295215383"
+            },
+            {
+              "key": "e_1_2_7_4_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2118/81909-PA"
+            },
+            {
+              "key": "e_1_2_7_5_1",
+              "first-page": "3",
+              "volume-title": "Transport and Reactive Processes in Aquifers",
+              "author": "Bear J.",
+              "year": "1994"
+            },
+            {
+              "key": "e_1_2_7_6_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-02-01441-2"
+            },
+            {
+              "key": "e_1_2_7_7_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S1540345902413322"
+            },
+            {
+              "key": "e_1_2_7_8_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1620380703"
+            },
+            {
+              "key": "e_1_2_7_9_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/WR018i005p01571"
+            },
+            {
+              "key": "e_1_2_7_10_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0377-0427(90)90252-U"
+            },
+            {
+              "key": "e_1_2_7_11_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/91WR00107"
+            },
+            {
+              "key": "e_1_2_7_12_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/92WR00541"
+            },
+            {
+              "key": "e_1_2_7_13_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/91WR03083"
+            },
+            {
+              "key": "e_1_2_7_14_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2003.v1.n1.a8"
+            },
+            {
+              "issue": "9",
+              "key": "e_1_2_7_15_1",
+              "first-page": "1062",
+              "article-title": "Multiscale modeling and computation",
+              "volume": "50",
+              "author": "E W.",
+              "year": "2003",
+              "journal-title": "Not. Am. Math. Soc."
+            },
+            {
+              "key": "e_1_2_7_16_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/WR022i09Sp0135S"
+            },
+            {
+              "key": "e_1_2_7_17_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1997.5682"
+            },
+            {
+              "key": "e_1_2_7_18_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-99-01077-7"
+            },
+            {
+              "key": "e_1_2_7_19_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0021-9991(03)00075-5"
+            },
+            {
+              "key": "e_1_2_7_20_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/WR026i006p01197"
+            },
+            {
+              "key": "e_1_2_7_21_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/WR018i005p01379"
+            },
+            {
+              "key": "e_1_2_7_22_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF00626662"
+            },
+            {
+              "key": "e_1_2_7_23_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1022318926559"
+            },
+            {
+              "key": "e_1_2_7_24_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/2003WR002914"
+            }
+          ],
+          "container-title": [
+            "Water Resources Research"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2F2004WR003934",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2F2004WR003934",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2004WR003934",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                10,
+                12
+              ]
+            ],
+            "date-time": "2023-10-12T12:25:35Z",
+            "timestamp": 1697113535000
+          },
+          "score": 43.55129,
+          "resource": {
+            "primary": {
+              "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2004WR003934"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2005,
+                10
+              ]
+            ]
+          },
+          "references-count": 23,
+          "journal-issue": {
+            "issue": "10",
+            "published-print": {
+              "date-parts": [
+                [
+                  2005,
+                  10
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1029/2004WR003934"
+          ],
+          "URL": "https://doi.org/10.1029/2004wr003934",
+          "archive": [
+            "Portico"
+          ],
+          "ISSN": [
+            "0043-1397",
+            "1944-7973"
+          ],
+          "issn-type": [
+            {
+              "value": "0043-1397",
+              "type": "print"
+            },
+            {
+              "value": "1944-7973",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2005,
+                10
+              ]
+            ]
+          },
+          "article-number": "2004WR003934"
+        }
+      ],
+      "items-per-page": 5,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

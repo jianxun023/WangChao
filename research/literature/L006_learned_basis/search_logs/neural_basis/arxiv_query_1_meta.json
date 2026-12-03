@@ -1,0 +1,6 @@
+{
+  "query": "ti:\"neural\" AND ti:\"finite element\"",
+  "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22neural%22+AND+ti%3A%22finite+element%22&start=0&max_results=12&sortBy=relevance",
+  "utc": "2026-12-03T06:30:52.750818+00:00",
+  "status": 200
+}

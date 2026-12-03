@@ -1,0 +1,159 @@
+{
+  "query": "all:Maxwell AND (ti:multiscale OR ti:homogenization OR ti:localized) AND (all:eigenvalue OR all:finite)",
+  "url": "https://export.arxiv.org/api/query?search_query=all%3AMaxwell+AND+%28ti%3Amultiscale+OR+ti%3Ahomogenization+OR+ti%3Alocalized%29+AND+%28all%3Aeigenvalue+OR+all%3Afinite%29&max_results=12&sortBy=relevance",
+  "status": 200,
+  "items": [
+    {
+      "id": "http://arxiv.org/abs/2401.01049v2",
+      "title": "Homogenization and nonselfadjoint spectral optimization for dissipative Maxwell eigenproblems",
+      "authors": [
+        "Matthias Eller",
+        "Illya M. Karabash"
+      ],
+      "published": "2024-01-02T06:09:30Z",
+      "doi": "10.1007/s00526-024-02908-0",
+      "summary": "The homogenization of eigenvalues of non-Hermitian Maxwell operators is studied by the H-convergence method. It is assumed that the Maxwell systems are equipped with suitable m-dissipative boundary conditions, namely, with Leontovich or generalized impedance boundary conditions of the form $n \\times E = Z [(n \\times H )\\times n ] $. We show that, for a wide class of impedance operators $Z$, the nonzero spectrum of the corresponding Maxwell operator is discrete. To this end, a new continuous embedding theorem for domains of Maxwell operators is obtained. We prove the convergence of eigenvalues to an eigenvalue of a homogenized Maxwell operator under the assumption of the H-convergence of the material tensor-fields. This result is used then to prove the existence of optimizers for eigenvalue optimization problems and the existence of an eigenvalue-free region around zero. As applications, connections with the quantum optics problem of the design of high-Q resonators are discussed, and a new way of the quantification of the unique (and nonunique) continuation property is suggested."
+    },
+    {
+      "id": "http://arxiv.org/abs/physics/0209102v1",
+      "title": "Superluminal Localized Solutions to Maxwell Equations propagating along a waveguide: The finite-energy case",
+      "authors": [
+        "M. Zamboni-Rached",
+        "Flavio Fontana",
+        "Erasmo Recami"
+      ],
+      "published": "2002-09-29T19:46:11Z",
+      "doi": "10.1103/PhysRevE.67.036620",
+      "summary": "In a previous paper of ours [Phys. Rev. E64 (2001) 066603, e-print physics/0001039] we have shown localized (non-evanescent) solutions to Maxwell equations to exist, which propagate without distortion with Superluminal speed along normal-sized waveguides, and consist in trains of \"X-shaped\" beams. Those solutions possessed therefore infinite energy. In this note we show how to obtain, by contrast, finite-energy solutions, with the same localization and Superluminality properties. [PACS nos.: 41.20.Jb; 03.50.De; 03.30.+p; 84.40.Az; 42.82.Et. Keywords: Wave-guides; Localized solutions to Maxwell equations; Superluminal waves; Bessel beams; Limited-dispersion beams; Finite-energy waves; Electromagnetic wavelets; X-shaped waves; Evanescent waves; Electromagnetism; Microwaves; Optics; Special relativity; Localized acoustic waves; Seismic waves; Mechanical waves; Elastic waves; Guided gravitational waves.]"
+    },
+    {
+      "id": "http://arxiv.org/abs/1708.01966v1",
+      "title": "High dimensional finite elements for multiscale Maxwell wave equations",
+      "authors": [
+        "Van Tiep Chu",
+        "Viet Ha Hoang"
+      ],
+      "published": "2017-08-07T02:25:42Z",
+      "doi": null,
+      "summary": "We develop an essentially optimal numerical method for solving multiscale Maxwell wave equations in a domain $D\\subset{\\mathbb R}^d$. The problems depend on $n+1$ scales: one macroscopic scale and $n$ microscopic scales. Solving the macroscopic multiscale homogenized problem, we obtain the desired macroscopic and microscopic information. This problem depends on $n+1$ variables in ${\\mathbb R}^d$, one for each scale that the original multiscale equation depends on, and is thus posed in a high dimensional tensorized domain. The straightforward full tensor product finite element (FE) method is exceedingly expensive. We develop the sparse tensor product FEs that solve this multiscale homogenized problem with essentially optimal number of degrees of freedom, that is essentially equal to that required for solving a macroscopic problem in a domain in ${\\mathbb R}^d$ only, for obtaining a required level of accuracy. Numerical correctors are constructed from the FE solution. For two scale problems, we derive a rate of convergence for the numerical corrector in terms of the microscopic scale and the FE mesh width. Numerical examples confirm our analysis."
+    },
+    {
+      "id": "http://arxiv.org/abs/1605.01496v1",
+      "title": "Controlling the Numerical Cerenkov Instability in PIC simulations using a customized finite difference Maxwell solver and a local FFT based current correction",
+      "authors": [
+        "Fei Li",
+        "Peicheng Yu",
+        "Xinlu Xu",
+        "Frederico Fiuza",
+        "Viktor K. Decyk",
+        "Thamine Dalichaouch",
+        "Asher Davidson",
+        "Adam Tableman",
+        "Weiming An",
+        "Frank S. Tsung",
+        "Ricardo A. Fonseca",
+        "Wei Lu",
+        "Warren B. Mori"
+      ],
+      "published": "2016-05-05T05:32:48Z",
+      "doi": "10.1016/j.cpc.2017.01.001",
+      "summary": "In this paper we present a customized finite-difference-time-domain (FDTD) Maxwell solver for the particle-in-cell (PIC) algorithm. The solver is customized to effectively eliminate the numerical Cerenkov instability (NCI) which arises when a plasma (neutral or non-neutral) relativistically drifts on a grid when using the PIC algorithm. We control the EM dispersion curve in the direction of the plasma drift of a FDTD Maxwell solver by using a customized higher order finite difference operator for the spatial derivative along the direction of the drift ($\\hat 1$ direction). We show that this eliminates the main NCI modes with moderate $\\vert k_1 \\vert$, while keeps additional main NCI modes well outside the range of physical interest with higher $\\vert k_1 \\vert$. These main NCI modes can be easily filtered out along with first spatial aliasing NCI modes which are also at the edge of the fundamental Brillouin zone. The customized solver has the possible advantage of improved parallel scalability because it can be easily partitioned along $\\hat 1$ which typically has many more cells than other directions for the problems of interest. We show that FFTs can be performed locally to current on each partition to filter out the main and first spatial aliasing NCI modes, and to correct the current so that it satisfies the continuity equation for the customized spatial derivative. This ensures that Gauss' Law is satisfied. We present simulation examples of one relativistically drifting plasmas, of two colliding relativistically drifting plasmas, and of nonlinear laser wakefield acceleration (LWFA) in a Lorentz boosted frame that show no evidence of the NCI can be observed when using this customized Maxwell solver together with its NCI elimination scheme."
+    },
+    {
+      "id": "http://arxiv.org/abs/physics/0408079v1",
+      "title": "The relations of the homogeneous Maxwell's equations to the theory of functions",
+      "authors": [
+        "Cornelius Lanczos"
+      ],
+      "published": "2004-08-17T21:44:16Z",
+      "doi": null,
+      "summary": "The thesis developed by Cornelius Lanczos in his doctoral dissertation is that electrodynamics is a pure field theory which is hyperanalytic over the algebra of biquaternions. In this theory Maxwell's homogeneous equations correspond to a generalization of the Cauchy-Riemann regularity conditions to four complex variables, and electrons to singularities in the Maxwell field. Since there are no material particles in Lanczos electrodynamics, the same action principle applies to both regular and singular Maxwell fields. Therefore, the usual action integral of classical electrodynamics is {not} an input in that theory, but rather a consequence which {derives} from the application of Hamilton's principle to a superposition of two or more homogeneous Maxwell fields. This leads to a fully consistent electrodynamics which, moreover, can be shown to be finite. As byproducts to this remarkable thesis Lanczos anticipated the Moisil-Fueter theory of quaternion-analytic functions by more than ten years; showed that Maxwell's equations are invariant in both spin-1 and spin-1/2 Lorentz transformations; that displacing a singularity into imaginary space adds an intrinsic magnetic-like field to its electric field; and that his theory does even include gravitation -- although not in the general relativistic form of Einstein to whom Lanczos dedicated his dissertation."
+    },
+    {
+      "id": "http://arxiv.org/abs/1512.02788v1",
+      "title": "Homogenization error for two scale Maxwell equations",
+      "authors": [
+        "Van Tiep Chu",
+        "Viet Ha Hoang"
+      ],
+      "published": "2015-12-09T08:49:22Z",
+      "doi": null,
+      "summary": "For two scale elliptic equations in a domain $D$, standard homogenization errors are deduced with the assumption that the solution $u_0$ of the homogenized equation belongs to $H^2(D)$. For two scale Maxwell equations, the corresponding required regularity is $u_0\\in H^1({\\rm curl}, D)$. These regularity conditions normally do not hold in general polygonal domains, which are of interests for finite element discretization. The paper establishes homogenization errors when $u_0$ belongs to a weaker regularity space $H^{1+s}(D)$ for elliptic problems and $H^s({\\rm curl},D)$ for Maxwell problems where $0<s<1$. Though we only present the results for two scale Maxwell equations when $u_0\\in H^s({\\rm curl},D)$ with $0<s<1$, the procedure works verbatim for elliptic equations when $u_0$ belongs to $H^{1+s}(D)$ with $0<s<1$."
+    },
+    {
+      "id": "http://arxiv.org/abs/1705.07407v1",
+      "title": "Homogenization of multiscale Maxwell wave equations",
+      "authors": [
+        "Van Tiep Chu",
+        "Viet Ha Hoang"
+      ],
+      "published": "2017-05-21T07:03:48Z",
+      "doi": null,
+      "summary": "We study homogenization of multiscale Maxwell wave equation that depends on $n$ separable microscopic scales in a domain $D\\subset{\\mathbb R}^d$ on a finite time interval $(0,T)$. Due to the non-compactness of the embedding of $H_0(\\curl,D)$ in $L^2(D)^d$, homogenization of Maxwell wave equation can be significantly more complicated than that of scalar wave equations in the $H^1(D)$ setting, and requires analysis uniquely for Maxwell wave equations. We employ multiscale convergence. The homogenized Maxwell wave equation and the initial condition are deduced from the multiscale homogenized equation. When the coefficient of the second order time derivative in the multiscale equation depends on the microscopic scales, the derivation is significantly more complicated, comparing to scalar wave equations, due to the corrector terms for the solution $\\ue$ of the multiscale equation in the $L^2(D)^d$ norm, which do not appear in the $H^1(D)$ setting. For two scale equations, we derive an explicit homogenization error estimate for the case where the solution $u_0$ of the homogenized equation belongs to $L^\\infty((0,T);H^1(\\curl,D))$. When $u_0$ only belongs to a weaker regularity space $L^\\infty((0,T);H^s(\\curl,D))$ for $0<s<1$, we contribute an approach to deduce a new homogenization error in this case, which depends on $s$. For general multiscale problems, a corrector is derived albeit without an explicit homogenization error estimate. These correctors and homogenization errors play an essential role in deriving numerical correctors for approximating the solutions to the multiscale problems numerically, as considered in our forthcoming publication."
+    },
+    {
+      "id": "http://arxiv.org/abs/1805.00684v2",
+      "title": "Local wellposedness of nonlinear Maxwell equations with perfectly conducting boundary conditions",
+      "authors": [
+        "Martin Spitz"
+      ],
+      "published": "2018-05-02T09:01:29Z",
+      "doi": null,
+      "summary": "In this article we develop the local wellposedness theory for quasilinear Maxwell equations in $H^m$ for all $m \\geq 3$ on domains with perfectly conducting boundary conditions. The macroscopic Maxwell equations with instantaneous material laws for the polarization and the magnetization lead to a quasilinear first order hyperbolic system whose wellposedness in $H^3$ is not covered by the available results in this case. We prove the existence and uniqueness of local solutions in $H^m$ with $m \\geq 3$ of the corresponding initial boundary value problem if the material laws and the data are accordingly regular and compatible. We further characterize finite time blowup in terms of the Lipschitz norm and we show that the solutions depend continuously on their data. Finally, we establish the finite propagation speed of the solutions."
+    },
+    {
+      "id": "http://arxiv.org/abs/1502.01376v1",
+      "title": "Mitigation of numerical Cerenkov radiation and instability using a hybrid finite difference-FFT Maxwell solver and a local charge conserving current deposit",
+      "authors": [
+        "Peicheng Yu",
+        "Xinlu Xu",
+        "Adam Tableman",
+        "Viktor K. Decyk",
+        "Frank S. Tsung",
+        "Frederico Fiuza",
+        "Asher Davidson",
+        "Jorge Vieira",
+        "Ricardo A. Fonseca",
+        "Wei Lu",
+        "Luis O. Silva",
+        "Warren B. Mori"
+      ],
+      "published": "2015-02-04T22:09:34Z",
+      "doi": "10.1016/j.cpc.2015.08.026",
+      "summary": "A hybrid Maxwell solver for fully relativistic and electromagnetic (EM) particle-in-cell (PIC) codes is described. In this solver, the EM fields are solved in $k$ space by performing an FFT in one direction, while using finite difference operators in the other direction(s). This solver eliminates the numerical Cerenkov radiation for particles moving in the preferred direction. Moreover, the numerical Cerenkov instability (NCI) induced by the relativistically drifting plasma and beam can be eliminated using this hybrid solver by applying strategies that are similar to those recently developed for pure FFT solvers. A current correction is applied for the charge conserving current deposit to correctly account for the EM calculation in hybrid Yee-FFT solver. A theoretical analysis of the dispersion properties in vacuum and in a drifting plasma for the hybrid solver is presented, and compared with PIC simulations with good agreement obtained. This hybrid solver is applied to both 2D and 3D Cartesian and quasi-3D (in which the fields and current are decomposed into azimuthal harmonics) geometries. Illustrative results for laser wakefield accelerator simulation in a Lorentz boosted frame using the hybrid solver in the 2D Cartesian geometry are presented, and compared against results from 2D UPIC-EMMA simulation which uses a pure spectral Maxwell solver, and from OSIRIS 2D lab frame simulation using the standard Yee solver. Very good agreement is obtained which demonstrates the feasibility of using the hybrid solver for high fidelity simulation of relativistically drifting plasma with no evidence of the numerical Cerenkov instability."
+    },
+    {
+      "id": "http://arxiv.org/abs/physics/9712051v2",
+      "title": "On Localized \"X-shaped\" Superluminal Solutions to Maxwell Equations",
+      "authors": [
+        "Erasmo Recami"
+      ],
+      "published": "1997-12-29T17:42:56Z",
+      "doi": "10.1016/S0378-4371(97)00686-9",
+      "summary": "In this paper we extend for the case of Maxwell equations the \"X-shaped\" solutions previously found in the case of scalar (e.g., acoustic) wave equations. Such solutions are localized in theory, i.e., diffraction-free and particle-like (wavelets), in that they maintain their shape as they propagate. In the electromagnetic case they are particularly interesting, since they are expected to be Superluminal. We address also the problem of their practical, approximate production by finite (dynamic) radiators. Finally, we discuss the appearance of the X-shaped solutions from the purely geometric point of view of the Special Relativity theory. [PACS nos.: 03.50.De; 1.20.Jb; 03.30.+p; 03.40.Kf; 14.80.-j. Keywords: X-shaped waves; localized solutions to Maxwell equations; Superluminal waves; Bessel beams; Limited-dispersion beams; electromagnetic wavelets; Special Relativity; Extended Relativity]."
+    },
+    {
+      "id": "http://arxiv.org/abs/2110.01348v1",
+      "title": "The Heterogeneous Multiscale Method for dispersive Maxwell systems",
+      "authors": [
+        "Philip Freese"
+      ],
+      "published": "2021-10-04T11:52:47Z",
+      "doi": "10.1137/21M1443960",
+      "summary": "In this work, we apply the finite element heterogeneous multiscale method to a class of dispersive first-order time-dependent Maxwell systems. For this purpose, we use an analytic homogenization result, which shows that the effective system contains additional dispersive effects. We provide a careful study of the (time-dependent) micro problems, including $\\mathrm{H}^2$ and micro errors estimates. Eventually, we prove a semi-discrete error estimate for the method."
+    },
+    {
+      "id": "http://arxiv.org/abs/2609.06965v2",
+      "title": "Null-Space-Free 6D Spectral Embedding with Local Rayleigh Quotient Recovery for 3D Quasiperiodic Maxwell's Eigenproblems",
+      "authors": [
+        "Teng-Chao Sun",
+        "Tiexiang Li",
+        "Wen-Wei Lin",
+        "Xing-Long Lyu"
+      ],
+      "published": "2026-09-07T03:01:24Z",
+      "doi": null,
+      "summary": "We develop a numerical framework for three-dimensional quasiperiodic Maxwell eigenvalue problems obtained through a six-dimensional periodic embedding. A projected Bloch--Fourier discretization yields a structured generalized eigenvalue problem with a large gradient-type kernel. Explicit orthonormal bases for the longitudinal and transverse subspaces remove this kernel exactly and reduce the original generalized eigenvalue problem to a null-space-free standard eigenvalue problem containing only the positive spectrum. An explicit inverse representation of the reduced operator avoids nested inner--outer linear solves and leads to an inverse Lanczos method whose main inner computation is a Hermitian positive definite conjugate-gradient solve with condition number bounded by that of the mass matrix; a residual estimate quantifies the effect of inner solves on the inverse Ritz pairs. To recover the computed modes in physical space, the six-dimensional Fourier eigenvectors are reconstructed on a three-dimensional Yee grid by a separated multi-center Taylor expansion, which avoids the dense Fourier-to-grid phase matrix and remains practical when direct dense reconstruction becomes prohibitively expensive. Local weighted Rayleigh quotients provide an independent physical-space validation, and their mass-weighted expectation is proved to equal the cropped Yee Rayleigh quotient under a partition-of-unity condition. Numerical experiments confirm the accuracy and computational effectiveness of the proposed framework and its physical-space recovery of three-dimensional quasiperiodic Maxwell modes."
+    }
+  ]
+}

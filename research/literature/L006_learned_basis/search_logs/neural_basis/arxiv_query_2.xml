@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/7uCuiojf/ivZmtEnDNOQjEzq6nU</id>
+  <title>arXiv Query: search_query=all:"learned basis" AND all:eigenvalue&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T06:30:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22learned+basis%22+AND+all:eigenvalue&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2512.01103v1</id>
+    <title>Learning Eigenstructures of Unstructured Data Manifolds</title>
+    <updated>2025-11-30T22:06:49Z</updated>
+    <link href="https://arxiv.org/abs/2512.01103v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.01103v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a novel framework that directly learns a spectral basis for shape and manifold analysis from unstructured data, eliminating the need for traditional operator selection, discretization, and eigensolvers. Grounded in optimal-approximation theory, we train a network to decompose an implicit approximation operator by minimizing the reconstruction error in the learned basis over a chosen distribution of probe functions. For suitable distributions, they can be seen as an approximation of the Laplacian operator and its eigendecomposition, which are fundamental in geometry processing. Furthermore, our method recovers in a unified manner not only the spectral basis, but also the implicit metric's sampling density and the eigenvalues of the underlying operator. Notably, our unsupervised method makes no assumption on the data manifold, such as meshing or manifold dimensionality, allowing it to scale to arbitrary datasets of any dimension. On point clouds lying on surfaces in 3D and high-dimensional image manifolds, our approach yields meaningful spectral bases, that can resemble those of the Laplacian, without explicit construction of an operator. By replacing the traditional operator selection, construction, and eigendecomposition with a learning-based approach, our framework offers a principled, data-driven alternative to conventional pipelines. This opens new possibilities in geometry processing for unstructured data, particularly in high-dimensional spaces.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-30T22:06:49Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Roy Velich</name>
+    </author>
+    <author>
+      <name>Arkadi Piven</name>
+    </author>
+    <author>
+      <name>David Bensaïd</name>
+    </author>
+    <author>
+      <name>Daniel Cremers</name>
+    </author>
+    <author>
+      <name>Thomas Dagès</name>
+    </author>
+    <author>
+      <name>Ron Kimmel</name>
+    </author>
+  </entry>
+</feed>

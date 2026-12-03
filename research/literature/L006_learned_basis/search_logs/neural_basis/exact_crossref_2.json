@@ -1,0 +1,1691 @@
+{
+  "meta": {
+    "query": "Enriching continuous Lagrange finite element approximation spaces using neural networks",
+    "url": "https://api.crossref.org/works?query.title=Enriching+continuous+Lagrange+finite+element+approximation+spaces+using+neural+networks&rows=3",
+    "utc": "2026-12-03T06:31:43.084656+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 7599697,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                6
+              ]
+            ],
+            "date-time": "2026-04-06T08:45:14Z",
+            "timestamp": 1775465114787,
+            "version": "3.50.1"
+          },
+          "reference-count": 75,
+          "publisher": "EDP Sciences",
+          "issue": "2",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2026,
+                    4,
+                    6
+                  ]
+                ],
+                "date-time": "2026-04-06T00:00:00Z",
+                "timestamp": 1775433600000
+              },
+              "content-version": "vor",
+              "delay-in-days": 36,
+              "URL": "https://creativecommons.org/licenses/by/4.0"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100001665",
+              "name": "Agence Nationale de la Recherche",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "ANR-22- CE46-0003-01"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "ANR-22- CE46-0003-01"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001665",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100010663",
+              "name": "H2020 European Research Council",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "Project Incorwave -- grant 101116288"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "Project Incorwave -- grant 101116288"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/100010663",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001665",
+              "name": "Agence Nationale de la Recherche",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "ANR-22-EXNU-0002"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "ANR-22-EXNU-0002"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001665",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "ESAIM: M2AN"
+          ],
+          "accepted": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                15
+              ]
+            ]
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2026,
+                3
+              ]
+            ]
+          },
+          "abstract": "<jats:p>In this work, we present a study combining two approaches in the context of solving PDEs: the continuous finite element method (FEM) and more recent techniques based on neural networks. In recent years, physics-informed neural networks (PINNs) have become particularly interesting for rapidly solving PDEs, especially in high dimensions. However, their lack of accuracy can be a significant drawback in this context, hence the interest in combining them with FEM, for which error estimates are already known. The complete pipeline proposed here consists in modifying the classical FEM approximation spaces by taking information from a prior, chosen as the prediction of a neural network. On the one hand, this combination improves and certifies the prediction of neural networks, to obtain a fast and accurate solution. On the other hand, error estimates are proven, showing that such strategies outperform classical ones by a factor that depends only on the quality of the prior. We validate our approach with numerical results performed on parametric problems with 1D, 2D and 3D geometries. These experiments demonstrate that to achieve a given accuracy, a coarser mesh can be used with our enriched FEM compared to the standard FEM, leading to reduced computational time, particularly for parametric problems.</jats:p>",
+          "DOI": "10.1051/m2an/2026007",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                19
+              ]
+            ],
+            "date-time": "2026-01-19T19:45:30Z",
+            "timestamp": 1768851930000
+          },
+          "page": "541-603",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Enriching continuous lagrange finite element approximation spaces using neural networks"
+          ],
+          "prefix": "10.1051",
+          "volume": "60",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0003-2788-1517",
+              "authenticated-orcid": false,
+              "given": "Hélène",
+              "family": "Barucq",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Project-Team Makutu, Inria, University of Pau and Pays de l’Adour, TotalEnergies, CNRS UMR 5142",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0002-2059-2811",
+              "authenticated-orcid": false,
+              "given": "Michel",
+              "family": "Duprez",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Université de Strasbourg, CNRS, Inria, ICube",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0003-4958-7511",
+              "authenticated-orcid": false,
+              "given": "Florian",
+              "family": "Faucher",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Project-Team Makutu, Inria, University of Pau and Pays de l’Adour, TotalEnergies, CNRS UMR 5142",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0001-6180-9485",
+              "authenticated-orcid": false,
+              "given": "Emmanuel",
+              "family": "Franck",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Université de Strasbourg, CNRS, Inria, IRMA",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0009-0005-2924-6332",
+              "authenticated-orcid": false,
+              "given": "Frédérique",
+              "family": "Lecourtier",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Université de Strasbourg, CNRS, Inria, ICube",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Vanessa",
+              "family": "Lleras",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "IMAG, University of Montpellier, CNRS UMR 5149",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0002-3859-8517",
+              "authenticated-orcid": false,
+              "given": "Victor",
+              "family": "Michel-Dansac",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Université de Strasbourg, CNRS, Inria, IRMA",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Nicolas",
+              "family": "Victorion",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Project-Team Makutu, Inria, University of Pau and Pays de l’Adour, TotalEnergies, CNRS UMR 5142",
+                  "place": [
+                    "France"
+                  ]
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "250",
+          "published-online": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                6
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "R1",
+              "doi-asserted-by": "crossref",
+              "first-page": "108434",
+              "DOI": "10.1016/j.cnsns.2024.108434",
+              "volume": "140",
+              "author": "Aghili",
+              "year": "2025",
+              "journal-title": "Commun. Nonlinear Sci."
+            },
+            {
+              "key": "R2",
+              "doi-asserted-by": "crossref",
+              "first-page": "291",
+              "DOI": "10.1016/S0045-7825(96)01108-5",
+              "volume": "140",
+              "author": "Almeida",
+              "year": "1997",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R3",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1145/2566630",
+              "volume": "40",
+              "author": "Alnæs",
+              "year": "2014",
+              "journal-title": "ACM Trans. Math. Softw."
+            },
+            {
+              "key": "R4",
+              "unstructured": "Alnæs M., Blechta J., Hake J., Johansson A., Kehlet B., Logg A., Richardson C., Ring J., Rognes M.E. and Wells G.N., The FEniCS Project Version 1.5. Arch. Numer. Softw. 3 (2015)."
+            },
+            {
+              "key": "R5",
+              "doi-asserted-by": "crossref",
+              "first-page": "727",
+              "DOI": "10.1002/(SICI)1097-0207(19970228)40:4<727::AID-NME86>3.0.CO;2-N",
+              "volume": "40",
+              "author": "Babuška",
+              "year": "1997",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "R6",
+              "doi-asserted-by": "crossref",
+              "first-page": "67",
+              "DOI": "10.1142/S0219876204000083",
+              "volume": "1",
+              "author": "Babuška",
+              "year": "2004",
+              "journal-title": "Int. J. Comput. Methods"
+            },
+            {
+              "key": "R7",
+              "doi-asserted-by": "crossref",
+              "first-page": "116505",
+              "DOI": "10.1016/j.cma.2023.116505",
+              "volume": "418",
+              "author": "Badia",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R8",
+              "unstructured": "Baratta I.A., Dean J.P., Dokken J.S., Habera M., Hale J., Richardson C.N., Rognes M.E., Scroggs M.W., Sime N. and Wells G.N., DOLFINx: The next generation FEniCS problem solving environment (2023)."
+            },
+            {
+              "key": "R9",
+              "doi-asserted-by": "crossref",
+              "first-page": "1031",
+              "DOI": "10.1142/S0218202506001455",
+              "volume": "16",
+              "author": "Bazilevs",
+              "year": "2006",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            },
+            {
+              "key": "R10",
+              "doi-asserted-by": "crossref",
+              "first-page": "043001",
+              "DOI": "10.1088/0965-0393/17/4/043001",
+              "volume": "17",
+              "author": "Belytschko",
+              "year": "2009",
+              "journal-title": "Modell. Simul. Mater. Sci. Eng."
+            },
+            {
+              "key": "R11",
+              "doi-asserted-by": "crossref",
+              "first-page": "539",
+              "DOI": "10.1146/annurev.fl.25.010193.002543",
+              "volume": "25",
+              "author": "Berkooz",
+              "year": "1993",
+              "journal-title": "Annu. Rev. Fluid Mech."
+            },
+            {
+              "key": "R12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Brenner S.C. and Scott L.R., The Mathematical Theory of Finite Element Methods. Springer New York (2008).",
+              "DOI": "10.1007/978-0-387-75934-0"
+            },
+            {
+              "key": "R13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Brunet J.-N., Mendizabal A., Petit A., Golse N., Vibert É. and Cotin S., Physics-based deep neural network for augmented reality during liver surgery, in Medical Image Computing and Computer Assisted Intervention MICCAI 2019. Springer International Publishing (2019) 137–145.",
+              "DOI": "10.1007/978-3-030-32254-0_16"
+            },
+            {
+              "key": "R14",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1017/S0962492900002804",
+              "volume": "7",
+              "author": "Caflisch",
+              "year": "1998",
+              "journal-title": "Acta Numer."
+            },
+            {
+              "key": "R15",
+              "doi-asserted-by": "crossref",
+              "first-page": "971",
+              "DOI": "10.1002/nme.5240",
+              "volume": "108",
+              "author": "Canales",
+              "year": "2016",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "R16",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ciarlet P.G., The Finite Element Method for Elliptic Problems. Society for Industrial and Applied Mathematics (2002).",
+              "DOI": "10.1137/1.9780898719208"
+            },
+            {
+              "key": "R17",
+              "doi-asserted-by": "crossref",
+              "first-page": "1887",
+              "DOI": "10.1090/S0025-5718-08-02123-6",
+              "volume": "77",
+              "author": "Cockburn",
+              "year": "2008",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "R18",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cotin S., Duprez M., Lleras V., Lozinski A. and Vuillemot K., φ-FEM: an efficient simulation tool using simple meshes for problems in structure mechanics and heat transfer, in Partition of Unity Methods. Wiley Online Library (2023) 191–216.",
+              "DOI": "10.1002/9781118535875.ch7"
+            },
+            {
+              "key": "R19",
+              "doi-asserted-by": "crossref",
+              "first-page": "88",
+              "DOI": "10.1007/s10915-022-01939-z",
+              "volume": "92",
+              "author": "Cuomo",
+              "year": "2022",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "R20",
+              "doi-asserted-by": "crossref",
+              "first-page": "811",
+              "DOI": "10.1137/22M1522504",
+              "volume": "62",
+              "author": "De Ryck",
+              "year": "2024",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R21",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Demkowicz L.F., Mathematical Theory of Finite Elements. Society for Industrial and Applied Mathematics (2023).",
+              "DOI": "10.1137/1.9781611977738"
+            },
+            {
+              "key": "R22",
+              "doi-asserted-by": "crossref",
+              "first-page": "117116",
+              "DOI": "10.1016/j.cma.2024.117116",
+              "volume": "429",
+              "author": "Dolean",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R23",
+              "doi-asserted-by": "crossref",
+              "first-page": "1008",
+              "DOI": "10.1137/19M1248947",
+              "volume": "58",
+              "author": "Duprez",
+              "year": "2020",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R24",
+              "doi-asserted-by": "crossref",
+              "first-page": "281",
+              "DOI": "10.1002/num.22878",
+              "volume": "39",
+              "author": "Duprez",
+              "year": "2022",
+              "journal-title": "Numer. Methods Part. Differ. Equ."
+            },
+            {
+              "key": "R25",
+              "doi-asserted-by": "crossref",
+              "first-page": "1111",
+              "DOI": "10.1051/m2an/2023010",
+              "volume": "57",
+              "author": "Duprez",
+              "year": "2023",
+              "journal-title": "ESAIM: Math. Modell. Numer. Anal."
+            },
+            {
+              "key": "R26",
+              "doi-asserted-by": "crossref",
+              "first-page": "1699",
+              "DOI": "10.5802/crmath.497",
+              "volume": "361",
+              "author": "Duprez",
+              "year": "2023",
+              "journal-title": "C. R. Math."
+            },
+            {
+              "key": "R27",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1007/s40304-018-0127-z",
+              "volume": "6",
+              "author": "E",
+              "year": "2018",
+              "journal-title": "Commun. Math. Stat."
+            },
+            {
+              "key": "R28",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ern A. and Guermond J.-L., Theory and Practice of Finite Elements. Springer New York (2004).",
+              "DOI": "10.1007/978-1-4757-4355-5"
+            },
+            {
+              "key": "R29",
+              "doi-asserted-by": "crossref",
+              "first-page": "7",
+              "DOI": "10.1007/s10915-024-02609-y",
+              "volume": "101",
+              "author": "Ern",
+              "year": "2024",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "R30",
+              "unstructured": "Evans L.C., Partial Differential Equations. Number 19 in Graduate Studies in Mathematics, 2nd edn. American Mathematical Society, Providence, Rhode Island (2022)."
+            },
+            {
+              "key": "R31",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Feng X., Shangguan H., Tang T., Wan X. and Zhou T., A hybrid FEM-PINN method for time-dependent partial differential equations. Preprint arXiv: 2409.02810 [math] (2024).",
+              "DOI": "10.2139/ssrn.4957854"
+            },
+            {
+              "key": "R32",
+              "doi-asserted-by": "crossref",
+              "first-page": "111625",
+              "DOI": "10.1016/j.jcp.2022.111625",
+              "volume": "471",
+              "author": "Frambati",
+              "year": "2022",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "R33",
+              "doi-asserted-by": "crossref",
+              "first-page": "113144",
+              "DOI": "10.1016/j.jcp.2024.113144",
+              "volume": "512",
+              "author": "Franck",
+              "year": "2024",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "R34",
+              "doi-asserted-by": "crossref",
+              "first-page": "253",
+              "DOI": "10.1002/nme.2914",
+              "volume": "84",
+              "author": "Fries",
+              "year": "2010",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "R35",
+              "doi-asserted-by": "crossref",
+              "first-page": "143",
+              "DOI": "10.1093/imamat/hxae011",
+              "volume": "89",
+              "author": "Grossmann",
+              "year": "2024",
+              "journal-title": "IMA J. Appl. Math."
+            },
+            {
+              "key": "R36",
+              "doi-asserted-by": "crossref",
+              "first-page": "247",
+              "DOI": "10.1090/S0025-5718-2012-02627-5",
+              "volume": "82",
+              "author": "Hiptmair",
+              "year": "2012",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "R37",
+              "doi-asserted-by": "crossref",
+              "first-page": "4135",
+              "DOI": "10.1016/j.cma.2004.10.008",
+              "volume": "194",
+              "author": "Hughes",
+              "year": "2005",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R38",
+              "doi-asserted-by": "crossref",
+              "first-page": "2671",
+              "DOI": "10.1016/j.camwa.2017.08.016",
+              "volume": "74",
+              "author": "Hungria",
+              "year": "2017",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "R39",
+              "doi-asserted-by": "crossref",
+              "first-page": "1211",
+              "DOI": "10.1090/mcom/3786",
+              "volume": "92",
+              "author": "Imbert-Gérard",
+              "year": "2022",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "R40",
+              "doi-asserted-by": "crossref",
+              "first-page": "113028",
+              "DOI": "10.1016/j.cma.2020.113028",
+              "volume": "365",
+              "author": "Jagtap",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R41",
+              "doi-asserted-by": "crossref",
+              "first-page": "47",
+              "DOI": "10.1007/s00791-018-0290-5",
+              "volume": "19",
+              "author": "John",
+              "year": "2018",
+              "journal-title": "Comput. Vis. Sci."
+            },
+            {
+              "key": "R42",
+              "first-page": "217",
+              "volume": "109",
+              "author": "Johnson",
+              "year": "2002",
+              "journal-title": "Am. Math. Monthly"
+            },
+            {
+              "key": "R43",
+              "doi-asserted-by": "crossref",
+              "first-page": "113547",
+              "DOI": "10.1016/j.cma.2020.113547",
+              "volume": "374",
+              "author": "Kharazmi",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R44",
+              "unstructured": "Kingma D. and Ba J., Adam: a method for stochastic optimization, in International Conference on Learning Representations (ICLR), San Diego, CA, USA (2015)."
+            },
+            {
+              "key": "R45",
+              "doi-asserted-by": "crossref",
+              "first-page": "987",
+              "DOI": "10.1109/72.712178",
+              "volume": "9",
+              "author": "Lagaris",
+              "year": "1998",
+              "journal-title": "IEEE Trans. Neural Netw."
+            },
+            {
+              "key": "R46",
+              "doi-asserted-by": "crossref",
+              "first-page": "110",
+              "DOI": "10.1016/0021-9991(90)90007-N",
+              "volume": "91",
+              "author": "Lee",
+              "year": "1990",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "R47",
+              "unstructured": "Li Z., Kovachki N.B., Azizzadenesheli K., Liu B., Bhattacharya K., Stuart A. and Anandkumar A., Fourier neural operator for parametric partial differential equations, in International Conference on Learning Representations (2021)."
+            },
+            {
+              "key": "R48",
+              "doi-asserted-by": "crossref",
+              "first-page": "116692",
+              "DOI": "10.1016/j.cma.2023.116692",
+              "volume": "420",
+              "author": "Margenberg",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R49",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/0895-7177(94)90095-7",
+              "volume": "19",
+              "author": "Meade",
+              "year": "1994",
+              "journal-title": "Math. Comput. Model."
+            },
+            {
+              "key": "R50",
+              "doi-asserted-by": "crossref",
+              "first-page": "389",
+              "DOI": "10.1007/s00211-017-0910-x",
+              "volume": "138",
+              "author": "Moiola",
+              "year": "2017",
+              "journal-title": "Numer. Math."
+            },
+            {
+              "key": "R51",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Park J.J., Florence P., Straub J., Newcombe R. and Lovegrove S., DeepSDF: learning continuous signed distance functions for shape representation, in 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). EEE (2019) 165-174.",
+              "DOI": "10.1109/CVPR.2019.00025"
+            },
+            {
+              "key": "R52",
+              "unstructured": "Paszke A., Gross F., Massa F., Lerer A., Bradbury J., Chanan G., Tilleen T., Lin Z., Gimelshein N., Antiga L. and Desmaison A., PyTorch: An Imperative Style, High-Performance Deep Learning Library. Curran Associates Inc. Red Hook, NY, USA (2019) 8026-8037."
+            },
+            {
+              "key": "R53",
+              "doi-asserted-by": "crossref",
+              "first-page": "2925",
+              "DOI": "10.1016/j.cma.2007.02.008",
+              "volume": "196",
+              "author": "Patera",
+              "year": "2007",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R54",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Pham H., Faucher F. and Barucq H., Numerical investigation of stabilization in the Hybridizable Discontinuous Galerkin method for linear anisotropic elastic equation. Comput. Methods Appl. Mech. Eng. 428 (2024) 117080.",
+              "DOI": "10.1016/j.cma.2024.117080"
+            },
+            {
+              "key": "R55",
+              "doi-asserted-by": "crossref",
+              "first-page": "70",
+              "DOI": "10.1115/1.1448332",
+              "volume": "124",
+              "author": "Prud’homme",
+              "year": "2001",
+              "journal-title": "J. Fluids Eng."
+            },
+            {
+              "key": "R56",
+              "doi-asserted-by": "crossref",
+              "first-page": "686",
+              "DOI": "10.1016/j.jcp.2018.10.045",
+              "volume": "378",
+              "author": "Raissi",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "R57",
+              "doi-asserted-by": "crossref",
+              "first-page": "425",
+              "DOI": "10.1002/1097-0363(20001115)34:5<425::AID-FLD67>3.0.CO;2-W",
+              "volume": "34",
+              "author": "Ravindran",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "key": "R58",
+              "unstructured": "Reddy J.N., Introduction to the Finite Element Method, 4th edition. McGraw-Hill Education, New York, NY (2019)."
+            },
+            {
+              "key": "R59",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Scroggs M.W., Baratta I.A., Richardson C.N. and Wells G.N., Basix: a runtime finite element basis evaluation library. J. Open Source Softw. 7 (2022) 3982.",
+              "DOI": "10.21105/joss.03982"
+            },
+            {
+              "key": "R60",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1145/3524456",
+              "volume": "48",
+              "author": "Scroggs",
+              "year": "2022",
+              "journal-title": "ACM Trans. Math. Softw."
+            },
+            {
+              "key": "R61",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Sikora M., Krukowski P., Paszyńska A. and Paszyński M., Comparison of physics informed neural networks and finite element method solvers for advection-dominated diffusion problems. J. Comput. Sci. 81 (2024) 102340.",
+              "DOI": "10.1016/j.jocs.2024.102340"
+            },
+            {
+              "key": "R62",
+              "unstructured": "Sitzmann V., Martel J., Bergman A., Lindell D. and Wetzstein G., Implicit neural representations with periodic activation functions, in Advances in Neural Information Processing Systems, edited by Larochelle H., Ranzato M., Hadsell R., Balcan M. F. and Lin H.. Vol. 33. Curran Associates, Inc. (2020) 7462-7473."
+            },
+            {
+              "key": "R63",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Škardová K., Daby-Seesaram A. and Genet M., Finite element neural network interpolation: Part I interpretable and adaptive discretization for solving PDEs. Comput. Mech. (2025) 1-21.",
+              "DOI": "10.1007/s00466-025-02677-3"
+            },
+            {
+              "key": "R64",
+              "unstructured": "Son H., Jang J.W., Han W.J. and Hwang H.J., Sobolev training for physics informed neural networks. Preprint arXiv: 2101.08932 (2021)."
+            },
+            {
+              "key": "R65",
+              "doi-asserted-by": "crossref",
+              "first-page": "4081",
+              "DOI": "10.1016/S0045-7825(01)00188-8",
+              "volume": "190",
+              "author": "Strouboulis",
+              "year": "2001",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R66",
+              "unstructured": "Sun W. and Yuan Y.-X., Quasi-Newton methods, in Numerical Optimization. Springer, New York, NY (2006) 7462-7473."
+            },
+            {
+              "key": "R67",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Sukumar N. and Arivastava A., Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks. Comput. Methods Appl. Mech. Eng. 389 (2022) 114333.",
+              "DOI": "10.1016/j.cma.2021.114333"
+            },
+            {
+              "key": "R68",
+              "doi-asserted-by": "crossref",
+              "first-page": "1549",
+              "DOI": "10.1002/1097-0207(20000820)48:11<1549::AID-NME955>3.0.CO;2-A",
+              "volume": "48",
+              "author": "Sukumar",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "R69",
+              "unstructured": "Tancik M., Srinivasan P., Mildenhall B., Fridovich-Keil S., Raghavan N., Singhal U., Ramamoorthi R., Barron J. and Ng R., Fourier features let networks learn high frequency functions in low dimensional domains, in Advances in Neural Information Processing Systems. Vol. 33. Curran Associates, Inc. (2020) 7537-7547."
+            },
+            {
+              "key": "R70",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Taylor J.M., Pardo D. and Muñoz-Matute J., Regularity-conforming neural networks (ReCoNNs) for solving partial differential equations. J. Comput. Phys. 532 (2025) 113954.",
+              "DOI": "10.1016/j.jcp.2025.113954"
+            },
+            {
+              "key": "R71",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Wahlbin L.B., Superconvergence in Galerkin Finite Element Methods. Springer Berlin Heidelberg (1995).",
+              "DOI": "10.1007/BFb0096835"
+            },
+            {
+              "key": "R72",
+              "doi-asserted-by": "crossref",
+              "first-page": "143",
+              "DOI": "10.1016/j.apnum.2025.03.009",
+              "volume": "214",
+              "author": "Wang",
+              "year": "2025",
+              "journal-title": "Appl. Numer. Math."
+            },
+            {
+              "key": "R73",
+              "doi-asserted-by": "crossref",
+              "first-page": "686",
+              "DOI": "10.2514/1.T7077",
+              "volume": "39",
+              "author": "Xiang",
+              "year": "2025",
+              "journal-title": "J. Thermophys. Heat Trans."
+            },
+            {
+              "key": "R74",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Xiong W., Long X., Bordas S.P.A. and Jiang C., The deep finite element method: a deep learning framework integrating the physics-informed neural networks with the finite element method. Comput. Methods Appl. Mech. Eng. 436 (2025) 117681.",
+              "DOI": "10.1016/j.cma.2024.117681"
+            },
+            {
+              "key": "R75",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Zhang W. and Al Kobaisi M., On the monotonicity and positivity of physics-informed neural networks for highly anisotropic diffusion equations. Energies 15 (2022) 6823.",
+              "DOI": "10.3390/en15186823"
+            }
+          ],
+          "container-title": [
+            "ESAIM: Mathematical Modelling and Numerical Analysis"
+          ],
+          "link": [
+            {
+              "URL": "https://www.esaim-m2an.org/10.1051/m2an/2026007/pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                6
+              ]
+            ],
+            "date-time": "2026-04-06T07:47:47Z",
+            "timestamp": 1775461667000
+          },
+          "score": 70.34431,
+          "resource": {
+            "primary": {
+              "URL": "https://www.esaim-m2an.org/10.1051/m2an/2026007"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2026,
+                3
+              ]
+            ]
+          },
+          "references-count": 75,
+          "journal-issue": {
+            "issue": "2"
+          },
+          "alternative-id": [
+            "m2an250043"
+          ],
+          "URL": "https://doi.org/10.1051/m2an/2026007",
+          "ISSN": [
+            "2822-7840",
+            "2804-7214"
+          ],
+          "issn-type": [
+            {
+              "value": "2822-7840",
+              "type": "print"
+            },
+            {
+              "value": "2804-7214",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2026,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                31
+              ]
+            ],
+            "date-time": "2026-01-31T09:12:41Z",
+            "timestamp": 1769850761155,
+            "version": "3.49.0"
+          },
+          "reference-count": 17,
+          "publisher": "Elsevier BV",
+          "issue": "1-2",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    1996,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "1996-10-01T00:00:00Z",
+                "timestamp": 844128000000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Advances in Engineering Software"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                1996,
+                10
+              ]
+            ]
+          },
+          "DOI": "10.1016/0965-9978(96)00011-7",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2002,
+                7,
+                25
+              ]
+            ],
+            "date-time": "2002-07-25T17:25:52Z",
+            "timestamp": 1027617952000
+          },
+          "page": "103-115",
+          "source": "Crossref",
+          "is-referenced-by-count": 24,
+          "title": [
+            "Finite element mesh partitioning using neural networks"
+          ],
+          "prefix": "10.1016",
+          "volume": "27",
+          "author": [
+            {
+              "given": "A.",
+              "family": "Bahreininejad",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "B.H.V.",
+              "family": "Topping",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "A.I.",
+              "family": "Khan",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB1",
+              "doi-asserted-by": "crossref",
+              "first-page": "141",
+              "DOI": "10.1007/BF00339943",
+              "article-title": "Neural computation of decisions in optimization problems",
+              "volume": "52",
+              "author": "Hopfield",
+              "year": "1985",
+              "journal-title": "Biol. Cybernetics"
+            },
+            {
+              "issue": "4598",
+              "key": "10.1016/0965-9978(96)00011-7_BIB2",
+              "doi-asserted-by": "crossref",
+              "first-page": "671",
+              "DOI": "10.1126/science.220.4598.671",
+              "article-title": "Optimization by simulated annealing",
+              "volume": "220",
+              "author": "Kirkpatrick",
+              "year": "1983",
+              "journal-title": "Science"
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB3",
+              "series-title": "Neural Networks and Combinatorial Optimization in Civil and Structural Engineering",
+              "first-page": "151",
+              "article-title": "Topological design of truss structures using simulated annealing",
+              "author": "Topping",
+              "year": "1993"
+            },
+            {
+              "issue": "2/3",
+              "key": "10.1016/0965-9978(96)00011-7_BIB4",
+              "doi-asserted-by": "crossref",
+              "first-page": "135",
+              "DOI": "10.1016/0956-0521(91)90014-V",
+              "article-title": "Partitioning of unstructured problems for parallel processing",
+              "volume": "2",
+              "author": "Simon",
+              "year": "1991",
+              "journal-title": "Comput. Syst. Engng."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/0965-9978(96)00011-7_BIB5",
+              "doi-asserted-by": "crossref",
+              "first-page": "579",
+              "DOI": "10.1016/0045-7949(88)90004-1",
+              "article-title": "A simple and efficient automatic FEM domain decomposer",
+              "volume": "28",
+              "author": "Farhat",
+              "year": "1988",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB6",
+              "doi-asserted-by": "crossref",
+              "first-page": "291",
+              "DOI": "10.1002/j.1538-7305.1970.tb01770.x",
+              "article-title": "An efficient heuristic procedure for partitioning graphs",
+              "volume": "49",
+              "author": "Kernighan",
+              "year": "1970",
+              "journal-title": "Bell Syst. Tech. J."
+            },
+            {
+              "issue": "4–6",
+              "key": "10.1016/0965-9978(96)00011-7_BIB7",
+              "doi-asserted-by": "crossref",
+              "first-page": "473",
+              "DOI": "10.1016/0956-0521(93)90015-O",
+              "article-title": "Subdomain generation for parallel finite element analysis",
+              "volume": "4",
+              "author": "Khan",
+              "year": "1993",
+              "journal-title": "Comput. Syst. Engng."
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB8",
+              "author": "Hertz",
+              "year": "1991"
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB9",
+              "first-page": "995",
+              "article-title": "A mean field learning algorithm for neural networks",
+              "volume": "1",
+              "author": "Peterson",
+              "year": "1987",
+              "journal-title": "Complex Syst."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/0965-9978(96)00011-7_BIB10",
+              "first-page": "59",
+              "article-title": "Neural networks and NP-complete optimization problems; a performance study on the graph bisection problem",
+              "volume": "2",
+              "author": "Peterson",
+              "year": "1988",
+              "journal-title": "Complex Syst."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/0965-9978(96)00011-7_BIB11",
+              "doi-asserted-by": "crossref",
+              "first-page": "75",
+              "DOI": "10.1016/0956-0521(91)90041-3",
+              "article-title": "Parallel adaptive mesh generation",
+              "volume": "2",
+              "author": "Khan",
+              "year": "1991",
+              "journal-title": "Comput. Syst. Engng."
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB12",
+              "author": "Topping",
+              "year": "1996"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/0965-9978(96)00011-7_BIB13",
+              "doi-asserted-by": "crossref",
+              "first-page": "192",
+              "DOI": "10.1109/72.80231",
+              "article-title": "Graph partitioning using annealing neural networks",
+              "volume": "1",
+              "author": "Van den Bout",
+              "year": "1990",
+              "journal-title": "IEEE Trans. Neural Networks"
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB14",
+              "series-title": "Parallel Distributed Processing: Explorations in the Microstructure of Cognition, Vol. 1: Foundations",
+              "article-title": "Learning internal representation by error propagation",
+              "author": "Rumelhart",
+              "year": "1986"
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB15",
+              "author": "Beale",
+              "year": "1990"
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB16",
+              "series-title": "Neural Networks and Combinatorial Optimization in Civil and Structural Engineering",
+              "first-page": "81",
+              "article-title": "Parallel training of neural networks for finite element mesh generation",
+              "author": "Khan",
+              "year": "1993"
+            },
+            {
+              "key": "10.1016/0965-9978(96)00011-7_BIB17",
+              "series-title": "Parallel and Vector Processing for Structural Mechanics",
+              "article-title": "Parallel dynamic relaxation and domain decomposition",
+              "author": "Topping",
+              "year": "1994"
+            }
+          ],
+          "container-title": [
+            "Advances in Engineering Software"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:0965997896000117?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:0965997896000117?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                4,
+                11
+              ]
+            ],
+            "date-time": "2023-04-11T00:25:52Z",
+            "timestamp": 1681172752000
+          },
+          "score": 31.818169,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/0965997896000117"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                1996,
+                10
+              ]
+            ]
+          },
+          "references-count": 17,
+          "journal-issue": {
+            "issue": "1-2",
+            "published-print": {
+              "date-parts": [
+                [
+                  1996,
+                  10
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "0965997896000117"
+          ],
+          "URL": "https://doi.org/10.1016/0965-9978(96)00011-7",
+          "ISSN": [
+            "0965-9978"
+          ],
+          "issn-type": [
+            {
+              "value": "0965-9978",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                1996,
+                10
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                17
+              ]
+            ],
+            "date-time": "2026-11-17T11:44:00Z",
+            "timestamp": 1794915840844,
+            "version": "4.9.1"
+          },
+          "reference-count": 29,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "3",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "SIAM J. Numer. Anal."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2000,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:p>The mortar finite element method allows the coupling of different discretization schemes and triangulations across subregion boundaries. In the original mortar approach the matching at the interface is realized by enforcing an orthogonality relation between the jump and a modified trace space which serves as a space of Lagrange multipliers. In this paper, this Lagrange multiplier space is replaced by a dual space without losing the optimality of the method. The advantage of this new approach is that the matching condition is much easier to realize. In particular, all the basis functions of the new method are supported in a few elements. The mortar map can be represented by a diagonal matrix; in the standard mortar method a linear system of equations must be solved. The problem is considered in a positive definite nonconforming variational as well as an equivalent saddle-point formulation.</jats:p>",
+          "DOI": "10.1137/s0036142999350929",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2003,
+                6,
+                11
+              ]
+            ],
+            "date-time": "2003-06-11T11:12:06Z",
+            "timestamp": 1055329926000
+          },
+          "page": "989-1012",
+          "source": "Crossref",
+          "is-referenced-by-count": 514,
+          "title": [
+            "A Mortar Finite Element Method Using Dual Spaces for the Lagrange Multiplier"
+          ],
+          "prefix": "10.1137",
+          "volume": "38",
+          "author": [
+            {
+              "given": "Barbara I.",
+              "family": "Wohlmuth",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2006,
+                7,
+                26
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "R1",
+              "first-page": "1",
+              "volume": "3",
+              "author": "Achdou Y.",
+              "year": "1995",
+              "journal-title": "East‐West J. Numer. Math."
+            },
+            {
+              "key": "R2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s002110050152"
+            },
+            {
+              "key": "R3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142997321005"
+            },
+            {
+              "key": "R4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s002110050468"
+            },
+            {
+              "key": "R5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/1997310202891"
+            },
+            {
+              "key": "R6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "C. Bernardi, Y. Maday, A. Patera, Domain decomposition by the mortar element method, NATO Adv. Sci. Inst. Ser. C Math. Phys. Sci., Vol. 384, Kluwer Acad. Publ., Dordrecht, 1993, 269–28694c:65151",
+              "DOI": "10.1007/978-94-011-1810-1_17"
+            },
+            {
+              "key": "R7",
+              "unstructured": "C. Bernardi, Y. Maday, A. Patera, A new nonconforming approach to domain decomposition: the mortar element method, Pitman Res. Notes Math. Ser., Vol. 299, Longman Sci. Tech., Harlow, 1994, 13–5195a:65201"
+            },
+            {
+              "key": "R8",
+              "first-page": "373",
+              "volume": "320",
+              "author": "Bernardi Christine",
+              "year": "1995",
+              "journal-title": "C. R. Acad. Sci. Paris Sér. I Math."
+            },
+            {
+              "key": "R9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0723075"
+            },
+            {
+              "key": "R10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "D. Braess,\n                      Finite Elemente\n                      , Springer–Verlag, Berlin, 1992.",
+              "DOI": "10.1007/978-3-662-07234-9"
+            },
+            {
+              "key": "R11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142998335431"
+            },
+            {
+              "key": "R12",
+              "first-page": "249",
+              "volume": "6",
+              "author": "Braess D.",
+              "year": "1998",
+              "journal-title": "East‐West J. Numer. Math."
+            },
+            {
+              "key": "R13",
+              "unstructured": "R. Hoppe, B. Wohlmuth, Adaptive mixed hybrid and macro‐hybrid finite element methods, Proceedings of the Algoritmy‘97 Conference on Scientific Computing (Zuberec), Vol. 67, 1998, 159–1792000a:65161"
+            },
+            {
+              "key": "R14",
+              "unstructured": "F. Brezzi and D. Marini,\n                      Error estimates for the three‐field formulation with bubble stabilization\n                      , Math. Comp., submitted."
+            },
+            {
+              "key": "R15",
+              "first-page": "75",
+              "volume": "4",
+              "author": "Casarin Mario",
+              "year": "1996",
+              "journal-title": "Electron. Trans. Numer. Anal."
+            },
+            {
+              "key": "R16",
+              "unstructured": "B. Engelmann, R. Hoppe, B. Wohlmuth, Yu. Kuznetsov, Yu. Iliash, Yu. Vassilevski, Adaptive macro‐hybrid finite element methods, World Sci. Publishing, River Edge, NJ, 1998, 294–3021705042"
+            },
+            {
+              "key": "R17",
+              "unstructured": "J. Gopalakrishnan,\n                      On the Mortar Finite Element Method\n                      , Ph.D. thesis, Texas A&M University, College Station, TX, 1999."
+            },
+            {
+              "key": "R18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142998341040"
+            },
+            {
+              "key": "R19",
+              "first-page": "223",
+              "volume": "6",
+              "author": "Hoppe R.",
+              "year": "1998",
+              "journal-title": "East‐West J. Numer. Math."
+            },
+            {
+              "key": "R20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-1995-1308457-5"
+            },
+            {
+              "key": "R21",
+              "unstructured": "J. Nečas,\n                      Les méthodes directes en théorie des équations elliptiques\n                      , Academia, Prague, 1967."
+            },
+            {
+              "key": "R22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-1990-1011446-7"
+            },
+            {
+              "key": "R23",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Padmanabhan Seshaiyer, Manil Suri, Convergence results for non‐conforming hp methods: the mortar finite element method, Contemp. Math., Vol. 218, Amer. Math. Soc., Providence, RI, 1998, 453–4591649643",
+              "DOI": "10.1090/conm/218/3042"
+            },
+            {
+              "key": "R24",
+              "unstructured": "D. Stefanica,\n                      Poincaré and Friedrichs Inequalities for Mortar Finite Element Methods\n                      , report 774, Courant Institute of Mathematical Sciences, New York University, 1998."
+            },
+            {
+              "key": "R25",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Christian Wieners, Barbara Wohlmuth, The coupling of mixed and conforming finite element discretizations, Contemp. Math., Vol. 218, Amer. Math. Soc., Providence, RI, 1998, 547–5541649655",
+              "DOI": "10.1090/conm/218/03055"
+            },
+            {
+              "key": "R26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142997330512"
+            },
+            {
+              "key": "R27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/zamm.19990791340"
+            },
+            {
+              "key": "R28",
+              "unstructured": "B. I. Wohlmuth and R. H. Krause,\n                      Multigrid Methods Based on the Unconstrained Product Space Arising From Mortar Finite Element Discretizations\n                      , report A18‐99, Freie Universität, Berlin, 1999."
+            },
+            {
+              "key": "R29",
+              "first-page": "211",
+              "volume": "5",
+              "author": "Yotov I.",
+              "year": "1997",
+              "journal-title": "East‐West J. Numer. Math."
+            }
+          ],
+          "container-title": [
+            "SIAM Journal on Numerical Analysis"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/S0036142999350929",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T16:02:42Z",
+            "timestamp": 1787328162000
+          },
+          "score": 31.78784,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/S0036142999350929"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2000,
+                1
+              ]
+            ]
+          },
+          "references-count": 29,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2000,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/S0036142999350929"
+          ],
+          "URL": "https://doi.org/10.1137/s0036142999350929",
+          "ISSN": [
+            "0036-1429",
+            "1095-7170"
+          ],
+          "issn-type": [
+            {
+              "value": "0036-1429",
+              "type": "print"
+            },
+            {
+              "value": "1095-7170",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2000,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 3,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

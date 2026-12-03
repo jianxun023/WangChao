@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/aipvLA+XOV65JQWUBd/ESHHtTa8</id>
+  <title>arXiv Query: search_query=&amp;id_list=2401.08544,2405.06488,2411.04591,2502.04947&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T06:31:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2401.08544,2405.06488,2411.04591,2502.04947" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.04947v5</id>
+    <title>Enriching continuous Lagrange finite element approximation spaces using neural networks</title>
+    <updated>2026-02-16T13:34:46Z</updated>
+    <link href="https://arxiv.org/abs/2502.04947v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.04947v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we present a study combining two approaches in the context of solving PDEs: the continuous finite element method (FEM) and more recent techniques based on neural networks. In recent years, physics-informed neural networks (PINNs) have become particularly interesting for rapidly solving PDEs, especially in high dimensions. However, their lack of accuracy can be a significant drawback in this context, hence the interest in combining them with FEM, for which error estimates are already known. The complete pipeline proposed here consists in modifying the classical FEM approximation spaces by taking information from a prior, chosen as the prediction of a neural network. On the one hand, this combination improves and certifies the prediction of neural networks, to obtain a fast and accurate solution. On the other hand, error estimates are proven, showing that such strategies outperform classical ones by a factor that depends only on the quality of the prior. We validate our approach with numerical results performed on parametric problems with 1D, 2D and 3D geometries. These experiments demonstrate that to achieve a given accuracy, a coarser mesh can be used with our enriched FEM compared to the standard FEM, leading to reduced computational time, particularly for parametric problems.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-07T14:12:35Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Hélène Barucq</name>
+    </author>
+    <author>
+      <name>Michel Duprez</name>
+    </author>
+    <author>
+      <name>Florian Faucher</name>
+    </author>
+    <author>
+      <name>Emmanuel Franck</name>
+    </author>
+    <author>
+      <name>Frédérique Lecourtier</name>
+    </author>
+    <author>
+      <name>Vanessa Lleras</name>
+    </author>
+    <author>
+      <name>Victor Michel-Dansac</name>
+    </author>
+    <author>
+      <name>Nicolas Victorion</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.08544v1</id>
+    <title>N-Adaptive Ritz Method: A Neural Network Enriched Partition of Unity for Boundary Value Problems</title>
+    <updated>2024-01-16T18:11:14Z</updated>
+    <link href="https://arxiv.org/abs/2401.08544v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.08544v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conventional finite element methods are known to be tedious in adaptive refinements due to their conformal regularity requirements. Further, the enrichment functions for adaptive refinements are often not readily available in general applications. This work introduces a novel neural network-enriched Partition of Unity (NN-PU) approach for solving boundary value problems via artificial neural networks with a potential energy-based loss function minimization. The flexibility and adaptivity of the NN function space are utilized to capture complex solution patterns that the conventional Galerkin methods fail to capture. The NN enrichment is constructed by combining pre-trained feature-encoded NN blocks with an additional untrained NN block. The pre-trained NN blocks learn specific local features during the offline stage, enabling efficient enrichment of the approximation space during the online stage through the Ritz-type energy minimization. The NN enrichment is introduced under the Partition of Unity (PU) framework, ensuring convergence of the proposed method. The proposed NN-PU approximation and feature-encoded transfer learning forms an adaptive approximation framework, termed the neural-refinement (n-refinement), for solving boundary value problems. Demonstrated by solving various elasticity problems, the proposed method offers accurate solutions while notably reducing the computational cost compared to the conventional adaptive refinement in the mesh-based methods.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-16T18:11:14Z</published>
+    <arxiv:comment>66 pages, 41 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Jonghyuk Baek</name>
+    </author>
+    <author>
+      <name>Yanran Wang</name>
+    </author>
+    <author>
+      <name>J. S. Chen</name>
+    </author>
+    <arxiv:doi>10.1016/j.cma.2024.117070</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cma.2024.117070" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.06488v2</id>
+    <title>Can Neural Networks learn Finite Elements?</title>
+    <updated>2024-05-17T13:37:40Z</updated>
+    <link href="https://arxiv.org/abs/2405.06488v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.06488v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The aim of this note is to construct a neural network for which the linear finite element approximation of a simple one dimensional boundary value problem is a minimum of the cost function to find out if the neural network is able to reproduce the finite element approximation. The deepest goal is to shed some light on the problems one encounters when trying to use neural networks to approximate partial differential equations</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-10T14:08:35Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Julia Novo</name>
+    </author>
+    <author>
+      <name>Eduardo Terrés</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.04591v2</id>
+    <title>Compatible finite element interpolated neural networks</title>
+    <updated>2025-03-14T00:16:19Z</updated>
+    <link href="https://arxiv.org/abs/2411.04591v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.04591v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We extend the finite element interpolated neural network (FEINN) framework from partial differential equations (PDEs) with weak solutions in $H^1$ to PDEs with weak solutions in $H(\textbf{curl})$ or $H(\textbf{div})$. To this end, we consider interpolation trial spaces that satisfy the de Rham Hilbert subcomplex, providing stable and structure-preserving neural network discretisations for a wide variety of PDEs. This approach, coined compatible FEINNs, has been used to accurately approximate the $H(\textbf{curl})$ inner product. We numerically observe that the trained network outperforms finite element solutions by several orders of magnitude for smooth analytical solutions. Furthermore, to showcase the versatility of the method, we demonstrate that compatible FEINNs achieve high accuracy in solving surface PDEs such as the Darcy equation on a sphere. Additionally, the framework can integrate adaptive mesh refinements to effectively solve problems with localised features. We use an adaptive training strategy to train the network on a sequence of progressively adapted meshes. Finally, we compare compatible FEINNs with the adjoint neural network method for solving inverse problems. We consider a one-loop algorithm that trains the neural networks for unknowns and missing parameters using a loss function that includes PDE residual and data misfit terms. The algorithm is applied to identify space-varying physical parameters for the $H(\textbf{curl})$ model problem from partial or noisy observations. We find that compatible FEINNs achieve accuracy and robustness comparable to, if not exceeding, the adjoint method in these scenarios.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-07T10:20:10Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Santiago Badia</name>
+    </author>
+    <author>
+      <name>Wei Li</name>
+    </author>
+    <author>
+      <name>Alberto F. Martín</name>
+    </author>
+    <arxiv:doi>10.1016/j.cma.2025.117889</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cma.2025.117889" title="doi"/>
+  </entry>
+</feed>

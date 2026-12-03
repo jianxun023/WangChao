@@ -1,0 +1,699 @@
+{
+  "query": "MsFEM-Inspired CNNs with Transfer Learning for Multiscale Model Reduction",
+  "url": "https://api.crossref.org/works?query.bibliographic=MsFEM-Inspired+CNNs+with+Transfer+Learning+for+Multiscale+Model+Reduction&rows=2",
+  "body": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 7238014,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T14:39:03Z",
+            "timestamp": 1787236743081,
+            "version": "build-2736575974"
+          },
+          "reference-count": 36,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "2",
+          "funder": [
+            {
+              "name": "Hong Kong Research Grants Council",
+              "award": [
+                "27301921"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "27301921"
+                  ]
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Multiscale Model. Simul."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                30
+              ]
+            ]
+          },
+          "abstract": "<jats:p>Abstract.</jats:p>\n                  <jats:p>In this paper, we investigate the approximation properties of two types of multiscale finite element methods with oversampling as proposed in [Hou and Wu, J. Comput. Phys., 134 (1997), pp. 169–189] and [Efendiev, Hou, and Wu, SIAM J. Numer. Anal., 37 (2000), pp. 888–910] without scale separation. We develop a general interpolation error analysis for elliptic problems with highly oscillatory rough coefficients, under the assumption of the existence of a macroscopic problem with suitable [Formula: see text]-accuracy. The distinct features of the analysis, in the setting of highly oscillatory periodic coefficients, include the following: (i) the analysis is independent of the first-order corrector or the solutions to the cell problems, and thus independent of their regularity properties; and (ii) the analysis only involves the homogenized solution and its minimal regularity. We derive an interpolation error [Formula: see text] with [Formula: see text] and [Formula: see text] being the period size and the coarse mesh size, respectively, when the oversampling domain includes one layer of elements from the target coarse element.</jats:p>",
+          "DOI": "10.1137/25m1779954",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2026-04-16T07:38:17Z",
+            "timestamp": 1776325097000
+          },
+          "page": "523-543",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "On the Convergence Analysis of MsFEM with Oversampling: Interpolation Error"
+          ],
+          "prefix": "10.1137",
+          "volume": "24",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0003-0615-2681",
+              "authenticated-orcid": true,
+              "given": "Guanglian",
+              "family": "Li",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Department of Mathematics, The University of Hong Kong, Hong Kong SAR."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                16
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "ref1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492912000025"
+            },
+            {
+              "key": "ref2",
+              "author": "Agmon S.",
+              "year": "1965",
+              "journal-title": "Van Nostrand Mathematical Studies 2"
+            },
+            {
+              "key": "ref3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492921000015"
+            },
+            {
+              "key": "ref4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-031-21833-0"
+            },
+            {
+              "key": "ref5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s42967-023-00260-2"
+            },
+            {
+              "key": "ref6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-031-20409-8"
+            },
+            {
+              "key": "ref7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-1-4612-2032-9_4"
+            },
+            {
+              "key": "ref8",
+              "first-page": "391",
+              "volume": "4",
+              "author": "De Giorgi E.",
+              "year": "1973",
+              "journal-title": "Boll. Un. Mat. Ital."
+            },
+            {
+              "key": "ref9",
+              "volume-title": "Multiscale Finite Element Methods: Theory and Applications",
+              "author": "Efendiev Y.",
+              "year": "2009"
+            },
+            {
+              "key": "ref10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2022.111761"
+            },
+            {
+              "key": "ref11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142997330329"
+            },
+            {
+              "key": "ref12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-023-01386-4"
+            },
+            {
+              "key": "ref13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2019.06.006"
+            },
+            {
+              "key": "ref14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-642-61798-0"
+            },
+            {
+              "key": "ref15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/070683143"
+            },
+            {
+              "key": "ref16",
+              "volume-title": "Elliptic Problems in Nonsmooth Domains",
+              "author": "Grisvard P.",
+              "year": "1985"
+            },
+            {
+              "key": "ref17",
+              "volume-title": "Elliptic Partial Differential Equations",
+              "author": "Han Q.",
+              "year": "2011",
+              "edition": "2"
+            },
+            {
+              "key": "ref18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/nhm.2012.7.503"
+            },
+            {
+              "key": "ref19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/120900332"
+            },
+            {
+              "key": "ref20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1997.5682"
+            },
+            {
+              "key": "ref21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-99-01077-7"
+            },
+            {
+              "key": "ref22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2004.v2.n2.a3"
+            },
+            {
+              "key": "ref23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/21M1444151"
+            },
+            {
+              "key": "ref24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/18M1172715"
+            },
+            {
+              "key": "ref25",
+              "volume-title": "Non-homogeneous Boundary Value Problems and Applications",
+              "author": "Lions J.-L.",
+              "year": "1972"
+            },
+            {
+              "key": "ref26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/21M1406179"
+            },
+            {
+              "key": "ref27",
+              "volume-title": "Numerical Homogenization by Localized Orthogonal Decomposition",
+              "author": "Malqvist A.",
+              "year": "2021"
+            },
+            {
+              "key": "ref28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/22M1511060"
+            },
+            {
+              "key": "ref29",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-1-4612-2032-9_3"
+            },
+            {
+              "key": "ref30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/9781108594967"
+            },
+            {
+              "key": "ref31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2013118"
+            },
+            {
+              "key": "ref32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF00252910"
+            },
+            {
+              "key": "ref33",
+              "series-title": "Amer. Math. Soc. Transl. Ser. 2 225",
+              "first-page": "191",
+              "volume-title": "Spectral Theory of Differential Operators",
+              "author": "Safarov Y.",
+              "year": "2008"
+            },
+            {
+              "key": "ref34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/21M1419337"
+            },
+            {
+              "key": "ref35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-91214-1"
+            },
+            {
+              "key": "ref36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/dcdsb.2002.2.185"
+            }
+          ],
+          "container-title": [
+            "Multiscale Modeling &amp; Simulation"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/25M1779954",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T14:08:46Z",
+            "timestamp": 1787234926000
+          },
+          "score": 30.78414,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/25M1779954"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                16
+              ]
+            ]
+          },
+          "references-count": 36,
+          "journal-issue": {
+            "issue": "2",
+            "published-print": {
+              "date-parts": [
+                [
+                  2026,
+                  6,
+                  30
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/25M1779954"
+          ],
+          "URL": "https://doi.org/10.1137/25m1779954",
+          "ISSN": [
+            "1540-3459",
+            "1540-3467"
+          ],
+          "issn-type": [
+            {
+              "value": "1540-3459",
+              "type": "print"
+            },
+            {
+              "value": "1540-3467",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                6
+              ]
+            ],
+            "date-time": "2026-10-06T06:31:52Z",
+            "timestamp": 1791268312828,
+            "version": "4.1.0"
+          },
+          "reference-count": 23,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "3",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Multiscale Model. Simul."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2014,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:p>We follow up on our previous work [C. Le Bris, F. Legoll, and A. Lozinski, Chinese Ann. Math. Ser. B, 34 (2013), pp. 113--138], where we have studied a multiscale finite element method (MsFEM) in the vein of the classical Crouzeix--Raviart FEM that is specifically adapted for highly oscillatory elliptic problems. We adapt the approach to address here a multiscale problem on a perforated domain. An additional ingredient of our approach is the enrichment of the multiscale finite element space using bubble functions. We first establish a theoretical error estimate. We next show that, for the problem we consider, the approach we propose outperforms all dedicated existing variants of the MsFEM we are aware of.</jats:p>",
+          "DOI": "10.1137/130927826",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2014,
+                7,
+                17
+              ]
+            ],
+            "date-time": "2014-07-17T13:23:16Z",
+            "timestamp": 1405603396000
+          },
+          "page": "1046-1077",
+          "source": "Crossref",
+          "is-referenced-by-count": 64,
+          "title": [
+            "An MsFEM Type Approach for Perforated Domains"
+          ],
+          "prefix": "10.1137",
+          "volume": "12",
+          "author": [
+            {
+              "given": "Claude",
+              "family": "Le Bris",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Frédéric",
+              "family": "Legoll",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Alexei",
+              "family": "Lozinski",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2014,
+                7,
+                17
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "atypb1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s002110050401"
+            },
+            {
+              "key": "atypb2",
+              "first-page": "243",
+              "author": "Arbogast T.",
+              "year": "2011",
+              "journal-title": "Berlin"
+            },
+            {
+              "key": "atypb3",
+              "unstructured": "A. Bensoussan, J.L. Lions, and G. Papanicolaou,\n                      Asymptotic Analysis for Periodic Structures\n                      , Stud. Math. Appl. 5, North-Holland, Amsterdam, New York, 1978."
+            },
+            {
+              "key": "atypb4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "S.C. Brenner and L.R. Scott,\n                      The Mathematical Theory of Finite Element Methods\n                      , 3rd ed., Springer, Berlin, 2008.",
+              "DOI": "10.1007/978-0-387-75934-0"
+            },
+            {
+              "key": "atypb5",
+              "unstructured": "L. Carballal Perdiz,\n                      Etude d'une méthodologie multiéchelles appliquée à différents problèmes en milieu continu et discret\n                      , Thèse, Institut de Mathématiques de Toulouse, Université Toulouse III, Toulouse, France, 2010. http://thesesups.ups-tlse.fr/1170/ ."
+            },
+            {
+              "key": "atypb6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.crma.2006.01.028"
+            },
+            {
+              "key": "atypb7",
+              "first-page": "45",
+              "author": "Cioranescu D.",
+              "year": "1997",
+              "journal-title": "MA"
+            },
+            {
+              "key": "atypb8",
+              "first-page": "857",
+              "volume": "284",
+              "author": "Cioranescu D.",
+              "year": "1977",
+              "journal-title": "C.R. Acad. Sci. Paris"
+            },
+            {
+              "key": "atypb9",
+              "first-page": "33",
+              "volume": "7",
+              "author": "Crouzeix M.",
+              "year": "1973",
+              "journal-title": "Rev. Française Automat. Informat. Recherche Opérationnelle Sér. Rouge"
+            },
+            {
+              "key": "atypb10",
+              "unstructured": "Y. Efendiev and T. Hou,\n                      Multiscale Finite Element Method: Theory and Applications\n                      , Surveys Tutorials Appl. Math. Sci. 4, Springer, New York, 2009."
+            },
+            {
+              "key": "atypb11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10596-009-9165-7"
+            },
+            {
+              "key": "atypb12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492906360011"
+            },
+            {
+              "key": "atypb13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "A. Ern and J.L. Guermond,\n                      Theory and Practice of Finite Elements\n                      , Appl. Math. Sci. 159, Springer, Berlin, 2004.",
+              "DOI": "10.1007/978-1-4757-4355-5"
+            },
+            {
+              "key": "atypb14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4171/JEMS/286"
+            },
+            {
+              "key": "atypb15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s11511-012-0083-5"
+            },
+            {
+              "key": "atypb16",
+              "doi-asserted-by": "crossref",
+              "unstructured": "D. Gilbarg and N.S. Trudinger,\n                      Elliptic Partial Differential Equations of Second Order\n                      , reprint of the 1998 edition, Classics Math., Springer-Verlag, Berlin, 2001.",
+              "DOI": "10.1007/978-3-642-61798-0"
+            },
+            {
+              "key": "atypb17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-009-0244-4"
+            },
+            {
+              "key": "atypb18",
+              "doi-asserted-by": "crossref",
+              "unstructured": "U. Hornung, ed.\n                      Homogenization and Porous Media\n                      , Interdiscip. Appl. Math. 6, Springer, New York, 1997.",
+              "DOI": "10.1007/978-1-4612-1920-0"
+            },
+            {
+              "key": "atypb19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-99-01077-7"
+            },
+            {
+              "key": "atypb20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2004.v2.n2.a3"
+            },
+            {
+              "key": "atypb21",
+              "doi-asserted-by": "crossref",
+              "unstructured": "V.V. Jikov, S.M. Kozlov, and O.A. Oleinik,\n                      Homogenization of Differential Operators and Integral Functionals\n                      , Springer-Verlag, Berlin, 1994.",
+              "DOI": "10.1007/978-3-642-84659-5"
+            },
+            {
+              "key": "atypb22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s11401-012-0755-7"
+            },
+            {
+              "key": "atypb23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1216/RMJ-1980-10-1-125"
+            }
+          ],
+          "container-title": [
+            "Multiscale Modeling &amp; Simulation"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/130927826",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T14:48:51Z",
+            "timestamp": 1787237331000
+          },
+          "score": 30.183105,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/130927826"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2014,
+                1
+              ]
+            ]
+          },
+          "references-count": 23,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2014,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/130927826"
+          ],
+          "URL": "https://doi.org/10.1137/130927826",
+          "ISSN": [
+            "1540-3459",
+            "1540-3467"
+          ],
+          "issn-type": [
+            {
+              "value": "1540-3459",
+              "type": "print"
+            },
+            {
+              "value": "1540-3467",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2014,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 2,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/et9dBJrBY58HrUnsyHIgy+PvMME</id>
+  <title>arXiv Query: search_query=all:"neural" AND all:"coarse space"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T06:30:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22neural%22+AND+all:%22coarse+space%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>18</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2607.06261v1</id>
+    <title>Learning Adaptive Coarse Spaces Using Transferable Neural Network Models for Linear and Nonlinear Overlapping Domain Decomposition Methods</title>
+    <updated>2026-07-07T13:26:40Z</updated>
+    <link href="https://arxiv.org/abs/2607.06261v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.06261v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Domain decomposition methods have been established as efficient and parallel scalable iterative solvers and preconditioners for the solution of large-scale systems arising from the discretization of partial differential equations. In particular, overlapping Schwarz methods have been successfully applied to a wide range of linear and nonlinear problems. However, for problems with highly heterogeneous coefficients, standard domain decomposition methods typically suffer from deteriorating convergence rates. Robustness with respect to the coefficient contrast can be achieved by enriching the coarse space with adaptively selected constraints obtained from local generalized eigenvalue problems. The construction of these adaptive coarse spaces, however, can account for a significant part of the overall computing time.
+  In the present work, machine learning techniques are employed to reduce this part of the computing time in the context of the adaptive Generalized Dryja-Smith-Widlund (AGDSW) coarse space. A two-stage approach is proposed in which regression neural networks are used to predict the adaptive coarse basis functions, while a classification neural network is employed to predict the number of basis functions required to ensure robustness. As a consequence, adaptive coarse spaces can be set up in the online phase without solving any eigenvalue problem. Particular attention is paid to problem-specific aspects, including sign-invariant loss functions and post-processing strategies to significantly improve the predicted constraints. The proposed approach is first investigated for scalar diffusion problems with high coefficient contrasts and is subsequently transferred, without retraining, to problems of linear elasticity and to nonlinear $p$-Laplace problems, also within a nonlinear Schwarz framework.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-07T13:26:40Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Axel Klawonn</name>
+    </author>
+    <author>
+      <name>Martin Lanser</name>
+    </author>
+    <author>
+      <name>Janine Weber-Hamacher</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.10032v1</id>
+    <title>A Neumann-Neumann Acceleration with Coarse Space for Domain Decomposition of Extreme Learning Machines</title>
+    <updated>2025-03-13T04:24:55Z</updated>
+    <link href="https://arxiv.org/abs/2503.10032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.10032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extreme learning machines (ELMs), which preset hidden layer parameters and solve for last layer coefficients via a least squares method, can typically solve partial differential equations faster and more accurately than Physics Informed Neural Networks. However, they remain computationally expensive when high accuracy requires large least squares problems to be solved. Domain decomposition methods (DDMs) for ELMs have allowed parallel computation to reduce training times of large systems. This paper constructs a coarse space for ELMs, which enables further acceleration of their training. By partitioning interface variables into coarse and non-coarse variables, selective elimination introduces a Schur complement system on the non-coarse variables with the coarse problem embedded. Key to the performance of the proposed method is a Neumann-Neumann acceleration that utilizes the coarse space. Numerical experiments demonstrate significant speedup compared to a previous DDM method for ELMs.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-13T04:24:55Z</published>
+    <arxiv:comment>21 pages, 6 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <arxiv:journal_ref>Neurocomputing Vol. 655 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Chang-Ock Lee</name>
+    </author>
+    <author>
+      <name>Byungeun Ryoo</name>
+    </author>
+    <arxiv:doi>10.1016/j.neucom.2025.131417</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.neucom.2025.131417" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.09162v1</id>
+    <title>Learning adaptive coarse spaces of BDDC algorithms for stochastic elliptic problems with oscillatory and high contrast coefficients</title>
+    <updated>2021-04-19T09:40:21Z</updated>
+    <link href="https://arxiv.org/abs/2104.09162v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.09162v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider the balancing domain decomposition by constraints (BDDC) algorithm with adaptive coarse spaces for a class of stochastic elliptic problems. The key ingredient in the construction of the coarse space is the solutions of local spectral problems, which depend on the coefficient of the PDE. This poses a significant challenge for stochastic coefficients as it is computationally expensive to solve the local spectral problems for every realisation of the coefficient. To tackle this computational burden, we propose a machine learning approach. Our method is based on the use of a deep neural network (DNN) to approximate the relation between the stochastic coefficients and the coarse spaces. For the input of the DNN, we apply the Karhunen-Loève expansion and use the first few dominant terms in the expansion. The output of the DNN is the resulting coarse space, which is then applied with the standard adaptive BDDC algorithm. We will present some numerical results with oscillatory and high contrast coefficients to show the efficiency and robustness of the proposed scheme.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-19T09:40:21Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Eric Chung</name>
+    </author>
+    <author>
+      <name>Hyea Hyun Kim</name>
+    </author>
+    <author>
+      <name>Ming Fai Lam</name>
+    </author>
+    <author>
+      <name>Lina Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.03732v1</id>
+    <title>A coarse space acceleration of deep-DDM</title>
+    <updated>2021-12-07T14:41:28Z</updated>
+    <link href="https://arxiv.org/abs/2112.03732v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.03732v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The use of deep learning methods for solving PDEs is a field in full expansion. In particular, Physical Informed Neural Networks, that implement a sampling of the physical domain and use a loss function that penalizes the violation of the partial differential equation, have shown their great potential. Yet, to address large scale problems encountered in real applications and compete with existing numerical methods for PDEs, it is important to design parallel algorithms with good scalability properties. In the vein of traditional domain decomposition methods (DDM), we consider the recently proposed deep-ddm approach. We present an extension of this method that relies on the use of a coarse space correction, similarly to what is done in traditional DDM solvers. Our investigations shows that the coarse correction is able to alleviate the deterioration of the convergence of the solver when the number of subdomains is increased thanks to an instantaneous information exchange between subdomains at each iteration. Experimental results demonstrate that our approach induces a remarkable acceleration of the original deep-ddm method, at a reduced additional computational cost.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-07T14:41:28Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Valentin Mercier</name>
+    </author>
+    <author>
+      <name>Serge Gratton</name>
+    </author>
+    <author>
+      <name>Pierre Boudier</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.26149v1</id>
+    <title>Graph-Based Meshfree Multi-scale Coarse Space Approximation for Two-Level Schwarz Methods</title>
+    <updated>2026-03-27T08:08:08Z</updated>
+    <link href="https://arxiv.org/abs/2603.26149v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26149v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient simulation of Darcy flow in highly heterogeneous porous media requires iterative solvers that remain robust under large permeability contrasts and mixed boundary conditions. Spectral coarse spaces in two-level overlapping Schwarz methods provide such robustness, but their practical use is often limited by an expensive setup phase dominated by many local generalized eigenvalue solves. We propose a purely algebraic, coarse-space approximation that avoids these repeated local eigensolves by using a graph neural network operating on the system-matrix graph. On the analysis side, we introduce a coefficient-weighted subspace-distance measure to quantify the discrepancy between the approximated and target local multiscale coarse spaces, and we derive a condition-number bound for the resulting preconditioned operator in terms of this distance. This bound yields a principled supervised-training objective and links learning error to solver performance. Numerical experiments on 2D and 3D high-contrast Darcy systems with varying mixed boundary conditions demonstrate that the proposed approach substantially reduces setup cost and improves end-to-end time-to-solution, while preserving robust convergence across the tested contrasts and boundary configurations.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-27T08:08:08Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Yucheng Liu</name>
+    </author>
+    <author>
+      <name>Tak Shing Au Yeung</name>
+    </author>
+    <author>
+      <name>Eric T. Chung</name>
+    </author>
+    <author>
+      <name>Simon See</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.05837v1</id>
+    <title>Learning Coarse Spaces for Two-Grid Methods from Smoothed Errors with Applications to High-Contrast Porous Media Flow</title>
+    <updated>2026-11-04T02:25:37Z</updated>
+    <link href="https://arxiv.org/abs/2611.05837v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05837v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient two-grid solvers for high-contrast parametric elliptic problems require coarse spaces that capture error components poorly reduced by local smoothing. As these components vary with the problem parameters, repeatedly constructing parameter-adaptive coarse spaces can be computationally expensive. We propose a coarse-space learning method based on finite-step errors generated by additive Schwarz smoothing. For each training parameter, proper orthogonal decomposition (POD) of smoothed-error snapshots in the discrete energy inner product defines a reference coarse space. A continuous-coordinate neural generator is then trained using a basis-invariant, whitened subspace loss, enabling the prediction of parameter-adaptive coarse spaces on unseen grids. We establish discrete perturbation estimates relating coarse-space discrepancies to the associated nonsymmetric two-grid operators and derive conditional finite-step Krylov residual-polynomial bounds without assuming stationary energy contraction. Numerical experiments on high-contrast interface problems, moving-interface Darcy flow, and nonlinear Forchheimer flow demonstrate effective solver performance across varying parameters and grid resolutions. On the finest static test grid, with approximately 264 times as many degrees of freedom as the training grid, the learned spaces achieve FGMRES iteration counts close to those of parameter-specific POD references and comparable to GenEO spaces, while substantially reducing repeated coarse-space construction costs.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-04T02:25:37Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Chenglong Bao</name>
+    </author>
+    <author>
+      <name>Chen Cui</name>
+    </author>
+    <author>
+      <name>Ruohua Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.05560v2</id>
+    <title>Finite basis physics-informed neural networks as a Schwarz domain decomposition method</title>
+    <updated>2023-05-22T09:27:49Z</updated>
+    <link href="https://arxiv.org/abs/2211.05560v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.05560v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Physics-informed neural networks (PINNs) [4, 10] are an approach for solving boundary value problems based on differential equations (PDEs). The key idea of PINNs is to use a neural network to approximate the solution to the PDE and to incorporate the residual of the PDE as well as boundary conditions into its loss function when training it. This provides a simple and mesh-free approach for solving problems relating to PDEs. However, a key limitation of PINNs is their lack of accuracy and efficiency when solving problems with larger domains and more complex, multi-scale solutions. In a more recent approach, finite basis physics-informed neural networks (FBPINNs) [8] use ideas from domain decomposition to accelerate the learning process of PINNs and improve their accuracy. In this work, we show how Schwarz-like additive, multiplicative, and hybrid iteration methods for training FBPINNs can be developed. We present numerical experiments on the influence of these different training strategies on convergence and accuracy. Furthermore, we propose and evaluate a preliminary implementation of coarse space correction for FBPINNs.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-10T13:29:15Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Victorita Dolean</name>
+    </author>
+    <author>
+      <name>Alexander Heinlein</name>
+    </author>
+    <author>
+      <name>Siddhartha Mishra</name>
+    </author>
+    <author>
+      <name>Ben Moseley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19867v4</id>
+    <title>When can a neural operator replace a coarse solve? Architectural principles for two-level preconditioning</title>
+    <updated>2026-11-11T10:34:58Z</updated>
+    <link href="https://arxiv.org/abs/2605.19867v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19867v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural operators are increasingly used as accelerators inside classical numerical methods, but it is rarely clear which architectural ingredients matter for which application. We answer this question for one important use case: the coarse-space correction inside a two-level preconditioner for discretised linear partial differential equations. We systematically vary four DeepONet-like architectures along two design axes: input discretisation (sampling versus integration against a basis) and source-term linearity. In doing this, we show that the favourable corner of this 2x2 design is occupied by a single architecture, the Neural Green's Operator (NGO), and that moving away from it produces predictable failure modes: highly non-normal preconditioned systems, breakdown of preconditioned conjugate gradients on self-adjoint problems, and stagnation on non-self-adjoint ones. Used as a coarse-space correction, the NGO matches the iteration count of an exact coarse solve on 2D diffusion and advection-diffusion problems. The principle generalises: integrating inputs against the basis used for the output is what allows a neural operator to serve as a Galerkin-type coarse-space correction.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T13:58:31Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Hugo Melchers</name>
+    </author>
+    <author>
+      <name>Victorita Dolean</name>
+    </author>
+    <author>
+      <name>Michael Abdelmalik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.20174v3</id>
+    <title>NeuraLSP: A Neural Spectral Preconditioner for Accelerating PDE Solvers</title>
+    <updated>2026-07-23T16:47:42Z</updated>
+    <link href="https://arxiv.org/abs/2601.20174v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.20174v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Solving large-scale sparse linear systems originating from partial differential equations (PDEs) is a fundamental topic in high-performance scientific computing, where preconditioners are crucial. Multigrid methods are among the most effective preconditioners, yet their performance is dictated by the accurate construction of grid transfer operators. Current neural multigrid methods learn such operators with graph neural networks (GNNs), typically by extracting connectivity from discretized system matrices. While effective, these graph-based constructions suffer from rank inflation, resulting in unnecessarily large coarse spaces and slower convergence. To ameliorate, this paper advocates NeuraLSP, a new neural multigrid preconditioner that replaces graph aggregation with a fixed low-rank spectral representation derived from the left singular subspace of near-nullspace components. At the network design level, NeuraLSP is trained with a novel subspace loss function, which preserves the error modes most relevant to multigrid convergence while suppressing rank inflation. This paper's grand innovation hinges upon both theoretical guarantees and empirical robustness to rank inflation, affording up to a 53% speedup over SOTA neural preconditioners across a variety of PDE families.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-28T02:15:16Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Alexander Benanti</name>
+    </author>
+    <author>
+      <name>Xi Han</name>
+    </author>
+    <author>
+      <name>Hong Qin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.18083v2</id>
+    <title>Analysis and Comparison of Two-Level KFAC Methods for Training Deep Neural Networks</title>
+    <updated>2023-04-03T07:41:26Z</updated>
+    <link href="https://arxiv.org/abs/2303.18083v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.18083v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As a second-order method, the Natural Gradient Descent (NGD) has the ability to accelerate training of neural networks. However, due to the prohibitive computational and memory costs of computing and inverting the Fisher Information Matrix (FIM), efficient approximations are necessary to make NGD scalable to Deep Neural Networks (DNNs). Many such approximations have been attempted. The most sophisticated of these is KFAC, which approximates the FIM as a block-diagonal matrix, where each block corresponds to a layer of the neural network. By doing so, KFAC ignores the interactions between different layers. In this work, we investigate the interest of restoring some low-frequency interactions between the layers by means of two-level methods. Inspired from domain decomposition, several two-level corrections to KFAC using different coarse spaces are proposed and assessed. The obtained results show that incorporating the layer interactions in this fashion does not really improve the performance of KFAC. This suggests that it is safe to discard the off-diagonal blocks of the FIM, since the block-diagonal approach is sufficiently robust, accurate and economical in computation time.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-31T14:21:53Z</published>
+    <arxiv:comment>Under Review</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Abdoulaye Koroko</name>
+    </author>
+    <author>
+      <name>Ani Anciaux-Sedrakian</name>
+    </author>
+    <author>
+      <name>Ibtihel Ben Gharbia</name>
+    </author>
+    <author>
+      <name>Valérie Garès</name>
+    </author>
+    <author>
+      <name>Mounir Haddou</name>
+    </author>
+    <author>
+      <name>Quang Huy Tran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.08095v1</id>
+    <title>Non-parametric Lagrangian biasing from the insights of neural nets</title>
+    <updated>2022-12-15T19:14:39Z</updated>
+    <link href="https://arxiv.org/abs/2212.08095v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.08095v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a Lagrangian model of galaxy clustering bias in which we train a neural net using the local properties of the smoothed initial density field to predict the late-time mass-weighted halo field. By fitting the mass-weighted halo field in the AbacusSummit simulations at z=0.5, we find that including three coarsely spaced smoothing scales gives the best recovery of the halo power spectrum. Adding more smoothing scales may lead to 2-5% underestimation of the large-scale power and can cause the neural net to overfit. We find that the fitted halo-to-mass ratio can be well described by two directions in the original high-dimension feature space. Projecting the original features into these two principal components and re-training the neural net either reproduces the original training result, or outperforms it with a better match of the halo power spectrum. The elements of the principal components are unlikely to be assigned physical meanings, partly owing to the features being highly correlated between different smoothing scales. Our work illustrates a potential need to include multiple smoothing scales when studying galaxy bias, and this can be done easily with machine-learning methods that can take in high dimensional input feature space.</summary>
+    <category term="astro-ph.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-15T19:14:39Z</published>
+    <arxiv:comment>submitted to JCAP</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.CO"/>
+    <author>
+      <name>Xiaohan Wu</name>
+    </author>
+    <author>
+      <name>Julian B. Munoz</name>
+    </author>
+    <author>
+      <name>Daniel J. Eisenstein</name>
+    </author>
+    <arxiv:doi>10.1088/1475-7516/2023/05/040</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1475-7516/2023/05/040" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.14860v1</id>
+    <title>A Non-Monotone Preconditioned Trust-Region Method for Neural Network Training</title>
+    <updated>2026-05-14T14:06:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.14860v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.14860v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training deep neural networks at scale can benefit from domain decomposition, where the network is split into subdomains trained in parallel and coupled by a global trust-region mechanism. Building on the Additively Preconditioned Trust-Region Strategy (APTS), we propose a non-monotone variant with a nonlinear additive Schwarz preconditioner that combines parallel subdomain corrections with global coarse-space directions. A windowed acceptance criterion allows controlled objective increases, avoiding needless rejection of effective coarse steps. The resulting non-monotone APTS (NAPTS) preserves accuracy while reducing CPU time by 30\% and cutting rejected steps to one third of those in APTS.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-14T14:06:51Z</published>
+    <arxiv:comment>7 pages, 2 figures,</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>In: Domain Decomposition Methods in Science and Engineering XXIX, Lecture Notes in Computational Science and Engineering, vol. 157, Springer (2026)</arxiv:journal_ref>
+    <author>
+      <name>Andrea Angino</name>
+    </author>
+    <author>
+      <name>Bindi Çapriqi</name>
+    </author>
+    <author>
+      <name>Shega Likaj</name>
+    </author>
+    <author>
+      <name>Ken Trotti</name>
+    </author>
+    <author>
+      <name>Rolf Krause</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/6gRkGTvVYiQC1K/4wN0SyVdxiO4</id>
+  <title>arXiv Query: search_query=ti:"partition of unity" AND all:neural&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T06:30:52Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22partition+of+unity%22+AND+all:neural&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>10</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2401.08544v1</id>
+    <title>N-Adaptive Ritz Method: A Neural Network Enriched Partition of Unity for Boundary Value Problems</title>
+    <updated>2024-01-16T18:11:14Z</updated>
+    <link href="https://arxiv.org/abs/2401.08544v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.08544v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conventional finite element methods are known to be tedious in adaptive refinements due to their conformal regularity requirements. Further, the enrichment functions for adaptive refinements are often not readily available in general applications. This work introduces a novel neural network-enriched Partition of Unity (NN-PU) approach for solving boundary value problems via artificial neural networks with a potential energy-based loss function minimization. The flexibility and adaptivity of the NN function space are utilized to capture complex solution patterns that the conventional Galerkin methods fail to capture. The NN enrichment is constructed by combining pre-trained feature-encoded NN blocks with an additional untrained NN block. The pre-trained NN blocks learn specific local features during the offline stage, enabling efficient enrichment of the approximation space during the online stage through the Ritz-type energy minimization. The NN enrichment is introduced under the Partition of Unity (PU) framework, ensuring convergence of the proposed method. The proposed NN-PU approximation and feature-encoded transfer learning forms an adaptive approximation framework, termed the neural-refinement (n-refinement), for solving boundary value problems. Demonstrated by solving various elasticity problems, the proposed method offers accurate solutions while notably reducing the computational cost compared to the conventional adaptive refinement in the mesh-based methods.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-16T18:11:14Z</published>
+    <arxiv:comment>66 pages, 41 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Jonghyuk Baek</name>
+    </author>
+    <author>
+      <name>Yanran Wang</name>
+    </author>
+    <author>
+      <name>J. S. Chen</name>
+    </author>
+    <arxiv:doi>10.1016/j.cma.2024.117070</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cma.2024.117070" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.00368v1</id>
+    <title>Parameter-varying neural ordinary differential equations with partition-of-unity networks</title>
+    <updated>2022-10-01T20:48:01Z</updated>
+    <link href="https://arxiv.org/abs/2210.00368v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.00368v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this study, we propose parameter-varying neural ordinary differential equations (NODEs) where the evolution of model parameters is represented by partition-of-unity networks (POUNets), a mixture of experts architecture. The proposed variant of NODEs, synthesized with POUNets, learn a meshfree partition of space and represent the evolution of ODE parameters using sets of polynomials associated to each partition. We demonstrate the effectiveness of the proposed method for three important tasks: data-driven dynamics modeling of (1) hybrid systems, (2) switching linear dynamical systems, and (3) latent dynamics for dynamical systems with varying external forcing.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-01T20:48:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kookjin Lee</name>
+    </author>
+    <author>
+      <name>Nathaniel Trask</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.00511v3</id>
+    <title>Partition of Unity Neural Networks for Interpretable Classification with Explicit Class Regions</title>
+    <updated>2026-08-20T16:48:46Z</updated>
+    <link href="https://arxiv.org/abs/2602.00511v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.00511v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce \emph{Partition of Unity Neural Networks} (PUNNs), a neural-network architecture for multiclass classification based on the classical mathematical notion of a partition of unity. The starting point is the observation that the characteristic functions of ideal class regions form a partition of unity. PUNNs replace these discontinuous indicators by learned continuous functions \[ h_1,\ldots,h_C:\mathcal X\to[0,1] \] whose sum is identically one and whose values are interpreted directly as class probabilities.
+  The partition functions are generated through a recursive family of input-dependent gates. This construction guarantees nonnegative class probabilities summing to one without a separate normalization layer such as softmax, while providing an explicit ordered factorization of each probability in terms of the gate values. The resulting gate trace gives an interpretable representation of how individual class probabilities are formed. The framework also allows multiple partition functions to represent a single class and admits both neural-network and geometry-informed realizations of the gates.
+  We prove that PUNNs are dense in the space of continuous probability maps from compact subsets of $\mathbb R^d$ into the probability simplex. Thus, the recursive partition-of-unity structure retains universal approximation of continuous probabilistic classifiers, including maps whose components may vanish.
+  Numerical experiments on synthetic datasets, MNIST, and CIFAR-100 illustrate the learned partitions, the effect of class ordering, and the use of multiple partition components per class. We also develop shape-informed gates that incorporate geometric information directly; when the chosen geometry is well matched to the class regions, these models achieve comparable accuracy with substantially fewer trainable parameters.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-31T04:40:11Z</published>
+    <arxiv:comment>Revised version with expanded theoretical discussion, geometry-informed gate parameterizations, and updated numerical experiments</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Akram Aldroubi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.06842v1</id>
+    <title>Partition of Unity Physics-Informed Neural Networks (POU-PINNs): An Unsupervised Framework for Physics-Informed Domain Decomposition and Mixtures of Experts</title>
+    <updated>2024-12-07T16:07:43Z</updated>
+    <link href="https://arxiv.org/abs/2412.06842v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.06842v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Physics-informed neural networks (PINNs) commonly address ill-posed inverse problems by uncovering unknown physics. This study presents a novel unsupervised learning framework that identifies spatial subdomains with specific governing physics. It uses the partition of unity networks (POUs) to divide the space into subdomains, assigning unique nonlinear model parameters to each, which are integrated into the physics model. A vital feature of this method is a physics residual-based loss function that detects variations in physical properties without requiring labeled data. This approach enables the discovery of spatial decompositions and nonlinear parameters in partial differential equations (PDEs), optimizing the solution space by dividing it into subdomains and improving accuracy. Its effectiveness is demonstrated through applications in porous media thermal ablation and ice-sheet modeling, showcasing its potential for tackling real-world physics challenges.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-07T16:07:43Z</published>
+    <arxiv:comment>26 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Arturo Rodriguez</name>
+    </author>
+    <author>
+      <name>Ashesh Chattopadhyay</name>
+    </author>
+    <author>
+      <name>Piyush Kumar</name>
+    </author>
+    <author>
+      <name>Luis F. Rodriguez</name>
+    </author>
+    <author>
+      <name>Vinod Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.04708v2</id>
+    <title>Localized Operator Learning with Adaptive Partition-of-Unity Mixture-of-Expert Networks</title>
+    <updated>2026-10-13T17:54:08Z</updated>
+    <link href="https://arxiv.org/abs/2610.04708v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.04708v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Operator learning methods such as DeepONets and FNOs often struggle with PDE families featuring sharp interfaces, heterogeneous coefficients, and localized multiscale structures. We introduce a partition-of-unity (POU) mixture-of-experts framework for localized operator learning, in which geometry-aware gating networks produce smooth spatial partitions which blend the contributions of local expert networks. Our main contribution is HiRefPOU, a residual-style hierarchical POU architecture for DeepONets that organizes localized representations through nested parent-child partitions while preserving global continuity. We also show that the same POU principle can be incorporated into Fourier Neural Operators to introduce spatial adaptivity without modifying the underlying spectral layers. On heterogeneous Darcy and reaction-diffusion benchmarks, HiRefPOU achieves substantially lower error than global DeepONet and static POU-MoE baselines, while the broader operator-learning experiments show that the benefits of localization depend on the PDE structure and the chosen neural-operator backbone. The learned partitions are interpretable and align with interfaces and regions of rapid solution variation. These results show that explicit geometric localization can improve both accuracy and interpretability in neural operator learning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-03T18:48:14Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Madison Cooley</name>
+    </author>
+    <author>
+      <name>Ramansh Sharma</name>
+    </author>
+    <author>
+      <name>Shandian Zhe</name>
+    </author>
+    <author>
+      <name>Robert M. Kirby</name>
+    </author>
+    <author>
+      <name>Varun Shankar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.03066v1</id>
+    <title>Probabilistic partition of unity networks: clustering based deep approximation</title>
+    <updated>2021-07-07T08:02:00Z</updated>
+    <link href="https://arxiv.org/abs/2107.03066v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.03066v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Partition of unity networks (POU-Nets) have been shown capable of realizing algebraic convergence rates for regression and solution of PDEs, but require empirical tuning of training parameters. We enrich POU-Nets with a Gaussian noise model to obtain a probabilistic generalization amenable to gradient-based minimization of a maximum likelihood loss. The resulting architecture provides spatial representations of both noiseless and noisy data as Gaussian mixtures with closed form expressions for variance which provides an estimator of local error. The training process yields remarkably sharp partitions of input space based upon correlation of function values. This classification of training points is amenable to a hierarchical refinement strategy that significantly improves the localization of the regression, allowing for higher-order polynomial approximation to be utilized. The framework scales more favorably to large data sets as compared to Gaussian process regression and allows for spatially varying uncertainty, leveraging the expressive power of deep neural networks while bypassing expensive training associated with other probabilistic deep learning methods. Compared to standard deep neural networks, the framework demonstrates hp-convergence without the use of regularizers to tune the localization of partitions. We provide benchmarks quantifying performance in high/low-dimensions, demonstrating that convergence rates depend only on the latent dimension of data within high-dimensional space. Finally, we introduce a new open-source data set of PDE-based simulations of a semiconductor device and perform unsupervised extraction of a physically interpretable reduced-order basis.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-07T08:02:00Z</published>
+    <arxiv:comment>12 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nat Trask</name>
+    </author>
+    <author>
+      <name>Mamikon Gulian</name>
+    </author>
+    <author>
+      <name>Andy Huang</name>
+    </author>
+    <author>
+      <name>Kookjin Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.11256v1</id>
+    <title>Partition of unity networks: deep hp-approximation</title>
+    <updated>2021-01-27T08:26:11Z</updated>
+    <link href="https://arxiv.org/abs/2101.11256v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.11256v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Approximation theorists have established best-in-class optimal approximation rates of deep neural networks by utilizing their ability to simultaneously emulate partitions of unity and monomials. Motivated by this, we propose partition of unity networks (POUnets) which incorporate these elements directly into the architecture. Classification architectures of the type used to learn probability measures are used to build a meshfree partition of space, while polynomial spaces with learnable coefficients are associated to each partition. The resulting hp-element-like approximation allows use of a fast least-squares optimizer, and the resulting architecture size need not scale exponentially with spatial dimension, breaking the curse of dimensionality. An abstract approximation result establishes desirable properties to guide network design. Numerical results for two choices of architecture demonstrate that POUnets yield hp-convergence for smooth functions and consistently outperform MLPs for piecewise polynomial functions with large numbers of discontinuities.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-27T08:26:11Z</published>
+    <arxiv:comment>8 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kookjin Lee</name>
+    </author>
+    <author>
+      <name>Nathaniel A. Trask</name>
+    </author>
+    <author>
+      <name>Ravi G. Patel</name>
+    </author>
+    <author>
+      <name>Mamikon A. Gulian</name>
+    </author>
+    <author>
+      <name>Eric C. Cyr</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.02694v2</id>
+    <title>Probabilistic partition of unity networks for high-dimensional regression problems</title>
+    <updated>2023-06-11T06:16:34Z</updated>
+    <link href="https://arxiv.org/abs/2210.02694v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.02694v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore the probabilistic partition of unity network (PPOU-Net) model in the context of high-dimensional regression problems and propose a general framework focusing on adaptive dimensionality reduction. With the proposed framework, the target function is approximated by a mixture of experts model on a low-dimensional manifold, where each cluster is associated with a local fixed-degree polynomial. We present a training strategy that leverages the expectation maximization (EM) algorithm. During the training, we alternate between (i) applying gradient descent to update the DNN coefficients; and (ii) using closed-form formulae derived from the EM algorithm to update the mixture of experts model parameters. Under the probabilistic formulation, step (ii) admits the form of embarrassingly parallelizable weighted least-squares solves. The PPOU-Nets consistently outperform the baseline fully-connected neural networks of comparable sizes in numerical experiments of various data dimensions. We also explore the proposed model in applications of quantum computing, where the PPOU-Nets act as surrogate models for cost landscapes associated with variational quantum circuits.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-06T06:01:36Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tiffany Fan</name>
+    </author>
+    <author>
+      <name>Nathaniel Trask</name>
+    </author>
+    <author>
+      <name>Marta D'Elia</name>
+    </author>
+    <author>
+      <name>Eric Darve</name>
+    </author>
+    <arxiv:doi>10.1002/nme.7207</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/nme.7207" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.23599v3</id>
+    <title>Partition-of-Unity Gaussian Kolmogorov-Arnold Networks</title>
+    <updated>2026-11-09T03:13:35Z</updated>
+    <link href="https://arxiv.org/abs/2604.23599v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.23599v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Gaussian basis functions provide an efficient and flexible alternative to spline activations in Kolmogorov-Arnold networks (KANs), but their performance is sensitive to the Gaussian scale parameter ε. We introduce the partition-of-unity Gaussian KAN (PU-GKAN), a kernel-based normalization framework that transfers the Shepard partition-of-unity principle to trainable KAN edge functions. Each Gaussian edge basis is normalized by its local sum over fixed centers, preserving the standard edge-based architecture and essentially the same trainable coefficient structure as GKAN. The resulting feature map reproduces constants exactly at the edge level and admits an explicit normalized finite-feature kernel interpretation. Numerical experiments show that PU-GKAN reduces sensitivity to ε, improves validation accuracy for most smooth and moderately non-smooth targets, and provides more stable training behavior. These benefits persist across variations in sample size and number of centers, higher-dimensional architectures, and Matern RBF bases. PU-GKAN also improves physics-informed neural networks for Helmholtz and wave equations, with validation-error reductions of up to 90%. These results establish partition-of-unity normalization as a mathematically grounded and broadly applicable framework for improving the reliability and accuracy of radial basis function KANs.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-26T08:24:03Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <arxiv:journal_ref>Neurocomputing, 710, 135408, 2027</arxiv:journal_ref>
+    <author>
+      <name>Amir Noorizadegan</name>
+    </author>
+    <arxiv:doi>10.1016/j.neucom.2026.135408</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.neucom.2026.135408" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.21271v2</id>
+    <title>PICS: A Partition-of-unity Information-geometric Certified Solver for Coupled Partial Differential Equations</title>
+    <updated>2026-03-28T15:13:48Z</updated>
+    <link href="https://arxiv.org/abs/2603.21271v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.21271v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Coupled partial differential equations underpin a wide range of multiphysics systems, yet existing neural PDE solvers still struggle to resolve localized high-risk regions and often fail to preserve structural admissibility across coupled fields. To address these limitations, we propose the Partition-of-unity Information-geometric Certified Solver (PICS), a closed-loop framework that strictly enforces structural admissibility at the level of representation rather than relying on an additional soft penalty. By constructing a gate-structured admissible manifold coupled with a restricted jet prolongation, PICS ensures that geometry-sensitive approximations and closure-essential differential coordinates enter the solver as a strongly enforced, structure-preserving ansatz. Furthermore, the framework integrates entropic tail-risk control and \textit{a posteriori} certificate-driven empirical measure transport, dynamically reallocating training efforts toward uncertified, error-prone transition zones. Evaluated against standard baseline methods across three two-dimensional coupled benchmarks, PICS achieves more consistently accurate and balanced cross-field recovery while retaining practical computational efficiency, thereby providing a rigorous route toward highly reliable multiphysics simulation.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-22T14:58:40Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Computers &amp; Mathematics with Applications 222 (2026) 201-222</arxiv:journal_ref>
+    <author>
+      <name>Ze Tao</name>
+    </author>
+    <author>
+      <name>Hongfu Zhou</name>
+    </author>
+    <author>
+      <name>Hanbing Liang</name>
+    </author>
+    <author>
+      <name>Fujun Liu</name>
+    </author>
+    <arxiv:doi>10.1016/j.camwa.2026.09.026</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.camwa.2026.09.026" title="doi"/>
+  </entry>
+</feed>

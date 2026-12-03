@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "query": "partition of unity neural networks",
+    "url": "https://api.openalex.org/works?search=partition+of+unity+neural+networks&per-page=7",
+    "utc": "2026-12-03T06:30:35.375283+00:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "response": {}
+}

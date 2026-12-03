@@ -1,0 +1,4563 @@
+{
+  "meta": {
+    "query": "partition of unity neural network basis finite element",
+    "url": "https://api.crossref.org/works?query.bibliographic=partition+of+unity+neural+network+basis+finite+element&rows=8",
+    "utc": "2026-12-03T06:30:23.634850+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 2737452,
+      "items": [
+        {
+          "institution": [
+            {
+              "name": "US Dept of the Navy",
+              "acronym": [
+                "ONR"
+              ],
+              "department": [
+                "Funding"
+              ]
+            },
+            {
+              "name": "MARYLAND UNIV  COLLEGE PARK INST FOR PHYSICAL SCIENCE AND TECHNOLOGY",
+              "department": [
+                "Performing"
+              ]
+            }
+          ],
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2026-10-07T00:01:59Z",
+            "timestamp": 1791331319973,
+            "version": "4.3.1"
+          },
+          "publisher-location": "Fort Belvoir, VA",
+          "reference-count": 0,
+          "publisher": "Defense Technical Information Center",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                1995,
+                6,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.21236/ada301760",
+          "type": "report",
+          "created": {
+            "date-parts": [
+              [
+                2017,
+                8,
+                31
+              ]
+            ],
+            "date-time": "2017-08-31T09:58:13Z",
+            "timestamp": 1504173493000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 78,
+          "title": [
+            "The Partition of Unity Finite Element Method"
+          ],
+          "prefix": "10.21236",
+          "author": [
+            {
+              "given": "I.",
+              "family": "Babuska",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "J. M.",
+              "family": "Melenk",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "9879",
+          "original-title": [
+            ""
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                29
+              ]
+            ],
+            "date-time": "2024-08-29T01:17:42Z",
+            "timestamp": 1724894262000
+          },
+          "score": 39.076706,
+          "resource": {
+            "primary": {
+              "URL": "http://www.dtic.mil/docs/citations/ADA301760"
+            }
+          },
+          "subtitle": [
+            ""
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                1995,
+                6,
+                1
+              ]
+            ]
+          },
+          "references-count": 0,
+          "alternative-id": [
+            "TN-BN-1185"
+          ],
+          "URL": "https://doi.org/10.21236/ada301760",
+          "published": {
+            "date-parts": [
+              [
+                1995,
+                6,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                11
+              ]
+            ],
+            "date-time": "2026-11-11T00:37:47Z",
+            "timestamp": 1794357467392,
+            "version": "4.9.0"
+          },
+          "reference-count": 72,
+          "publisher": "Elsevier",
+          "isbn-type": [
+            {
+              "value": "9780750664318",
+              "type": "print"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2005
+              ]
+            ]
+          },
+          "DOI": "10.1016/b978-075066431-8.50183-1",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2008,
+                8,
+                4
+              ]
+            ],
+            "date-time": "2008-08-04T09:35:22Z",
+            "timestamp": 1217842522000
+          },
+          "page": "525-562",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Point-based and partition of unity approximations. Extended finite element methods"
+          ],
+          "prefix": "10.1016",
+          "author": [
+            {
+              "given": "O.C.",
+              "family": "Zienkiewicz",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "R.L.",
+              "family": "Taylor",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "J.Z.",
+              "family": "Zhu",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib1",
+              "doi-asserted-by": "crossref",
+              "first-page": "260",
+              "DOI": "10.1137/0711026",
+              "article-title": "Theory of a finite difference method on irregular networks",
+              "volume": "11",
+              "author": "Girault",
+              "year": "1974",
+              "journal-title": "SIAM J. Num. Anal."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib2",
+              "doi-asserted-by": "crossref",
+              "first-page": "45",
+              "DOI": "10.1016/0045-7949(75)90018-8",
+              "article-title": "Finite difference energy techniques for arbitrary meshes",
+              "volume": "5",
+              "author": "Pavlin",
+              "year": "1975",
+              "journal-title": "Comp. Struct."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib3",
+              "doi-asserted-by": "crossref",
+              "first-page": "547",
+              "DOI": "10.1016/0045-7949(81)90050-X",
+              "article-title": "The application of a general finite difference method to some boundary value problems",
+              "volume": "13",
+              "author": "Snell",
+              "year": "1981",
+              "journal-title": "Comp. Struct."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib4",
+              "series-title": "Proceedings 4th Int. Conference on Structural Mechanics in Reactor Technology",
+              "article-title": "Finite difference methods of arbitrary irregular meshes in non-linear problems of applied mechanics",
+              "author": "Liszka",
+              "year": "1977"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib5",
+              "doi-asserted-by": "crossref",
+              "first-page": "83",
+              "DOI": "10.1016/0045-7949(80)90149-2",
+              "article-title": "The finite difference method at arbitrary irregular grids and its applications in applied mechanics",
+              "volume": "11",
+              "author": "Liszka",
+              "year": "1980",
+              "journal-title": "Comp. Struct."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib6",
+              "series-title": "IUTAM/IACM Symposium",
+              "first-page": "353",
+              "article-title": "A unified approach to the FE generalized variational FD method in nonlinear mechanics. Concept and numerical approach",
+              "author": "Krok",
+              "year": "1990"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib7",
+              "article-title": "An alternative for the finite element method",
+              "volume": "1",
+              "author": "Nay",
+              "year": "1972",
+              "journal-title": "Vari. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib8",
+              "series-title": "ACM National Conference",
+              "first-page": "517",
+              "article-title": "A two-dimensional function for irregularly spaced data",
+              "author": "Shepard",
+              "year": "1968"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib9",
+              "doi-asserted-by": "crossref",
+              "first-page": "141",
+              "DOI": "10.1090/S0025-5718-1981-0616367-1",
+              "article-title": "Surfaces generated by moving least squares methods",
+              "volume": "37",
+              "author": "Lancaster",
+              "year": "1981",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib10",
+              "series-title": "Curve and Surface Fitting",
+              "author": "Lancaster",
+              "year": "1990"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib11",
+              "first-page": "133",
+              "article-title": "La méthode des éléments diffuse",
+              "volume": "313",
+              "author": "Nayroles",
+              "year": "1991",
+              "journal-title": "C.R. Acad. Sci. Paris"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib12",
+              "first-page": "293",
+              "article-title": "L'approximation diffuse",
+              "volume": "313",
+              "author": "Nayroles",
+              "year": "1991",
+              "journal-title": "C.R. Acad. Sci. Paris"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib13",
+              "doi-asserted-by": "crossref",
+              "first-page": "307",
+              "DOI": "10.1007/BF00364252",
+              "article-title": "Generalizing the FEM: diffuse approximation and diffuse elements",
+              "volume": "10",
+              "author": "Nayroles",
+              "year": "1992",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib14",
+              "doi-asserted-by": "crossref",
+              "first-page": "397",
+              "DOI": "10.1002/nme.1620370205",
+              "article-title": "Element free Galerkin methods",
+              "volume": "37",
+              "author": "Belytschko",
+              "year": "1994",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib15",
+              "doi-asserted-by": "crossref",
+              "first-page": "295",
+              "DOI": "10.1016/0013-7944(94)00153-9",
+              "article-title": "Crack propagation by element-free Galerkin methods",
+              "volume": "51",
+              "author": "Belytschko",
+              "year": "1995",
+              "journal-title": "Eng. Fracture Mech."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib16",
+              "article-title": "h - p clouds - a meshless method to solve boundary-value problems",
+              "author": "Duarte",
+              "year": "1995",
+              "journal-title": "Technical Report TICAM Report 95-05, The University of Texas"
+            },
+            {
+              "issue": "1–4",
+              "key": "10.1016/B978-075066431-8.50183-1_bib17",
+              "doi-asserted-by": "crossref",
+              "first-page": "237",
+              "DOI": "10.1016/S0045-7825(96)01085-7",
+              "article-title": "An h - p adaptive method using clouds",
+              "volume": "139",
+              "author": "Duarte",
+              "year": "1996",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib18",
+              "doi-asserted-by": "crossref",
+              "first-page": "71",
+              "DOI": "10.1016/0045-7825(90)90142-9",
+              "article-title": "The spectral overlay on finite elements for problems with high gradients",
+              "volume": "81",
+              "author": "Belytschko",
+              "year": "1990",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/B978-075066431-8.50183-1_bib19",
+              "doi-asserted-by": "crossref",
+              "first-page": "207",
+              "DOI": "10.1007/BF02897874",
+              "article-title": "An introduction to programming the meshless element free Galerkin method",
+              "volume": "5",
+              "author": "Dolbow",
+              "year": "1998",
+              "journal-title": "Arch. Comput. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib20",
+              "article-title": "The partition of unity finite element method",
+              "author": "Babuška",
+              "year": "1995",
+              "journal-title": "Technical Report Technical Note BN-1185, Institute for Physical Science and Technology, University of Maryland"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib21",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1016/S0045-7825(96)01087-0",
+              "article-title": "The partition of unity finite element method: basic theory and applications",
+              "volume": "139",
+              "author": "Melenk",
+              "year": "1996",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib22",
+              "series-title": "The Finite Element Method for Fluid Dynamics",
+              "author": "Zienkiewicz",
+              "year": "2005"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib23",
+              "doi-asserted-by": "crossref",
+              "first-page": "1741",
+              "DOI": "10.1002/1097-0207(20000830)48:12<1741::AID-NME956>3.0.CO;2-L",
+              "article-title": "Arbitrary branched and intersecting cracks with the extended finite element method",
+              "volume": "48",
+              "author": "Daux",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib24",
+              "doi-asserted-by": "crossref",
+              "first-page": "1549",
+              "DOI": "10.1002/1097-0207(20000820)48:11<1549::AID-NME955>3.0.CO;2-A",
+              "article-title": "Extended finite element method for three-dimensional crack modelling",
+              "volume": "48",
+              "author": "Sukumar",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib25",
+              "doi-asserted-by": "crossref",
+              "first-page": "6183",
+              "DOI": "10.1016/S0045-7825(01)00215-8",
+              "article-title": "Modeling holes and inclusions by level sets in the extended finite element method",
+              "volume": "190",
+              "author": "Sukumar",
+              "year": "2001",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib26",
+              "doi-asserted-by": "crossref",
+              "first-page": "6825",
+              "DOI": "10.1016/S0045-7825(01)00260-2",
+              "article-title": "An extended finite element method for modeling crack growth with frictional contact",
+              "volume": "190",
+              "author": "Dolbow",
+              "year": "2000",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib27",
+              "doi-asserted-by": "crossref",
+              "first-page": "2549",
+              "DOI": "10.1002/nme.429",
+              "article-title": "Non-planar 3D crack growth by the extended finite element and level sets. Part I: Mechanical model",
+              "volume": "53",
+              "author": "Moes",
+              "year": "2002",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib28",
+              "doi-asserted-by": "crossref",
+              "first-page": "2569",
+              "DOI": "10.1002/nme.430",
+              "article-title": "Non-planar 3D crack growth by the extended finite element and level sets. Part II: Level set update",
+              "volume": "53",
+              "author": "Gravouil",
+              "year": "2002",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib29",
+              "doi-asserted-by": "crossref",
+              "first-page": "813",
+              "DOI": "10.1016/S0013-7944(01)00128-X",
+              "article-title": "Extended finite element method for cohesive crack growth",
+              "volume": "69",
+              "author": "Moes",
+              "year": "2002",
+              "journal-title": "Eng. Frac. Mech."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib30",
+              "doi-asserted-by": "crossref",
+              "first-page": "609",
+              "DOI": "10.1002/nme.686",
+              "article-title": "Structured extended finite element methods for solids defined by implicit surfaces",
+              "volume": "56",
+              "author": "Belytschko",
+              "year": "2002",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib31",
+              "doi-asserted-by": "crossref",
+              "first-page": "1959",
+              "DOI": "10.1002/nme.386",
+              "article-title": "The extended finite element method (XFEM) for solidification problems",
+              "volume": "53",
+              "author": "Chessa",
+              "year": "2002",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib32",
+              "doi-asserted-by": "crossref",
+              "first-page": "2221",
+              "DOI": "10.1002/nme.849",
+              "article-title": "New crack-tip elements for XFEM and applications to cohesive cracks",
+              "volume": "57",
+              "author": "Zi",
+              "year": "2003",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib33",
+              "doi-asserted-by": "crossref",
+              "first-page": "38",
+              "DOI": "10.1007/s00466-002-0391-2",
+              "article-title": "An extended finite element method with higher-order elements for curved cracks",
+              "volume": "31",
+              "author": "Stazi",
+              "year": "2003",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib34",
+              "doi-asserted-by": "crossref",
+              "first-page": "1015",
+              "DOI": "10.1002/nme.777",
+              "article-title": "On the construction of blending elements for local partition of unity enriched finite elements",
+              "volume": "57",
+              "author": "Chessa",
+              "year": "2003",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib35",
+              "series-title": "Principles of Mathematical Analysis",
+              "author": "Rudin",
+              "year": "1976"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib36",
+              "doi-asserted-by": "crossref",
+              "first-page": "727",
+              "DOI": "10.1002/(SICI)1097-0207(19970228)40:4<727::AID-NME86>3.0.CO;2-N",
+              "article-title": "The partition of unity method",
+              "volume": "40",
+              "author": "Babuška",
+              "year": "1997",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib37",
+              "series-title": "The Numerical Treatment of Differential Equations",
+              "author": "Collatz",
+              "year": "1966"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib38",
+              "series-title": "Finite Difference Methods for Partial Differential Equations",
+              "author": "Forsythe",
+              "year": "1960"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib39",
+              "series-title": "Difference Methods for Initial Value Problems",
+              "author": "Richtmyer",
+              "year": "1967"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib40",
+              "series-title": "Handbook of Computational Solid Mechanics",
+              "article-title": "Finite difference method",
+              "author": "Orkisz",
+              "year": "1998"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib41",
+              "series-title": "A gridless Euler/Navier-Stokes solution algorithm for complex aircraft applications",
+              "author": "Batina",
+              "year": "1993"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib42",
+              "article-title": "Finite point methods in computational mechanics",
+              "author": "Oñate",
+              "year": "1995",
+              "journal-title": "Technical Report CIMNE Report 67, Int. Center for Num. Meth. Engr., Barcelona, July"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib43",
+              "doi-asserted-by": "crossref",
+              "first-page": "315",
+              "DOI": "10.1016/S0045-7825(96)01088-2",
+              "article-title": "A stabilized finite point method for analysis of fluid mechanics problems",
+              "volume": "139",
+              "author": "Oñate",
+              "year": "1996",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib44",
+              "doi-asserted-by": "crossref",
+              "first-page": "3839",
+              "DOI": "10.1002/(SICI)1097-0207(19961130)39:22<3839::AID-NME27>3.0.CO;2-R",
+              "article-title": "A finite point method in computational mechanics. Applications to convective transport and fluid flow",
+              "volume": "39",
+              "author": "Oñate",
+              "year": "1996",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib45",
+              "first-page": "7",
+              "article-title": "Computer approach to the finite difference method (in Polish)",
+              "volume": "2",
+              "author": "Orkisz",
+              "year": "1979",
+              "journal-title": "Mech. i Komp."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib46",
+              "doi-asserted-by": "crossref",
+              "first-page": "1599",
+              "DOI": "10.1002/nme.1620200905",
+              "article-title": "An interpolation method for an irregular net of nodes",
+              "volume": "20",
+              "author": "Liszka",
+              "year": "1984",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib47",
+              "doi-asserted-by": "crossref",
+              "first-page": "569",
+              "DOI": "10.2514/3.8952",
+              "article-title": "Transonic flow calculations using triangular finite elements",
+              "volume": "23",
+              "author": "Pelz",
+              "year": "1985",
+              "journal-title": "J. AIAA"
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/B978-075066431-8.50183-1_bib48",
+              "doi-asserted-by": "crossref",
+              "first-page": "1925",
+              "DOI": "10.2514/3.10500",
+              "article-title": "Vortex-dominated conical-flow computations using unstructured adaptively-refined meshes",
+              "volume": "28",
+              "author": "Batina",
+              "year": "1990",
+              "journal-title": "J. AIAA"
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/B978-075066431-8.50183-1_bib49",
+              "doi-asserted-by": "crossref",
+              "first-page": "1381",
+              "DOI": "10.2514/3.25229",
+              "article-title": "Unsteady Euler airfoil solutions using unstructured dynamic meshes",
+              "volume": "28",
+              "author": "Batina",
+              "year": "1990",
+              "journal-title": "J. AIAA"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib50",
+              "doi-asserted-by": "crossref",
+              "first-page": "1415",
+              "DOI": "10.2514/3.25233",
+              "article-title": "Multigrid solution of the Navier-Stokes equations on triangular meshes",
+              "volume": "28",
+              "author": "Mavriplis",
+              "year": "1990",
+              "journal-title": "J. AIAA"
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/B978-075066431-8.50183-1_bib51",
+              "doi-asserted-by": "crossref",
+              "first-page": "1243",
+              "DOI": "10.2514/3.11057",
+              "article-title": "Spatial adaptation of unstructured meshes for unsteady aerodynamic flow computations",
+              "volume": "30",
+              "author": "Rausch",
+              "year": "1992",
+              "journal-title": "J. AIAA"
+            },
+            {
+              "issue": "9",
+              "key": "10.1016/B978-075066431-8.50183-1_bib52",
+              "doi-asserted-by": "crossref",
+              "first-page": "1626",
+              "DOI": "10.2514/3.11824",
+              "article-title": "Three-dimensional time-marching aeroelastic analyses using an unstructured-grid Euler method",
+              "volume": "31",
+              "author": "Rausch",
+              "year": "1993",
+              "journal-title": "J. AIAA"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib53",
+              "series-title": "Proc. 14th Int. Conf. Num. Meth. Fluid Dynamics",
+              "first-page": "106",
+              "article-title": "Gas-kinetic finite volume methods",
+              "author": "Xu",
+              "year": "1995"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib54",
+              "doi-asserted-by": "crossref",
+              "first-page": "2569",
+              "DOI": "10.1002/nme.1620371505",
+              "article-title": "A simple triangular element for thick and thin plate and shell analysis",
+              "volume": "37",
+              "author": "Oñate",
+              "year": "1994",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib55",
+              "doi-asserted-by": "crossref",
+              "first-page": "397",
+              "DOI": "10.1016/0045-7825(94)90056-6",
+              "article-title": "A new implementation of the element-free Galerkin method",
+              "volume": "113",
+              "author": "Lu",
+              "year": "1994",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib56",
+              "doi-asserted-by": "crossref",
+              "first-page": "211",
+              "DOI": "10.1016/0045-7825(94)90084-1",
+              "article-title": "Finite element derivative recovery by moving least square interpolates",
+              "volume": "117",
+              "author": "Tabbara",
+              "year": "1994",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib57",
+              "article-title": "A review of some meshless methods to solve partial differential equations",
+              "author": "Duarte",
+              "year": "1995",
+              "journal-title": "Technical Report TICAM Report 95-06, The University of Texas"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib58",
+              "doi-asserted-by": "crossref",
+              "first-page": "73",
+              "DOI": "10.1016/S0045-7825(97)00182-5",
+              "article-title": "A hierarchical finite element method based on the partition of unity",
+              "volume": "152",
+              "author": "Taylor",
+              "year": "1998",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "issue": "1–2",
+              "key": "10.1016/B978-075066431-8.50183-1_bib59",
+              "doi-asserted-by": "crossref",
+              "first-page": "117",
+              "DOI": "10.1016/S0045-7825(97)00039-X",
+              "article-title": "A new cloud-based hp finite element method",
+              "volume": "153",
+              "author": "Oden",
+              "year": "1998",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib60",
+              "doi-asserted-by": "crossref",
+              "first-page": "215",
+              "DOI": "10.1016/S0045-7949(99)00211-4",
+              "article-title": "Generalized finite element methods for three dimensional structural mechanics problems",
+              "volume": "77",
+              "author": "Duarte",
+              "year": "2000",
+              "journal-title": "Comp. Struct."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib61",
+              "series-title": "Linear Algebra and its Application",
+              "author": "Strang",
+              "year": "1976"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib62",
+              "series-title": "Applied Numerical Linear Algebra",
+              "author": "Demmel",
+              "year": "1997"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib63",
+              "doi-asserted-by": "crossref",
+              "first-page": "227",
+              "DOI": "10.1145/229473.229480",
+              "article-title": "Exploiting zeros on the diagonal in the direct solution of indefinite sparse linear systems",
+              "volume": "22",
+              "author": "Duff",
+              "year": "1996",
+              "journal-title": "ACM Trans. Math. Soft."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib64",
+              "series-title": "Innovative Computational Methods for Structural Mechanics",
+              "first-page": "1",
+              "article-title": "Ma62 — a frontal code for sparse positive-definite symmetric systems from finite element applications",
+              "author": "Duff",
+              "year": "1999"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib65",
+              "article-title": "A numerical approach to the testing of fusion process",
+              "volume": "88",
+              "author": "Lucy",
+              "year": "1977",
+              "journal-title": "The Astron. J."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib66",
+              "article-title": "Smoothed particle hydrodynamics: theory and application to non-spherical stars",
+              "volume": "181",
+              "author": "Gingold",
+              "year": "1977",
+              "journal-title": "Monthly Notices of Royal Astron. Sci."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib67",
+              "series-title": "Smoothed particle hydrodynamics: a review.",
+              "author": "Benz",
+              "year": "1989"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib68",
+              "first-page": "1655",
+              "article-title": "Reproducing kernel particle methods for structural dynamics",
+              "volume": "38",
+              "author": "Liu",
+              "year": "1995",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib69",
+              "doi-asserted-by": "crossref",
+              "first-page": "1081",
+              "DOI": "10.1002/fld.1650200824",
+              "article-title": "Reproducing kernel particle methods",
+              "volume": "20",
+              "author": "Liu",
+              "year": "1995",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib70",
+              "doi-asserted-by": "crossref",
+              "first-page": "1189",
+              "DOI": "10.1002/(SICI)1097-0207(20000228)47:6<1189::AID-NME830>3.0.CO;2-I",
+              "article-title": "Correction and stabilization of smooth particle hydrodynamics methods with applications in metal forming simulations",
+              "volume": "47",
+              "author": "Bonet",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib71",
+              "doi-asserted-by": "crossref",
+              "first-page": "383",
+              "DOI": "10.1007/BF00376134",
+              "article-title": "Free mesh method. A kind of meshless finite element method",
+              "volume": "18",
+              "author": "Yagawa",
+              "year": "1996",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50183-1_bib72",
+              "series-title": "IUTAM Sym., Solid Mechanics and its Applications",
+              "first-page": "165",
+              "article-title": "Parallel computing with free mesh method: virtually meshless FEM",
+              "author": "Yagawa",
+              "year": "1997"
+            }
+          ],
+          "container-title": [
+            "The Finite Element Method Set"
+          ],
+          "language": "en",
+          "deposited": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                26
+              ]
+            ],
+            "date-time": "2018-12-26T14:55:01Z",
+            "timestamp": 1545836101000
+          },
+          "score": 36.20695,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780750664318501831"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2005
+              ]
+            ]
+          },
+          "ISBN": [
+            "9780750664318"
+          ],
+          "references-count": 72,
+          "aliases": [
+            "10.1016/b978-075066431-8/50183-1"
+          ],
+          "URL": "https://doi.org/10.1016/b978-075066431-8.50183-1",
+          "published": {
+            "date-parts": [
+              [
+                2005
+              ]
+            ]
+          }
+        },
+        {
+          "institution": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/04y5kwa70",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Compiègne"
+            }
+          ],
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                5
+              ]
+            ],
+            "date-time": "2026-10-05T04:51:54Z",
+            "timestamp": 1791175914347,
+            "version": "4.1.0"
+          },
+          "reference-count": 129,
+          "publisher": "Agence Bibliographique de l'Enseignement Supérieur",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "abstract": "<jats:title>Développement de la partition de l'unité méthode des éléments finis pour la simulation numérique de champ sonore intérieur</jats:title>\n                <jats:p xml:lang=\"fr\">Dans ce travail, nous avons introduit le concept sous-jacent de PUFEM et la formulation de base lié à l'équation de Helmholtz dans un domaine borné. Le processus d'enrichissement de l'onde plane de variables PUFEM a été montré et expliqué en détail. L'idée principale est d'inclure une connaissance a priori sur le comportement local de la solution dans l'espace des éléments finis en utilisant un ensemble de fonctions d'onde qui sont des solutions aux équations aux dérivées partielles. Dans cette étude, l'utilisation des ondes planes se propageant dans différentes directions a été favorisée car elle conduit à des algorithmes de calcul efficaces. En outre, nous avons montré que le nombre de directions d'ondes planes dépend de la taille de l'élément PUFEM et la fréquence des ondes à la fois en 2D et 3D. Les approches de sélection de ces ondes planes sont également illustrés. Pour les problèmes 3D, nous avons étudié deux systèmes de distribution des directions d'ondes planes qui sont la méthode du cube discrétisé et la méthode de la force de Coulomb. Il a été montré que celle-ci permet d'obtenir des directions d'onde espacées de façon uniforme et permet d'obtenir un nombre arbitraire d'ondes planes attachées à chaque noeud de l'élément de PUFEM, ce qui rend le procédé plus souple.Dans le chapitre 3, nous avons étudié la simulation numérique des ondes se propageant dans deux dimensions en utilisant PUFEM. La principale priorité de ce chapitre est de venir avec un schéma d'intégration exacte (EIS), résultant en un algorithme d'intégration rapide pour le calcul de matrices de coefficients de système avec une grande précision. L'élément 2D PUFEM a ensuite été utilisé pour résoudre un problème de transmission acoustique impliquant des matériaux poreux. Les résultats ont été vérifiés et validés par la comparaison avec des solutions analytiques. Les comparaisons entre le régime exact d'intégration (EIS) et en quadrature de Gauss ont montré le gain substantiel offert par l'EIE en termes de temps CPU.Une 3D exacte Schéma d'intégration a été présenté dans le chapitre 4, afin d'accélérer et de calculer avec précision (jusqu'à la précision de la machine) des intégrales très oscillatoires découlant des coefficients de la matrice de PUFEM associés à l'équation 3D Helmholtz. Grâce à des tests de convergence, un critère de sélection du nombre d'ondes planes a été proposé. Il a été montré que ce nombre ne pousse que quadratiquement avec la fréquence qui donne lieu à une réduction drastique du nombre total de degrés de libertés par rapport au FEM classique. Le procédé a été vérifié pour deux exemples numériques. Dans les deux cas, le procédé est représenté à converger vers la solution exacte. Pour le problème de la cavité avec une source de monopôle située à l'intérieur, nous avons testé deux modèles numériques pour évaluer leur performance relative. Dans ce scénario, où la solution exacte est singulière, le nombre de directions d'onde doit être choisie suffisamment élevée pour faire en sorte que les résultats ont convergé.Dans le dernier chapitre, nous avons étudié les performances numériques du PUFEM pour résoudre des champs sonores intérieurs 3D et des problèmes de transmission d'ondes dans lequel des matériaux absorbants sont présents. Dans le cas particulier d'un matériau réagissant localement modélisé par une impédance de surface. Un des critères d'estimation d'erreur numérique est proposé en considérant simplement une impédance purement imaginaire qui est connu pour produire des solutions à valeur réelle. Sur la base de cette estimation d'erreur, il a été démontré que le PUFEM peut parvenir à des solutions précises tout en conservant un coût de calcul très faible, et seulement environ 2 degrés de liberté par longueur d'onde ont été jugées suffisantes. Nous avons également étendu la PUFEM pour résoudre les problèmes de transmission des ondes entre l'air et un matériau poreux modélisé comme un fluide homogène équivalent.</jats:p>",
+          "DOI": "10.70675/6126154azc485z44f3z830fz2b435a7d82bd",
+          "type": "dissertation",
+          "created": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2026-04-01T20:57:23Z",
+            "timestamp": 1775077043000
+          },
+          "approved": {
+            "date-parts": [
+              [
+                2016,
+                6,
+                29
+              ]
+            ]
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Development of the partition of unity finite element method for the numerical simulation of interior sound field"
+          ],
+          "prefix": "10.70675",
+          "author": [
+            {
+              "given": "Mingming",
+              "family": "Yang",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "id": [
+                    {
+                      "id": "https://ror.org/04y5kwa70",
+                      "id-type": "ROR",
+                      "asserted-by": "publisher"
+                    }
+                  ],
+                  "name": "Compiègne"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "51494",
+          "reference": [
+            {
+              "key": "78049_120_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Sugimoto R., Bettess P., Tevelyan J., A numerical integration scheme for special quadrilateral finite elements for the helmholtz equation, in: Commun. Numer. Meth. Eng., vol. 19, p. 233-245, 2002",
+              "DOI": "10.1002/cnm.584",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Evans G. A., Webster J. R., A comparison of some methods for the evaluation of highly oscillatory integrals, in: J. Comput. Appl. Math., vol. 112, p. 55-69, 1999",
+              "DOI": "10.1016/S0377-0427(99)00213-7",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gamallo P., Astley R., A comparison of two trefftz-type methods: The ultra-weak variational formulation and the least squares method for solving shortwave 2d helmholtz problems, in: Int. J. Numer. Meth. Engng., vol. 71, p. 406-432, 2007",
+              "DOI": "10.1002/nme.1948",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huttunen T., Gammallo P., Astley R., A comparison of two wave element methods for the helmholtz problem, in: Commun. Numer. Meth. Eng., vol. 25, p. 35-52, 2009",
+              "DOI": "10.1002/cnm.1102",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gabard G., Gamallo P., Huttunen T., A comparison of wavebased discontinuous galerkin, ultra-weak and least-square methods for wave problems, in: Int. J. Numer. Meth. Engng, vol. 85, p. 380-402, 2011",
+              "DOI": "10.1002/nme.2979",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hal B. V., Desmet W., Vandepitte D., A coupled finite element-wave based approach for the steady-state dynamic analysis of acoustic systems, in: J. Comput. Acoust., vol. 11, p. 285-303, 2003",
+              "DOI": "10.1142/S0218396X03001948",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Jonckheere S., Deckers E., Genechten B. V., Vandepitte D., Desmet W., A direct hybrid finite element - wave based method for the steady-state analysis of acoustic cavities with poro-elastic damping layers using the coupled helmholtz-biot equations, in: Comput. Methods Appl. Mech. Engrg., vol. 263, p. 144-157, 2013",
+              "DOI": "10.1016/j.cma.2013.04.013",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Genechten B. V., Vandepitte D., Desmet W., A direct hybrid finite element - wave based modelling technique for efficient coupled vibro-acoustic analysis, in: Comput. Methods Appl. Mech. Engrg., vol. 200, p. 742-764, 2011",
+              "DOI": "10.1016/j.cma.2010.09.017",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gabard G., Dazel O., A discontinuous galerkin method with plane waves for sound-absorbing materials, in: Int. J. Numer. Meth. Engng., vol. 104, n° 12, p. 1115-1138, 2015",
+              "DOI": "10.1002/nme.4961",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ham S., Bathe K. J., A finite element method enriched for wave propagation problems, in: Comput. Struct., vol. 94-95, p. 1-12, 2012",
+              "DOI": "10.1016/j.compstruc.2012.01.001",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Petyt M., Lea J., Koopmann G. H., A finite element method for determining the acoustic modes of irregular shaped cavities, in: J. Sound. Vib., vol. 45, n° 4, p. 495-502, 1976",
+              "DOI": "10.1016/0022-460X(76)90730-6",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chandler-Wilde S., Langdon S., A galerkin boundary element method for high frequency scattering by convex polygons, in: SIAM Journal on Numerical Analysis, vol. 45, n° 2, p. 610-640, 2007",
+              "DOI": "10.1137/06065595X",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Babuška I., Ihlenburg F., Paik E. T., Sauter S. A., A generalized finite element method for solving the helmholtz equation in two dimensions with minimal pollution, in: Comput. Methods Appl. Mech. Engrg., vol. 128, p. 325-359, 1995",
+              "DOI": "10.1016/0045-7825(95)00890-X",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Wu H., Liu Y., Jiang W., A low-frequency fast multipole boundary element method based on analytical integration of the hypersingular integral for 3d acoustic problems, in: Eng. Anal. Boundary Elem., vol. 37, n° 2, p. 309-318, 2013",
+              "DOI": "10.1016/j.enganabound.2012.09.011",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Mertens T., Gamallo P., Astley R.J., A mapped finite and infinite partition of unity method for convected acoustic radiation in axisymmetric domains, in: Int. J. Numer. Meth. Engng., vol. 197, p. 4273-4283, 2008",
+              "DOI": "10.1016/j.cma.2008.05.006",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Atalla N., Panneton R., Debergue P., A mixed displacement-pressure formulation for poroelastic materials, in: J. Acoust. Soc. Am., vol. 104, p. 1444-1452, 1998",
+              "DOI": "10.1121/1.424355",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Genechten B. V., Vergote K., Vandepitte D., Desmet W., A multi-level wave based numerical modelling framework for the steady-state dynamic analysis of bounded helmholtz problems with multiple inclusions, in: Comput. Methods Appl. Mech. Engrg., vol. 199, p. 1881-1905, 2010",
+              "DOI": "10.1016/j.cma.2010.01.013",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ladevèze P., Arnaud L., Rouch P., Blanzé C., A multiscale computational method for medium-frequency vibrations of assemblies of heterogeneous plates, in: Comput. Struct., vol. 81, p. 1267-1276, 2003",
+              "DOI": "10.1016/S0045-7949(03)00041-5",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_1",
+              "unstructured": "Ladevèze P., A new computational approach for structure vibrations in the medium frequency range, in: CR Acad Sci Paris, vol. 332, n° 2b, p. 849-856, 1996",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chen K., Cheng J., Harris P. J., A new study of the burton and miller method for the solution of a 3d helmholtz problem, in: IMA journal of applied mathematics, vol. 74, n° 2, p. 163-177, 2009",
+              "DOI": "10.1093/imamat/hxp002",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bettess P., Shirron J., Laghrouche O., Peseux B., Sugimoto R., Tevelyan J., A numerical integration scheme for special finite elements for the helmholtz equation, in: Int. J. Numer. Meth. Engng., vol. 56, p. 531-552, 2003",
+              "DOI": "10.1002/nme.575",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Berenger J.P., A perfectly matched layer for the absorption of electro-magnetic waves, in: J. Comput. Phys., vol. 114, p. 185-200, 1994",
+              "DOI": "10.1006/jcph.1994.1159",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Thompson L. L., A review of finite element methods for time-harmonic acoustics, in: J. Acoust. Soc. Am., vol. 119, p. 1315-1330, 2006",
+              "DOI": "10.1121/1.2164987",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Genechten B. V., Vandepitte D., Desmet W., A trefftz-based numerical modelling framework for helmholtz problems with complex multiple scatterer configurations, in: J. Comput. Phys., vol. 229, p. 6623-6643, 2010",
+              "DOI": "10.1016/j.jcp.2010.05.016",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gladwell G. M. L., A variational formulation of damped acousto-structural vibration problems, in: J. Sound. Vib., vol. 4, p. 172-186, 1966",
+              "DOI": "10.1016/0022-460X(66)90120-9",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Deckers E., Hörlin N. E., Vandepitte D., Desmet W., A wave based method for the efficient solution of the 2d poroelastic biot equations, in: Comput. Methods Appl. Mech. Eng., vol. 201-204, p. 245-262, 2012",
+              "DOI": "10.1016/j.cma.2011.09.015",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_10",
+              "unstructured": "Desmet W., A wave based prediction technique for coupled vibro-acoustic analysis, Katholieke Universiteit Leuven, 1998",
+              "type": "dissertation"
+            },
+            {
+              "key": "78049_121_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Zienkiewicz O. C., Achievements and some unsolved problems of the finite element method, in: Int. J. Num. Meth. Eng., vol. 47, n° 9-28, p. 144-148, 2000",
+              "DOI": "10.1002/(SICI)1097-0207(20000110/30)47:1/3<9::AID-NME793>3.0.CO;2-P",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_8",
+              "unstructured": "Nédélec J.C., Acoustic and electromagnetic equations: integral representations for harmonic problems, Springer Ver, New York, 2001",
+              "type": "book"
+            },
+            {
+              "key": "78049_113_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Attenborough K., Acoustic characteristics of rigid fibrous absorbents and granular materials, in: J. Acoust. Soc. Am., vol. 73, p. 785-799, 2006",
+              "DOI": "10.1121/1.389045",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_4",
+              "unstructured": "Huang Z. Y., Jiang W. K., An effective method calculating acoustic green's function for closed rectangular cavity using the ewald's summation technique, in: Acta. Acust. united. Ac., vol. 93, n° 5, p. 853-856, 2007",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Panneton R., Atalla N., An efficient finite element scheme for solving the three-dimensional poroelasticity problem in acoustics, in: J. Acoust. Soc. Am., vol. 101, p. 3287-3298, 1997",
+              "DOI": "10.1121/1.418345",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_1",
+              "unstructured": "Bergen B., Genechten B.V., Vandepitte D., Desmet W., An efficient trefftz-based method for three-dimensional helmholtz problems in unbounded domains, in: Comput. Model. Engrg. Sci., vol. 61, p. 155-175, 2010",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Vergote K., Vanmaele C., Vandepitte D., Desmet W., An efficient wave based approach for the time-harmonic vibration analysis of 3d plate assemblie, in: J. Sound. Vib., vol. 332, p. 1930-1946, 2013",
+              "DOI": "10.1016/j.jsv.2012.11.018",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Vanmaele C., Vandepitte D., Desmet W., An efficient wave based prediction technique for dynamic plate bending problems with corner stress singularities, in: Comput. Methods Appl. Mech. Engrg., vol. 198, p. 2227-2245, 2009",
+              "DOI": "10.1016/j.cma.2009.01.015",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Vanmaele C., Vandepitte D., Desmet W., An efficient wave based prediction technique for plate bending vibrations, in: Comput. Methods Appl. Mech. Engrg., vol. 196, p. 3178-3189, 2007",
+              "DOI": "10.1016/j.cma.2007.03.002",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Li S., Huang Q., An improved form of the hypersingular boundary integral equation for exterior acoustic problems, in: Eng. Anal. Boundary Elem., vol. 34, n° 3, p. 189-195, 2010",
+              "DOI": "10.1016/j.enganabound.2009.10.005",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ortiz P., Sanchez E., An improved partition of unity finite element model for diffraction problems, in: Int. J. Numer. Meth. Engng., vol. 50, p. 2727-2740, 2001",
+              "DOI": "10.1002/nme.161",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Makarov S. N., Ochmann2 M., An iterative solver of the helmholtz integral equation for high-frequency acoustic scattering, in: J. Acoust. Soc. Am., vol. 103, n° 2, p. 742-750, 1998",
+              "DOI": "10.1121/1.421238",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_9",
+              "unstructured": "Cessenat O., Application d'une nouvelle formulation variationnelle aux équations d'ondes harmoniques. Problèmes de Helmholtz 2D et de Maxwell 3D, Université Paris IX Dauphine, 1996",
+              "type": "dissertation"
+            },
+            {
+              "key": "78049_120_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Pluymers B., Desmet W., Vandepitte D., Sas P., Application of an efficient wave based prediction technique for the analysis of vibro-acoustic radiation problems, in: J. Comput. Appl. Math., vol. 168, p. 353-364, 2004",
+              "DOI": "10.1016/j.cam.2003.05.020",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cessenat O., Després B., Application of an ultra weak variational formulation of elliptic pdes to the two-dimensional helmholtz equation, in: J. Numer. Anal., vol. 35, n° 1, p. 255-299, 1998",
+              "DOI": "10.1137/S0036142995285873",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bayliss A., Gunzburger M., Turkel E., Boundary conditions for the numerical solution of elliptic equations in exterior regions, in: SIAM Journal on Applied Mathematics, vol. 42, p. 430-451, 1982",
+              "DOI": "10.1137/0142032",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_1",
+              "unstructured": "Ciskowski R. D., Brebbia C. A., Boundary element methods in acoustics, Computa-tional Mechanics Publications Southampton, Boston, 1991",
+              "type": "book"
+            },
+            {
+              "key": "78049_114_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Brebbia C.A., Telles J.C.F., Wrobel L.C.L., Boundary Element Techniques: Theory and Applications in Engineering, Springer-Verlag, New York, 1984",
+              "DOI": "10.1007/978-3-642-48860-3",
+              "type": "book"
+            },
+            {
+              "key": "78049_119_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Meyer W.L., Bell W.A., Zinn B.T., Boundary integral solutions of three dimensional acoustic radiation problems, in: J. Sound. Vib., vol. 59, n° 2, p. 807-810, 1978",
+              "DOI": "10.1016/0022-460X(78)90504-7",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huttunen T., Monk P., Kaipio J. P., Computational aspects of the ultra-weak variational formulation, in: J. Comput. Phys., vol. 182, p. 27-46, 2002",
+              "DOI": "10.1006/jcph.2002.7148",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Krommer A., Ueberhuber C., Computational Integration, SIAM, Philadelphia, 1998",
+              "DOI": "10.1137/1.9781611971460",
+              "type": "book"
+            },
+            {
+              "key": "78049_120_9",
+              "unstructured": "Sommerfeld A., Die greensche funktion der schwingungsgleichung, in: Jahresber. Deutsch. Math., vol. 21, n° 1, p. 309-353, 1912",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Deraemaeker A., Babuška I., Bouillard P., Dipersion and pollution of the fem solution for the helmholtz equation in one, two and three dimensions, in: Int. J. Numer. Meth. Engng., vol. 46, p. 471-499, 1999",
+              "DOI": "10.1002/(SICI)1097-0207(19991010)46:4<471::AID-NME684>3.0.CO;2-6",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ihlenburg F., Babuška I., Dispersion analysis and error estimation of galerkin finite element methods for the helmholtz equation, in: Int. J. Numer. Meth. Engng, vol. 38, n° 22, p. 3745-3774, 1995",
+              "DOI": "10.1002/nme.1620382203",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Saff E. B., Kuijlaars A. B. J., Distributing many points on a sphere, in: Math. Intell., vol. 19, n° 1, p. 5-11, 1997",
+              "DOI": "10.1007/BF03024331",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Deckers E., Genechten B. V., Vandepitte D., Desmet W., Efficient treatment of stress singularities in poroelastic wave based models using special purpose enrichment functions, in: Comput. Struct., vol. 89, p. 1117-1130, 2011",
+              "DOI": "10.1016/j.compstruc.2010.11.012",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Glasser L., Every A. G., Energies and spacings of point charges on a sphere, in: J Phys A: Math Gen, vol. 25, n° 9, p. 2473-2482, 1992",
+              "DOI": "10.1088/0305-4470/25/9/020",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Morris J.R., Deaven D.M., Ho K.M., Energies and spacings of point charges on a sphere, in: Phys Rev B: Condens Matter Mater Phys, vol. 53, n° 4, p. 1740-1743, 1996",
+              "DOI": "10.1103/PhysRevB.53.R1740",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Atalla N., Hamdi M. A., Panneton R., Enhanced weak integral formulation for the mixed (u,p) poroelastic equations, in: J. Acoust. Soc. Am., vol. 109, p. 3065-3068, 2001",
+              "DOI": "10.1121/1.1365423",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Erber T., Hockney G. M., Equilibrium configurations of n equal charges on a sphere, in: J Phys A: Math Gen, vol. 24, n° 23, p. 1369 - 1377, 1991",
+              "DOI": "10.1088/0305-4470/24/23/008",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bouillard P., Ihlenburg F., Error estimation and adaptivity for the finite element method in acoustics: 2d and 3d applications, in: Computer Methods in Applied Mechanics and Engineering, vol. 176, p. 147-163, 1999",
+              "DOI": "10.1016/S0045-7825(98)00334-X",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gabard G., Exact integration of polynomial exponential products with application to wave-based numerical methods, in: Commun. Numer. Meth. Eng., vol. 25, n° 3, p. 237-246, 2009",
+              "DOI": "10.1002/cnm.1123",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Riou H., Ladevèze P., Rouch P., Extension of the variational theory of complex rays to shells for medium-frequency vibrations, in: J. Sound. Vib., vol. 272, n° 1-2, p. 341-360, 2004",
+              "DOI": "10.1016/S0022-460X(03)00775-2",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gordon W. B., Far-field approximation to the kirchhoff-helmholtz representations of scattered fields, in: IEEE T. Antenn. Propag., p. 590-5920, 1975",
+              "DOI": "10.1109/TAP.1975.1141105",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_6",
+              "unstructured": "Blackstock D.T., Fundamentals of physical acoustics, Wiley-Interscience Publication, New York, 2000",
+              "type": "book"
+            },
+            {
+              "key": "78049_119_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Mousavi S.E., Sukumar N., Generalized duffy transformation for integrating vertex singularities, in: Computational Mechanics, vol. 45, n° 2, p. 127-140, 2009",
+              "DOI": "10.1007/s00466-009-0424-1",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_10",
+              "unstructured": "Lightman A. P., Great ideas in physics: the conservation of energy, the second law of thermodynamics, the theory of relativity, quantum mechanics, McGraw-Hill, New York, 2000",
+              "type": "book"
+            },
+            {
+              "key": "78049_116_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hagstrom T., Mar-Or A., Givoli D., High-order local absorbing conditions for the wave equation: Extensions and improvements, in: J. Comput. Phys., vol. 227, n° 6, p. 3322-3357, 2008",
+              "DOI": "10.1016/j.jcp.2007.11.040",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Melenk J. M., hp-Finite Element Methods for Singular Perturbations, Springer, Berlin Heidelberg, 2002",
+              "DOI": "10.1007/b84212",
+              "type": "book"
+            },
+            {
+              "key": "78049_119_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Monk P., Schoberl J., Sinwe A., Hybridizing raviartthomas elements for the helmholtz equation, in: Electromagnetics, vol. 30, p. 149-176, 2010",
+              "DOI": "10.1080/02726340903485414",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Kacimi A. E., Laghrouche O., Improvement of pufem for the numerical solution of high-frequency elastic wave scattering on unstructured triangular mesh grids, in: Int. J. Numer. Meth. Engng., vol. 84, n° 3, p. 330-350, 2010",
+              "DOI": "10.1002/nme.2901",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_2",
+              "unstructured": "Bettess P., Infinite Elements, Penshaw Press, U.K., 1992",
+              "type": "book"
+            },
+            {
+              "key": "78049_115_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Copley L. G., Integral equation method for radiation from vibrating bodies, in: J. Acoust. Soc. Am., vol. 41, p. 807-810, 1967",
+              "DOI": "10.1121/1.1910410",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Colton D., Kress R., Inverse Acoustic and Electromagnetic Scattering Theory, Springer Verlag, New York, 1992",
+              "DOI": "10.1007/978-3-662-02835-3",
+              "type": "book"
+            },
+            {
+              "key": "78049_120_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rigobert S., Atalla N., Sgard F. C., Investigation of the convergence of the mixed displacement pressure formulation for three-dimensional por oelastic materials using hierarchical elements, in: J. Acoust. Soc. Am., vol. 114, p. 2607-2617, 2003",
+              "DOI": "10.1121/1.1616579",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Babuška I., Sauter S. A., Is the pollution effect of the fem avoidable for the helmholtz equation considering high wave numbers?, in: SIAM Journal on Numerical Analysis, vol. 34, p. 2392-2423, 2000",
+              "DOI": "10.1137/S0036142994269186",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Deckers E., Bergen B., Genechten B. V., Vandepitte D., Desmet W., Is the pollution effect of the fem avoidable for the helmholtz equation considering high wave numbers?, in: Comput. Methods Appl. Mech. Engrg., vol. 241-244, p. 286-301, 2012",
+              "DOI": "10.1016/j.cma.2012.06.009",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Harris J. G., Linear elastic waves, Cambridge University Press, Cambridge, 2001",
+              "DOI": "10.1017/CBO9780511755415",
+              "type": "book"
+            },
+            {
+              "key": "78049_118_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Laghrouche O., Mohamed M. S., Locally enriched finite elements for the helmholtz equation in two dimensions, in: Comput. Struct., vol. 88, p. 1469-1473, 2010",
+              "DOI": "10.1016/j.compstruc.2008.04.006",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_6",
+              "unstructured": "Morse P.M., Feshbach H., Methods of theoretical physic, McGraw-Hill, New York, 1953",
+              "type": "book"
+            },
+            {
+              "key": "78049_118_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Laghrouche O., Bettess P., Astley R. J., Modelling of short wave diffraction problems using approximating systems of plane waves, in: Int. J. Numer. Meth. Engng, vol. 54, n° 10, p. 1501-1533, 2002",
+              "DOI": "10.1002/nme.478",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_3",
+              "unstructured": "Howarth C. J., New Generation Finite Element Methods For Forward Seismic Modelling, University of Reading, 2014",
+              "type": "dissertation"
+            },
+            {
+              "key": "78049_116_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Givoli D., Non-reflecting boundary conditions: A review, in: J. Comput. Phys., vol. 94, p. 1-29, 1991",
+              "DOI": "10.1016/0021-9991(91)90135-8",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Kacimi A. E., Laghrouche O., Numerical analysis of two plane wave finite element schemes based on the partition of unity method for elastic wave scattering, in: Comput. Struct., vol. 88, p. 1492-1497, 2010",
+              "DOI": "10.1016/j.compstruc.2009.09.008",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Kacimi A. E., Laghrouche O., Numerical modelling of elastic wave scattering in frequency domain by the partition of unity finite element method, in: Int. J. Numer. Meth. Engng., vol. 77, n° 12, p. 1646-1669, 2009",
+              "DOI": "10.1002/nme.2471",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Tsynkov S. V., Numerical solution of problems on unbounded domains, a review, in: Applied Numerical Mathematics, vol. 27, p. 465-532, 1998",
+              "DOI": "10.1016/S0168-9274(98)00025-7",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Barrick D. E., Evans M. W., Weber B. L., Ocean surface currents mapped by radar, in: Science, vol. 198, n° 4313, p. 138-144, 1977",
+              "DOI": "10.1126/science.198.4313.138",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bayliss A., Goldstein C. I., Turkel E., On accuracy conditions for the numerical computation of waves, in: J. Comput. Phys., vol. 59, p. 396-404, 1985",
+              "DOI": "10.1016/0021-9991(85)90119-6",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Champoux Y., Stinson M.R., On acoustical models for sound propagation in rigid frame porous materials and the influence of shape factors, in: J. Acoust. Soc. Am., vol. 92, n° 2, p. 1120-1131, 1992",
+              "DOI": "10.1121/1.405281",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Terai T., On calculation of sound fields around three dimensional objects by integral equation methods, in: J. Sound. Vib., vol. 69, n° 1, p. 71-100, 1980",
+              "DOI": "10.1016/0022-460X(80)90436-8",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_14",
+              "unstructured": "Melenk J. M., On generalized finite element methods, University of Maryland, 1995",
+              "type": "dissertation"
+            },
+            {
+              "key": "78049_121_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Witherden F. D., Vincent P. E., On the identification of symmetric quadrature rules for finite element methods, in: Computers & Mathematics with Applications, vol. 69, n° 10, p. 1232-1241, 2015",
+              "DOI": "10.1016/j.camwa.2015.03.017",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_2",
+              "unstructured": "Pluymers B., Desmet W., Vandepitte D., Sas P., On the use of a wave based prediction technique for steady-state structural-acoustic radiation analysis, in: J. Comput. Model. Engrg. Sci, vol. 7, p. 173-184, 2005",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Anderson S. J., Optimizing hf radar siting for surveillance and remote sensing in the strait of malacca, in: Geoscience and Remote Sensing, IEEE Transactions on, vol. 51, n° 3, p. 1805-1816, 2013",
+              "DOI": "10.1109/TGRS.2012.2207390",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chazot J.D., Nennig B., Perrey-Debain E., Performances of the partition of unity finite element method for the analysis of two-dimensional interior sound fields with absorbing materials, in: J. Sound. Vib., vol. 332, p. 1930-1946, 2013",
+              "DOI": "10.1016/j.jsv.2012.06.016",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_5",
+              "unstructured": "Cutnell J. D., Johnson K. W., Physics, 3rd Edition, John Wiley and Sons, Hoboken, New Jersey, 1994",
+              "type": "book"
+            },
+            {
+              "key": "78049_113_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Moiola A., Hiptmair R., P. I., Plane wave approximation of homogeneous helmholtz solutions, in: Zeitschrift fur Angewandte Mathematik und Physik, vol. 62, p. 809-837, 2011",
+              "DOI": "10.1007/s00033-011-0147-y",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Perrey-Debain E., Laghrouche O., Bettess P., Trevelyan J., Plane wave basis finite elements and boundary elements for three dimensional wave scattering, in: Philos. T. Roy. Soc. A., vol. 362, n° 1816, p. 561-577, 2004",
+              "DOI": "10.1098/rsta.2003.1335",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Laghrouche O., Bettess P., Perrey-Debain E., Trevelyan J., Plane wave basis for wave scattering in three dimensions, in: Commun. Numer. Meth. Eng., vol. 19, n° 9, p. 715-723, 2003",
+              "DOI": "10.1002/cnm.632",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Perrey-Debain E., Plane wave decomposition in the unit disc: convergence estimates and computational aspects, in: J. Comput. Appl. Math., vol. 193, p. 140-156, 2006",
+              "DOI": "10.1016/j.cam.2005.05.027",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Lanoye R., Vermeir G., Lauriks W., Sgard F., Desmet W., Prediction of the sound field above a patchwork of absorbing materials, in: J. Acoust. Soc. Am., vol. 123, p. 793-802, 2008",
+              "DOI": "10.1121/1.2823781",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Young J. C. I., Crocker M. J., Prediction of transmission loss in mufflers by the finite element method, in: J. Acoust. Soc. Am., vol. 57, n° 1, p. 144-148, 1975",
+              "DOI": "10.1121/1.380424",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Allard J. F., Atalla N., Propagation of Sound in Porous Media: Modelling Sound Absorbing Materials, JJohn Wiley and Sons, New Jersey, 2009",
+              "DOI": "10.1002/9780470747339",
+              "type": "book"
+            },
+            {
+              "key": "78049_116_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hagstrom T., Radiation boundary conditions for the numerical simulation of waves, in: Acta. Numerica., vol. 8, p. 47-106, 1999",
+              "DOI": "10.1017/S0962492900002890",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_13",
+              "unstructured": "Mechel F., Schallabsorber Bd.1. Äußere Schallfelder- Wechselwirkungen, S.HirzelVerlag, Stuttgart, 1989",
+              "type": "book"
+            },
+            {
+              "key": "78049_118_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Laghrouche O., Bettess P., Short wave modelling using special finite elements, in: J. Comput. Acoust., vol. 8, n° 1, p. 189-210, 2000",
+              "DOI": "10.1142/S0218396X00000121",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huttunen T., Malinen M., Monk P., Solving maxwell's equations using the ultra weak variational formulation, in: J. Comput. Phys., vol. 223, p. 731-758, 2007",
+              "DOI": "10.1016/j.jcp.2006.10.016",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Mohamed M.S., Laghrouche O., Kacimi A.E., Some numerical aspects of the pufem for efficient solution of 2d helmholtz problems, in: Comput. Struct., vol. 88, p. 1484-1491, 2010",
+              "DOI": "10.1016/j.compstruc.2010.01.012",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_9",
+              "unstructured": "Zwikker C., Kosten C. W., Sound Absorbing Materials, Elsevier, New York, 1949",
+              "type": "book"
+            },
+            {
+              "key": "78049_117_2",
+              "unstructured": "Hopkins C., Sound Insulation, Elsevier, Butterworth-Heinemann, 1989",
+              "type": "book"
+            },
+            {
+              "key": "78049_119_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Nefske D.J., Wolf J.A., Howell L.J., Structural-acoustic finite element analysis of the automobile passenger compartment: A review of current practice, in: J. Sound. Vib., vol. 80, n° 2, p. 247-266, 1982",
+              "DOI": "10.1016/0022-460X(82)90194-8",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Wandzura S., Xiao H., Symmetric quadrature rules on a triangle, in: Computers & Mathematics with Applications, vol. 45, n° 12, p. 1829-1840, 2003",
+              "DOI": "10.1016/S0898-1221(03)90004-6",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_121_4",
+              "unstructured": "Willett E., The basics of quantum physics: understanding the photoelectric effect and line spectra, Rosen Publishing Group, New York, 2004",
+              "type": "book"
+            },
+            {
+              "key": "78049_119_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Peake M.J., Trevelyan J., Coates G., The equal spacing of n points on a sphere with application to partition-of-unity wave diffraction problems, in: Eng. Anal. Bound. Elem., vol. 40, p. 114-122, 2014",
+              "DOI": "10.1016/j.enganabound.2013.11.020",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_118_12",
+              "unstructured": "Mayer P., Mandel J., The finite ray element method for the helmholtz equation of scattering: first numerical experiments, in: UCD=CCM Report, p. 111, 1997",
+              "type": "other"
+            },
+            {
+              "key": "78049_113_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Babuška I., Guo B. Q., The h, p and h-p version of the finite element method: basis theory and applications, in: Advances in Engineering Software, vol. 15, n° 3-4, p. 159-174, 1992",
+              "DOI": "10.1016/0965-9978(92)90097-Y",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Nennig B., Perrey-Debain E., Chazot J.D., The method of fundamental solutions for acoustic wave scattering by a single and a periodic array of poroelastic scatterers, in: Eng. Anal. Boundary Elem., vol. 35, p. 1019-1028, 2011",
+              "DOI": "10.1016/j.enganabound.2011.03.007",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Riou H., Ladevèze P., Sourcis B., The multiscale vter approach applied to acoustics problems, in: J. Comput. Acoust., vol. 16, n° 4, p. 487-505, 2008",
+              "DOI": "10.1142/S0218396X08003750",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_116_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gamallo P., Astley R. J., The partition of unity finite element method for short wave acoustic propagation on non-uniform potential flows, in: Int. J. Numer. Meth. Engng., vol. 65, p. 425-444, 2006",
+              "DOI": "10.1002/nme.1459",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chazot J.D., Perrey-Debain E., The partition of unity finite element method for the simulation of waves in air and poroelastic media, in: J. Acoust. Soc. Ат., vol. 135, n° 2, p. 724-733, 2014",
+              "DOI": "10.1121/1.4845315",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_119_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Melenk J.M., Babuška I., The partition of unity finite element method: Basic theory and applications, in: Comput. Methods Appl. Mech. Engrg., vol. 139, p. 289-314, 1996",
+              "DOI": "10.1016/S0045-7825(96)01087-0",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_113_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Babuška I., Melenk J. M., The partition of unity method, in: Int. J. Numer. Meth. Engng., vol. 40, p. 727-758, 1997",
+              "DOI": "10.1002/(SICI)1097-0207(19970228)40:4<727::AID-NME86>3.0.CO;2-N",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huttunen T., Kaipio J. P., Monk P., The perfectly matched layer for the ultra weak variational formulation of the 3d helmholtz equation, in: Int. J. Numer. Meth. Engng, vol. 61, p. 1072-1092, 2004",
+              "DOI": "10.1002/nme.1105",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_3",
+              "unstructured": "Rayleigh J. W. S., The theory of sound, Dover Publications, New York, 1945",
+              "type": "book"
+            },
+            {
+              "key": "78049_117_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huttunen T., Monk P., The use of plane waves to approximate wave propagation in anisotropic media, in: J. Comput. Math., vol. 25, p. 1072-1092, 2007",
+              "DOI": "10.4208/jcm.v25.n3.p350",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Craggs A., The use of simple three-dimensional acoustic finite elements for determining the natural modes and frequencies of complex shaped enclosures, in: J. Sound. Vib., vol. 23, n° 3, p. 331-339, 1972",
+              "DOI": "10.1016/0022-460X(72)90629-3",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_120_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rouch P., Ladevèze P., The variational theory of complex rays: a predictive tool for medium-frequency vibrations, in: Comput. Methods Appl. Mech. Engrg., vol. 192, n° 28-30, p. 3301-3315, 2003",
+              "DOI": "10.1016/S0045-7825(03)00352-9",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Biot M.A., Theory of propagation of elastic waves in a fluid-saturated porous solid, in: J. Acoust. Soc. Am., vol. 28, n° 2, p. 168-191, 1956",
+              "DOI": "10.1121/1.1908239",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_115_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Doutres O., Dauchez N., Genevaux J. M., Dazel O., Validity of the limp model for porous materials: a criterion based on the biot theory, in: J. Acoust. Soc. Am., vol. 122, p. 2038-2048, 2007",
+              "DOI": "10.1121/1.2769824",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_117_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hubert J. S., Palencia E. S., Vibration and Coupling of Continuous Systems: Asymptotic Methods, Springer, Berlin Heidelberg, 1989",
+              "DOI": "10.1007/978-3-642-73782-4",
+              "type": "book"
+            },
+            {
+              "key": "78049_118_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Laghrouche O., Bettess P., Perrey-Debain E., Trevelyan J., Wave interpolation finite elements for helmholtz problems with jumps in the wave speed, in: Comput. Method. Appl. M., vol. 194, n° 2-3, p. 367-381, 2005",
+              "DOI": "10.1016/j.cma.2003.12.074",
+              "type": "journal-article"
+            },
+            {
+              "key": "78049_114_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Billingham J., King A.C., Wave motion, Cambridge University Press, Cambridge, 2001",
+              "DOI": "10.1017/CBO9780511841033",
+              "type": "book"
+            }
+          ],
+          "contributor": [
+            {
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                null
+              ]
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                5
+              ]
+            ],
+            "date-time": "2026-10-05T04:15:08Z",
+            "timestamp": 1791173708000
+          },
+          "score": 35.510517,
+          "degree": [
+            "Doctorat ès Mécanique Avancée",
+            "PhD"
+          ],
+          "resource": {
+            "primary": {
+              "URL": "https://theses.fr/2016COMP2282"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                null
+              ]
+            ]
+          },
+          "references-count": 129,
+          "alternative-id": [
+            "2016COMP2282"
+          ],
+          "URL": "https://doi.org/10.70675/6126154azc485z44f3z830fz2b435a7d82bd"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                11
+              ]
+            ],
+            "date-time": "2026-11-11T19:45:57Z",
+            "timestamp": 1794426357567,
+            "version": "4.9.1"
+          },
+          "edition-number": "1",
+          "reference-count": 58,
+          "publisher": "Wiley",
+          "isbn-type": [
+            {
+              "value": "9780470666449",
+              "type": "print"
+            },
+            {
+              "value": "9781118375938",
+              "type": "electronic"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2012,
+                    7,
+                    22
+                  ]
+                ],
+                "date-time": "2012-07-22T00:00:00Z",
+                "timestamp": 1342915200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2012,
+                8,
+                17
+              ]
+            ]
+          },
+          "DOI": "10.1002/9781118375938.ch14",
+          "type": "other",
+          "created": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                22
+              ]
+            ],
+            "date-time": "2012-07-22T22:16:45Z",
+            "timestamp": 1342995405000
+          },
+          "page": "441-472",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Meshless and Partition‐of‐unity Methods"
+          ],
+          "prefix": "10.1002",
+          "member": "311",
+          "published-online": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                22
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "e_1_2_1_2_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0020-7683(98)00079-1"
+            },
+            {
+              "key": "e_1_2_1_3_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(98)00259-X"
+            },
+            {
+              "key": "e_1_2_1_4_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/1097-0207(20001030)49:6<811::AID-NME985>3.0.CO;2-9"
+            },
+            {
+              "key": "e_1_2_1_5_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/B0-08-043749-4/03008-1"
+            },
+            {
+              "key": "e_1_2_1_6_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s004660050346"
+            },
+            {
+              "key": "e_1_2_1_7_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s004660050457"
+            },
+            {
+              "key": "e_1_2_1_8_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(20000110/30)47:1/3<537::AID-NME783>3.0.CO;2-E"
+            },
+            {
+              "key": "e_1_2_1_9_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19970228)40:4<727::AID-NME86>3.0.CO;2-N"
+            },
+            {
+              "key": "e_1_2_1_10_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1620100103"
+            },
+            {
+              "key": "e_1_2_1_11_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(96)01079-1"
+            },
+            {
+              "key": "e_1_2_1_12_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19990620)45:5<601::AID-NME598>3.0.CO;2-S"
+            },
+            {
+              "key": "e_1_2_1_13_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(96)01078-X"
+            },
+            {
+              "key": "e_1_2_1_14_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1620370205"
+            },
+            {
+              "key": "e_1_2_1_15_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/1097-0207(20010210)50:4<993::AID-NME164>3.0.CO;2-M"
+            },
+            {
+              "key": "e_1_2_1_16_1",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1093/oso/9780198509349.001.0001",
+              "volume-title": "Microstructure of Martensite: Why it Forms and How it Gives Rise to the Shape‐Memory Effect",
+              "author": "Bhattacharya K",
+              "year": "2003"
+            },
+            {
+              "key": "e_1_2_1_17_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(00)80004-3"
+            },
+            {
+              "key": "e_1_2_1_18_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/1097-0207(20010120)50:2<435::AID-NME32>3.0.CO;2-A"
+            },
+            {
+              "key": "e_1_2_1_19_1",
+              "volume-title": "Natural Element Methods for the Simulation of Structures and Processes",
+              "author": "Chinesta F",
+              "year": "2010"
+            },
+            {
+              "key": "e_1_2_1_20_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s004660050481"
+            },
+            {
+              "key": "e_1_2_1_21_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19991030)46:6<925::AID-NME729>3.0.CO;2-Y"
+            },
+            {
+              "key": "e_1_2_1_22_1",
+              "doi-asserted-by": "crossref",
+              "first-page": "673",
+              "DOI": "10.1002/(SICI)1098-2426(199611)12:6<673::AID-NUM3>3.0.CO;2-P",
+              "article-title": "H‐p clouds – an h‐p meshless method",
+              "volume": "12",
+              "author": "Duarte CA",
+              "year": "1996",
+              "journal-title": "Numerical Methods for Partial Differential Equations"
+            },
+            {
+              "key": "e_1_2_1_23_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19970430)40:8<1483::AID-NME123>3.0.CO;2-6"
+            },
+            {
+              "key": "e_1_2_1_24_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/1099-0887(200006)16:6<409::AID-CNM349>3.0.CO;2-Z"
+            },
+            {
+              "key": "e_1_2_1_25_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1085"
+            },
+            {
+              "key": "e_1_2_1_26_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.430"
+            },
+            {
+              "key": "e_1_2_1_27_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2003.12.041"
+            },
+            {
+              "key": "e_1_2_1_28_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1620090302"
+            },
+            {
+              "key": "e_1_2_1_29_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1998.6179"
+            },
+            {
+              "key": "e_1_2_1_30_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.213"
+            },
+            {
+              "key": "e_1_2_1_31_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/zamm.200900386"
+            },
+            {
+              "key": "e_1_2_1_32_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0020-7683(95)00265-0"
+            },
+            {
+              "key": "e_1_2_1_33_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19990228)44:6<767::AID-NME524>3.0.CO;2-G"
+            },
+            {
+              "key": "e_1_2_1_34_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(00)00229-2"
+            },
+            {
+              "key": "e_1_2_1_35_1",
+              "doi-asserted-by": "crossref",
+              "first-page": "141",
+              "DOI": "10.1090/S0025-5718-1981-0616367-1",
+              "article-title": "Surfaces generated by moving least squares",
+              "volume": "37",
+              "author": "Lancaster P",
+              "year": "1981",
+              "journal-title": "Mathematics of Computation"
+            },
+            {
+              "key": "e_1_2_1_36_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/fld.1650200824"
+            },
+            {
+              "key": "e_1_2_1_37_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0045-7825(94)90056-6"
+            },
+            {
+              "key": "e_1_2_1_38_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(96)01087-0"
+            },
+            {
+              "key": "e_1_2_1_39_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0013-7944(01)00128-X"
+            },
+            {
+              "key": "e_1_2_1_40_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(03)00346-3"
+            },
+            {
+              "key": "e_1_2_1_41_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19990910)46:1<131::AID-NME726>3.0.CO;2-J"
+            },
+            {
+              "key": "e_1_2_1_42_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF00364252"
+            },
+            {
+              "key": "e_1_2_1_43_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(19961130)39:22<3839::AID-NME27>3.0.CO;2-R"
+            },
+            {
+              "key": "e_1_2_1_44_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/b97541"
+            },
+            {
+              "key": "e_1_2_1_45_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(03)00263-9"
+            },
+            {
+              "key": "e_1_2_1_46_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00466-002-0394-z"
+            },
+            {
+              "key": "e_1_2_1_47_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jmps.2007.08.003"
+            },
+            {
+              "key": "e_1_2_1_48_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.907"
+            },
+            {
+              "key": "e_1_2_1_49_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/cnm.688"
+            },
+            {
+              "key": "e_1_2_1_50_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/1097-0207(20010110)50:1<1::AID-NME14>3.0.CO;2-P"
+            },
+            {
+              "key": "e_1_2_1_51_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0045-7825(94)90112-0"
+            },
+            {
+              "key": "e_1_2_1_52_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.2371"
+            },
+            {
+              "key": "e_1_2_1_53_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.314"
+            },
+            {
+              "key": "e_1_2_1_54_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0207(20000320)47:8<1367::AID-NME822>3.0.CO;2-Y"
+            },
+            {
+              "key": "e_1_2_1_55_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.143"
+            },
+            {
+              "key": "e_1_2_1_56_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.462"
+            },
+            {
+              "key": "e_1_2_1_57_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.267"
+            },
+            {
+              "key": "e_1_2_1_58_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1601"
+            },
+            {
+              "key": "e_1_2_1_59_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.1016"
+            }
+          ],
+          "container-title": [
+            "Non‐Linear Finite Element Analysis of Solids and Structures"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781118375938.ch14",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781118375938.ch14",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                27
+              ]
+            ],
+            "date-time": "2024-04-27T07:11:39Z",
+            "timestamp": 1714201899000
+          },
+          "score": 34.535786,
+          "resource": {
+            "primary": {
+              "URL": "https://onlinelibrary.wiley.com/doi/10.1002/9781118375938.ch14"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                22
+              ]
+            ]
+          },
+          "ISBN": [
+            "9780470666449",
+            "9781118375938"
+          ],
+          "references-count": 58,
+          "alternative-id": [
+            "10.1002/9781118375938.ch14",
+            "10.1002/9781118375938"
+          ],
+          "URL": "https://doi.org/10.1002/9781118375938.ch14",
+          "archive": [
+            "Portico"
+          ],
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1002/9781118375938",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                22
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2026-11-15T17:53:12Z",
+            "timestamp": 1794765192643,
+            "version": "4.9.1"
+          },
+          "reference-count": 13,
+          "publisher": "Elsevier",
+          "isbn-type": [
+            {
+              "value": "9780323855150",
+              "type": "print"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2024-01-01T00:00:00Z",
+                "timestamp": 1704067200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2024-01-01T00:00:00Z",
+                "timestamp": 1704067200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/legal/tdmrep-license"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "DOI": "10.1016/b978-0-32-385515-0.00022-2",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                21
+              ]
+            ],
+            "date-time": "2024-01-21T05:47:55Z",
+            "timestamp": 1705816075000
+          },
+          "page": "265-274",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Approximation theory for partition of unity methods"
+          ],
+          "prefix": "10.1016",
+          "author": [
+            {
+              "given": "Alejandro M.",
+              "family": "Aragón",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "C. Armando",
+              "family": "Duarte",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0005",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1016/S0045-7825(96)01087-0",
+              "article-title": "The partition of unity finite element method: Basic theory and applications",
+              "volume": "139",
+              "author": "Melenk",
+              "year": "1996",
+              "journal-title": "Computer Methods in Applied Mechanics and Engineering"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "67",
+              "DOI": "10.1142/S0219876204000083",
+              "article-title": "Generalized finite element methods—main ideas, results and perspective",
+              "volume": "1",
+              "author": "Babuška",
+              "year": "2004",
+              "journal-title": "International Journal of Computational Methods"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0015",
+              "doi-asserted-by": "crossref",
+              "first-page": "117",
+              "DOI": "10.1016/S0045-7825(97)00039-X",
+              "article-title": "A new cloud-based hp finite element method",
+              "volume": "153",
+              "author": "Oden",
+              "year": "1998",
+              "journal-title": "Computer Methods in Applied Mechanics and Engineering"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0020",
+              "doi-asserted-by": "crossref",
+              "first-page": "237",
+              "DOI": "10.1016/S0045-7825(96)01085-7",
+              "article-title": "An h–p adaptive method using clouds",
+              "volume": "139",
+              "author": "Duarte",
+              "year": "1996",
+              "journal-title": "Computer Methods in Applied Mechanics and Engineering"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0025",
+              "doi-asserted-by": "crossref",
+              "first-page": "673",
+              "DOI": "10.1002/(SICI)1098-2426(199611)12:6<673::AID-NUM3>3.0.CO;2-P",
+              "article-title": "Hp clouds—an hp meshless method",
+              "volume": "12",
+              "author": "Duarte",
+              "year": "1996",
+              "journal-title": "Numerical Methods for Partial Differential Equations"
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0030",
+              "doi-asserted-by": "crossref",
+              "first-page": "853",
+              "DOI": "10.1137/S1064827599355840",
+              "article-title": "A particle-partition of unity method for the solution of elliptic, parabolic and hyperbolic PDEs",
+              "volume": "22",
+              "author": "Griebel",
+              "year": "2000",
+              "journal-title": "SIAM Journal on Scientific Computing"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0035",
+              "doi-asserted-by": "crossref",
+              "first-page": "1321",
+              "DOI": "10.1002/nme.820",
+              "article-title": "Finite cover method for linear and nonlinear analyses of heterogeneous solids",
+              "volume": "58",
+              "author": "Terada",
+              "year": "2008",
+              "journal-title": "International Journal for Numerical Methods in Engineering"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0040",
+              "doi-asserted-by": "crossref",
+              "first-page": "215",
+              "DOI": "10.1016/S0045-7949(99)00211-4",
+              "article-title": "Generalized finite element methods for three dimensional structural mechanics problems",
+              "volume": "77",
+              "author": "Duarte",
+              "year": "2000",
+              "journal-title": "Computers & Structures"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0045",
+              "series-title": "The Finite Element Method for Elliptic Problems",
+              "author": "Ciarlet",
+              "year": "1978"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0050",
+              "series-title": "Texas Finite Element Series Volume IV—Mathematical Aspects",
+              "author": "Oden",
+              "year": "1983"
+            },
+            {
+              "issue": "6–8",
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0055",
+              "doi-asserted-by": "crossref",
+              "first-page": "487",
+              "DOI": "10.1016/j.cma.2007.08.017",
+              "article-title": "Analysis and applications of a generalized finite element method with global–local enrichment functions",
+              "volume": "197",
+              "author": "Duarte",
+              "year": "2008",
+              "journal-title": "Computer Methods in Applied Mechanics and Engineering"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0060",
+              "series-title": "Finite Element Analysis",
+              "author": "Szabó",
+              "year": "1991"
+            },
+            {
+              "key": "10.1016/B978-0-32-385515-0.00022-2_br0065",
+              "series-title": "The hp Cloud Method",
+              "author": "Duarte",
+              "year": "1996"
+            }
+          ],
+          "container-title": [
+            "Fundamentals of Enriched Finite Element Methods"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:B9780323855150000222?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:B9780323855150000222?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2025-08-22T17:32:20Z",
+            "timestamp": 1755883940000
+          },
+          "score": 33.00985,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780323855150000222"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "ISBN": [
+            "9780323855150"
+          ],
+          "references-count": 13,
+          "URL": "https://doi.org/10.1016/b978-0-32-385515-0.00022-2",
+          "published": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                25
+              ]
+            ],
+            "date-time": "2026-03-25T21:30:04Z",
+            "timestamp": 1774474204732,
+            "version": "3.50.1"
+          },
+          "reference-count": 72,
+          "publisher": "MDPI AG",
+          "issue": "11",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    5,
+                    27
+                  ]
+                ],
+                "date-time": "2023-05-27T00:00:00Z",
+                "timestamp": 1685145600000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "funder": [
+            {
+              "name": "Wuhan University of Technology",
+              "award": [
+                "gxnc21112701"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "gxnc21112701"
+                  ]
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Mathematics"
+          ],
+          "abstract": "<jats:p>The accuracy of the conventional finite element (FE) approximation for the analysis of acoustic propagation is always characterized by an intractable numerical dispersion error. With the aim of enhancing the performance of the FE approximation for acoustics, a coupled FE-Meshfree numerical method based on triangular elements is proposed in this work. In the proposed new triangular element, the required local numerical approximation is built using point interpolation mesh-free techniques with polynomial-radial basis functions, and the original linear shape functions from the classical FE approximation are employed to satisfy the condition of partition of unity. Consequently, this coupled FE-Meshfree numerical method possesses simultaneously the strengths of the conventional FE approximation and the meshfree numerical techniques. From a number of representative numerical experiments of acoustic propagation, it is shown that in acoustic analysis, better numerical performance can be achieved by suppressing the numerical dispersion error by the proposed FE-Meshfree approximation in comparison with the FE approximation. More importantly, it also shows better numerical features in terms of convergence rate and computational efficiency than the original FE approach; hence, it is a very good alternative numerical approach to the existing methods in computational acoustics fields.</jats:p>",
+          "DOI": "10.3390/math11112475",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2023-05-27T16:16:04Z",
+            "timestamp": 1685204164000
+          },
+          "page": "2475",
+          "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 1,
+          "title": [
+            "A Novel “Finite Element-Meshfree” Triangular Element Based on Partition of Unity for Acoustic Propagation Problems"
+          ],
+          "prefix": "10.3390",
+          "volume": "11",
+          "author": [
+            {
+              "given": "Sina",
+              "family": "Dang",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Air and Missile Defense College, Air Force Engineering University, Xi’an 710051, China"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Gang",
+              "family": "Wang",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Air and Missile Defense College, Air Force Engineering University, Xi’an 710051, China"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Yingbin",
+              "family": "Chai",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "School of Naval Architecture, Ocean and Energy Power Engineering, Wuhan University of Technology, Wuhan 430063, China"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "1968",
+          "published-online": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                27
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "ref_1",
+              "unstructured": "Zienkiewicz, O.C., and Taylor, R.L. (2000). The Finite Element Method, Butterworth-Heinemann. [5th ed.]."
+            },
+            {
+              "key": "ref_2",
+              "doi-asserted-by": "crossref",
+              "first-page": "1594",
+              "DOI": "10.1016/j.cma.2005.05.030",
+              "article-title": "A survey of finite element methods for time-harmonic acoustics",
+              "volume": "195",
+              "author": "Harari",
+              "year": "2006",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_3",
+              "unstructured": "Bathe, K.J. (2014). Finite Element Procedures, Prentice Hall. [2nd ed.]."
+            },
+            {
+              "key": "ref_4",
+              "doi-asserted-by": "crossref",
+              "first-page": "1315",
+              "DOI": "10.1121/1.2164987",
+              "article-title": "A review of finite-element methods for time-harmonic acoustics",
+              "volume": "119",
+              "author": "Thompson",
+              "year": "2006",
+              "journal-title": "J. Acoust. Soc. Am."
+            },
+            {
+              "key": "ref_5",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.camwa.2022.06.017",
+              "article-title": "Theoretical analysis of the generalized finite difference method",
+              "volume": "120",
+              "author": "Zheng",
+              "year": "2022",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_6",
+              "doi-asserted-by": "crossref",
+              "first-page": "108458",
+              "DOI": "10.1016/j.aml.2022.108458",
+              "article-title": "Three-dimensional application of the meshless generalized finite difference method for solving the extended Fisher-Kolmogorov equation",
+              "volume": "136",
+              "author": "Ju",
+              "year": "2023",
+              "journal-title": "App. Math. Lett."
+            },
+            {
+              "key": "ref_7",
+              "doi-asserted-by": "crossref",
+              "first-page": "107664",
+              "DOI": "10.1016/j.aml.2021.107664",
+              "article-title": "A GFDM with supplementary nodes for thin elastic plate bending analysis under dynamic loading",
+              "volume": "124",
+              "author": "Qu",
+              "year": "2022",
+              "journal-title": "Appl. Math. Lett."
+            },
+            {
+              "key": "ref_8",
+              "doi-asserted-by": "crossref",
+              "first-page": "106736",
+              "DOI": "10.1016/j.oceaneng.2019.106736",
+              "article-title": "Meshless generalized finite difference method for water wave interactions with multiple-bottom-seated-cylinder-array structures",
+              "volume": "195",
+              "author": "Fu",
+              "year": "2020",
+              "journal-title": "Ocean Eng."
+            },
+            {
+              "key": "ref_9",
+              "doi-asserted-by": "crossref",
+              "first-page": "17",
+              "DOI": "10.1121/1.428038",
+              "article-title": "High-resolution finite-volume methods for acoustic waves in periodic and random media",
+              "volume": "106",
+              "author": "Fogarty",
+              "year": "1999",
+              "journal-title": "J. Acoust. Soc. Am."
+            },
+            {
+              "key": "ref_10",
+              "doi-asserted-by": "crossref",
+              "first-page": "422167",
+              "DOI": "10.1007/s10409-022-22167-x",
+              "article-title": "Localized collocation schemes and their applications",
+              "volume": "38",
+              "author": "Fu",
+              "year": "2022",
+              "journal-title": "Acta. Mech. Sin."
+            },
+            {
+              "key": "ref_11",
+              "doi-asserted-by": "crossref",
+              "first-page": "91",
+              "DOI": "10.1016/j.camwa.2020.02.023",
+              "article-title": "A boundary collocation method for anomalous heat conduction analysis in functionally graded materials",
+              "volume": "88",
+              "author": "Fu",
+              "year": "2021",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_12",
+              "doi-asserted-by": "crossref",
+              "first-page": "865",
+              "DOI": "10.1515/fca-2021-0037",
+              "article-title": "An efficient localized collocation solver for anomalous diffusion on surfaces",
+              "volume": "24",
+              "author": "Tang",
+              "year": "2021",
+              "journal-title": "Fract. Calc. Appl. Anal."
+            },
+            {
+              "key": "ref_13",
+              "doi-asserted-by": "crossref",
+              "first-page": "121778",
+              "DOI": "10.1016/j.ijheatmasstransfer.2021.121778",
+              "article-title": "A localized collocation scheme with fundamental solutions for long-time anomalous heat conduction analysis in functionally graded materials",
+              "volume": "180",
+              "author": "Xi",
+              "year": "2021",
+              "journal-title": "Int. J. Heat Mass. Tran."
+            },
+            {
+              "key": "ref_14",
+              "doi-asserted-by": "crossref",
+              "first-page": "9",
+              "DOI": "10.1016/0898-1221(95)00144-N",
+              "article-title": "Finite element solution of the Helmholtz equation with high wave number Part I: The h-version of the FEM",
+              "volume": "30",
+              "author": "Ihlenburg",
+              "year": "1995",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_15",
+              "doi-asserted-by": "crossref",
+              "first-page": "147",
+              "DOI": "10.1016/S0045-7825(98)00334-X",
+              "article-title": "Error estimation and adaptivity for the finite element method in acoustics: 2D and 3D applications",
+              "volume": "176",
+              "author": "Bouillard",
+              "year": "1999",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_16",
+              "doi-asserted-by": "crossref",
+              "first-page": "417",
+              "DOI": "10.1016/S0965-9978(97)00007-0",
+              "article-title": "Reliability of finite element methods for the numerical computation of waves",
+              "volume": "28",
+              "author": "Ihlenburg",
+              "year": "1997",
+              "journal-title": "Adv. Eng. Softw."
+            },
+            {
+              "key": "ref_17",
+              "doi-asserted-by": "crossref",
+              "first-page": "315",
+              "DOI": "10.1137/S0036142994272337",
+              "article-title": "Finite element solution of the Helmholtz equation with high wave number part II: The hp version of the FEM",
+              "volume": "34",
+              "author": "Ihlenburg",
+              "year": "1997",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "ref_18",
+              "doi-asserted-by": "crossref",
+              "first-page": "1197",
+              "DOI": "10.1002/nme.3104",
+              "article-title": "Estimation of the dispersion error in the numerical wave number of standard and stabilized finite element approximations of the Helmholtz equation",
+              "volume": "86",
+              "author": "Steffens",
+              "year": "2011",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "ref_19",
+              "doi-asserted-by": "crossref",
+              "first-page": "1850029",
+              "DOI": "10.1142/S0219876218500299",
+              "article-title": "Application of smoothed finite element method to two dimensional exterior problems of acoustic radiation",
+              "volume": "15",
+              "author": "Chai",
+              "year": "2018",
+              "journal-title": "Int. J. Comput. Methods"
+            },
+            {
+              "key": "ref_20",
+              "doi-asserted-by": "crossref",
+              "first-page": "211",
+              "DOI": "10.1016/j.enganabound.2020.08.018",
+              "article-title": "Analysis of transient wave propagation in inhomogeneous media using edge-based gradient smoothing technique and bathe time integration method",
+              "volume": "120",
+              "author": "Chai",
+              "year": "2020",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_21",
+              "doi-asserted-by": "crossref",
+              "first-page": "1826",
+              "DOI": "10.1016/j.camwa.2017.06.047",
+              "article-title": "Hybrid gradient smoothing technique with discrete shear gap method for shell structures",
+              "volume": "74",
+              "author": "Li",
+              "year": "2017",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_22",
+              "doi-asserted-by": "crossref",
+              "first-page": "04016055",
+              "DOI": "10.1061/(ASCE)EM.1943-7889.0001110",
+              "article-title": "Edge-Based Smoothed Three-Node Mindlin Plate Element",
+              "volume": "142",
+              "author": "Li",
+              "year": "2016",
+              "journal-title": "J. Eng. Mech."
+            },
+            {
+              "key": "ref_23",
+              "doi-asserted-by": "crossref",
+              "first-page": "190",
+              "DOI": "10.1016/j.enganabound.2022.05.014",
+              "article-title": "A coupled cell-based smoothed finite element method and discrete phase model for incompressible laminar flow with dilute solid particles",
+              "volume": "143",
+              "author": "Wang",
+              "year": "2022",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_24",
+              "doi-asserted-by": "crossref",
+              "first-page": "490",
+              "DOI": "10.1016/j.enganabound.2023.03.018",
+              "article-title": "A high-order edge-based smoothed finite element (ES-FEM) method with four-node triangular element for solid mechanics problems",
+              "volume": "151",
+              "author": "Cui",
+              "year": "2023",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_25",
+              "doi-asserted-by": "crossref",
+              "first-page": "149",
+              "DOI": "10.1016/j.compstruc.2016.12.004",
+              "article-title": "Numerical investigation of the edge-based gradient smoothing technique for exterior Helmholtz equation in two dimensions",
+              "volume": "182",
+              "author": "Li",
+              "year": "2017",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "key": "ref_26",
+              "doi-asserted-by": "crossref",
+              "first-page": "325",
+              "DOI": "10.1016/0045-7825(95)00890-X",
+              "article-title": "A generalized finite element method for solving the Helmholtz equation in two dimensions with minimal pollution",
+              "volume": "128",
+              "author": "Ihlenburg",
+              "year": "1995",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_27",
+              "doi-asserted-by": "crossref",
+              "first-page": "253",
+              "DOI": "10.1002/nme.2914",
+              "article-title": "The extended/generalized finite element method: An overview of the method and its applications",
+              "volume": "84",
+              "author": "Fries",
+              "year": "2010",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "ref_28",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Li, Y.C., Dang, S.N., Li, W., and Chai, Y.B. (2022). Free and Forced Vibration Analysis of Two-Dimensional Linear Elastic Solids Using the Finite Element Methods Enriched by Interpolation Cover Functions. Mathematics, 10.",
+              "DOI": "10.3390/math10030456"
+            },
+            {
+              "key": "ref_29",
+              "first-page": "126564",
+              "article-title": "Analysis of transient wave propagation dynamics using the enriched finite element method with interpolation cover functions",
+              "volume": "412",
+              "author": "Chai",
+              "year": "2022",
+              "journal-title": "Appl. Math. Comput."
+            },
+            {
+              "key": "ref_30",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chai, Y.B., Huang, K.Y., Wang, S.P., Xiang, Z.C., and Zhang, G.J. (2023). The Extrinsic Enriched Finite Element Method with Appropriate Enrichment Functions for the Helmholz Equation. Mathematics, 11.",
+              "DOI": "10.3390/math11071664"
+            },
+            {
+              "key": "ref_31",
+              "doi-asserted-by": "crossref",
+              "first-page": "9",
+              "DOI": "10.1002/(SICI)1097-0207(20000110/30)47:1/3<9::AID-NME793>3.0.CO;2-P",
+              "article-title": "Achievements and some unsolved problems of the finite element method",
+              "volume": "47",
+              "author": "Zienkiewicz",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "ref_32",
+              "doi-asserted-by": "crossref",
+              "first-page": "1950071",
+              "DOI": "10.1142/S0219876219500713",
+              "article-title": "Dispersion Reduction for the Wave Propagation Problems Using a Coupled “FE-Meshfree” Triangular Element",
+              "volume": "17",
+              "author": "Chai",
+              "year": "2020",
+              "journal-title": "Int. J. Comput. Methods"
+            },
+            {
+              "key": "ref_33",
+              "first-page": "128018",
+              "article-title": "The enriched quadrilateral overlapping finite elements for time-harmonic acoustics",
+              "volume": "451",
+              "author": "Gui",
+              "year": "2023",
+              "journal-title": "Appl. Math. Comput."
+            },
+            {
+              "key": "ref_34",
+              "doi-asserted-by": "crossref",
+              "first-page": "129",
+              "DOI": "10.1016/j.oceaneng.2016.02.034",
+              "article-title": "Hybrid smoothed finite element method for two-dimensional underwater acoustic scattering problems",
+              "volume": "116",
+              "author": "Chai",
+              "year": "2016",
+              "journal-title": "Ocean Eng."
+            },
+            {
+              "key": "ref_35",
+              "doi-asserted-by": "crossref",
+              "first-page": "90",
+              "DOI": "10.1016/j.apacoust.2015.10.012",
+              "article-title": "Hybrid smoothed finite element method for two dimensional acoustic radiation problems",
+              "volume": "103",
+              "author": "Chai",
+              "year": "2016",
+              "journal-title": "Appl. Acoust."
+            },
+            {
+              "key": "ref_36",
+              "doi-asserted-by": "crossref",
+              "first-page": "2240002",
+              "DOI": "10.1142/S2591728522400023",
+              "article-title": "Recent Advances in Acoustic Boundary Element Methods",
+              "volume": "30",
+              "author": "Preuss",
+              "year": "2022",
+              "journal-title": "J. Theor. Comput. Acous."
+            },
+            {
+              "key": "ref_37",
+              "doi-asserted-by": "crossref",
+              "first-page": "93",
+              "DOI": "10.1016/j.cma.2013.03.016",
+              "article-title": "Extended isogeometric boundary element method (XIBEM) for two-dimensional Helmholtz problems",
+              "volume": "259",
+              "author": "Peake",
+              "year": "2013",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_38",
+              "doi-asserted-by": "crossref",
+              "first-page": "100172",
+              "DOI": "10.1016/j.rinam.2021.100172",
+              "article-title": "Fracture mechanics analysis of two-dimensional cracked thin structures (from micro- to nano-scales) by an efficient boundary element analysis",
+              "volume": "11",
+              "author": "Gu",
+              "year": "2021",
+              "journal-title": "Results Math."
+            },
+            {
+              "key": "ref_39",
+              "doi-asserted-by": "crossref",
+              "first-page": "182",
+              "DOI": "10.4208/aamm.OA-2021-0197",
+              "article-title": "Localized Method of Fundamental Solutions for Acoustic Analysis Inside a Car Cavity with Sound-Absorbing Material",
+              "volume": "15",
+              "author": "Chen",
+              "year": "2023",
+              "journal-title": "Adv. Appl. Math. Mech."
+            },
+            {
+              "key": "ref_40",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.camwa.2022.11.007",
+              "article-title": "Rapid calculation of large-scale acoustic scattering from complex targets by a dual-level fast direct solver",
+              "volume": "130",
+              "author": "Li",
+              "year": "2023",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_41",
+              "doi-asserted-by": "crossref",
+              "first-page": "315",
+              "DOI": "10.4208/aamm.OA-2020-0356",
+              "article-title": "Recent advances and emerging applications of the singular boundary method for large-scale and high-frequency computational acoustics",
+              "volume": "14",
+              "author": "Li",
+              "year": "2022",
+              "journal-title": "Adv. Appl. Math. Mech."
+            },
+            {
+              "key": "ref_42",
+              "doi-asserted-by": "crossref",
+              "first-page": "108068",
+              "DOI": "10.1016/j.aml.2022.108068",
+              "article-title": "Semi-analytical and boundary-type meshless method with adjoint variable formulation for acoustic design sensitivity analysis",
+              "volume": "131",
+              "author": "Cheng",
+              "year": "2022",
+              "journal-title": "Appl. Math. Lett."
+            },
+            {
+              "key": "ref_43",
+              "doi-asserted-by": "crossref",
+              "first-page": "231",
+              "DOI": "10.1016/j.enganabound.2022.12.004",
+              "article-title": "Singular boundary method: A review and computer implementation aspects",
+              "volume": "147",
+              "author": "Fu",
+              "year": "2023",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_44",
+              "doi-asserted-by": "crossref",
+              "first-page": "371",
+              "DOI": "10.1016/j.camwa.2022.06.009",
+              "article-title": "Singular boundary method for 2D and 3D acoustic design sensitivity analysis",
+              "volume": "119",
+              "author": "Cheng",
+              "year": "2022",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_45",
+              "doi-asserted-by": "crossref",
+              "first-page": "1520",
+              "DOI": "10.4208/aamm.OA-2020-0134",
+              "article-title": "Localized method of fundamental solutions for three-dimensional elasticity problems: Theory",
+              "volume": "13",
+              "author": "Gu",
+              "year": "2021",
+              "journal-title": "Adv. Appl. Math. Mech."
+            },
+            {
+              "key": "ref_46",
+              "doi-asserted-by": "crossref",
+              "first-page": "113236",
+              "DOI": "10.1016/j.cma.2020.113236",
+              "article-title": "Hybrid FEM–SBM solver for structural vibration induced underwater acoustic radiation in shallow marine environment",
+              "volume": "369",
+              "author": "Fu",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_47",
+              "doi-asserted-by": "crossref",
+              "first-page": "28",
+              "DOI": "10.1016/j.enganabound.2022.06.001",
+              "article-title": "A regularized fast multipole method of moments for rapid calculation of three-dimensional time-harmonic electromagnetic scattering from complex targets",
+              "volume": "142",
+              "author": "Li",
+              "year": "2022",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_48",
+              "doi-asserted-by": "crossref",
+              "first-page": "127",
+              "DOI": "10.1016/j.camwa.2021.03.003",
+              "article-title": "The rapid assessment for three-dimensional potential model of large-scale particle system by a modified multilevel fast multipole algorithm",
+              "volume": "89",
+              "author": "Li",
+              "year": "2021",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_49",
+              "doi-asserted-by": "crossref",
+              "first-page": "108436",
+              "DOI": "10.1016/j.aml.2022.108436",
+              "article-title": "Numerical simulation of anti-plane wave propagation in heterogeneous media",
+              "volume": "135",
+              "author": "Wei",
+              "year": "2023",
+              "journal-title": "App. Math. Lett."
+            },
+            {
+              "key": "ref_50",
+              "unstructured": "Liu, G.R., and Gu, Y.T. (2005). An Introduction to Meshfree Methods and Their Programming, Springer Science & Business Media."
+            },
+            {
+              "key": "ref_51",
+              "doi-asserted-by": "crossref",
+              "first-page": "108305",
+              "DOI": "10.1016/j.aml.2022.108305",
+              "article-title": "A boundary meshless method for dynamic coupled thermoelasticity problems",
+              "volume": "134",
+              "author": "Chen",
+              "year": "2022",
+              "journal-title": "App. Math. Lett."
+            },
+            {
+              "key": "ref_52",
+              "first-page": "127755",
+              "article-title": "Numerical investigation of the element-free Galerkin method (EFGM) with appropriate temporal discretization techniques for transient wave propagation problems",
+              "volume": "442",
+              "author": "Li",
+              "year": "2023",
+              "journal-title": "Appl. Math. Comput."
+            },
+            {
+              "key": "ref_53",
+              "doi-asserted-by": "crossref",
+              "first-page": "1013",
+              "DOI": "10.1086/112164",
+              "article-title": "A numerical approach to the testing of the fission hypothesis",
+              "volume": "8",
+              "author": "Lucy",
+              "year": "1977",
+              "journal-title": "Astron. J."
+            },
+            {
+              "key": "ref_54",
+              "unstructured": "Liu, G.R. (2009). Mesh Free Methods: Moving beyond the Finite Element Method, CRC Press."
+            },
+            {
+              "key": "ref_55",
+              "doi-asserted-by": "crossref",
+              "first-page": "393",
+              "DOI": "10.1007/s40571-019-00272-x",
+              "article-title": "RKPM2D: An open-source implementation of nodally integrated reproducing kernel particle method for solving partial differential equations",
+              "volume": "7",
+              "author": "Huang",
+              "year": "2020",
+              "journal-title": "Comput. Part. Mech."
+            },
+            {
+              "key": "ref_56",
+              "first-page": "125964",
+              "article-title": "A novel meshless space-time backward substitution method and its application to nonhomogeneous advection-diffusion problems",
+              "volume": "398",
+              "author": "Lin",
+              "year": "2021",
+              "journal-title": "Appl. Math. Comput."
+            },
+            {
+              "key": "ref_57",
+              "doi-asserted-by": "crossref",
+              "first-page": "453",
+              "DOI": "10.1016/j.enganabound.2021.10.018",
+              "article-title": "A finite point method for the fractional cable equation using meshless smoothed gradients",
+              "volume": "134",
+              "author": "Li",
+              "year": "2022",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_58",
+              "doi-asserted-by": "crossref",
+              "first-page": "1169",
+              "DOI": "10.1002/(SICI)1097-0207(20000228)47:6<1169::AID-NME824>3.0.CO;2-9",
+              "article-title": "One-dimensional dispersion analysis for the element-free Galerkin method for the Helmholtz equation",
+              "volume": "47",
+              "author": "Suleau",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "ref_59",
+              "doi-asserted-by": "crossref",
+              "first-page": "639",
+              "DOI": "10.1016/S0045-7825(99)00430-2",
+              "article-title": "Dispersion and pollution of meshless solutions for the Helmholtz equation",
+              "volume": "190",
+              "author": "Suleaub",
+              "year": "2000",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_60",
+              "doi-asserted-by": "crossref",
+              "first-page": "1670",
+              "DOI": "10.1002/nme.2463",
+              "article-title": "Dispersion analysis of the meshfree radial point interpolation method for the Helmholtz equation",
+              "volume": "77",
+              "author": "Wenterodt",
+              "year": "2009",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "ref_61",
+              "doi-asserted-by": "crossref",
+              "first-page": "317",
+              "DOI": "10.1016/S0045-7825(97)00350-2",
+              "article-title": "Element-Free Galerkin solutions for Helmholtz problems: Formulation and numerical assessment of the pollution effect",
+              "volume": "162",
+              "author": "Bouillard",
+              "year": "1998",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_62",
+              "first-page": "124694",
+              "article-title": "A truly meshfree method for solving acoustic problems using local weak form and radial basis functions",
+              "volume": "365",
+              "author": "You",
+              "year": "2020",
+              "journal-title": "Appl. Math. Comput."
+            },
+            {
+              "key": "ref_63",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Liu, C., Min, S.S., Pang, Y.D., and Chai, Y.B. (2023). The Meshfree Radial Point Interpolation Method (RPIM) for Wave Propagation Dynamics in Non-Homogeneous Media. Mathematics, 11.",
+              "DOI": "10.3390/math11030523"
+            },
+            {
+              "key": "ref_64",
+              "doi-asserted-by": "crossref",
+              "first-page": "2041002",
+              "DOI": "10.1142/S0219876220410029",
+              "article-title": "A coupled FE-Meshfree triangular element for acoustic radiation problems",
+              "volume": "18",
+              "author": "Li",
+              "year": "2021",
+              "journal-title": "Int. J. Comput. Methods"
+            },
+            {
+              "key": "ref_65",
+              "doi-asserted-by": "crossref",
+              "first-page": "20",
+              "DOI": "10.1016/j.cma.2009.09.014",
+              "article-title": "An edge-based smoothed finite element method (ES-FEM) for analyzing three-dimensional acoustic problems",
+              "volume": "199",
+              "author": "He",
+              "year": "2009",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_66",
+              "doi-asserted-by": "crossref",
+              "first-page": "90",
+              "DOI": "10.1016/j.camwa.2022.10.004",
+              "article-title": "Transient analyses of wave propagations in nonhomogeneous media employing the novel finite element method with the appropriate enrichment function",
+              "volume": "129",
+              "author": "Sun",
+              "year": "2023",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_67",
+              "doi-asserted-by": "crossref",
+              "first-page": "17",
+              "DOI": "10.1016/j.compstruc.2016.10.012",
+              "article-title": "A partition-of-unity based “FE-Meshfree” hexahedral element with continuous nodal stress",
+              "volume": "178",
+              "author": "Yang",
+              "year": "2017",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "key": "ref_68",
+              "doi-asserted-by": "crossref",
+              "first-page": "18",
+              "DOI": "10.1016/j.enganabound.2015.12.018",
+              "article-title": "A partition-of-unity based “FE-Meshfree” triangular element with radial-polynomial basis functions for static and free vibration analysis",
+              "volume": "65",
+              "author": "Yang",
+              "year": "2016",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            },
+            {
+              "key": "ref_69",
+              "doi-asserted-by": "crossref",
+              "first-page": "128",
+              "DOI": "10.1016/j.cma.2007.07.010",
+              "article-title": "A “FE-meshfree” QUAD4 element based on partition of unity",
+              "volume": "197",
+              "author": "Rajendran",
+              "year": "2007",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_70",
+              "doi-asserted-by": "crossref",
+              "first-page": "3309",
+              "DOI": "10.1016/j.cma.2011.08.005",
+              "article-title": "A partition-of-unity based “FE-Meshfree” QUAD4 element with radial-polynomial basis functions for static analyses",
+              "volume": "200",
+              "author": "Xu",
+              "year": "2011",
+              "journal-title": "Comput. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "ref_71",
+              "doi-asserted-by": "crossref",
+              "first-page": "95",
+              "DOI": "10.1016/j.camwa.2022.03.031",
+              "article-title": "Performance of the radial point interpolation method (RPIM) with implicit time integration scheme for transient wave propagation dynamics",
+              "volume": "114",
+              "author": "Zhang",
+              "year": "2022",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "ref_72",
+              "doi-asserted-by": "crossref",
+              "first-page": "29",
+              "DOI": "10.1016/j.enganabound.2021.05.004",
+              "article-title": "The hygro-thermo-electro-mechanical coupling edge-based smoothed point interpolation method for the response of functionally graded piezoelectric structure under hygrothermal environment",
+              "volume": "130",
+              "author": "Nie",
+              "year": "2021",
+              "journal-title": "Eng. Anal. Bound. Elem."
+            }
+          ],
+          "container-title": [
+            "Mathematics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://www.mdpi.com/2227-7390/11/11/2475/pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                10
+              ]
+            ],
+            "date-time": "2025-10-10T19:43:35Z",
+            "timestamp": 1760125415000
+          },
+          "score": 32.76557,
+          "resource": {
+            "primary": {
+              "URL": "https://www.mdpi.com/2227-7390/11/11/2475"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                27
+              ]
+            ]
+          },
+          "references-count": 72,
+          "journal-issue": {
+            "issue": "11",
+            "published-online": {
+              "date-parts": [
+                [
+                  2023,
+                  6
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "math11112475"
+          ],
+          "URL": "https://doi.org/10.3390/math11112475",
+          "ISSN": [
+            "2227-7390"
+          ],
+          "issn-type": [
+            {
+              "value": "2227-7390",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                27
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                22
+              ]
+            ],
+            "date-time": "2024-10-22T18:58:27Z",
+            "timestamp": 1729623507425,
+            "version": "3.28.0"
+          },
+          "publisher-location": "Reston, Virginia",
+          "reference-count": 23,
+          "publisher": "American Institute of Aeronautics and Astronautics",
+          "content-domain": {
+            "domain": [
+              "arc.aiaa.org"
+            ],
+            "crossmark-restriction": true
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                25
+              ]
+            ]
+          },
+          "DOI": "10.2514/6.2018-3248",
+          "type": "proceedings-article",
+          "created": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                24
+              ]
+            ],
+            "date-time": "2018-06-24T14:40:06Z",
+            "timestamp": 1529851206000
+          },
+          "update-policy": "http://dx.doi.org/10.2514/aiaa_crossmarkpolicy",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Theoretical Analysis of a Partition of Unity Direct Overset Finite Element Method."
+          ],
+          "prefix": "10.2514",
+          "author": [
+            {
+              "given": "Donald A.",
+              "family": "French",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Air Force Research Laboratory"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "John A.",
+              "family": "Benek",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Air Force Research Laboratory"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Christopher R.",
+              "family": "Schrock",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Air Force Research Laboratory"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "1387",
+          "published-online": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                24
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "p_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-1-4757-4338-8"
+            },
+            {
+              "key": "p_2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0725003"
+            },
+            {
+              "key": "p_3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/6.2016-3225"
+            },
+            {
+              "key": "p_4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/conm/218/03036"
+            },
+            {
+              "volume-title": "AIAA Aviation",
+              "year": "2016",
+              "author": "Chandar D.",
+              "key": "p_5"
+            },
+            {
+              "key": "p_7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/6.2016-3327"
+            },
+            {
+              "volume-title": "Theoretical error analysis of a least squares overset finite element method for first-order hyperbolic problems AIAA Aviation",
+              "year": "2017",
+              "author": "French D.A.",
+              "key": "p_8"
+            },
+            {
+              "key": "p_9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/6.2014-0777"
+            },
+            {
+              "key": "p_10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.amc.2011.12.082"
+            },
+            {
+              "key": "p_11",
+              "unstructured": "11M.C. Galbraith, Discontinuous Galerkin Methods for Compressible Flow Problems, PhD Thesis,Department of Aerospace Engineering, Universityof Cincinnati (2013)."
+            },
+            {
+              "key": "p_12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.compfluid.2014.03.014"
+            },
+            {
+              "key": "p_13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1099-1506(199903)6:2<125::AID-NLA152>3.0.CO;2-4"
+            },
+            {
+              "key": "p_14",
+              "first-page": "228",
+              "volume": "31",
+              "year": "2008",
+              "journal-title": "Electronic Trans. Num. Anal."
+            },
+            {
+              "key": "p_15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/030601090"
+            },
+            {
+              "volume-title": "Applied Nonlinear Analysis",
+              "year": "1999",
+              "author": "Hecht F.",
+              "key": "p_16"
+            },
+            {
+              "volume-title": "Advances in Flow Simulation Techniques",
+              "year": "1997",
+              "author": "Keeling S.L.",
+              "key": "p_17"
+            },
+            {
+              "volume-title": "Numerical Solution of Partial Differential Equations",
+              "year": "1987",
+              "author": "Johnson C.",
+              "key": "p_18"
+            },
+            {
+              "key": "p_19",
+              "first-page": "680",
+              "volume": "6",
+              "author": "Kopteva N.",
+              "year": "2009",
+              "journal-title": "Int. J. Num. Anal. Model."
+            },
+            {
+              "key": "p_20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2011-02521-4"
+            },
+            {
+              "key": "p_21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-0348-8629-1"
+            },
+            {
+              "key": "p_22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-02-01462-X"
+            },
+            {
+              "volume-title": "Int. Symposium on Domain Decomposition Methods for PDEs, SIAM (1988, 1989",
+              "year": "1990",
+              "author": "Lions P.L.",
+              "key": "p_23"
+            },
+            {
+              "key": "p_24",
+              "first-page": "299",
+              "volume": "66",
+              "year": "2013",
+              "journal-title": "Numer. Algor."
+            }
+          ],
+          "event": {
+            "name": "2018 Fluid Dynamics Conference",
+            "location": "Atlanta, Georgia"
+          },
+          "container-title": [
+            "2018 Fluid Dynamics Conference"
+          ],
+          "link": [
+            {
+              "URL": "https://arc.aiaa.org/doi/pdf/10.2514/6.2018-3248",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2021,
+                5,
+                4
+              ]
+            ],
+            "date-time": "2021-05-04T07:55:32Z",
+            "timestamp": 1620114932000
+          },
+          "score": 31.744873,
+          "resource": {
+            "primary": {
+              "URL": "https://arc.aiaa.org/doi/10.2514/6.2018-3248"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                24
+              ]
+            ]
+          },
+          "references-count": 23,
+          "alternative-id": [
+            "10.2514/6.2018-3248",
+            "10.2514/MFD18"
+          ],
+          "URL": "https://doi.org/10.2514/6.2018-3248",
+          "published": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                24
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                11
+              ]
+            ],
+            "date-time": "2024-07-11T04:42:29Z",
+            "timestamp": 1720672949121
+          },
+          "reference-count": 35,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    5,
+                    1
+                  ]
+                ],
+                "date-time": "2013-05-01T00:00:00Z",
+                "timestamp": 1367366400000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Finite Elements in Analysis and Design"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2013,
+                5
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.finel.2012.12.002",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2013,
+                1,
+                20
+              ]
+            ],
+            "date-time": "2013-01-20T09:01:19Z",
+            "timestamp": 1358672479000
+          },
+          "page": "43-55",
+          "source": "Crossref",
+          "is-referenced-by-count": 13,
+          "special_numbering": "C",
+          "title": [
+            "Coupling flat-top partition of unity method and finite element method"
+          ],
+          "prefix": "10.1016",
+          "volume": "67",
+          "author": [
+            {
+              "given": "Won-Tak",
+              "family": "Hong",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Phill-Seung",
+              "family": "Lee",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "issue": "2",
+              "key": "10.1016/j.finel.2012.12.002_bib1",
+              "doi-asserted-by": "crossref",
+              "first-page": "229",
+              "DOI": "10.1002/nme.1620370205",
+              "article-title": "Element-free Galerkin methods",
+              "volume": "37",
+              "author": "Belytschko",
+              "year": "1994",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "8–9",
+              "key": "10.1016/j.finel.2012.12.002_bib2",
+              "doi-asserted-by": "crossref",
+              "first-page": "1081",
+              "DOI": "10.1002/fld.1650200824",
+              "article-title": "Reproducing kernel particle methods",
+              "volume": "20",
+              "author": "Liu",
+              "year": "1995",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.finel.2012.12.002_bib3",
+              "doi-asserted-by": "crossref",
+              "first-page": "329",
+              "DOI": "10.1007/s004660050481",
+              "article-title": "The method of finite spheres",
+              "volume": "25",
+              "author": "De",
+              "year": "2000",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "issue": "35–36",
+              "key": "10.1016/j.finel.2012.12.002_bib4",
+              "doi-asserted-by": "crossref",
+              "first-page": "3435",
+              "DOI": "10.1016/j.cma.2007.03.012",
+              "article-title": "The closed form reproducing polynomial particle shape functions for meshfree particle methods",
+              "volume": "196",
+              "author": "Oh",
+              "year": "2007",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1–4",
+              "key": "10.1016/j.finel.2012.12.002_bib5",
+              "doi-asserted-by": "crossref",
+              "first-page": "237",
+              "DOI": "10.1016/S0045-7825(96)01085-7",
+              "article-title": "An h-p adaptive method using clouds",
+              "volume": "139",
+              "author": "Duarte",
+              "year": "1996",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.finel.2012.12.002_bib6",
+              "doi-asserted-by": "crossref",
+              "first-page": "131",
+              "DOI": "10.1002/(SICI)1097-0207(19990910)46:1<131::AID-NME726>3.0.CO;2-J",
+              "article-title": "A finite element method for crack growth without remeshing",
+              "volume": "46",
+              "author": "Moës",
+              "year": "1999",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "3–4",
+              "key": "10.1016/j.finel.2012.12.002_bib7",
+              "doi-asserted-by": "crossref",
+              "first-page": "235",
+              "DOI": "10.1016/S0168-874X(00)00035-4",
+              "article-title": "Discontinuous enrichment in finite elements with a partition of unity method",
+              "volume": "36",
+              "author": "Dolbow",
+              "year": "2000",
+              "journal-title": "Finite Elements Anal. Des."
+            },
+            {
+              "issue": "January",
+              "key": "10.1016/j.finel.2012.12.002_bib8",
+              "doi-asserted-by": "crossref",
+              "first-page": "4081",
+              "DOI": "10.1016/S0045-7825(01)00188-8",
+              "article-title": "The generalized finite element method",
+              "volume": "190",
+              "author": "Strouboulis",
+              "year": "2001",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.finel.2012.12.002_bib9",
+              "unstructured": "W.T. Hong, P.S. Lee, Development of flat-top partition of unity method for 2d singular problems, in: OSE (Ocean Systems Engineering) REPORT, 2012."
+            },
+            {
+              "issue": "45–48",
+              "key": "10.1016/j.finel.2012.12.002_bib10",
+              "doi-asserted-by": "crossref",
+              "first-page": "3702",
+              "DOI": "10.1016/j.cma.2008.02.035",
+              "article-title": "The piecewise polynomial partition of unity functions for the generalized finite element methods",
+              "volume": "197",
+              "author": "Oh",
+              "year": "2008",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.finel.2012.12.002_bib11",
+              "doi-asserted-by": "crossref",
+              "first-page": "1600",
+              "DOI": "10.1016/j.jcp.2009.10.047",
+              "article-title": "The generalized product partition of unity for the meshless methods",
+              "volume": "229",
+              "author": "Oh",
+              "year": "2010",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "0",
+              "key": "10.1016/j.finel.2012.12.002_bib12",
+              "doi-asserted-by": "crossref",
+              "first-page": "156",
+              "DOI": "10.1016/j.cma.2011.10.011",
+              "article-title": "Meshfree particle methods for thin plates",
+              "volume": "209–212",
+              "author": "Oh",
+              "year": "2012",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.finel.2012.12.002_bib13",
+              "doi-asserted-by": "crossref",
+              "first-page": "314",
+              "DOI": "10.1006/jcph.1993.1185",
+              "article-title": "Coupling of spectral methods and the p-version of the finite element method for elliptic boundary value problems containing singularities",
+              "volume": "108",
+              "author": "Cai",
+              "year": "1993",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.finel.2012.12.002_bib14",
+              "doi-asserted-by": "crossref",
+              "first-page": "806",
+              "DOI": "10.1016/j.finel.2009.06.007",
+              "article-title": "Reformulation of XFEM based on PUFEM for solving problem caused by blending elements",
+              "volume": "45",
+              "author": "Shibanuma",
+              "year": "2009",
+              "journal-title": "Finite Elements Anal. Des."
+            },
+            {
+              "issue": "152",
+              "key": "10.1016/j.finel.2012.12.002_bib15",
+              "doi-asserted-by": "crossref",
+              "first-page": "1063",
+              "DOI": "10.1090/S0025-5718-1980-0583487-9",
+              "article-title": "On the coupling of boundary integral and finite element methods",
+              "volume": "35",
+              "author": "Johnson",
+              "year": "1980",
+              "journal-title": "Math. Comp."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.finel.2012.12.002_bib16",
+              "doi-asserted-by": "crossref",
+              "first-page": "355",
+              "DOI": "10.1002/nme.1620110210",
+              "article-title": "The coupling of the finite element method and boundary solution procedures",
+              "volume": "11",
+              "author": "Zienkiewicz",
+              "year": "1977",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.finel.2012.12.002_bib17",
+              "doi-asserted-by": "crossref",
+              "first-page": "161",
+              "DOI": "10.1016/0045-7825(86)90124-6",
+              "article-title": "A new method for the coupling of finite element and boundary element discretized subdomains of elastic bodies",
+              "volume": "54",
+              "author": "Hong-Bao",
+              "year": "1986",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.finel.2012.12.002_bib18",
+              "doi-asserted-by": "crossref",
+              "first-page": "186",
+              "DOI": "10.1007/BF00364080",
+              "article-title": "A coupled finite element–element-free Galerkin method",
+              "volume": "17",
+              "author": "Belytschko",
+              "year": "1995",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "issue": "1–2",
+              "key": "10.1016/j.finel.2012.12.002_bib19",
+              "doi-asserted-by": "crossref",
+              "first-page": "143",
+              "DOI": "10.1016/0045-7825(96)00994-2",
+              "article-title": "Element-free Galerkin methods in combination with finite element approaches",
+              "volume": "135",
+              "author": "Hegen",
+              "year": "1996",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.finel.2012.12.002_bib20",
+              "doi-asserted-by": "crossref",
+              "first-page": "1615",
+              "DOI": "10.1002/1097-0207(20000820)48:11<1615::AID-NME883>3.0.CO;2-S",
+              "article-title": "Enrichment and coupling of the finite element and meshless methods",
+              "volume": "48",
+              "author": "Huerta",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.finel.2012.12.002_bib21",
+              "doi-asserted-by": "crossref",
+              "first-page": "1075",
+              "DOI": "10.1016/S0168-874X(02)00052-5",
+              "article-title": "Automatic adaptive generation of a coupled finite element/element-free Galerkin discretization",
+              "volume": "38",
+              "author": "Karutz",
+              "year": "2002",
+              "journal-title": "Finite Elements Anal. Des."
+            },
+            {
+              "key": "10.1016/j.finel.2012.12.002_bib22",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1002/pamm.200410331",
+              "article-title": "Coupling meshfree methods and FEM for the solution of the incompressible Navier–Stokes equations",
+              "volume": "4",
+              "author": "Fries",
+              "year": "2004",
+              "journal-title": "Proc. Appl. Math. Mech."
+            },
+            {
+              "issue": "49–50",
+              "key": "10.1016/j.finel.2012.12.002_bib23",
+              "doi-asserted-by": "crossref",
+              "first-page": "5595",
+              "DOI": "10.1016/S0045-7825(02)00467-X",
+              "article-title": "On principles for the selection of shape functions for the generalized finite element method",
+              "volume": "191",
+              "author": "Babuška",
+              "year": "2002",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "January",
+              "key": "10.1016/j.finel.2012.12.002_bib24",
+              "doi-asserted-by": "crossref",
+              "first-page": "43",
+              "DOI": "10.1016/S0045-7825(99)00072-9",
+              "article-title": "The design and analysis of the generalized finite element method",
+              "volume": "181",
+              "author": "Strouboulis",
+              "year": "2000",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "28–30",
+              "key": "10.1016/j.finel.2012.12.002_bib25",
+              "doi-asserted-by": "crossref",
+              "first-page": "3109",
+              "DOI": "10.1016/S0045-7825(03)00347-5",
+              "article-title": "Generalized finite element method using mesh-based handbooks",
+              "volume": "192",
+              "author": "Strouboulis",
+              "year": "2003",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.finel.2012.12.002_bib26",
+              "doi-asserted-by": "crossref",
+              "first-page": "569",
+              "DOI": "10.1007/s00466-006-0126-x",
+              "article-title": "The smooth piecewise polynomial particle shape functions corresponding to patch-wise non-uniformly spaced particles for meshfree particle methods",
+              "volume": "40",
+              "author": "Oh",
+              "year": "2007",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.finel.2012.12.002_bib27",
+              "article-title": "Numerical comparison of several a posteriori error estimators for 2d stress analysis",
+              "volume": "2",
+              "author": "Beckers",
+              "year": "1993",
+              "journal-title": "Eur. J. Finite Element Method"
+            },
+            {
+              "key": "10.1016/j.finel.2012.12.002_bib28",
+              "series-title": "Fracture Mechanics",
+              "author": "Gdoutos",
+              "year": "1993"
+            },
+            {
+              "issue": "11–12",
+              "key": "10.1016/j.finel.2012.12.002_bib29",
+              "doi-asserted-by": "crossref",
+              "first-page": "945",
+              "DOI": "10.1016/j.compstruc.2004.02.004",
+              "article-title": "Development of MITC isotropic triangular shell finite elements",
+              "volume": "82",
+              "author": "Lee",
+              "year": "2004",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.finel.2012.12.002_bib30",
+              "doi-asserted-by": "crossref",
+              "first-page": "712",
+              "DOI": "10.1016/j.advengsoft.2009.12.011",
+              "article-title": "The quadratic MITC plate and MITC shell elements in plate bending",
+              "volume": "41",
+              "author": "Lee",
+              "year": "2010",
+              "journal-title": "Adv. Eng. Software"
+            },
+            {
+              "issue": "0",
+              "key": "10.1016/j.finel.2012.12.002_bib31",
+              "doi-asserted-by": "crossref",
+              "first-page": "93",
+              "DOI": "10.1016/j.compstruc.2012.07.004",
+              "article-title": "Improving the MITC3 shell finite element by using the Hellinger–Reissner principle",
+              "volume": "110–111",
+              "author": "Lee",
+              "year": "2012",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "key": "10.1016/j.finel.2012.12.002_bib32",
+              "doi-asserted-by": "crossref",
+              "first-page": "743",
+              "DOI": "10.1007/s00466-006-0067-4",
+              "article-title": "A meshfree method based on the local partition of unity for cohesive cracks",
+              "volume": "39",
+              "author": "Rabczuk",
+              "year": "2007",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.finel.2012.12.002_bib33",
+              "doi-asserted-by": "crossref",
+              "first-page": "577",
+              "DOI": "10.1002/nme.2273",
+              "article-title": "A new crack tip element for the phantom-node method with arbitrary cohesive cracks",
+              "volume": "75",
+              "author": "Rabczuk",
+              "year": "2008",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "0",
+              "key": "10.1016/j.finel.2012.12.002_bib34",
+              "doi-asserted-by": "crossref",
+              "first-page": "242",
+              "DOI": "10.1016/j.compstruc.2011.10.021",
+              "article-title": "Phantom-node method for shell models with arbitrary cracks",
+              "volume": "9293",
+              "author": "Chau-Dinh",
+              "year": "2012",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.finel.2012.12.002_bib35",
+              "doi-asserted-by": "crossref",
+              "first-page": "193",
+              "DOI": "10.1016/S0021-9991(95)90017-9",
+              "article-title": "The method of auxiliary mapping for the finite element solutions of elasticity problems containing singularities",
+              "volume": "121",
+              "author": "Oh",
+              "year": "1995",
+              "journal-title": "J. Comput. Phys."
+            }
+          ],
+          "container-title": [
+            "Finite Elements in Analysis and Design"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0168874X12002302?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0168874X12002302?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2018,
+                10,
+                19
+              ]
+            ],
+            "date-time": "2018-10-19T07:24:12Z",
+            "timestamp": 1539933852000
+          },
+          "score": 31.705635,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168874X12002302"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2013,
+                5
+              ]
+            ]
+          },
+          "references-count": 35,
+          "alternative-id": [
+            "S0168874X12002302"
+          ],
+          "URL": "https://doi.org/10.1016/j.finel.2012.12.002",
+          "ISSN": [
+            "0168-874X"
+          ],
+          "issn-type": [
+            {
+              "value": "0168-874X",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2013,
+                5
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 8,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

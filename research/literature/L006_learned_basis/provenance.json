@@ -1,0 +1,27 @@
+{
+  "task": "L006 learned local basis literature search and feasibility analysis",
+  "date_beijing": "2026-12-03",
+  "baseline_commit": "59f177c8b81f012074bf528ff71d80bdc89b2a20",
+  "branch": "research/literature-library-20261202",
+  "scope": "11 new PDFs with focused reading notes, conditional theory and feasibility report; no numerical experiment",
+  "historical_library": "L003/L004 catalog unchanged:33 records/31 PDFs/2 missing; L006 is separate thematic supplement",
+  "historical_actual_runs": 109,
+  "e043": "planned; not executed",
+  "sources": [
+    "arXiv API and versioned PDFs",
+    "Crossref title/DOI queries",
+    "OpenAlex search; some requests limited"
+  ],
+  "source_logs": "search_logs/",
+  "source_agent_records": "source_records/",
+  "catalog": "catalog.json",
+  "validation": "validation.json",
+  "hash_manifest": "manifest.sha256",
+  "limitations": [
+    "Targeted search is not systematic global novelty clearance.",
+    "400 is the total PDF page count, not a claim of reading every page.",
+    "Literature numerical results were not independently reproduced.",
+    "Full proofs were not independently audited.",
+    "No new implementation, training or experiment results in this update."
+  ]
+}

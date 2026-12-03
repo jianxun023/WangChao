@@ -1,0 +1,111 @@
+{
+  "pdf_count": 11,
+  "total_pdf_pages": 400,
+  "historical_actual_runs": 109,
+  "e043_status": "planned",
+  "old_library_catalog_unchanged": true,
+  "only_expected_tracked_paths_changed": true,
+  "pdfs": [
+    {
+      "id": "2502.04947v5",
+      "sha256": "f53ef428e4f202c14ce6d09014ed6d4730a547a2dc3ca732c26be1e7e4214bdd",
+      "pages": 58,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2401.08544v1",
+      "sha256": "7b45ae382cf9596984f1300d4e99f9d3e0c659cbcca605c581ae0df6c3146388",
+      "pages": 66,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2405.06488v2",
+      "sha256": "0e779bc1ff8fdb0f94e9a495d76f359e01929f09d9779f4055fde74c791b872c",
+      "pages": 10,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2411.04591v2",
+      "sha256": "41259869284945cb3083860baedbae17639b7907a625a4e0146c1ba1d6e086bf",
+      "pages": 28,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2103.09056v2",
+      "sha256": "90db1551dd427a99ca0e3305bb944b14e7f9e8cf1c1e76c03c2b8ba1e36cdd8b",
+      "pages": 54,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2410.06832v2",
+      "sha256": "3af5948ba311defdc428a16161f81780c88e566cc3c17e8fddc83fc411158217",
+      "pages": 23,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2607.12570v1",
+      "sha256": "39bcc9784b719e43aa8e61f44182084e19c156b2dd344bce32bd506118d6d106",
+      "pages": 56,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2606.01259v1",
+      "sha256": "dc971238f3ab57bd828a5a214ade1a1ebb6c05505a84334a7d8cddc42a7259b1",
+      "pages": 36,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "2511.20685v1",
+      "sha256": "ff3e770d72aaca1c55b8eb4f1d7f64e8334d218941e7d731378d007a51bed23a",
+      "pages": 18,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "1706.02966v1",
+      "sha256": "2e016c97c807d6a022a0d140606b07a8e5f51311933cdc75b6b00208b9581c31",
+      "pages": 25,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    },
+    {
+      "id": "1910.07390v2",
+      "sha256": "0e9d2dcdc36f14b423ac614627ca3b3455cb30a5cc04e19005967ea90cb49283",
+      "pages": 26,
+      "pdf_valid": true,
+      "source_bytes_identical": true,
+      "six_sections": true
+    }
+  ],
+  "local_links_checked": 57,
+  "broken_links": [],
+  "theory_ids": [
+    "L6-A",
+    "L6-B",
+    "L6-C",
+    "L6-D",
+    "L6-E",
+    "L6-F"
+  ],
+  "theory_math_delimiters_balanced": true,
+  "git_diff_check": "passed",
+  "numerical_tests": "not applicable: literature/documentation only; no numerical run"
+}

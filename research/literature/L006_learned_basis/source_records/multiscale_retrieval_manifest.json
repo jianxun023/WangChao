@@ -1,0 +1,153 @@
+{
+  "retrieved_utc": "2026-12-03T06:35:18.323772+00:00",
+  "scope": "Five additional multiscale learning papers; focused reading, no experimental reproduction. Query raw responses and original PDFs preserved.",
+  "rate_limits": [
+    {
+      "service": "Crossref",
+      "query": "Deep Learning-based Surrogate Modelling of the LOD Method for Multiscale Problems",
+      "status": 429
+    },
+    {
+      "service": "OpenAlex",
+      "queries": "Four exact-title metadata checks",
+      "status": 429
+    }
+  ],
+  "files": [
+    {
+      "path": "/tmp/L006_multiscale/selected_metadata.xml",
+      "sha256": "b832649202dcd2e7c5102901b97e53e14c186464e74127f53e64efe0f0fd3310",
+      "bytes": 16616
+    },
+    {
+      "path": "/tmp/L006_multiscale/crossref_query_1.json",
+      "sha256": "aded58fdfeba83823f386d8077fba27ba33ab963eea63e0f394773806c689a7d",
+      "bytes": 46904
+    },
+    {
+      "path": "/tmp/L006_multiscale/NNMS04_reading.md",
+      "sha256": "5bc5c4050e8e5210f0c2495ab32a8a4896e2f98e7b081074b6c55ce832cd3d20",
+      "bytes": 2610
+    },
+    {
+      "path": "/tmp/L006_multiscale/crossref_query_3.json",
+      "sha256": "60cce95c849771920a10be0fc7ea1ce499f7687b134e7f9b7f32bf6cdab302dd",
+      "bytes": 127672
+    },
+    {
+      "path": "/tmp/L006_multiscale/arxiv_query_2.xml",
+      "sha256": "2ba9d35c748cb4b2686749dd3ee96f0c202fadf5b4e058258b0ff81231b973c5",
+      "bytes": 26238
+    },
+    {
+      "path": "/tmp/L006_multiscale/NNMS05_reading.md",
+      "sha256": "0f944765cffb0ece63f68943431b2205d0c55c697d5d1519d65e7b6d2053edd3",
+      "bytes": 2497
+    },
+    {
+      "path": "/tmp/L006_multiscale/2606.01259v1.pdf",
+      "sha256": "dc971238f3ab57bd828a5a214ade1a1ebb6c05505a84334a7d8cddc42a7259b1",
+      "bytes": 10021262
+    },
+    {
+      "path": "/tmp/L006_multiscale/doi_query_4.json",
+      "sha256": "012da6b2f8d69bd63cf1ae01ce6a1e987c466d78f2037c82621ccc1b51b14413",
+      "bytes": 30972
+    },
+    {
+      "path": "/tmp/L006_multiscale/doi_query_1.json",
+      "sha256": "0c0a7314967f5e46fcbda3cb2efbe9f93603a996b6f914f30c4a96878fc981a3",
+      "bytes": 27097
+    },
+    {
+      "path": "/tmp/L006_multiscale/openalex_query_2.json",
+      "sha256": "cae4e41c509b3dece94a1159788aa6a61866e2716ec92a0c9595d268c4ed0403",
+      "bytes": 311235
+    },
+    {
+      "path": "/tmp/L006_multiscale/2410.06832v2.pdf",
+      "sha256": "3af5948ba311defdc428a16161f81780c88e566cc3c17e8fddc83fc411158217",
+      "bytes": 795206
+    },
+    {
+      "path": "/tmp/L006_multiscale/openalex_query_1.json",
+      "sha256": "7c8942c8593cbda58b9e5dddaa5b6cc0c12790271e64da78151c08e6080cf77a",
+      "bytes": 233129
+    },
+    {
+      "path": "/tmp/L006_multiscale/NNMS03_reading.md",
+      "sha256": "c33995b9062aa3db93a63c90ded4a5d27168abced3ee64dc42614ce732df85db",
+      "bytes": 2885
+    },
+    {
+      "path": "/tmp/L006_multiscale/crossref_query_2.json",
+      "sha256": "04b337cfee45371ef4581969e79a6c800e9f2937047f1f0e888a24742196faf4",
+      "bytes": 153947
+    },
+    {
+      "path": "/tmp/L006_multiscale/crossref_query_0.json",
+      "sha256": "6aeddb6c2704ebbc6cb57cc1b71cb6352f46a3031b176c523090a74ebf89879e",
+      "bytes": 80559
+    },
+    {
+      "path": "/tmp/L006_multiscale/2511.20685v1.pdf",
+      "sha256": "ff3e770d72aaca1c55b8eb4f1d7f64e8334d218941e7d731378d007a51bed23a",
+      "bytes": 731600
+    },
+    {
+      "path": "/tmp/L006_multiscale/2103.09056v2.pdf",
+      "sha256": "90db1551dd427a99ca0e3305bb944b14e7f9e8cf1c1e76c03c2b8ba1e36cdd8b",
+      "bytes": 30988769
+    },
+    {
+      "path": "/tmp/L006_multiscale/NNMS01_reading.md",
+      "sha256": "06e6aa382e434873211241d12a5d842058390708ad72eeedf6ce5eab6924c4f3",
+      "bytes": 3147
+    },
+    {
+      "path": "/tmp/L006_multiscale/README.md",
+      "sha256": "d3867ae07da75dbd0bd03cbb5e4754008492c7a286f7fdaf0639e27e427e0d93",
+      "bytes": 1135
+    },
+    {
+      "path": "/tmp/L006_multiscale/records.json",
+      "sha256": "25b83a35f65ef22c72506d6a1797f2837cae403ad521f2b001a2cd2bc0ee6b91",
+      "bytes": 19759
+    },
+    {
+      "path": "/tmp/L006_multiscale/doi_query_2.json",
+      "sha256": "2ffcd1d81c88d5dc5a683adebfee2c4849ff49272f4e75fa54026b6ec6eccf92",
+      "bytes": 23151
+    },
+    {
+      "path": "/tmp/L006_multiscale/arxiv_query_1.xml",
+      "sha256": "bf2dab8a5bb5c837081f0d61805b8ab57b73156ad52f27b7770df42d91f5266e",
+      "bytes": 26545
+    },
+    {
+      "path": "/tmp/L006_multiscale/2607.12570v1.pdf",
+      "sha256": "39bcc9784b719e43aa8e61f44182084e19c156b2dd344bce32bd506118d6d106",
+      "bytes": 2054512
+    },
+    {
+      "path": "/tmp/L006_multiscale/openalex_query_0.json",
+      "sha256": "5b12abaa47c489a2548e2918fb935cc4b7178370f9f59008a792d0db63689689",
+      "bytes": 299190
+    },
+    {
+      "path": "/tmp/L006_multiscale/NNMS02_reading.md",
+      "sha256": "c99be8005f01f8cb32c329bc6418a5207b47f950afd04df034ef1e49ef1d3308",
+      "bytes": 3050
+    },
+    {
+      "path": "/tmp/L006_multiscale/arxiv_query_0.xml",
+      "sha256": "bab5f6c1a526e965b9cb3ae6930051a1d72ce2446d5520af6748159c6cc66df2",
+      "bytes": 27851
+    },
+    {
+      "path": "/tmp/L006_multiscale/doi_query_0.json",
+      "sha256": "4442aeaa57891ef2c916e98a0cb78c99471939f450513b726631bf3159da5df0",
+      "bytes": 22318
+    }
+  ]
+}

@@ -1,0 +1,1353 @@
+{
+  "meta": {
+    "query": "neural finite element learned shape functions",
+    "url": "https://api.crossref.org/works?query.bibliographic=neural+finite+element+learned+shape+functions&rows=8",
+    "utc": "2026-12-03T06:30:25.296110+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 2146654,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                11
+              ]
+            ],
+            "date-time": "2026-11-11T04:44:43Z",
+            "timestamp": 1794372283288,
+            "version": "4.9.0"
+          },
+          "reference-count": 0,
+          "publisher": "IEEE",
+          "isbn-type": [
+            {
+              "value": "9780470544655",
+              "type": "print"
+            },
+            {
+              "value": "0470544651",
+              "type": "print"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2009
+              ]
+            ]
+          },
+          "DOI": "10.1109/9780470544655.ch2",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2010,
+                2,
+                4
+              ]
+            ],
+            "date-time": "2010-02-04T16:24:46Z",
+            "timestamp": 1265300686000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Shape Functions for Scalar and Vector Finite Elements"
+          ],
+          "prefix": "10.1109",
+          "member": "263",
+          "container-title": [
+            "Finite Element Method Electromagnetics"
+          ],
+          "language": "en",
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                15
+              ]
+            ],
+            "date-time": "2023-05-15T17:22:05Z",
+            "timestamp": 1684171325000
+          },
+          "score": 34.30027,
+          "resource": {
+            "primary": {
+              "URL": "https://ieeexplore.ieee.org/document/5265569"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2009
+              ]
+            ]
+          },
+          "ISBN": [
+            "9780470544655",
+            "0470544651"
+          ],
+          "references-count": 0,
+          "URL": "https://doi.org/10.1109/9780470544655.ch2",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1109/9780470544655",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2009
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2026-11-12T07:20:20Z",
+            "timestamp": 1794468020873,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Vienna",
+          "reference-count": 0,
+          "publisher": "Springer Vienna",
+          "isbn-type": [
+            {
+              "value": "9783211812020",
+              "type": "print"
+            },
+            {
+              "value": "9783709129739",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                1972
+              ]
+            ]
+          },
+          "DOI": "10.1007/978-3-7091-2973-9_5",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2013,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2013-12-29T16:39:40Z",
+            "timestamp": 1388335180000
+          },
+          "page": "28-29",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Element shape functions (basic functions)"
+          ],
+          "prefix": "10.1007",
+          "author": [
+            {
+              "given": "Olgierd C.",
+              "family": "Zienkiewicz",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "container-title": [
+            "Introductory Lectures on the Finite Element Method"
+          ],
+          "link": [
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/978-3-7091-2973-9_5",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2013,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2013-12-29T16:40:04Z",
+            "timestamp": 1388335204000
+          },
+          "score": 33.748062,
+          "resource": {
+            "primary": {
+              "URL": "http://link.springer.com/10.1007/978-3-7091-2973-9_5"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                1972
+              ]
+            ]
+          },
+          "ISBN": [
+            "9783211812020",
+            "9783709129739"
+          ],
+          "references-count": 0,
+          "URL": "https://doi.org/10.1007/978-3-7091-2973-9_5",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1007/978-3-7091-2973-9",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                1972
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2026-11-12T16:38:49Z",
+            "timestamp": 1794501529827,
+            "version": "4.9.1"
+          },
+          "edition-number": "1",
+          "reference-count": 0,
+          "publisher": "Wiley",
+          "isbn-type": [
+            {
+              "value": "9781119973348",
+              "type": "print"
+            },
+            {
+              "value": "9781119189237",
+              "type": "electronic"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2015,
+                    7,
+                    14
+                  ]
+                ],
+                "date-time": "2015-07-14T00:00:00Z",
+                "timestamp": 1436832000000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2015,
+                7,
+                17
+              ]
+            ]
+          },
+          "DOI": "10.1002/9781119189237.app2",
+          "type": "other",
+          "created": {
+            "date-parts": [
+              [
+                2015,
+                7,
+                14
+              ]
+            ],
+            "date-time": "2015-07-14T06:51:49Z",
+            "timestamp": 1436856709000
+          },
+          "page": "611-617",
+          "source": "Crossref",
+          "is-referenced-by-count": 1,
+          "title": [
+            "Appendix B: Shape Functions and Element Node Numbering"
+          ],
+          "prefix": "10.1002",
+          "member": "311",
+          "published-online": {
+            "date-parts": [
+              [
+                2015,
+                7,
+                14
+              ]
+            ]
+          },
+          "container-title": [
+            "Programming the Finite Element Method"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119189237.app2",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119189237.app2",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                29
+              ]
+            ],
+            "date-time": "2024-08-29T09:39:06Z",
+            "timestamp": 1724924346000
+          },
+          "score": 32.454487,
+          "resource": {
+            "primary": {
+              "URL": "https://onlinelibrary.wiley.com/doi/10.1002/9781119189237.app2"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2015,
+                7,
+                14
+              ]
+            ]
+          },
+          "ISBN": [
+            "9781119973348",
+            "9781119189237"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1002/9781119189237.app2",
+            "10.1002/9781119189237"
+          ],
+          "URL": "https://doi.org/10.1002/9781119189237.app2",
+          "archive": [
+            "Portico"
+          ],
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1002/9781119189237",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2015,
+                7,
+                14
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                16
+              ]
+            ],
+            "date-time": "2026-11-16T03:41:11Z",
+            "timestamp": 1794800471997,
+            "version": "4.9.1"
+          },
+          "reference-count": 0,
+          "publisher": "EDP Sciences",
+          "isbn-type": [
+            {
+              "value": "9782759829392",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                31
+              ]
+            ]
+          },
+          "DOI": "10.1051/978-2-7598-2938-5.c006",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                10
+              ]
+            ],
+            "date-time": "2025-02-10T09:24:32Z",
+            "timestamp": 1739179472000
+          },
+          "page": "33-58",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "CHAPTER 4 Elements and Shape Functions"
+          ],
+          "prefix": "10.1051",
+          "member": "250",
+          "container-title": [
+            "Basic Theory of Finite Element Method"
+          ],
+          "link": [
+            {
+              "URL": "https://www.degruyterbrill.com/document/doi/10.1051/978-2-7598-2938-5.c006/xml",
+              "content-type": "application/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://www.degruyterbrill.com/document/doi/10.1051/978-2-7598-2938-5.c006/pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                3
+              ]
+            ],
+            "date-time": "2026-06-03T14:11:01Z",
+            "timestamp": 1780495861000
+          },
+          "score": 31.665524,
+          "resource": {
+            "primary": {
+              "URL": "https://www.degruyterbrill.com/document/doi/10.1051/978-2-7598-2938-5.c006/html"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                31
+              ]
+            ]
+          },
+          "ISBN": [
+            "9782759829392"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1051/978-2-7598-2938-5.c006",
+            "10.1051/978-2-7598-2938-5"
+          ],
+          "URL": "https://doi.org/10.1051/978-2-7598-2938-5.c006",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1051/978-2-7598-2938-5",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                31
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2026-11-15T13:27:56Z",
+            "timestamp": 1794749276981,
+            "version": "4.9.1"
+          },
+          "reference-count": 0,
+          "publisher": "EDP Sciences",
+          "isbn-type": [
+            {
+              "value": "9782759829392",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                31
+              ]
+            ]
+          },
+          "DOI": "10.1051/978-2-7598-2939-2.c006",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                16
+              ]
+            ],
+            "date-time": "2023-08-16T17:07:23Z",
+            "timestamp": 1692205643000
+          },
+          "page": "33-58",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "CHAPTER 4 Elements and Shape Functions"
+          ],
+          "prefix": "10.1051",
+          "member": "250",
+          "container-title": [
+            "Basic Theory of Finite Element Method"
+          ],
+          "link": [
+            {
+              "URL": "https://www.degruyter.com/document/doi/10.1051/978-2-7598-2939-2.c006/xml",
+              "content-type": "application/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://www.degruyter.com/document/doi/10.1051/978-2-7598-2939-2.c006/pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                24
+              ]
+            ],
+            "date-time": "2024-07-24T06:19:29Z",
+            "timestamp": 1721801969000
+          },
+          "score": 31.665524,
+          "resource": {
+            "primary": {
+              "URL": "https://www.degruyter.com/document/doi/10.1051/978-2-7598-2939-2.c006/html"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                31
+              ]
+            ]
+          },
+          "ISBN": [
+            "9782759829392"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1051/978-2-7598-2939-2.c006",
+            "10.1051/978-2-7598-2939-2"
+          ],
+          "URL": "https://doi.org/10.1051/978-2-7598-2939-2.c006",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1051/978-2-7598-2939-2",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                31
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                11
+              ]
+            ],
+            "date-time": "2026-11-11T19:42:43Z",
+            "timestamp": 1794426163649,
+            "version": "4.9.1"
+          },
+          "reference-count": 0,
+          "publisher": "IMPERIAL COLLEGE PRESS",
+          "isbn-type": [
+            {
+              "value": "9781848164291",
+              "type": "print"
+            },
+            {
+              "value": "9781848164307",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2010,
+                10
+              ]
+            ]
+          },
+          "DOI": "10.1142/9781848164307_0002",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                18
+              ]
+            ],
+            "date-time": "2012-07-18T18:59:57Z",
+            "timestamp": 1342637997000
+          },
+          "page": "29-53",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Shape Functions and Fundamental Properties of Finite Elements"
+          ],
+          "prefix": "10.1142",
+          "member": "219",
+          "published-online": {
+            "date-parts": [
+              [
+                2012,
+                1,
+                26
+              ]
+            ]
+          },
+          "container-title": [
+            "Finite Element Modeling of Multiscale Transport Phenomena"
+          ],
+          "language": "en",
+          "deposited": {
+            "date-parts": [
+              [
+                2016,
+                11,
+                30
+              ]
+            ],
+            "date-time": "2016-11-30T07:31:32Z",
+            "timestamp": 1480491092000
+          },
+          "score": 31.576061,
+          "resource": {
+            "primary": {
+              "URL": "http://www.worldscientific.com/doi/abs/10.1142/9781848164307_0002"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2010,
+                10
+              ]
+            ]
+          },
+          "ISBN": [
+            "9781848164291",
+            "9781848164307"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1142/9781848164307_0002",
+            "10.1142/p657"
+          ],
+          "URL": "https://doi.org/10.1142/9781848164307_0002",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1142/p657",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2010,
+                10
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                13
+              ]
+            ],
+            "date-time": "2026-11-13T06:17:42Z",
+            "timestamp": 1794550662654,
+            "version": "4.9.1"
+          },
+          "reference-count": 9,
+          "publisher": "Elsevier",
+          "isbn-type": [
+            {
+              "value": "9780128098318",
+              "type": "print"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2018,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2018-01-01T00:00:00Z",
+                "timestamp": 1514764800000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2018
+              ]
+            ]
+          },
+          "DOI": "10.1016/b978-0-12-809831-8.00002-7",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2017,
+                9,
+                30
+              ]
+            ],
+            "date-time": "2017-09-30T15:37:21Z",
+            "timestamp": 1506785841000
+          },
+          "page": "51-109",
+          "source": "Crossref",
+          "is-referenced-by-count": 5,
+          "title": [
+            "Meshing, Element Types, and Element Shape Functions"
+          ],
+          "prefix": "10.1016",
+          "author": [
+            {
+              "given": "King H.",
+              "family": "Yang",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib1",
+              "series-title": "LS-DYNA Theoretical Manual",
+              "author": "Hallquist",
+              "year": "2006"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib2",
+              "series-title": "Methods of Mathematical Physics",
+              "first-page": "260",
+              "article-title": "Lagrange's interpolation formula",
+              "author": "Jeffreys",
+              "year": "1988"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib3",
+              "doi-asserted-by": "crossref",
+              "first-page": "491",
+              "DOI": "10.1098/rsta.1888.0016",
+              "article-title": "The small free vibrations and deformation of a thin elastic shell",
+              "volume": "179",
+              "author": "Love",
+              "year": "1888",
+              "journal-title": "Philosophical Transactions of the Royal Society of London A"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib4",
+              "doi-asserted-by": "crossref",
+              "first-page": "31",
+              "DOI": "10.1115/1.4010217",
+              "article-title": "Influence of rotatory inertia and shear on flexural motions of isotropic, elastic plates",
+              "volume": "18",
+              "author": "Mindlin",
+              "year": "1951",
+              "journal-title": "ASME Journal of Applied Mechanics"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib5",
+              "series-title": "MacTutor History of Mathematics Archive",
+              "author": "O'Connor",
+              "year": "2017"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib6",
+              "doi-asserted-by": "crossref",
+              "first-page": "A68",
+              "DOI": "10.1115/1.4009435",
+              "article-title": "The effect of transverse shear deformation on the bending of elastic plates",
+              "volume": "12",
+              "author": "Reissner",
+              "year": "1945",
+              "journal-title": "ASME Journal of Applied Mechanics"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib7",
+              "doi-asserted-by": "crossref",
+              "first-page": "1917",
+              "DOI": "10.1002/nme.1620381108",
+              "article-title": "Improved assumed-stress hybrid shell element with drilling degrees of freedom for linear stress, buckling and free vibration analyses",
+              "volume": "38",
+              "author": "Rengarajan",
+              "year": "1995",
+              "journal-title": "International Journal for Numerical Methods in Engineering"
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib8",
+              "unstructured": "Schneiders, R., 2017. URL: http://www.robertschneiders.de/meshgeneration/software.html."
+            },
+            {
+              "key": "10.1016/B978-0-12-809831-8.00002-7_bib9",
+              "unstructured": "Wolfram Math World, 2017. URL: http://mathworld.wolfram.com."
+            }
+          ],
+          "container-title": [
+            "Basic Finite Element Method as Applied to Injury Biomechanics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:B9780128098318000027?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:B9780128098318000027?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2022,
+                8,
+                3
+              ]
+            ],
+            "date-time": "2022-08-03T16:28:17Z",
+            "timestamp": 1659544097000
+          },
+          "score": 31.557056,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128098318000027"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2018
+              ]
+            ]
+          },
+          "ISBN": [
+            "9780128098318"
+          ],
+          "references-count": 9,
+          "URL": "https://doi.org/10.1016/b978-0-12-809831-8.00002-7",
+          "published": {
+            "date-parts": [
+              [
+                2018
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                11
+              ]
+            ],
+            "date-time": "2026-11-11T00:36:54Z",
+            "timestamp": 1794357414967,
+            "version": "4.9.0"
+          },
+          "reference-count": 23,
+          "publisher": "Elsevier",
+          "isbn-type": [
+            {
+              "value": "9780750664318",
+              "type": "print"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2005
+              ]
+            ]
+          },
+          "DOI": "10.1016/b978-075066431-8.50172-7",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2008,
+                8,
+                4
+              ]
+            ],
+            "date-time": "2008-08-04T09:35:22Z",
+            "timestamp": 1217842522000
+          },
+          "page": "103-137",
+          "source": "Crossref",
+          "is-referenced-by-count": 1,
+          "title": [
+            "‘Standard’ and ‘hierarchical’ element shape functions"
+          ],
+          "prefix": "10.1016",
+          "author": [
+            {
+              "given": "O.C.",
+              "family": "Zienkiewicz",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "R.L.",
+              "family": "Taylor",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "J.Z.",
+              "family": "Zhu",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib1",
+              "series-title": "Principles of Mathematical Analysis",
+              "author": "Rudin",
+              "year": "1976"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib2",
+              "first-page": "245",
+              "article-title": "Complete polynomial displacement fields for finite element methods",
+              "volume": "72",
+              "author": "Dunne",
+              "year": "1968",
+              "journal-title": "Trans. Roy. Aero. Soc."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib3",
+              "first-page": "709",
+              "article-title": "Comments on ‘complete polynomial displacement fields for finite element method’ (by P.C. Dunne)",
+              "volume": "72",
+              "author": "Irons",
+              "year": "1968",
+              "journal-title": "Trans. Roy. Aeronaut. Soc."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib4",
+              "doi-asserted-by": "crossref",
+              "first-page": "31",
+              "DOI": "10.1016/0020-7683(68)90031-0",
+              "article-title": "Curved, isoparametric, ‘quadrilateral’ elements for finite element analysis",
+              "volume": "4",
+              "author": "Ergatoudis",
+              "year": "1968",
+              "journal-title": "Int. J. Solids Struct"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib5",
+              "series-title": "Finite Element Methods in Stress Analysis",
+              "article-title": "Isoparametric and associated elements families for two and three dimensional analysis",
+              "author": "Zienkiewicz",
+              "year": "1969"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib6",
+              "series-title": "Proc. 2nd Conf. Matrix Methods in Structural Mechanics",
+              "article-title": "Some new elements for matrix displacement methods",
+              "author": "Argyris",
+              "year": "1968"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib7",
+              "doi-asserted-by": "crossref",
+              "first-page": "17",
+              "DOI": "10.1002/nme.1620040105",
+              "article-title": "On completeness of shape functions for finite element analysis",
+              "volume": "4",
+              "author": "Taylor",
+              "year": "1972",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib8",
+              "series-title": "IUTAM Symposium on High Speed Computing in Elasticity",
+              "article-title": "Three dimensional stress analysis",
+              "author": "Zienkiewicz",
+              "year": "1970"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib9",
+              "series-title": "A quartic, two dimensional isoparametric element",
+              "author": "Scott",
+              "year": "1968"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib10",
+              "doi-asserted-by": "crossref",
+              "first-page": "618",
+              "DOI": "10.1017/S0001924000084682",
+              "article-title": "The TET 20 and TEA 8 elements for the matrix displacement method",
+              "volume": "72",
+              "author": "Argyris",
+              "year": "1968",
+              "journal-title": "Aero. J."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib11",
+              "doi-asserted-by": "crossref",
+              "first-page": "849",
+              "DOI": "10.1016/0020-7225(69)90065-2",
+              "article-title": "Higher order polynomial triangular finite elements for potential problems",
+              "volume": "7",
+              "author": "Silvester",
+              "year": "1969",
+              "journal-title": "Int. J. Eng. Sci."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib12",
+              "series-title": "Stress Analysis",
+              "first-page": "145",
+              "article-title": "Displacement and equilibrium models in finite element method",
+              "author": "Fraeijs de Veubeke",
+              "year": "1965"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib13",
+              "doi-asserted-by": "crossref",
+              "first-page": "711",
+              "DOI": "10.1017/S0368393100081451",
+              "article-title": "Triangular elements with linearly varying strain for the matrix displacement method",
+              "volume": "69",
+              "author": "Argyris",
+              "year": "1965",
+              "journal-title": "J. Roy. Aero. Soc. Tech. Note"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib14",
+              "series-title": "Proc. Symp. Arch Dams",
+              "article-title": "Three dimensional analysis of arch dams and their foundations",
+              "author": "Ergatoudis",
+              "year": "1968"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib15",
+              "first-page": "3",
+              "article-title": "Hierarchics of conforming finite elements for elasticity and plate bending",
+              "volume": "2",
+              "author": "Peano",
+              "year": "1976",
+              "journal-title": "Comp. Math. and Applications"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib16",
+              "article-title": "A posteri error analysis and adaptivity for the finite element method",
+              "author": "Gago",
+              "year": "1982",
+              "journal-title": "Ph.D. thesis, Department of Civil Engineering, University of Wales, Swansea"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib17",
+              "doi-asserted-by": "crossref",
+              "first-page": "53",
+              "DOI": "10.1016/0045-7949(83)90147-5",
+              "article-title": "The hierarchical concept in finite element analysis",
+              "volume": "16",
+              "author": "Zienkiewicz",
+              "year": "1983",
+              "journal-title": "Comp. Struct."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib18",
+              "doi-asserted-by": "crossref",
+              "first-page": "565",
+              "DOI": "10.1002/nme.1620030410",
+              "article-title": "Global-local finite element",
+              "volume": "3",
+              "author": "Mote",
+              "year": "1971",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib19",
+              "series-title": "The Finite Element Method for Fluid Dynamics",
+              "author": "Zienkiewicz",
+              "year": "2005"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib20",
+              "doi-asserted-by": "crossref",
+              "first-page": "199",
+              "DOI": "10.1002/nme.1620080115",
+              "article-title": "The static condensation algorithm",
+              "volume": "8",
+              "author": "Wilson",
+              "year": "1974",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib21",
+              "article-title": "Stress analysis of axisymmetric solids utilizing higher-order quadrilateral finite elements",
+              "author": "Doherty",
+              "year": "1969",
+              "journal-title": "Technical Report 69-3, Structural Engineering Laboratory, Univ. of California, Berkeley"
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib22",
+              "doi-asserted-by": "crossref",
+              "first-page": "153",
+              "DOI": "10.1016/0045-7825(74)90032-2",
+              "article-title": "On numerical accurate finite element solutions in the fully plastic range",
+              "volume": "4",
+              "author": "Nagtegaal",
+              "year": "1974",
+              "journal-title": "Comp. Meth. Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/B978-075066431-8.50172-7_bib23",
+              "doi-asserted-by": "crossref",
+              "first-page": "3775",
+              "DOI": "10.1002/nme.1620382204",
+              "article-title": "A new triangular and tetrahedral basis for high-order (hp) finite element methods",
+              "volume": "38",
+              "author": "Sherwin",
+              "year": "1995",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            }
+          ],
+          "container-title": [
+            "The Finite Element Method Set"
+          ],
+          "language": "en",
+          "deposited": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                7
+              ]
+            ],
+            "date-time": "2020-05-07T08:10:13Z",
+            "timestamp": 1588839013000
+          },
+          "score": 31.16272,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780750664318501727"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2005
+              ]
+            ]
+          },
+          "ISBN": [
+            "9780750664318"
+          ],
+          "references-count": 23,
+          "URL": "https://doi.org/10.1016/b978-075066431-8.50172-7",
+          "published": {
+            "date-parts": [
+              [
+                2005
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 8,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

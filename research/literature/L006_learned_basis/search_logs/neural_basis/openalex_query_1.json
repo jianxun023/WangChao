@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "query": "learned finite element basis",
+    "url": "https://api.openalex.org/works?search=learned+finite+element+basis&per-page=7",
+    "utc": "2026-12-03T06:30:35.575129+00:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "response": {}
+}

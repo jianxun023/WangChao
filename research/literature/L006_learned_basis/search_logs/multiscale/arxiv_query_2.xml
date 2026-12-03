@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/tr/0NmFIfLvVQF0U3wzeA1aAKyc</id>
+  <title>arXiv Query: search_query=all:"generalized multiscale" AND all:"learning"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T06:30:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22generalized+multiscale%22+AND+all:%22learning%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>22</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2410.06832v2</id>
+    <title>Learning a generalized multiscale prolongation operator</title>
+    <updated>2025-01-13T08:01:11Z</updated>
+    <link href="https://arxiv.org/abs/2410.06832v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.06832v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this research, we address Darcy flow problems with random permeability using iterative solvers, enhanced by a two-grid preconditioner based on a generalized multiscale prolongation operator, which has been demonstrated to be stable for high contrast profiles. To circumvent the need for repeatedly solving spectral problems with varying coefficients, we harness deep learning techniques to expedite the construction of the generalized multiscale prolongation operator. Considering linear transformations on multiscale basis have no impact on the performance of the preconditioner, we devise a loss function by the coefficient-based distance between subspaces instead of the plain $l^2$-norm of the difference of the corresponding multiscale bases. We discover that leveraging the inherent symmetry in the local spectral problem can effectively accelerate the neural network training process. In scenarios where training data are limited, we utilize the Karhunen-Loève expansion to augment the dataset. Extensive numerical experiments with various types of random coefficient models are exhibited, showing that the proposed method can significantly reduce the time required to generate the prolongation operator while maintaining the original efficiency of the two-grid preconditioner. Notably, the neural network demonstrates strong generalization capabilities, as evidenced by its satisfactory performance on unseen random permeability fields.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-09T12:45:27Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Yucheng Liu</name>
+    </author>
+    <author>
+      <name>Shubin Fu</name>
+    </author>
+    <author>
+      <name>Yingjie Zhou</name>
+    </author>
+    <author>
+      <name>Changqing Ye</name>
+    </author>
+    <author>
+      <name>Eric T. Chung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.12513v1</id>
+    <title>Generalized multiscale feature extraction for remaining useful life prediction of bearings with generative adversarial networks</title>
+    <updated>2021-09-26T07:11:55Z</updated>
+    <link href="https://arxiv.org/abs/2109.12513v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.12513v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bearing is a key component in industrial machinery and its failure may lead to unwanted downtime and economic loss. Hence, it is necessary to predict the remaining useful life (RUL) of bearings. Conventional data-driven approaches of RUL prediction require expert domain knowledge for manual feature extraction and may suffer from data distribution discrepancy between training and test data. In this study, we propose a novel generalized multiscale feature extraction method with generative adversarial networks. The adversarial training learns the distribution of training data from different bearings and is introduced for health stage division and RUL prediction. To capture the sequence feature from a one-dimensional vibration signal, we adapt a U-Net architecture that reconstructs features to process them with multiscale layers in the generator of the adversarial network. To validate the proposed method, comprehensive experiments on two rotating machinery datasets have been conducted to predict the RUL. The experimental results show that the proposed feature extraction method can effectively predict the RUL and outperforms the conventional RUL prediction approaches based on deep neural networks. The implementation code is available at https://github.com/opensuh/GMFE.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-26T07:11:55Z</published>
+    <arxiv:comment>Submitted to Knowledge-Based Systems, Elsevier (Major revision)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sungho Suh</name>
+    </author>
+    <author>
+      <name>Paul Lukowicz</name>
+    </author>
+    <author>
+      <name>Yong Oh Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.08954v1</id>
+    <title>Multi-agent Reinforcement Learning Accelerated MCMC on Multiscale Inversion Problem</title>
+    <updated>2020-11-17T21:25:29Z</updated>
+    <link href="https://arxiv.org/abs/2011.08954v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.08954v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we propose a multi-agent actor-critic reinforcement learning (RL) algorithm to accelerate the multi-level Monte Carlo Markov Chain (MCMC) sampling algorithms. The policies (actors) of the agents are used to generate the proposal in the MCMC steps; and the critic, which is centralized, is in charge of estimating the long term reward. We verify our proposed algorithm by solving an inverse problem with multiple scales. There are several difficulties in the implementation of this problem by using traditional MCMC sampling. Firstly, the computation of the posterior distribution involves evaluating the forward solver, which is very time consuming for a problem with heterogeneous. We hence propose to use the multi-level algorithm. More precisely, we use the generalized multiscale finite element method (GMsFEM) as the forward solver in evaluating a posterior distribution in the multi-level rejection procedure. Secondly, it is hard to find a function which can generate samplings which are meaningful. To solve this issue, we learn an RL policy as the proposal generator. Our experiments show that the proposed method significantly improves the sampling process</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-17T21:25:29Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Eric Chung</name>
+    </author>
+    <author>
+      <name>Yalchin Efendiev</name>
+    </author>
+    <author>
+      <name>Wing Tat Leung</name>
+    </author>
+    <author>
+      <name>Sai-Mang Pun</name>
+    </author>
+    <author>
+      <name>Zecheng Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.20685v1</id>
+    <title>Dual-Domain Deep Learning Method to Accelerate Local Basis Functions Computation for Reservoir Simulation in High-Contrast Porous Media</title>
+    <updated>2025-11-18T02:55:59Z</updated>
+    <link href="https://arxiv.org/abs/2511.20685v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.20685v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In energy science, Darcy flow in heterogeneous porous media is a central problem in reservoir sim-ulation. However, the pronounced multiscale characteristics of such media pose significant challenges to conventional numerical methods in terms of computational demand and efficiency. The Mixed Generalized Multiscale Finite Element Method (MGMsFEM) provides an effective framework for addressing these challenges, yet the construction of multiscale basis functions remains computationally expensive. In this work, we propose a dual-domain deep learning framework to accelerate the computation of multiscale basis functions within MGMsFEM for solving Darcy flow problems. By extracting and decoding permeability field features in both the frequency and spatial domains, the method enables rapid generation of numerical matrices of multiscale basis functions. Numerical experiments demonstrate that the proposed framework achieves significant computational acceleration while maintaining high approximation accuracy, thereby offering the potential for future applications in real-world reservoir engineering.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-18T02:55:59Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Peiqi Li</name>
+    </author>
+    <author>
+      <name>Jie Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.13372v2</id>
+    <title>A deep learning based reduced order modeling for stochastic underground flow problems</title>
+    <updated>2022-03-22T04:19:56Z</updated>
+    <link href="https://arxiv.org/abs/2111.13372v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.13372v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose a deep learning based reduced order modeling method for stochastic underground flow problems in highly heterogeneous media. We aim to utilize supervised learning to build a reduced surrogate model from the stochastic parameter space that characterizes the possible highly heterogeneous media to the solution space of a stochastic flow problem to have fast online simulations. Dominant POD modes obtained from a well-designed spectral problem in a global snapshot space are used to represent the solution of the flow problem. Due to the small dimension of the solution, the complexity of the neural network is significantly reduced. We adopt the generalized multiscale finite element method (GMsFEM), in which a set of local multiscale basis functions that can capture the heterogeneity of the media and source information are constructed to efficiently generate globally defined snapshot space. Rigorous theoretical analyses are provided and extensive numerical experiments for linear and nonlinear stochastic flows are provided to verify the superior performance of the proposed method.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-26T09:13:53Z</published>
+    <arxiv:comment>There are some mistakes as well as typos in the paper. Correction is needed</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Yiran Wang</name>
+    </author>
+    <author>
+      <name>Eric Chung</name>
+    </author>
+    <author>
+      <name>Shubin Fu</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcp.2022.111449</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcp.2022.111449" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.14177v1</id>
+    <title>Prediction of discretization of online GMsFEM using deep learning for Richards equation</title>
+    <updated>2024-03-21T07:00:59Z</updated>
+    <link href="https://arxiv.org/abs/2403.14177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.14177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a new coarse-scale approximation strategy for the nonlinear single-continuum Richards equation as an unsaturated flow over heterogeneous non-periodic media, using the online generalized multiscale finite element method (online GMsFEM) together with deep learning. A novelty of this approach is that local online multiscale basis functions are computed rapidly and frequently by utilizing deep neural networks (DNNs). More precisely, we employ the training set of stochastic permeability realizations and the computed relating online multiscale basis functions to train neural networks. The nonlinear map between such permeability fields and online multiscale basis functions is developed by our proposed deep learning algorithm. That is, in a new way, the predicted online multiscale basis functions incorporate the nonlinearity treatment of the Richards equation and refect any time-dependent changes in the problem's properties. Multiple numerical experiments in two-dimensional model problems show the good performance of this technique, in terms of predictions of the online multiscale basis functions and thus finding solutions.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-21T07:00:59Z</published>
+    <arxiv:comment>submitted to Journal of Computational and Applied Mathematics</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Denis Spiridonov</name>
+    </author>
+    <author>
+      <name>Sergei Stepanov</name>
+    </author>
+    <author>
+      <name>Tina Mai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.12245v1</id>
+    <title>Prediction of Discretization of GMsFEM using Deep Learning</title>
+    <updated>2018-10-29T16:45:39Z</updated>
+    <link href="https://arxiv.org/abs/1810.12245v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.12245v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose a deep-learning-based approach to a class of multiscale problems. THe Generalized Multiscale Finite Element Method (GMsFEM) has been proven successful as a model reduction technique of flow problems in heterogeneous and high-contrast porous media. The key ingredients of GMsFEM include mutlsicale basis functions and coarse-scale parameters, which are obtained from solving local problems in each coarse neighborhood. Given a fixed medium, these quantities are precomputed by solving local problems in an offline stage, and result in a reduced-order model. However, these quantities have to be re-computed in case of varying media. The objective of our work is to make use of deep learning techniques to mimic the nonlinear relation between the permeability field and the GMsFEM discretizations, and use neural networks to perform fast computation of GMsFEM ingredients repeatedly for a class of media. We provide numerical experiments to investigate the predictive power of neural networks and the usefulness of the resultant multiscale model in solving channelized porous media flow problems.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-29T16:45:39Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Min Wang</name>
+    </author>
+    <author>
+      <name>Siu Wun Cheung</name>
+    </author>
+    <author>
+      <name>Eric T. Chung</name>
+    </author>
+    <author>
+      <name>Yalchin Efendiev</name>
+    </author>
+    <author>
+      <name>Wing Tat Leung</name>
+    </author>
+    <author>
+      <name>Yating Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.00582v1</id>
+    <title>Persistent spectral based machine learning (PerSpect ML) for drug design</title>
+    <updated>2020-02-03T07:14:21Z</updated>
+    <link href="https://arxiv.org/abs/2002.00582v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.00582v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose persistent spectral based machine learning (PerSpect ML) models for drug design. Persistent spectral models, including persistent spectral graph, persistent spectral simplicial complex and persistent spectral hypergraph, are proposed based on spectral graph theory, spectral simplicial complex theory and spectral hypergraph theory, respectively. Different from all previous spectral models, a filtration process, as proposed in persistent homology, is introduced to generate multiscale spectral models. More specifically, from the filtration process, a series of nested topological representations, i,e., graphs, simplicial complexes, and hypergraphs, can be systematically generated and their spectral information can be obtained. Persistent spectral variables are defined as the function of spectral variables over the filtration value. Mathematically, persistent multiplicity (of zero eigenvalues) is exactly the persistent Betti number (or Betti curve). We consider 11 persistent spectral variables and use them as the feature for machine learning models in protein-ligand binding affinity prediction. We systematically test our models on three most commonly-used databases, including PDBbind-2007, PDBbind-2013 and PDBbind-2016. Our results, for all these databases, are better than all existing models, as far as we know. This demonstrates the great power of our PerSpect ML in molecular data analysis and drug design.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-03T07:14:21Z</published>
+    <arxiv:comment>17 pages; 8 Figures; 3 tables</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Zhenyu Meng</name>
+    </author>
+    <author>
+      <name>Kelin Xia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.04422v1</id>
+    <title>Learning a collaborative multiscale dictionary based on robust empirical mode decomposition</title>
+    <updated>2017-04-04T02:31:20Z</updated>
+    <link href="https://arxiv.org/abs/1704.04422v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.04422v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dictionary learning is a challenge topic in many image processing areas. The basic goal is to learn a sparse representation from an overcomplete basis set. Due to combining the advantages of generic multiscale representations with learning based adaptivity, multiscale dictionary representation approaches have the power in capturing structural characteristics of natural images. However, existing multiscale learning approaches still suffer from three main weaknesses: inadaptability to diverse scales of image data, sensitivity to noise and outliers, difficulty to determine optimal dictionary structure. In this paper, we present a novel multiscale dictionary learning paradigm for sparse image representations based on an improved empirical mode decomposition. This powerful data-driven analysis tool for multi-dimensional signal can fully adaptively decompose the image into multiscale oscillating components according to intrinsic modes of data self. This treatment can obtain a robust and effective sparse representation, and meanwhile generates a raw base dictionary at multiple geometric scales and spatial frequency bands. This dictionary is refined by selecting optimal oscillating atoms based on frequency clustering. In order to further enhance sparsity and generalization, a tolerance dictionary is learned using a coherence regularized model. A fast proximal scheme is developed to optimize this model. The multiscale dictionary is considered as the product of oscillating dictionary and tolerance dictionary. Experimental results demonstrate that the proposed learning approach has the superior performance in sparse image representations as compared with several competing methods. We also show the promising results in image denoising application.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-04T02:31:20Z</published>
+    <arxiv:comment>to be published in Neurocomputing</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Rui Chen</name>
+    </author>
+    <author>
+      <name>Huizhu Jia</name>
+    </author>
+    <author>
+      <name>Xiaodong Xie</name>
+    </author>
+    <author>
+      <name>Wen Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.00066v1</id>
+    <title>Preconditioning Markov Chain Monte Carlo Method for Geomechanical Subsidence using multiscale method and machine learning technique</title>
+    <updated>2020-06-30T19:07:08Z</updated>
+    <link href="https://arxiv.org/abs/2007.00066v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.00066v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider the numerical solution of the poroelasticity problem with stochastic properties. We present a Two-stage Markov Chain Monte Carlo method for geomechanical subsidence. In this work, we study two techniques of preconditioning: (MS) multiscale method for model order reduction and (ML) machine learning technique. The purpose of preconditioning is the fast sampling, where a new proposal is first testes by a cheap multiscale solver or using fast prediction of the neural network and the full fine grid computations will be conducted only if the proposal passes the first step. To construct a reduced order model, we use the Generalized Multiscale Finite Element Method and present construction of the multiscale basis functions for pressure and displacements in stochastic fields. In order to construct a machine learning based preconditioning, we generate a dataset using a multiscale solver and use it to train neural networks. The Karhunen-Loeve expansion is used to represent the realization of the stochastic field. Numerical results are presented for two- and three-dimensional model examples.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-30T19:07:08Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Maria Vasilyeva</name>
+    </author>
+    <author>
+      <name>Aleksei Tyrylgin</name>
+    </author>
+    <author>
+      <name>Donald L. Brown</name>
+    </author>
+    <author>
+      <name>Anirban Mondal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.04308v1</id>
+    <title>Learning Algorithms for Coarsening Uncertainty Space and Applications to Multiscale Simulations</title>
+    <updated>2020-04-09T00:26:18Z</updated>
+    <link href="https://arxiv.org/abs/2004.04308v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.04308v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate and design multiscale simulations for stochastic multiscale PDEs. As for the space, we consider a coarse grid and a known multiscale method, the Generalized Multiscale Finite Element Method (GMsFEM). In order to obtain a small dimensional representation of the solution in each coarse block, the uncertainty space needs to be partitioned (coarsened). This coarsening collects realizations that provide similar multiscale features as outlined in GMsFEM (or other method of choice). This step is known to be computationally demanding as it requires many local solves and clustering based on them. In this paper, we take a different approach and learn coarsening the uncertainty space. Our methods use deep learning techniques in identifying clusters(coarsening) in the uncertainty space. We use convolutional neural networks combined with some techniques in adversary neural networks. We define appropriate loss functions in the proposed neural networks, where the loss function is composed of several parts that includes terms related to clusters and reconstruction of basis functions. We present numerical results for channelized permeability fields in the examples of flows in porous media.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-09T00:26:18Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Zecheng Zhang</name>
+    </author>
+    <author>
+      <name>Eric Chung</name>
+    </author>
+    <author>
+      <name>Yalchin Efendiev</name>
+    </author>
+    <author>
+      <name>Wing Tat Leung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.00568v2</id>
+    <title>Manifold Learning and Nonlinear Homogenization</title>
+    <updated>2021-11-08T19:22:17Z</updated>
+    <link href="https://arxiv.org/abs/2011.00568v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.00568v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe an efficient domain decomposition-based framework for nonlinear multiscale PDE problems. The framework is inspired by manifold learning techniques and exploits the tangent spaces spanned by the nearest neighbors to compress local solution manifolds. Our framework is applied to a semilinear elliptic equation with oscillatory media and a nonlinear radiative transfer equation; in both cases, significant improvements in efficacy are observed. This new method does not rely on detailed analytical understanding of the multiscale PDEs, such as their asymptotic limits, and thus is more versatile for general multiscale problems.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-01T17:27:27Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Shi Chen</name>
+    </author>
+    <author>
+      <name>Qin Li</name>
+    </author>
+    <author>
+      <name>Jianfeng Lu</name>
+    </author>
+    <author>
+      <name>Stephen J. Wright</name>
+    </author>
+  </entry>
+</feed>

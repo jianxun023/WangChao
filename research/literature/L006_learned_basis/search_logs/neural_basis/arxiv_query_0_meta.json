@@ -1,0 +1,6 @@
+{
+  "query": "ti:\"partition of unity\" AND all:neural",
+  "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22partition+of+unity%22+AND+all%3Aneural&start=0&max_results=12&sortBy=relevance",
+  "utc": "2026-12-03T06:30:52.406742+00:00",
+  "status": 200
+}

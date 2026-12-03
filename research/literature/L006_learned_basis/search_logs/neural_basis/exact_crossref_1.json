@@ -1,0 +1,2568 @@
+{
+  "meta": {
+    "query": "Compatible finite element interpolated neural networks",
+    "url": "https://api.crossref.org/works?query.title=Compatible+finite+element+interpolated+neural+networks&rows=3",
+    "utc": "2026-12-03T06:31:42.009744+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 1933562,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                6
+              ]
+            ],
+            "date-time": "2026-10-06T01:52:04Z",
+            "timestamp": 1791251524164,
+            "version": "4.1.0"
+          },
+          "reference-count": 54,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    5,
+                    1
+                  ]
+                ],
+                "date-time": "2025-05-01T00:00:00Z",
+                "timestamp": 1746057600000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    5,
+                    1
+                  ]
+                ],
+                "date-time": "2025-05-01T00:00:00Z",
+                "timestamp": 1746057600000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/legal/tdmrep-license"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    3,
+                    11
+                  ]
+                ],
+                "date-time": "2025-03-11T00:00:00Z",
+                "timestamp": 1741651200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "http://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Computer Methods in Applied Mechanics and Engineering"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2025,
+                5
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.cma.2025.117889",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                13
+              ]
+            ],
+            "date-time": "2025-03-13T14:50:28Z",
+            "timestamp": 1741877428000
+          },
+          "page": "117889",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 10,
+          "special_numbering": "C",
+          "title": [
+            "Compatible finite element interpolated neural networks"
+          ],
+          "prefix": "10.1016",
+          "volume": "439",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0003-2391-4086",
+              "authenticated-orcid": false,
+              "given": "Santiago",
+              "family": "Badia",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0002-5612-1675",
+              "authenticated-orcid": false,
+              "given": "Wei",
+              "family": "Li",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0001-5751-4561",
+              "authenticated-orcid": false,
+              "given": "Alberto F.",
+              "family": "Martín",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/j.cma.2025.117889_b1",
+              "series-title": "Finite Elements I",
+              "author": "Ern",
+              "year": "2021"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117889_b2",
+              "doi-asserted-by": "crossref",
+              "first-page": "C22",
+              "DOI": "10.1137/15M1013511",
+              "article-title": "Multilevel balancing domain decomposition at extreme scales",
+              "volume": "38",
+              "author": "Badia",
+              "year": "2016",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b3",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1017/S0962492906210018",
+              "article-title": "Finite element exterior calculus, homological techniques, and applications",
+              "volume": "15",
+              "author": "Arnold",
+              "year": "2006",
+              "journal-title": "Acta Numer."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b4",
+              "doi-asserted-by": "crossref",
+              "first-page": "291",
+              "DOI": "10.1017/S0962492923000028",
+              "article-title": "Compatible finite element methods for geophysical fluid dynamics",
+              "volume": "32",
+              "author": "Cotter",
+              "year": "2023",
+              "journal-title": "Acta Numer."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2025.117889_b5",
+              "doi-asserted-by": "crossref",
+              "first-page": "315",
+              "DOI": "10.1007/BF01396415",
+              "article-title": "Mixed finite elements in R3",
+              "volume": "35",
+              "author": "Nédélec",
+              "year": "1980",
+              "journal-title": "Numer. Math."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b6",
+              "series-title": "Mathematical Aspects of Finite Element Methods",
+              "first-page": "292",
+              "article-title": "A mixed finite element method for 2-nd order elliptic problems",
+              "author": "Raviart",
+              "year": "1977"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117889_b7",
+              "doi-asserted-by": "crossref",
+              "first-page": "239",
+              "DOI": "10.1007/s002110100388",
+              "article-title": "Weighted regularization of maxwell equations in polyhedral domains",
+              "volume": "93",
+              "author": "Costabel",
+              "year": "2002",
+              "journal-title": "Numer. Math."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b8",
+              "series-title": "Finite element methods for maxwell’s equations",
+              "author": "Monk",
+              "year": "2019"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b9",
+              "doi-asserted-by": "crossref",
+              "first-page": "686",
+              "DOI": "10.1016/j.jcp.2018.10.045",
+              "article-title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+              "volume": "378",
+              "author": "Raissi",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2025.117889_b10",
+              "doi-asserted-by": "crossref",
+              "first-page": "A2603",
+              "DOI": "10.1137/18M1229845",
+              "article-title": "fPINNs: Fractional physics-informed neural networks",
+              "volume": "41",
+              "author": "Pang",
+              "year": "2019",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b11",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2020.109913",
+              "article-title": "B-PINNs: Bayesian physics-informed neural networks for forward and inverse PDE problems with noisy data",
+              "volume": "425",
+              "author": "Yang",
+              "year": "2021",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b12",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.113547",
+              "article-title": "Hp-VPINNs: Variational physics-informed neural networks with domain decomposition",
+              "volume": "374",
+              "author": "Kharazmi",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b13",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.camwa.2024.02.041",
+              "article-title": "Adaptive quadratures for nonlinear approximation of low-dimensional PDEs using smooth neural networks",
+              "volume": "162",
+              "author": "Magueresse",
+              "year": "2024",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2025.117889_b14",
+              "doi-asserted-by": "crossref",
+              "first-page": "100",
+              "DOI": "10.1007/s10915-022-01950-4",
+              "article-title": "Variational physics informed neural networks: the role of quadratures and test functions",
+              "volume": "92",
+              "author": "Berrone",
+              "year": "2022",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b15",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114333",
+              "article-title": "Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks",
+              "volume": "389",
+              "author": "Sukumar",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b16",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2023.116505",
+              "article-title": "Finite element interpolated neural networks for solving forward and inverse problems",
+              "volume": "418",
+              "author": "Badia",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b17",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2024.116904",
+              "article-title": "Robust variational physics-informed neural networks",
+              "volume": "425",
+              "author": "Rojas",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b18",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2025.117806",
+              "article-title": "Adaptive finite element interpolated neural networks",
+              "volume": "437",
+              "author": "Badia",
+              "year": "2025",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b19",
+              "doi-asserted-by": "crossref",
+              "first-page": "A102",
+              "DOI": "10.1017/jfm.2021.135",
+              "article-title": "Flow over an espresso cup: inferring 3-D velocity and pressure fields from tomographic background oriented schlieren via physics-informed neural networks",
+              "volume": "915",
+              "author": "Cai",
+              "year": "2021",
+              "journal-title": "J. Fluid Mech."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2025.117889_b20",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.3390/w13040423",
+              "article-title": "Deep learning method based on physics informed neural network with resnet block for solving fluid flow problems",
+              "volume": "13",
+              "author": "Cheng",
+              "year": "2021",
+              "journal-title": "Water"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b21",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.compfluid.2023.105813",
+              "article-title": "An artificial neural network approach to bifurcating phenomena in computational fluid dynamics",
+              "volume": "254",
+              "author": "Pichi",
+              "year": "2023",
+              "journal-title": "Comput. & Fluids"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117889_b22",
+              "doi-asserted-by": "crossref",
+              "first-page": "204",
+              "DOI": "10.1049/smt2.12022",
+              "article-title": "Solving 1D non-linear magneto quasi-static maxwell’s equations using neural networks",
+              "volume": "15",
+              "author": "Baldan",
+              "year": "2021",
+              "journal-title": "IET Sci. Meas. Technol."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117889_b23",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1063/5.0071616",
+              "article-title": "MaxwellNet: Physics-driven deep neural network training based on Maxwell’s equations",
+              "volume": "7",
+              "author": "Lim",
+              "year": "2022",
+              "journal-title": "APL Photonics"
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.cma.2025.117889_b24",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1109/TMAG.2023.3247023",
+              "article-title": "Physics-informed neural networks for inverse electromagnetic problems",
+              "volume": "59",
+              "author": "Baldan",
+              "year": "2023",
+              "journal-title": "IEEE Trans. Magn."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b25",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2023.111919",
+              "article-title": "A physics-informed convolutional neural network for the simulation and prediction of two-phase Darcy flows in heterogeneous porous media",
+              "volume": "477",
+              "author": "Zhang",
+              "year": "2023",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b26",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.advwatres.2020.103610",
+              "article-title": "Physics-informed neural networks for multiphysics data assimilation with application to subsurface transport",
+              "volume": "141",
+              "author": "He",
+              "year": "2020",
+              "journal-title": "Adv. Water Resour."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b27",
+              "doi-asserted-by": "crossref",
+              "first-page": "26328",
+              "DOI": "10.1109/ACCESS.2019.2963390",
+              "article-title": "A physics-informed neural network framework for PDEs on 3D surfaces: Time independent problems",
+              "volume": "8",
+              "author": "Fang",
+              "year": "2020",
+              "journal-title": "IEEE Access"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b28",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2023.116486",
+              "article-title": "A shallow physics-informed neural network for solving partial differential equations on static and evolving surfaces",
+              "volume": "418",
+              "author": "Hu",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b29",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2022.111024",
+              "article-title": "Physics-informed neural networks for the shallow-water equations on the sphere",
+              "volume": "456",
+              "author": "Bihlo",
+              "year": "2022",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b30",
+              "series-title": "Geometrically Unfitted Finite Element Methods and Applications",
+              "first-page": "211",
+              "article-title": "Trace finite element methods for PDEs on surfaces",
+              "author": "Olshanskii",
+              "year": "2017"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b31",
+              "series-title": "Finite Elements II",
+              "author": "Ern",
+              "year": "2021"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b32",
+              "doi-asserted-by": "crossref",
+              "first-page": "74",
+              "DOI": "10.1016/j.advengsoft.2019.03.006",
+              "article-title": "On a general implementation of h- and p-adaptive curl-conforming finite elements",
+              "volume": "132",
+              "author": "Olm",
+              "year": "2019",
+              "journal-title": "Adv. Eng. Softw."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b33",
+              "series-title": "CBMS-NSF Regional Conference Series in Applied Mathematics",
+              "article-title": "Finite element exterior calculus",
+              "author": "Arnold",
+              "year": "2019"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117889_b34",
+              "doi-asserted-by": "crossref",
+              "first-page": "93",
+              "DOI": "10.1006/jcph.1996.0047",
+              "article-title": "The “cubed sphere”: A new method for the solution of partial differential equations in spherical geometry",
+              "volume": "124",
+              "author": "Ronchi",
+              "year": "1996",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "6",
+              "key": "10.1016/j.cma.2025.117889_b35",
+              "doi-asserted-by": "crossref",
+              "first-page": "2099",
+              "DOI": "10.5194/gmd-6-2099-2013",
+              "article-title": "Automating the solution of PDEs on the sphere and other manifolds in fenics 1.2",
+              "volume": "6",
+              "author": "Rognes",
+              "year": "2013",
+              "journal-title": "Geosci. Model. Dev."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b36",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2022.114710",
+              "article-title": "On quadrature rules for solving partial differential equations using neural networks",
+              "volume": "393",
+              "author": "Rivera",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b37",
+              "doi-asserted-by": "crossref",
+              "first-page": "2483",
+              "DOI": "10.1137/060660588",
+              "article-title": "Nodal auxiliary space preconditioning in h(curl) and h(div) spaces",
+              "volume": "45",
+              "author": "Hiptmair",
+              "year": "2007",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b38",
+              "doi-asserted-by": "crossref",
+              "first-page": "398",
+              "DOI": "10.1137/110835360",
+              "article-title": "A nodal-based finite element approximation of the Maxwell problem suitable for singular solutions",
+              "volume": "50",
+              "author": "Badia",
+              "year": "2012",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b39",
+              "doi-asserted-by": "crossref",
+              "first-page": "1971",
+              "DOI": "10.1137/08072632X",
+              "article-title": "Unified stabilized finite element formulations for the stokes and the Darcy problems",
+              "volume": "47",
+              "author": "Badia",
+              "year": "2009",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "issue": "52",
+              "key": "10.1016/j.cma.2025.117889_b40",
+              "doi-asserted-by": "crossref",
+              "first-page": "2520",
+              "DOI": "10.21105/joss.02520",
+              "article-title": "Gridap: An extensible finite element toolbox in Julia",
+              "volume": "5",
+              "author": "Badia",
+              "year": "2020",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b41",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cpc.2022.108341",
+              "article-title": "The software design of gridap: A finite element package based on the Julia JIT compiler",
+              "volume": "276",
+              "author": "Verdugo",
+              "year": "2022",
+              "journal-title": "Comput. Phys. Comm."
+            },
+            {
+              "issue": "25",
+              "key": "10.1016/j.cma.2025.117889_b42",
+              "doi-asserted-by": "crossref",
+              "first-page": "602",
+              "DOI": "10.21105/joss.00602",
+              "article-title": "Flux: Elegant machine learning with Julia",
+              "volume": "3",
+              "author": "Innes",
+              "year": "2018",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b43",
+              "series-title": "JuliaDiff/ChainRules.jl: v1.69.0",
+              "author": "White",
+              "year": "2024"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b44",
+              "series-title": "Gridapp4est.jl",
+              "author": "Martín",
+              "year": "2024"
+            },
+            {
+              "issue": "6",
+              "key": "10.1016/j.cma.2025.117889_b45",
+              "doi-asserted-by": "crossref",
+              "first-page": "C436",
+              "DOI": "10.1137/20M1328786",
+              "article-title": "A generic finite element framework on parallel tree-based adaptive meshes",
+              "volume": "42",
+              "author": "Badia",
+              "year": "2020",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b46",
+              "series-title": "Proceedings of the Thirteenth International Conference on Artificial Intelligence and Statistics",
+              "first-page": "249",
+              "article-title": "Understanding the difficulty of training deep feedforward neural networks",
+              "volume": "vol. 9",
+              "author": "Glorot",
+              "year": "2010"
+            },
+            {
+              "issue": "24",
+              "key": "10.1016/j.cma.2025.117889_b47",
+              "doi-asserted-by": "crossref",
+              "first-page": "615",
+              "DOI": "10.21105/joss.00615",
+              "article-title": "Optim: A mathematical optimization package for Julia",
+              "volume": "3",
+              "author": "Mogensen",
+              "year": "2018",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117889_b48",
+              "doi-asserted-by": "crossref",
+              "first-page": "204",
+              "DOI": "10.1137/S0036142997326203",
+              "article-title": "Multigrid method for Maxwell’s equations",
+              "volume": "36",
+              "author": "Hiptmair",
+              "year": "1998",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b49",
+              "series-title": "GridapGeosciences.jl: Gridap drivers for geoscience applications",
+              "author": "Martín",
+              "year": "2024"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b50",
+              "doi-asserted-by": "crossref",
+              "first-page": "150",
+              "DOI": "10.1016/j.camwa.2024.04.016",
+              "article-title": "A comparison of variational upwinding schemes for geophysical fluids, and their application to potential enstrophy conserving discretisations",
+              "volume": "165",
+              "author": "Lee",
+              "year": "2024",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b51",
+              "series-title": "Computer Vision – ECCV 2014",
+              "first-page": "184",
+              "article-title": "Learning a deep convolutional network for image super-resolution",
+              "author": "Dong",
+              "year": "2014"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b52",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcmds.2021.100008",
+              "article-title": "Neural networks as smooth priors for inverse problems for PDEs",
+              "volume": "1",
+              "author": "Berg",
+              "year": "2021",
+              "journal-title": "J. Comput. Math. Data Sci."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117889_b53",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2021.110651",
+              "article-title": "Hybrid FEM-NN models: Combining artificial neural networks with the finite element method",
+              "volume": "446",
+              "author": "Mitusch",
+              "year": "2021",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117889_b54",
+              "doi-asserted-by": "crossref",
+              "first-page": "297",
+              "DOI": "10.1088/0266-5611/19/2/304",
+              "article-title": "Solution of inverse problems in elasticity imaging using the adjoint method",
+              "volume": "19",
+              "author": "Oberai",
+              "year": "2003",
+              "journal-title": "Inverse Problems"
+            }
+          ],
+          "container-title": [
+            "Computer Methods in Applied Mechanics and Engineering"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0045782525001616?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0045782525001616?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2025-04-01T00:04:58Z",
+            "timestamp": 1743465898000
+          },
+          "score": 53.614655,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0045782525001616"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2025,
+                5
+              ]
+            ]
+          },
+          "references-count": 54,
+          "alternative-id": [
+            "S0045782525001616"
+          ],
+          "URL": "https://doi.org/10.1016/j.cma.2025.117889",
+          "ISSN": [
+            "0045-7825"
+          ],
+          "issn-type": [
+            {
+              "value": "0045-7825",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2025,
+                5
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "Compatible finite element interpolated neural networks",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Computer Methods in Applied Mechanics and Engineering",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.cma.2025.117889",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2025 The Authors. Published by Elsevier B.V.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ],
+          "article-number": "117889"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                19
+              ]
+            ],
+            "date-time": "2026-09-19T03:45:19Z",
+            "timestamp": 1789789519822,
+            "version": "4.0.1"
+          },
+          "reference-count": 48,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2026,
+                    2,
+                    1
+                  ]
+                ],
+                "date-time": "2026-02-01T00:00:00Z",
+                "timestamp": 1769904000000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2026,
+                    2,
+                    1
+                  ]
+                ],
+                "date-time": "2026-02-01T00:00:00Z",
+                "timestamp": 1769904000000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/legal/tdmrep-license"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    11,
+                    26
+                  ]
+                ],
+                "date-time": "2025-11-26T00:00:00Z",
+                "timestamp": 1764115200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "http://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100023630",
+              "name": "Faculty of Information Technology, Monash University",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/501100023630",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001779",
+              "name": "Monash University",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/501100001779",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100002387",
+              "name": "National Cancer Institute, Cairo University",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/501100002387",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100010582",
+              "name": "National Computational Infrastructure",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/100010582",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100011025",
+              "name": "Government of Western Australia",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/501100011025",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100000923",
+              "name": "Australian Research Council",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "DP210103092"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "DP210103092"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100000923",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100000923",
+              "name": "Australian Research Council",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "DP220103160"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "DP220103160"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100000923",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Journal of Computational Physics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2026,
+                2
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.jcp.2025.114547",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                28
+              ]
+            ],
+            "date-time": "2025-11-28T00:44:37Z",
+            "timestamp": 1764290677000
+          },
+          "page": "114547",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 3,
+          "special_numbering": "C",
+          "title": [
+            "Unfitted finite element interpolated neural networks"
+          ],
+          "prefix": "10.1016",
+          "volume": "547",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0002-5612-1675",
+              "authenticated-orcid": false,
+              "given": "Wei",
+              "family": "Li",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0001-5751-4561",
+              "authenticated-orcid": false,
+              "given": "Alberto F.",
+              "family": "Martín",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0003-2391-4086",
+              "authenticated-orcid": false,
+              "given": "Santiago",
+              "family": "Badia",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0001",
+              "series-title": "Finite Elements I",
+              "author": "Ern",
+              "year": "2021"
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0002",
+              "unstructured": "F. de Prenter, C. V. Verhoosel, E. H. van Brummelen, M. G. Larson, S. Badia, Stability and conditioning of immersed finite element methods: Analysis and remedies 303617–3656. 10.1007/s11831-023-09913-0."
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.jcp.2025.114547_bib0003",
+              "doi-asserted-by": "crossref",
+              "first-page": "472",
+              "DOI": "10.1002/nme.4823",
+              "article-title": "CutFEM: discretizing geometry and partial differential equations",
+              "volume": "104",
+              "author": "Burman",
+              "year": "2015",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0004",
+              "doi-asserted-by": "crossref",
+              "first-page": "533",
+              "DOI": "10.1016/j.cma.2018.03.022",
+              "article-title": "The aggregated unfitted finite element method for elliptic problems",
+              "volume": "336",
+              "author": "Badia",
+              "year": "2018",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "21",
+              "key": "10.1016/j.jcp.2025.114547_bib0005",
+              "doi-asserted-by": "crossref",
+              "first-page": "1217",
+              "DOI": "10.1016/j.crma.2010.10.006",
+              "article-title": "Ghost penalty",
+              "volume": "348",
+              "author": "Burman",
+              "year": "2010",
+              "journal-title": "C.R. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0006",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.113769",
+              "article-title": "Robust and scalable h-adaptive aggregated unfitted finite elements for interface elliptic problems",
+              "volume": "380",
+              "author": "Neiva",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2025.114547_bib0007",
+              "doi-asserted-by": "crossref",
+              "first-page": "97",
+              "DOI": "10.2140/camcos.2015.10.97",
+              "article-title": "A Nitsche-based cut finite element method for a fluid-structure interaction problem",
+              "volume": "10",
+              "author": "Massing",
+              "year": "2015",
+              "journal-title": "Commun. Appl. Math. Comput. Sci."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0008",
+              "series-title": "Geometrically Unfitted Finite Element Methods and Applications",
+              "first-page": "25",
+              "article-title": "Cut finite element methods for linear elasticity problems",
+              "author": "Hansbo",
+              "year": "2017"
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0009",
+              "doi-asserted-by": "crossref",
+              "first-page": "686",
+              "DOI": "10.1016/j.jcp.2018.10.045",
+              "article-title": "Physics-informed neural networks: a deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+              "volume": "378",
+              "author": "Raissi",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.jcp.2025.114547_bib0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "A2603",
+              "DOI": "10.1137/18M1229845",
+              "article-title": "fPINNs: fractional physics-informed neural networks",
+              "volume": "41",
+              "author": "Pang",
+              "year": "2019",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0011",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2019.112789",
+              "article-title": "Physics-informed neural networks for high-speed flows",
+              "volume": "360",
+              "author": "Mao",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0012",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2020.109913",
+              "article-title": "B-PINNs: Bayesian physics-informed neural networks for forward and inverse PDE problems with noisy data",
+              "volume": "425",
+              "author": "Yang",
+              "year": "2021",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0013",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.113547",
+              "article-title": "hp-VPINNs: variational physics-informed neural networks with domain decomposition",
+              "volume": "374",
+              "author": "Kharazmi",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0014",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.camwa.2024.02.041",
+              "article-title": "Adaptive quadratures for nonlinear approximation of low-dimensional PDEs using smooth neural networks",
+              "volume": "162",
+              "author": "Magueresse",
+              "year": "2024",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2025.114547_bib0015",
+              "doi-asserted-by": "crossref",
+              "first-page": "100",
+              "DOI": "10.1007/s10915-022-01950-4",
+              "article-title": "Variational physics informed neural networks: the role of quadratures and test functions",
+              "volume": "92",
+              "author": "Berrone",
+              "year": "2022",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0016",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2023.116505",
+              "article-title": "Finite element interpolated neural networks for solving forward and inverse problems",
+              "volume": "418",
+              "author": "Badia",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0017",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2024.116904",
+              "article-title": "Robust variational physics-informed neural networks",
+              "volume": "425",
+              "author": "Rojas",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0018",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2024.117695",
+              "article-title": "Finite element-integrated neural network for inverse analysis of elastic and elastoplastic boundary value problems",
+              "volume": "436",
+              "author": "Xu",
+              "year": "2025",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0019",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2025.117806",
+              "article-title": "Adaptive finite element interpolated neural networks",
+              "volume": "437",
+              "author": "Badia",
+              "year": "2025",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0020",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2025.117889",
+              "article-title": "Compatible finite element interpolated neural networks",
+              "volume": "439",
+              "author": "Badia",
+              "year": "2025",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2025.114547_bib0021",
+              "doi-asserted-by": "crossref",
+              "first-page": "207",
+              "DOI": "10.1007/s00466-020-01928-9",
+              "article-title": "Hierarchical deep-learning neural networks: finite elements and beyond",
+              "volume": "67",
+              "author": "Zhang",
+              "year": "2021",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0022",
+              "unstructured": "K. Škardová, A. Daby-Seesaram, M. Genet, Finite element neural network interpolation. Part I: interpretable and adaptive discretization for solving PDEs, arXiv, https://arxiv.org/abs/2412.05719 (2024)."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0023",
+              "unstructured": "A. Daby-Seesaram, K. Škardová, M. Genet, Finite element neural network interpolation. Part II: hybridisation with the proper generalised decomposition for non-linear surrogate modelling, https://arxiv.org/abs/2412.05714 (2024)."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0024",
+              "doi-asserted-by": "crossref",
+              "first-page": "33",
+              "DOI": "10.1016/j.camwa.2024.08.035",
+              "article-title": "Least-square finite difference-based physics-informed neural network for steady incompressible flows",
+              "volume": "175",
+              "author": "Xiao",
+              "year": "2024",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0025",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2020.110079",
+              "article-title": "PhyGeoNet: physics-informed geometry-adaptive convolutional neural networks for solving parameterized steady-state PDEs on irregular domain",
+              "volume": "428",
+              "author": "Gao",
+              "year": "2021",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0026",
+              "doi-asserted-by": "crossref",
+              "first-page": "28",
+              "DOI": "10.1016/j.neucom.2018.06.056",
+              "article-title": "A unified deep artificial neural network approach to partial differential equations in complex geometries",
+              "volume": "317",
+              "author": "Berg",
+              "year": "2018",
+              "journal-title": "Neurocomputing"
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0027",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2020.110085",
+              "article-title": "PFNN: a penalty-free neural network method for solving a class of second-order boundary-value problems on complex geometries",
+              "volume": "428",
+              "author": "Sheng",
+              "year": "2021",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0028",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.engappai.2023.107324",
+              "article-title": "Δ-PINNs: physics-informed neural networks on complex geometries",
+              "volume": "127",
+              "author": "Sahli Costabal",
+              "year": "2024",
+              "journal-title": "Eng. Appl. Artif. Intell."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0029",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114333",
+              "article-title": "Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks",
+              "volume": "389",
+              "author": "Sukumar",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/j.jcp.2025.114547_bib0030",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.heliyon.2023.e18820",
+              "article-title": "Enforcing Dirichlet boundary conditions in physics-informed neural networks and variational physics-informed neural networks",
+              "volume": "9",
+              "author": "Berrone",
+              "year": "2023",
+              "journal-title": "Heliyon"
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0031",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2022.111162",
+              "article-title": "Geometrical discretisations for unfitted finite elements on explicit boundary representations",
+              "volume": "460",
+              "author": "Badia",
+              "year": "2022",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0032",
+              "series-title": "Galerkin Finite Element Methods for Parabolic Problems",
+              "volume": "25",
+              "author": "Thomée",
+              "year": "2007"
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0033",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2019.112583",
+              "article-title": "Distributed-memory parallelization of the aggregated unfitted finite element method",
+              "volume": "357",
+              "author": "Verdugo",
+              "year": "2019",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2025.114547_bib0034",
+              "doi-asserted-by": "crossref",
+              "first-page": "714",
+              "DOI": "10.1137/S0036142902417054",
+              "article-title": "A finite element technique for solving first-order PDEs in Lp",
+              "volume": "42",
+              "author": "Guermond",
+              "year": "2004",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0035",
+              "series-title": "Finite Elements II",
+              "author": "Ern",
+              "year": "2021"
+            },
+            {
+              "issue": "52",
+              "key": "10.1016/j.jcp.2025.114547_bib0036",
+              "doi-asserted-by": "crossref",
+              "first-page": "2520",
+              "DOI": "10.21105/joss.02520",
+              "article-title": "Gridap: an extensible finite element toolbox in Julia",
+              "volume": "5",
+              "author": "Badia",
+              "year": "2020",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0037",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cpc.2022.108341",
+              "article-title": "The software design of Gridap: a finite element package based on the Julia JIT compiler",
+              "volume": "276",
+              "author": "Verdugo",
+              "year": "2022",
+              "journal-title": "Comput. Phys. Commun."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0038",
+              "unstructured": "F. Verdugo, P.A. Martorell, E. Neiva, GridapEmbedded.jl, 2024, https://github.com/gridap/GridapEmbedded.jl."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0039",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cpc.2024.109479",
+              "article-title": "STLCutters.jl: a scalable geometrical framework library for unfitted finite element discretisations",
+              "volume": "309",
+              "author": "Martorell",
+              "year": "2025",
+              "journal-title": "Comput. Phys. Commun."
+            },
+            {
+              "issue": "25",
+              "key": "10.1016/j.jcp.2025.114547_bib0040",
+              "doi-asserted-by": "crossref",
+              "first-page": "602",
+              "DOI": "10.21105/joss.00602",
+              "article-title": "Flux: elegant machine learning with Julia",
+              "volume": "3",
+              "author": "Innes",
+              "year": "2018",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0041",
+              "unstructured": "F. White, M. Abbott, J. Revels, M. Zgubic, S. Axen, A. Arslan, S.D. Schaub, N. Robinson, Y. Ma, N. Heim, C. Rackauckas, Sam, D. Widmann, W. Tebbutt, G. Dhingra, N. Schmitz, M. Protter, C. Lucibello, K. Fischer, N. Sajko, R. Heintzmann, frankschae, A. Noack, A. Zhabinski, R. Finnegan, mattBrzezinski, J. Ling, cossio, JuliaDiff/ChainRules.jl: v1.69.0(2024). 10.5281/zenodo.11545120."
+            },
+            {
+              "issue": "24",
+              "key": "10.1016/j.jcp.2025.114547_bib0042",
+              "doi-asserted-by": "crossref",
+              "first-page": "615",
+              "DOI": "10.21105/joss.00615",
+              "article-title": "Optim: a mathematical optimization package for Julia",
+              "volume": "3",
+              "author": "Mogensen",
+              "year": "2018",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0043",
+              "article-title": "Numerical Optimization",
+              "author": "Nocedal",
+              "year": "2006"
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0044",
+              "unstructured": "M. Abadi, A. Agarwal, P. Barham, E. Brevdo, Z. Chen, C. Citro, G.S. Corrado, A. Davis, J. Dean, M. Devin, S. Ghemawat, I. Goodfellow, A. Harp, G. Irving, M. Isard, Y. Jia, R. Jozefowicz, L. Kaiser, M. Kudlur, J. Levenberg, D. Mané, R. Monga, S. Moore, D. Murray, C. Olah, M. Schuster, J. Shlens, B. Steiner, I. Sutskever, K. Talwar, P. Tucker, V. Vanhoucke, V. Vasudevan, F. Viégas, O. Vinyals, P. Warden, M. Wattenberg, M. Wicke, Y. Yu, X. Zheng, TensorFlow: large-scale machine learning on heterogeneous systems, 2015, Software available from tensorflow.org, https://www.tensorflow.org/."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0045",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2024.113656",
+              "article-title": "Unveiling the optimization process of physics informed neural networks: how accurate and competitive can PINNs be?",
+              "volume": "523",
+              "author": "Urbán",
+              "year": "2025",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0046",
+              "doi-asserted-by": "crossref",
+              "first-page": "105",
+              "DOI": "10.1016/j.camwa.2022.09.027",
+              "article-title": "Robust high-order unfitted finite elements by interpolation-based discrete extension",
+              "volume": "127",
+              "author": "Badia",
+              "year": "2022",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0047",
+              "unstructured": "Q. Zhou, A. Jacobson, Thingi10K: a dataset of 10,000 3D-printing models, https://arxiv.org/abs/1605.04797 (2016)."
+            },
+            {
+              "key": "10.1016/j.jcp.2025.114547_bib0048",
+              "doi-asserted-by": "crossref",
+              "first-page": "60",
+              "DOI": "10.1016/j.camwa.2023.01.032",
+              "article-title": "Space-time unfitted finite element methods for time-dependent problems on moving domains",
+              "volume": "135",
+              "author": "Badia",
+              "year": "2023",
+              "journal-title": "Comput. Math. Appl."
+            }
+          ],
+          "container-title": [
+            "Journal of Computational Physics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999125008290?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999125008290?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                13
+              ]
+            ],
+            "date-time": "2026-05-13T22:38:08Z",
+            "timestamp": 1778711888000
+          },
+          "score": 42.802433,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0021999125008290"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2026,
+                2
+              ]
+            ]
+          },
+          "references-count": 48,
+          "alternative-id": [
+            "S0021999125008290"
+          ],
+          "URL": "https://doi.org/10.1016/j.jcp.2025.114547",
+          "ISSN": [
+            "0021-9991"
+          ],
+          "issn-type": [
+            {
+              "value": "0021-9991",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2026,
+                2
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "Unfitted finite element interpolated neural networks",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Journal of Computational Physics",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.jcp.2025.114547",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2025 The Author(s). Published by Elsevier Inc.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ],
+          "article-number": "114547"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                22
+              ]
+            ],
+            "date-time": "2026-10-22T23:51:03Z",
+            "timestamp": 1792713063301,
+            "version": "4.5.0"
+          },
+          "reference-count": 58,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    3,
+                    1
+                  ]
+                ],
+                "date-time": "2025-03-01T00:00:00Z",
+                "timestamp": 1740787200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    3,
+                    1
+                  ]
+                ],
+                "date-time": "2025-03-01T00:00:00Z",
+                "timestamp": 1740787200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/legal/tdmrep-license"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    2,
+                    6
+                  ]
+                ],
+                "date-time": "2025-02-06T00:00:00Z",
+                "timestamp": 1738800000000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "http://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100001779",
+              "name": "Monash University",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/501100001779",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100000923",
+              "name": "Australian Research Council",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "DP210103092"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "DP210103092"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100000923",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100000923",
+              "name": "Australian Research Council",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "DP220103160"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "DP220103160"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100000923",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100015539",
+              "name": "Australian Government",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/100015539",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100010582",
+              "name": "National Computational Infrastructure",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/100010582",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Computer Methods in Applied Mechanics and Engineering"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2025,
+                3
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.cma.2025.117806",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                8
+              ]
+            ],
+            "date-time": "2025-02-08T06:14:17Z",
+            "timestamp": 1738995257000
+          },
+          "page": "117806",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 12,
+          "special_numbering": "C",
+          "title": [
+            "Adaptive finite element interpolated neural networks"
+          ],
+          "prefix": "10.1016",
+          "volume": "437",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0003-2391-4086",
+              "authenticated-orcid": false,
+              "given": "Santiago",
+              "family": "Badia",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0002-5612-1675",
+              "authenticated-orcid": false,
+              "given": "Wei",
+              "family": "Li",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Alberto F.",
+              "family": "Martín",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "issue": "6",
+              "key": "10.1016/j.cma.2025.117806_b1",
+              "doi-asserted-by": "crossref",
+              "first-page": "4431",
+              "DOI": "10.1007/s11831-022-09740-9",
+              "article-title": "Eighty years of the finite element method: Birth, evolution, and future",
+              "volume": "29",
+              "author": "Liu",
+              "year": "2022",
+              "journal-title": "Arch. Comput. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b2",
+              "series-title": "Finite Elements I",
+              "author": "Ern",
+              "year": "2021"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b3",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1017/S0962492906210018",
+              "article-title": "Finite element exterior calculus, homological techniques, and applications",
+              "volume": "15",
+              "author": "Arnold",
+              "year": "2006",
+              "journal-title": "Acta Numer."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2025.117806_b4",
+              "doi-asserted-by": "crossref",
+              "first-page": "535",
+              "DOI": "10.1137/130936725",
+              "article-title": "Composing scalable nonlinear algebraic solvers",
+              "volume": "57",
+              "author": "Brune",
+              "year": "2015",
+              "journal-title": "SIAM Rev."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117806_b5",
+              "doi-asserted-by": "crossref",
+              "first-page": "C22",
+              "DOI": "10.1137/15M1013511",
+              "article-title": "Multilevel balancing domain decomposition at extreme scales",
+              "volume": "38",
+              "author": "Badia",
+              "year": "2016",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.cma.2025.117806_b6",
+              "doi-asserted-by": "crossref",
+              "first-page": "S873",
+              "DOI": "10.1137/16M1083591",
+              "article-title": "Scheduling massively parallel multigrid for multilevel Monte Carlo methods",
+              "volume": "39",
+              "author": "Drzisga",
+              "year": "2017",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117806_b7",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/S0045-7825(96)01107-3",
+              "article-title": "A posteriori error estimation in finite element analysis",
+              "volume": "142",
+              "author": "Ainsworth",
+              "year": "1997",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "issue": "262",
+              "key": "10.1016/j.cma.2025.117806_b8",
+              "doi-asserted-by": "crossref",
+              "first-page": "633",
+              "DOI": "10.1090/S0025-5718-07-02030-3",
+              "article-title": "A posteriori error estimates for Maxwell equations",
+              "volume": "77",
+              "author": "Schöberl",
+              "year": "2008",
+              "journal-title": "Math. Comp."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b9",
+              "series-title": "Medical Image Computing and Computer-Assisted Intervention",
+              "first-page": "234",
+              "article-title": "U-net: Convolutional networks for biomedical image segmentation",
+              "author": "Ronneberger",
+              "year": "2015"
+            },
+            {
+              "issue": "ARTICLE",
+              "key": "10.1016/j.cma.2025.117806_b10",
+              "first-page": "2493",
+              "article-title": "Natural language processing (almost) from scratch",
+              "volume": "12",
+              "author": "Collobert",
+              "year": "2011",
+              "journal-title": "J. Mach. Learn. Res."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b11",
+              "series-title": "2013 IEEE International Conference on Acoustics, Speech and Signal Processing",
+              "first-page": "6645",
+              "article-title": "Speech recognition with deep recurrent neural networks",
+              "author": "Graves",
+              "year": "2013"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b12",
+              "doi-asserted-by": "crossref",
+              "first-page": "686",
+              "DOI": "10.1016/j.jcp.2018.10.045",
+              "article-title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+              "volume": "378",
+              "author": "Raissi",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2025.117806_b13",
+              "doi-asserted-by": "crossref",
+              "first-page": "A2603",
+              "DOI": "10.1137/18M1229845",
+              "article-title": "fPINNs: Fractional physics-informed neural networks",
+              "volume": "41",
+              "author": "Pang",
+              "year": "2019",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b14",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2019.07.048",
+              "article-title": "Quantifying total uncertainty in physics-informed neural networks for solving forward and inverse stochastic problems",
+              "volume": "397",
+              "author": "Zhang",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b15",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.113547",
+              "article-title": "Hp-VPINNs: Variational physics-informed neural networks with domain decomposition",
+              "volume": "374",
+              "author": "Kharazmi",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2025.117806_b16",
+              "doi-asserted-by": "crossref",
+              "first-page": "100",
+              "DOI": "10.1007/s10915-022-01950-4",
+              "article-title": "Variational physics informed neural networks: the role of quadratures and test functions",
+              "volume": "92",
+              "author": "Berrone",
+              "year": "2022",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b17",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114333",
+              "article-title": "Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks",
+              "volume": "389",
+              "author": "Sukumar",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b18",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2023.116505",
+              "article-title": "Finite element interpolated neural networks for solving forward and inverse problems",
+              "volume": "418",
+              "author": "Badia",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117806_b19",
+              "doi-asserted-by": "crossref",
+              "first-page": "207",
+              "DOI": "10.1007/s00466-020-01928-9",
+              "article-title": "Hierarchical deep-learning neural networks: finite elements and beyond",
+              "volume": "67",
+              "author": "Zhang",
+              "year": "2021",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b20",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114414",
+              "article-title": "HiDeNN-TD: Reduced-order hierarchical deep learning neural networks",
+              "volume": "389",
+              "author": "Zhang",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117806_b21",
+              "doi-asserted-by": "crossref",
+              "first-page": "333",
+              "DOI": "10.1007/s00466-023-02336-5",
+              "article-title": "Convolution hierarchical deep-learning neural networks (c-hidenn): finite elements, isogeometric analysis, tensor decomposition, and beyond",
+              "volume": "72",
+              "author": "Lu",
+              "year": "2023",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117806_b22",
+              "doi-asserted-by": "crossref",
+              "first-page": "383",
+              "DOI": "10.1007/s00466-023-02329-4",
+              "article-title": "Convolution hierarchical deep-learning neural network (C-HiDeNN) with graphics processing unit (GPU) acceleration",
+              "volume": "72",
+              "author": "Park",
+              "year": "2023",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b23",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2024.116904",
+              "article-title": "Robust variational physics-informed neural networks",
+              "volume": "425",
+              "author": "Rojas",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b24",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2021.110768",
+              "article-title": "When and why PINNs fail to train: A neural tangent kernel perspective",
+              "volume": "449",
+              "author": "Wang",
+              "year": "2022",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b25",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2022.111021",
+              "article-title": "Self-adaptive deep neural network: Numerical approximation to functions and PDEs",
+              "volume": "455",
+              "author": "Cai",
+              "year": "2022",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b26",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2019.109136",
+              "article-title": "Adaptive activation functions accelerate convergence in deep and physics-informed neural networks",
+              "volume": "404",
+              "author": "Jagtap",
+              "year": "2020",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117806_b27",
+              "doi-asserted-by": "crossref",
+              "first-page": "208",
+              "DOI": "10.1137/19M1274067",
+              "article-title": "DeepXDE: A deep learning library for solving differential equations",
+              "volume": "63",
+              "author": "Lu",
+              "year": "2021",
+              "journal-title": "SIAM Rev."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b28",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2022.111868",
+              "article-title": "DAS-PINNs: A deep adaptive sampling method for solving high-dimensional partial differential equations",
+              "volume": "476",
+              "author": "Tang",
+              "year": "2023",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "16",
+              "key": "10.1016/j.cma.2025.117806_b29",
+              "doi-asserted-by": "crossref",
+              "first-page": "15233",
+              "DOI": "10.1007/s11071-023-08654-w",
+              "article-title": "Enhancing PINNs for solving PDEs via adaptive collocation point movement and adaptive loss weighting",
+              "volume": "111",
+              "author": "Hou",
+              "year": "2023",
+              "journal-title": "Nonlinear Dynam."
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.cma.2025.117806_b30",
+              "doi-asserted-by": "crossref",
+              "first-page": "1069",
+              "DOI": "10.1007/s10483-023-2994-7",
+              "article-title": "Physics-informed neural networks with residual/gradient-based adaptive sampling methods for solving partial differential equations with sharp solutions",
+              "volume": "44",
+              "author": "Mao",
+              "year": "2023",
+              "journal-title": "Appl. Math. Mech."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b31",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.camwa.2024.02.041",
+              "article-title": "Adaptive quadratures for nonlinear approximation of low-dimensional PDEs using smooth neural networks",
+              "volume": "162",
+              "author": "Magueresse",
+              "year": "2024",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.cma.2025.117806_b32",
+              "doi-asserted-by": "crossref",
+              "first-page": "1593",
+              "DOI": "10.1002/nme.1620191103",
+              "article-title": "A posteriori error analysis and adaptive processes in the finite element method: Part I—error analysis",
+              "volume": "19",
+              "author": "Kelly",
+              "year": "1983",
+              "journal-title": "Internat. J. Numer. Methods Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b33",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cam.2022.114845",
+              "article-title": "A priori and a posteriori error estimates for the deep Ritz method applied to the Laplace and Stokes problem",
+              "volume": "421",
+              "author": "Minakowski",
+              "year": "2023",
+              "journal-title": "J. Comput. Appl. Math."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117806_b34",
+              "doi-asserted-by": "crossref",
+              "first-page": "575",
+              "DOI": "10.1007/s11565-022-00441-6",
+              "article-title": "Solving PDEs by variational physics-informed neural networks: an a posteriori error analysis",
+              "volume": "68",
+              "author": "Berrone",
+              "year": "2022",
+              "journal-title": "Ann. Univ. Ferrara"
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2025.117806_b35",
+              "doi-asserted-by": "crossref",
+              "first-page": "492",
+              "DOI": "10.1007/s10958-023-06516-9",
+              "article-title": "A posteriori error control of approximate solutions to boundary value problems found by neural networks",
+              "volume": "273",
+              "author": "Muzalevskiy",
+              "year": "2023",
+              "journal-title": "J. Math. Sci."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b36",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2024.116997",
+              "article-title": "Adaptive deep Fourier residual method via overlapping domain decomposition",
+              "volume": "427",
+              "author": "Taylor",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "issue": "10",
+              "key": "10.1016/j.cma.2025.117806_b37",
+              "doi-asserted-by": "crossref",
+              "first-page": "1256",
+              "DOI": "10.1038/s42256-024-00897-5",
+              "article-title": "Weak baselines and reporting biases lead to overoptimism in machine learning for fluid-related partial differential equations",
+              "volume": "6",
+              "author": "McGreivy",
+              "year": "2024",
+              "journal-title": "Nat. Mach. Intell."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117806_b38",
+              "doi-asserted-by": "crossref",
+              "first-page": "39",
+              "DOI": "10.1016/0045-7825(78)90012-9",
+              "article-title": "An analysis of the Petrov—Galerkin finite element method",
+              "volume": "14",
+              "author": "Griffiths",
+              "year": "1978",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b39",
+              "series-title": "Probabilistic Machine Learning: an Introduction",
+              "author": "Murphy",
+              "year": "2022"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b40",
+              "series-title": "Compatible finite element interpolated neural networks",
+              "author": "Badia",
+              "year": "2024"
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2025.117806_b41",
+              "doi-asserted-by": "crossref",
+              "first-page": "73",
+              "DOI": "10.1615/JMachLearnModelComput.2023050411",
+              "article-title": "Error estimates of residual minimization using neural networks for linear PDEs",
+              "volume": "4",
+              "author": "Shin",
+              "year": "2023",
+              "journal-title": "J. Mach. Learn. Model. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b42",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2022.115716",
+              "article-title": "Neural control of discrete weak formulations: Galerkin, least squares and minimal-residual methods with quasi-optimal weights",
+              "volume": "402",
+              "author": "Brevis",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2025.117806_b43",
+              "doi-asserted-by": "crossref",
+              "first-page": "375",
+              "DOI": "10.1007/s10208-020-09461-0",
+              "article-title": "Topological properties of the set of functions generated by neural networks of fixed size",
+              "volume": "21",
+              "author": "Petersen",
+              "year": "2020",
+              "journal-title": "Found. Comput. Math."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2025.117806_b44",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1002/nla.716",
+              "article-title": "Preconditioning discretizations of systems of partial differential equations",
+              "volume": "18",
+              "author": "Mardal",
+              "year": "2010",
+              "journal-title": "Numer. Linear Algebra Appl."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b45",
+              "series-title": "Proceedings of the First Mathematical and Scientific Machine Learning Conference",
+              "first-page": "512",
+              "article-title": "Robust training and initialization of deep neural networks: An adaptive basis viewpoint",
+              "volume": "vol. 107",
+              "author": "Cyr",
+              "year": "2020"
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2025.117806_b46",
+              "doi-asserted-by": "crossref",
+              "first-page": "1103",
+              "DOI": "10.1137/100791634",
+              "article-title": "p4est: Scalable algorithms for parallel adaptive mesh refinement on forests of octrees",
+              "volume": "33",
+              "author": "Burstedde",
+              "year": "2011",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "issue": "6",
+              "key": "10.1016/j.cma.2025.117806_b47",
+              "doi-asserted-by": "crossref",
+              "first-page": "C436",
+              "DOI": "10.1137/20M1328786",
+              "article-title": "A generic finite element framework on parallel tree-based adaptive meshes",
+              "volume": "42",
+              "author": "Badia",
+              "year": "2020",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b48",
+              "series-title": "Gridapp4est.jl",
+              "author": "Martín",
+              "year": "2024"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b49",
+              "doi-asserted-by": "crossref",
+              "first-page": "74",
+              "DOI": "10.1016/j.advengsoft.2019.03.006",
+              "article-title": "On a general implementation of h- and p-adaptive curl-conforming finite elements",
+              "volume": "132",
+              "author": "Olm",
+              "year": "2019",
+              "journal-title": "Adv. Eng. Softw."
+            },
+            {
+              "issue": "52",
+              "key": "10.1016/j.cma.2025.117806_b50",
+              "doi-asserted-by": "crossref",
+              "first-page": "2520",
+              "DOI": "10.21105/joss.02520",
+              "article-title": "Gridap: An extensible finite element toolbox in julia",
+              "volume": "5",
+              "author": "Badia",
+              "year": "2020",
+              "journal-title": "J. Open Source Softw."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b51",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cpc.2022.108341",
+              "article-title": "The software design of gridap: A finite element package based on the julia JIT compiler",
+              "volume": "276",
+              "author": "Verdugo",
+              "year": "2022",
+              "journal-title": "Comput. Phys. Comm."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b52",
+              "series-title": "Fashionable modelling with flux",
+              "author": "Innes",
+              "year": "2018"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b53",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.21105/joss.00602",
+              "article-title": "Flux: Elegant machine learning with julia",
+              "author": "Innes",
+              "year": "2018",
+              "journal-title": "J. Open Sour. Softw."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b54",
+              "series-title": "Don’t unroll adjoint: Differentiating SSA-form programs",
+              "author": "Innes",
+              "year": "2018"
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b55",
+              "series-title": "Proceedings of the Thirteenth International Conference on Artificial Intelligence and Statistics",
+              "first-page": "249",
+              "article-title": "Understanding the difficulty of training deep feedforward neural networks",
+              "volume": "vol. 9",
+              "author": "Glorot",
+              "year": "2010"
+            },
+            {
+              "issue": "24",
+              "key": "10.1016/j.cma.2025.117806_b56",
+              "doi-asserted-by": "crossref",
+              "first-page": "615",
+              "DOI": "10.21105/joss.00615",
+              "article-title": "Optim: A mathematical optimization package for Julia",
+              "volume": "3",
+              "author": "Mogensen",
+              "year": "2018",
+              "journal-title": "J. Open Sour. Softw."
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.cma.2025.117806_b57",
+              "doi-asserted-by": "crossref",
+              "first-page": "1309",
+              "DOI": "10.1002/nme.2579",
+              "article-title": "Gmsh: A 3-D finite element mesh generator with built-in pre- and post-processing facilities",
+              "volume": "79",
+              "author": "Geuzaine",
+              "year": "2009",
+              "journal-title": "Internat. J. Numer. Methods Engrg."
+            },
+            {
+              "key": "10.1016/j.cma.2025.117806_b58",
+              "series-title": "Springer Series in Operations Research and Financial Engineering",
+              "article-title": "Numerical optimization",
+              "author": "Nocedal",
+              "year": "2006"
+            }
+          ],
+          "container-title": [
+            "Computer Methods in Applied Mechanics and Engineering"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0045782525000787?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0045782525000787?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                4
+              ]
+            ],
+            "date-time": "2025-11-04T02:59:57Z",
+            "timestamp": 1762225197000
+          },
+          "score": 42.765297,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0045782525000787"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2025,
+                3
+              ]
+            ]
+          },
+          "references-count": 58,
+          "alternative-id": [
+            "S0045782525000787"
+          ],
+          "URL": "https://doi.org/10.1016/j.cma.2025.117806",
+          "ISSN": [
+            "0045-7825"
+          ],
+          "issn-type": [
+            {
+              "value": "0045-7825",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2025,
+                3
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "Adaptive finite element interpolated neural networks",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Computer Methods in Applied Mechanics and Engineering",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.cma.2025.117806",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2025 The Authors. Published by Elsevier B.V.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ],
+          "article-number": "117806"
+        }
+      ],
+      "items-per-page": 3,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

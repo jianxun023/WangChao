@@ -1,0 +1,621 @@
+{
+  "meta": {
+    "query": "Can Neural Networks learn Finite Elements",
+    "url": "https://api.crossref.org/works?query.title=Can+Neural+Networks+learn+Finite+Elements&rows=3",
+    "utc": "2026-12-03T06:31:45.190163+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 2525290,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                8
+              ]
+            ],
+            "date-time": "2026-09-08T07:56:49Z",
+            "timestamp": 1788854209960,
+            "version": "build-2803163510"
+          },
+          "reference-count": 9,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2025-01-01T00:00:00Z",
+                "timestamp": 1735689600000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2025,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2025-01-01T00:00:00Z",
+                "timestamp": 1735689600000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/legal/tdmrep-license"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    7,
+                    25
+                  ]
+                ],
+                "date-time": "2024-07-25T00:00:00Z",
+                "timestamp": 1721865600000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Journal of Computational and Applied Mathematics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2025,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.cam.2024.116168",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                30
+              ]
+            ],
+            "date-time": "2024-07-30T16:08:44Z",
+            "timestamp": 1722355724000
+          },
+          "page": "116168",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 3,
+          "special_numbering": "C",
+          "title": [
+            "Can neural networks learn finite elements?"
+          ],
+          "prefix": "10.1016",
+          "volume": "453",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0001-6667-5666",
+              "authenticated-orcid": false,
+              "given": "Julia",
+              "family": "Novo",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Eduardo",
+              "family": "Terrés",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/j.cam.2024.116168_b1",
+              "doi-asserted-by": "crossref",
+              "first-page": "860",
+              "DOI": "10.1137/18M1165748",
+              "article-title": "Deep learning: an introduction for applied mathematicians",
+              "volume": "61",
+              "author": "Higham",
+              "year": "2019",
+              "journal-title": "SIAM Rev."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b2",
+              "doi-asserted-by": "crossref",
+              "first-page": "208",
+              "DOI": "10.1137/19M1274067",
+              "article-title": "DeepXDE: A deep learning library for solving differential equations",
+              "volume": "63",
+              "author": "Lu",
+              "year": "2021",
+              "journal-title": "SIAM Rev."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b3",
+              "doi-asserted-by": "crossref",
+              "first-page": "627",
+              "DOI": "10.1137/100804036",
+              "article-title": "From Euler, Ritz, and Galerkin to modern computing",
+              "volume": "54",
+              "author": "Gander",
+              "year": "2012",
+              "journal-title": "SIAM Rev."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b4",
+              "doi-asserted-by": "crossref",
+              "first-page": "143",
+              "DOI": "10.1017/S0962492900002919",
+              "article-title": "Approximation theory of the MLP model in neural networks",
+              "volume": "8",
+              "author": "Pinkus",
+              "year": "1999",
+              "journal-title": "Acta Numer."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b5",
+              "doi-asserted-by": "crossref",
+              "first-page": "502",
+              "DOI": "10.4208/jcm.1901-m2018-0160",
+              "article-title": "Relu deep neural networks and linear finite elements",
+              "volume": "38",
+              "author": "He",
+              "year": "2020",
+              "journal-title": "J. Comput. Math."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b6",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1093/imanum/drab093",
+              "article-title": "Estimates of the generalization error of physics-informed neural networks for approximating PDEs",
+              "volume": "43",
+              "author": "Mishra",
+              "year": "2023",
+              "journal-title": "IMA J. Numer. Anal."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b7",
+              "series-title": "Can physics-informed neural networks beat the finite element method?",
+              "author": "Grossmann",
+              "year": "2023"
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b8",
+              "unstructured": "U. Rüde, Fast Solvers! When natural intelligence counts, in: Conference Trends in Scientific Computing, Dortmund, 2024."
+            },
+            {
+              "key": "10.1016/j.cam.2024.116168_b9",
+              "doi-asserted-by": "crossref",
+              "first-page": "199",
+              "DOI": "10.1016/0045-7825(82)90071-8",
+              "article-title": "Streamline upwind/Petrov–Galerkin formulations for convection dominated flows with particular emphasis on the incompressible Navier–Stokes equations",
+              "volume": "32",
+              "author": "Brooks",
+              "year": "1982",
+              "journal-title": "Comput. Methods Appl. Mech. Engrg."
+            }
+          ],
+          "container-title": [
+            "Journal of Computational and Applied Mathematics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0377042724004175?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0377042724004175?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                16
+              ]
+            ],
+            "date-time": "2024-08-16T18:52:08Z",
+            "timestamp": 1723834328000
+          },
+          "score": 46.381035,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0377042724004175"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2025,
+                1
+              ]
+            ]
+          },
+          "references-count": 9,
+          "alternative-id": [
+            "S0377042724004175"
+          ],
+          "URL": "https://doi.org/10.1016/j.cam.2024.116168",
+          "ISSN": [
+            "0377-0427"
+          ],
+          "issn-type": [
+            {
+              "value": "0377-0427",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2025,
+                1
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "Can neural networks learn finite elements?",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Journal of Computational and Applied Mathematics",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.cam.2024.116168",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2024 The Author(s). Published by Elsevier B.V.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ],
+          "article-number": "116168"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                6
+              ]
+            ],
+            "date-time": "2026-10-06T18:06:37Z",
+            "timestamp": 1791309997278,
+            "version": "4.3.1"
+          },
+          "publisher-location": "Stroudsburg, PA, USA",
+          "reference-count": 0,
+          "publisher": "Association for Computational Linguistics",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2015
+              ]
+            ]
+          },
+          "DOI": "10.18653/v1/w15-4002",
+          "type": "proceedings-article",
+          "created": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                15
+              ]
+            ],
+            "date-time": "2015-12-15T14:26:28Z",
+            "timestamp": 1450189588000
+          },
+          "page": "12-21",
+          "source": "Crossref",
+          "is-referenced-by-count": 35,
+          "title": [
+            "Recursive Neural Networks Can Learn Logical Semantics"
+          ],
+          "prefix": "10.18653",
+          "author": [
+            {
+              "given": "Samuel R.",
+              "family": "Bowman",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Christopher",
+              "family": "Potts",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Christopher D.",
+              "family": "Manning",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "1643",
+          "event": {
+            "name": "Proceedings of the 3rd Workshop on Continuous Vector Space Models and their Compositionality",
+            "location": "Beijing, China",
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  7
+                ]
+              ]
+            },
+            "end": {
+              "date-parts": [
+                [
+                  2015,
+                  7
+                ]
+              ]
+            }
+          },
+          "container-title": [
+            "Proceedings of the 3rd Workshop on Continuous Vector Space Models and their Compositionality"
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                15
+              ]
+            ],
+            "date-time": "2015-12-15T14:26:29Z",
+            "timestamp": 1450189589000
+          },
+          "score": 29.222757,
+          "resource": {
+            "primary": {
+              "URL": "http://aclweb.org/anthology/W15-4002"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2015
+              ]
+            ]
+          },
+          "references-count": 0,
+          "URL": "https://doi.org/10.18653/v1/w15-4002",
+          "published": {
+            "date-parts": [
+              [
+                2015
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                12
+              ]
+            ],
+            "date-time": "2026-09-12T02:33:46Z",
+            "timestamp": 1789180426421,
+            "version": "build-2803163510"
+          },
+          "reference-count": 0,
+          "publisher": "University of Colorado at Boulder",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "LiLT"
+          ],
+          "abstract": "<jats:p>\r\nContext-free grammars (CFG) were one of the first formal tools used to model natural languages, and they remain relevant today as the basis of several frameworks. A key ingredient of CFG is the presence of nested recursion. In this paper, we investigate experimentally the capability of several recurrent neural networks (RNNs) to learn nested recursion. More precisely, we measure an upper bound of their capability to do so, by simplifying the task to learning a generalized Dyck language, namely one composed of matching parentheses of various kinds. To do so, we present the RNNs with a set of random strings having a given maximum nesting depth and test its ability to predict the kind of closing parenthesis when facing deeper nested strings. We report mixed results: when generalizing to deeper nesting levels, the accuracy of standard RNNs is significantly higher than random, but still far from perfect. Additionally, we propose some non-standard stack-based models which can approach perfect accuracy, at the cost of robustness.\r\n</jats:p>",
+          "DOI": "10.33011/lilt.v16i.1417",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2021,
+                8,
+                30
+              ]
+            ],
+            "date-time": "2021-08-30T16:07:08Z",
+            "timestamp": 1630339628000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 7,
+          "title": [
+            "Can Recurrent Neural Networks Learn Nested Recursion?"
+          ],
+          "prefix": "10.33011",
+          "volume": "16",
+          "author": [
+            {
+              "given": "Jean-Philippe",
+              "family": "Bernardy",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "13111",
+          "published-online": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                1
+              ]
+            ]
+          },
+          "container-title": [
+            "Linguistic Issues in Language Technology"
+          ],
+          "link": [
+            {
+              "URL": "https://journals.colorado.edu/index.php/lilt/article/download/1417/1259",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://journals.colorado.edu/index.php/lilt/article/download/1417/1259",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                17
+              ]
+            ],
+            "date-time": "2025-09-17T17:30:32Z",
+            "timestamp": 1758130232000
+          },
+          "score": 29.222757,
+          "resource": {
+            "primary": {
+              "URL": "https://journals.colorado.edu/index.php/lilt/article/view/1417"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                1
+              ]
+            ]
+          },
+          "references-count": 0,
+          "URL": "https://doi.org/10.33011/lilt.v16i.1417",
+          "ISSN": [
+            "1945-3604"
+          ],
+          "issn-type": [
+            {
+              "value": "1945-3604",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 3,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

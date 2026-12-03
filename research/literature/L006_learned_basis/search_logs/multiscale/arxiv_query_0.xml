@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5SduCMHZ3Lv++iaEAf2oimH2i3g</id>
+  <title>arXiv Query: search_query=all:"deep learning" AND all:"multiscale" AND all:"basis"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T06:30:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22deep+learning%22+AND+(all:%22multiscale%22+AND+all:%22basis%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>24</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2103.09056v2</id>
+    <title>A Bayesian Multiscale Deep Learning Framework for Flows in Random Media</title>
+    <updated>2021-06-22T21:32:48Z</updated>
+    <link href="https://arxiv.org/abs/2103.09056v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.09056v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-scale simulation of complex systems governed by multiscale partial differential equations (PDEs) is computationally expensive and various multiscale methods have been developed for addressing such problems. In addition, it is challenging to develop accurate surrogate and uncertainty quantification models for high-dimensional problems governed by stochastic multiscale PDEs using limited training data. In this work to address these challenges, we introduce a novel hybrid deep-learning and multiscale approach for stochastic multiscale PDEs with limited training data. For demonstration purposes, we focus on a porous media flow problem. We use an image-to-image supervised deep learning model to learn the mapping between the input permeability field and the multiscale basis functions. We introduce a Bayesian approach to this hybrid framework to allow us to perform uncertainty quantification and propagation tasks. The performance of this hybrid approach is evaluated with varying intrinsic dimensionality of the permeability field. Numerical results indicate that the hybrid network can efficiently predict well for high-dimensional inputs.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-08T23:11:46Z</published>
+    <arxiv:comment>54 pages, 50 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Foundations of Data Science (2021)</arxiv:journal_ref>
+    <author>
+      <name>Govinda Anantha Padmanabha</name>
+    </author>
+    <author>
+      <name>Nicholas Zabaras</name>
+    </author>
+    <arxiv:doi>10.3934/fods.2021016</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3934/fods.2021016" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.20685v1</id>
+    <title>Dual-Domain Deep Learning Method to Accelerate Local Basis Functions Computation for Reservoir Simulation in High-Contrast Porous Media</title>
+    <updated>2025-11-18T02:55:59Z</updated>
+    <link href="https://arxiv.org/abs/2511.20685v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.20685v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In energy science, Darcy flow in heterogeneous porous media is a central problem in reservoir sim-ulation. However, the pronounced multiscale characteristics of such media pose significant challenges to conventional numerical methods in terms of computational demand and efficiency. The Mixed Generalized Multiscale Finite Element Method (MGMsFEM) provides an effective framework for addressing these challenges, yet the construction of multiscale basis functions remains computationally expensive. In this work, we propose a dual-domain deep learning framework to accelerate the computation of multiscale basis functions within MGMsFEM for solving Darcy flow problems. By extracting and decoding permeability field features in both the frequency and spatial domains, the method enables rapid generation of numerical matrices of multiscale basis functions. Numerical experiments demonstrate that the proposed framework achieves significant computational acceleration while maintaining high approximation accuracy, thereby offering the potential for future applications in real-world reservoir engineering.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-18T02:55:59Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Peiqi Li</name>
+    </author>
+    <author>
+      <name>Jie Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.00011v2</id>
+    <title>Enhancing Computational Efficiency in Multiscale Systems Using Deep Learning of Coordinates and Flow Maps</title>
+    <updated>2026-03-10T00:44:02Z</updated>
+    <link href="https://arxiv.org/abs/2407.00011v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.00011v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Complex systems often show macroscopic coherent behavior due to the interactions of microscopic agents like molecules, cells, or individuals in a population with their environment. However, simulating such systems poses several computational challenges during simulation as the underlying dynamics vary and span wide spatiotemporal scales of interest. To capture the fast-evolving features, finer time steps are required while ensuring that the simulation time is long enough to capture the slow-scale behavior, making the analyses computationally unmanageable. This paper showcases how deep learning techniques can be used to develop a precise time-stepping approach for multiscale systems using the joint discovery of coordinates and flow maps. While the former allows us to represent the multiscale dynamics on a representative basis, the latter enables the iterative time-stepping estimation of the reduced variables. The resulting framework achieves state-of-the-art predictive accuracy while incurring lesser computational costs. We demonstrate this ability of the proposed scheme on the large-scale Fitzhugh Nagumo neuron model and the 1D Kuramoto-Sivashinsky equation in the chaotic regime.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-28T14:05:13Z</published>
+    <arxiv:comment>The submission needs revision</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Asif Hamid</name>
+    </author>
+    <author>
+      <name>Danish Rafiq</name>
+    </author>
+    <author>
+      <name>Shahkar Ahmad Nahvi</name>
+    </author>
+    <author>
+      <name>Mohammad Abid Bazaz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.06845v2</id>
+    <title>Transformer Encoder with Multiscale Deep Learning for Pain Classification Using Physiological Signals</title>
+    <updated>2023-03-17T12:47:39Z</updated>
+    <link href="https://arxiv.org/abs/2303.06845v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.06845v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pain is a serious worldwide health problem that affects a vast proportion of the population. For efficient pain management and treatment, accurate classification and evaluation of pain severity are necessary. However, this can be challenging as pain is a subjective sensation-driven experience. Traditional techniques for measuring pain intensity, e.g. self-report scales, are susceptible to bias and unreliable in some instances. Consequently, there is a need for more objective and automatic pain intensity assessment strategies. In this paper, we develop PainAttnNet (PAN), a novel transfomer-encoder deep-learning framework for classifying pain intensities with physiological signals as input. The proposed approach is comprised of three feature extraction architectures: multiscale convolutional networks (MSCN), a squeeze-and-excitation residual network (SEResNet), and a transformer encoder block. On the basis of pain stimuli, MSCN extracts short- and long-window information as well as sequential features. SEResNet highlights relevant extracted features by mapping the interdependencies among features. The third module employs a transformer encoder consisting of three temporal convolutional networks (TCN) with three multi-head attention (MHA) layers to extract temporal dependencies from the features. Using the publicly available BioVid pain dataset, we test the proposed PainAttnNet model and demonstrate that our outcomes outperform state-of-the-art models. These results confirm that our approach can be utilized for automated classification of pain intensity using physiological signals to improve pain management and treatment.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-13T04:21:33Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhenyuan Lu</name>
+    </author>
+    <author>
+      <name>Burcu Ozek</name>
+    </author>
+    <author>
+      <name>Sagar Kamarthi</name>
+    </author>
+    <arxiv:doi>10.3389/fphys.2023.1294577</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3389/fphys.2023.1294577" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.14177v1</id>
+    <title>Prediction of discretization of online GMsFEM using deep learning for Richards equation</title>
+    <updated>2024-03-21T07:00:59Z</updated>
+    <link href="https://arxiv.org/abs/2403.14177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.14177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a new coarse-scale approximation strategy for the nonlinear single-continuum Richards equation as an unsaturated flow over heterogeneous non-periodic media, using the online generalized multiscale finite element method (online GMsFEM) together with deep learning. A novelty of this approach is that local online multiscale basis functions are computed rapidly and frequently by utilizing deep neural networks (DNNs). More precisely, we employ the training set of stochastic permeability realizations and the computed relating online multiscale basis functions to train neural networks. The nonlinear map between such permeability fields and online multiscale basis functions is developed by our proposed deep learning algorithm. That is, in a new way, the predicted online multiscale basis functions incorporate the nonlinearity treatment of the Richards equation and refect any time-dependent changes in the problem's properties. Multiple numerical experiments in two-dimensional model problems show the good performance of this technique, in terms of predictions of the online multiscale basis functions and thus finding solutions.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-21T07:00:59Z</published>
+    <arxiv:comment>submitted to Journal of Computational and Applied Mathematics</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Denis Spiridonov</name>
+    </author>
+    <author>
+      <name>Sergei Stepanov</name>
+    </author>
+    <author>
+      <name>Tina Mai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.06832v2</id>
+    <title>Learning a generalized multiscale prolongation operator</title>
+    <updated>2025-01-13T08:01:11Z</updated>
+    <link href="https://arxiv.org/abs/2410.06832v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.06832v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this research, we address Darcy flow problems with random permeability using iterative solvers, enhanced by a two-grid preconditioner based on a generalized multiscale prolongation operator, which has been demonstrated to be stable for high contrast profiles. To circumvent the need for repeatedly solving spectral problems with varying coefficients, we harness deep learning techniques to expedite the construction of the generalized multiscale prolongation operator. Considering linear transformations on multiscale basis have no impact on the performance of the preconditioner, we devise a loss function by the coefficient-based distance between subspaces instead of the plain $l^2$-norm of the difference of the corresponding multiscale bases. We discover that leveraging the inherent symmetry in the local spectral problem can effectively accelerate the neural network training process. In scenarios where training data are limited, we utilize the Karhunen-Loève expansion to augment the dataset. Extensive numerical experiments with various types of random coefficient models are exhibited, showing that the proposed method can significantly reduce the time required to generate the prolongation operator while maintaining the original efficiency of the two-grid preconditioner. Notably, the neural network demonstrates strong generalization capabilities, as evidenced by its satisfactory performance on unseen random permeability fields.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-09T12:45:27Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Yucheng Liu</name>
+    </author>
+    <author>
+      <name>Shubin Fu</name>
+    </author>
+    <author>
+      <name>Yingjie Zhou</name>
+    </author>
+    <author>
+      <name>Changqing Ye</name>
+    </author>
+    <author>
+      <name>Eric T. Chung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.04308v1</id>
+    <title>Learning Algorithms for Coarsening Uncertainty Space and Applications to Multiscale Simulations</title>
+    <updated>2020-04-09T00:26:18Z</updated>
+    <link href="https://arxiv.org/abs/2004.04308v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.04308v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate and design multiscale simulations for stochastic multiscale PDEs. As for the space, we consider a coarse grid and a known multiscale method, the Generalized Multiscale Finite Element Method (GMsFEM). In order to obtain a small dimensional representation of the solution in each coarse block, the uncertainty space needs to be partitioned (coarsened). This coarsening collects realizations that provide similar multiscale features as outlined in GMsFEM (or other method of choice). This step is known to be computationally demanding as it requires many local solves and clustering based on them. In this paper, we take a different approach and learn coarsening the uncertainty space. Our methods use deep learning techniques in identifying clusters(coarsening) in the uncertainty space. We use convolutional neural networks combined with some techniques in adversary neural networks. We define appropriate loss functions in the proposed neural networks, where the loss function is composed of several parts that includes terms related to clusters and reconstruction of basis functions. We present numerical results for channelized permeability fields in the examples of flows in porous media.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-09T00:26:18Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Zecheng Zhang</name>
+    </author>
+    <author>
+      <name>Eric Chung</name>
+    </author>
+    <author>
+      <name>Yalchin Efendiev</name>
+    </author>
+    <author>
+      <name>Wing Tat Leung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.13271v2</id>
+    <title>Hybrid Two-Stage Reconstruction of Multiscale Subsurface Flow with Physics-informed Residual Connected Neural Operator</title>
+    <updated>2025-09-16T16:13:44Z</updated>
+    <link href="https://arxiv.org/abs/2501.13271v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.13271v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The novel neural networks show great potential in solving partial differential equations. For single-phase flow problems in subsurface porous media with high-contrast coefficients, the key is to develop neural operators with accurate reconstruction capability and strict adherence to physical laws. In this study, we proposed a hybrid two-stage framework that uses multiscale basis functions and physics-guided deep learning to solve the Darcy flow problem in high-contrast fractured porous media. In the first stage, a data-driven model is used to reconstruct the multiscale basis function based on the permeability field to achieve effective dimensionality reduction while preserving the necessary multiscale features. In the second stage, the physics-informed neural network, together with Transformer-based global information extractor is used to reconstruct the pressure field by integrating the physical constraints derived from the Darcy equation, ensuring consistency with the physical laws of the real world. The model was evaluated on datasets with different combinations of permeability and basis functions and performed well in terms of reconstruction accuracy. Specifically, the framework achieves R2 values above 0.9 in terms of basis function fitting and pressure reconstruction, and the residual indicator is on the order of $1\times 10^{-4}$. These results validate the ability of the proposed framework to achieve accurate reconstruction while maintaining physical consistency.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-22T23:28:03Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Peiqi Li</name>
+    </author>
+    <author>
+      <name>Jie Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.12570v1</id>
+    <title>Deep Learning-based Surrogate Modelling of the LOD Method for Multiscale Problems</title>
+    <updated>2026-07-14T09:41:49Z</updated>
+    <link href="https://arxiv.org/abs/2607.12570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.12570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multiscale problems are notoriously difficult to tackle using traditional numerical methods, as accurately resolving fine-scale features often requires prohibitively fine discretizations. This challenge is particularly pronounced in applications such as materials science, fluid dynamics, climate systems, chemical processes, and complex networks. Recent neural operator models provide a promising data-driven alternative, but frequently struggle to achieve sufficient accuracy in the presence of strongly heterogeneous or oscillatory coefficients. In this work, we focus on the solution of elliptic PDEs with rough and high-contrast inputs. The Localized Orthogonal Decomposition (LOD) method is a well-established numerical approach for such problems, but it comes, however, at a substantial computational cost. We investigate the performance of popular neural operator architectures on these challenging multiscale problems and identify key limitations in their ability to resolve fine-scale structure. To overcome these challenges, we introduce LOD-MSNO (LOD-Multiscale Neural Operator), a hybrid approach that leverages the LOD method as a strong multiscale prior by building on its representation of the solution as a linear combination of problem-adapted basis functions, while addressing its main computational bottlenecks through data-driven operator learning. We further provide theoretical error estimates for the proposed coefficient-learning framework. Lastly, we demonstrate the potential of our proposed method to outperform current neural operator baselines in terms of accuracy for challenging multiscale inputs, while mainly retaining the computational efficiency of neural operator models.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-14T09:41:49Z</published>
+    <arxiv:comment>56 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Marc Haltmayer</name>
+    </author>
+    <author>
+      <name>Jaemin Seo</name>
+    </author>
+    <author>
+      <name>Yuseung Lee</name>
+    </author>
+    <author>
+      <name>Sungyeop Lee</name>
+    </author>
+    <author>
+      <name>Jaehoon Jeong</name>
+    </author>
+    <author>
+      <name>Jae Yong Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.01259v1</id>
+    <title>MsFEM-Inspired CNNs with Transfer Learning for Multiscale Model Reduction</title>
+    <updated>2026-05-31T14:26:45Z</updated>
+    <link href="https://arxiv.org/abs/2606.01259v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.01259v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning-based surrogate models have been extensively developed for efficiently approximating multiscale systems with random input fields. However, most existing approaches require retraining neural networks from scratch when source terms, boundary conditions, or differential operators change, resulting in significant computational costs and limited adaptability. To address this challenge, we integrate our previous CNN-based reduced-order model (ROM) framework with the multiscale finite element method (MsFEM) and propose an MsFEM-inspired transfer learning strategy, termed MITL. The CNN-based ROM consists of two components: Basis CNNs, which learn reduced basis functions, and Coef CNNs, which predict the corresponding linear combination coefficients. To enhance the transferability of learned multiscale representations, global MsFEM basis problems are employed as source tasks during pretraining. For new target problems, MITL requires training only lightweight adaptation networks to construct task-specific reduced bases and coefficients, thereby substantially reducing the computational burden. Numerical experiments demonstrate that MITL achieves accurate and efficient predictions across a range of target tasks, with particularly significant advantages in data-scarce scenarios.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-31T14:26:45Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Xuehan Zhang</name>
+    </author>
+    <author>
+      <name>Lijian Jiang</name>
+    </author>
+    <author>
+      <name>Eric T. Chung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.12245v1</id>
+    <title>Prediction of Discretization of GMsFEM using Deep Learning</title>
+    <updated>2018-10-29T16:45:39Z</updated>
+    <link href="https://arxiv.org/abs/1810.12245v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.12245v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose a deep-learning-based approach to a class of multiscale problems. THe Generalized Multiscale Finite Element Method (GMsFEM) has been proven successful as a model reduction technique of flow problems in heterogeneous and high-contrast porous media. The key ingredients of GMsFEM include mutlsicale basis functions and coarse-scale parameters, which are obtained from solving local problems in each coarse neighborhood. Given a fixed medium, these quantities are precomputed by solving local problems in an offline stage, and result in a reduced-order model. However, these quantities have to be re-computed in case of varying media. The objective of our work is to make use of deep learning techniques to mimic the nonlinear relation between the permeability field and the GMsFEM discretizations, and use neural networks to perform fast computation of GMsFEM ingredients repeatedly for a class of media. We provide numerical experiments to investigate the predictive power of neural networks and the usefulness of the resultant multiscale model in solving channelized porous media flow problems.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-29T16:45:39Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Min Wang</name>
+    </author>
+    <author>
+      <name>Siu Wun Cheung</name>
+    </author>
+    <author>
+      <name>Eric T. Chung</name>
+    </author>
+    <author>
+      <name>Yalchin Efendiev</name>
+    </author>
+    <author>
+      <name>Wing Tat Leung</name>
+    </author>
+    <author>
+      <name>Yating Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2001.04298v1</id>
+    <title>Using Deep Learning to Explore Local Physical Similarity for Global-scale Bridging in Thermal-hydraulic Simulation</title>
+    <updated>2020-01-06T20:14:46Z</updated>
+    <link href="https://arxiv.org/abs/2001.04298v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.04298v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current system thermal-hydraulic codes have limited credibility in simulating real plant conditions, especially when the geometry and boundary conditions are extrapolated beyond the range of test facilities. This paper proposes a data-driven approach, Feature Similarity Measurement FFSM), to establish a technical basis to overcome these difficulties by exploring local patterns using machine learning. The underlying local patterns in multiscale data are represented by a set of physical features that embody the information from a physical system of interest, empirical correlations, and the effect of mesh size. After performing a limited number of high-fidelity numerical simulations and a sufficient amount of fast-running coarse-mesh simulations, an error database is built, and deep learning is applied to construct and explore the relationship between the local physical features and simulation errors. Case studies based on mixed convection have been designed for demonstrating the capability of data-driven models in bridging global scale gaps.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-06T20:14:46Z</published>
+    <arxiv:comment>24 pages, 10 tables, 12 figures. This manuscript has been submitted to Annuals of Nuclear Energy</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Han Bao</name>
+    </author>
+    <author>
+      <name>Nam Dinh</name>
+    </author>
+    <author>
+      <name>Linyu Lin</name>
+    </author>
+    <author>
+      <name>Robert Youngblood</name>
+    </author>
+    <author>
+      <name>Jeffrey Lane</name>
+    </author>
+    <author>
+      <name>Hongbin Zhang</name>
+    </author>
+  </entry>
+</feed>

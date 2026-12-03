@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "query": "neural network shape functions finite element",
+    "url": "https://api.openalex.org/works?search=neural+network+shape+functions+finite+element&per-page=7",
+    "utc": "2026-12-03T06:30:35.726716+00:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "response": {}
+}

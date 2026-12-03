@@ -1,0 +1,1688 @@
+{
+  "query": "Generalized multiscale finite element methods GMsFEM",
+  "url": "https://api.crossref.org/works?query.bibliographic=Generalized+multiscale+finite+element+methods+GMsFEM&rows=5",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 2608264,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2026-12-02T03:05:07Z",
+            "timestamp": 1796180707008,
+            "version": "4.11.3"
+          },
+          "reference-count": 52,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "2013-10-01T00:00:00Z",
+                "timestamp": 1380585600000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "2013-10-01T00:00:00Z",
+                "timestamp": 1380585600000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-017"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "2013-10-01T00:00:00Z",
+                "timestamp": 1380585600000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-037"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "2013-10-01T00:00:00Z",
+                "timestamp": 1380585600000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-012"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "2013-10-01T00:00:00Z",
+                "timestamp": 1380585600000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-029"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2013,
+                    10,
+                    1
+                  ]
+                ],
+                "date-time": "2013-10-01T00:00:00Z",
+                "timestamp": 1380585600000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-004"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Journal of Computational Physics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2013,
+                10
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.jcp.2013.04.045",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2013,
+                5,
+                22
+              ]
+            ],
+            "date-time": "2013-05-22T10:02:47Z",
+            "timestamp": 1369216967000
+          },
+          "page": "116-135",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 621,
+          "special_numbering": "C",
+          "title": [
+            "Generalized multiscale finite element methods (GMsFEM)"
+          ],
+          "prefix": "10.1016",
+          "volume": "251",
+          "author": [
+            {
+              "given": "Yalchin",
+              "family": "Efendiev",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Juan",
+              "family": "Galvis",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Thomas Y.",
+              "family": "Hou",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0005",
+              "doi-asserted-by": "crossref",
+              "first-page": "421",
+              "DOI": "10.1137/030600655",
+              "article-title": "On the use of a mixed multiscale finite element method for greater flexibility and increased speed or improved accuracy in reservoir simulation",
+              "volume": "2",
+              "author": "Aarnes",
+              "year": "2004",
+              "journal-title": "SIAM J. Multiscale Model. Simulat."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.jcp.2013.04.045_b0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "2319",
+              "DOI": "10.1137/07070108X",
+              "article-title": "Mixed multiscale finite element for stochastic porous media flows",
+              "volume": "30",
+              "author": "Aarnes",
+              "year": "2008",
+              "journal-title": "SIAM Sci. Comput."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0015",
+              "doi-asserted-by": "crossref",
+              "unstructured": "J.E. Aarnes, Y. Efendiev, L. Jiang, Analysis of multiscale finite element methods using global information for two-phase flow simulations, SIAM MMS, 2008.",
+              "DOI": "10.1137/070688481"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2013.04.045_b0020",
+              "doi-asserted-by": "crossref",
+              "first-page": "337",
+              "DOI": "10.1137/050634566",
+              "article-title": "A hierarchical multiscale method for two-phase flow based upon mixed finite elements and nonuniform grids",
+              "volume": "5",
+              "author": "Aarnes",
+              "year": "2006",
+              "journal-title": "Multiscale Model. Simul."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2013.04.045_b0025",
+              "doi-asserted-by": "crossref",
+              "first-page": "790",
+              "DOI": "10.1137/040611239",
+              "article-title": "A multiscale finite element method for numerical homogenization",
+              "volume": "4",
+              "author": "Allaire",
+              "year": "2005",
+              "journal-title": "SIAM J. Multiscale Model. Simulat."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0030",
+              "series-title": "Approximation of Large-Scale Dynamical Systems",
+              "author": "Antoulas",
+              "year": "2005"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0035",
+              "doi-asserted-by": "crossref",
+              "first-page": "453",
+              "DOI": "10.1023/A:1021295215383",
+              "article-title": "Implementation of a locally conservative numerical subgrid upscaling scheme for two-phase Darcy flow",
+              "volume": "6",
+              "author": "Arbogast",
+              "year": "2002",
+              "journal-title": "Comput. Geosci."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2013.04.045_b0040",
+              "doi-asserted-by": "crossref",
+              "first-page": "319",
+              "DOI": "10.1137/060662587",
+              "article-title": "A multiscale mortar mixed finite element method",
+              "volume": "6",
+              "author": "Arbogast",
+              "year": "2007",
+              "journal-title": "SIAM J. Multiscale Model. Simul."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0045",
+              "doi-asserted-by": "crossref",
+              "unstructured": "D.N. Arnold, F. Brezzi, B. Cockburn, L.D. Marini, Unified analysis of discontinuous Galerkin methods for elliptic problems, SIAM J. Numer. Anal. 39 (2001/02), pp. 1749–1779 (electronic).",
+              "DOI": "10.1137/S0036142901384162"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0050",
+              "doi-asserted-by": "crossref",
+              "first-page": "373",
+              "DOI": "10.1137/100791051",
+              "article-title": "Optimal Local Approximation Spaces for Generalized Finite Element Methods with Application to Multiscale Problems",
+              "volume": "9",
+              "author": "Babuska",
+              "year": "2011",
+              "journal-title": "Multiscale Model. Simul., SIAM"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0055",
+              "doi-asserted-by": "crossref",
+              "first-page": "727",
+              "DOI": "10.1002/(SICI)1097-0207(19970228)40:4<727::AID-NME86>3.0.CO;2-N",
+              "article-title": "The partition of unity method",
+              "volume": "40",
+              "author": "Babuška",
+              "year": "1997",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0060",
+              "doi-asserted-by": "crossref",
+              "first-page": "510",
+              "DOI": "10.1137/0720034",
+              "article-title": "Generalized Finite Element Methods: Their Performance and Their Relation to Mixed Methods",
+              "volume": "20",
+              "author": "Babuška",
+              "year": "1983",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "issue": "339",
+              "key": "10.1016/j.jcp.2013.04.045_b0065",
+              "doi-asserted-by": "crossref",
+              "first-page": "667",
+              "DOI": "10.1016/j.crma.2004.08.006",
+              "article-title": "An ’Empirical Interpolation’ Method: Application to Efficient Reduced-Basis Discretization of Partial Differential Equations",
+              "volume": "I",
+              "author": "Barrault",
+              "year": "2004",
+              "journal-title": "C.R. Acad. Sci. Paris Series"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0070",
+              "series-title": "Asymptotic Analysis for Periodic Structure",
+              "author": "Bensoussan",
+              "year": "1978"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2013.04.045_b0080",
+              "doi-asserted-by": "crossref",
+              "first-page": "466",
+              "DOI": "10.1137/070688791",
+              "article-title": "Reduced-basis approach for homogenization beyond periodic setting",
+              "volume": "7",
+              "author": "Boyoval",
+              "year": "2008",
+              "journal-title": "SIAM MMS"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0085",
+              "doi-asserted-by": "crossref",
+              "first-page": "435",
+              "DOI": "10.1007/s11831-010-9056-z",
+              "article-title": "Reduced Basis Techniques for Stochastic Problems",
+              "volume": "17",
+              "author": "Boyaval",
+              "year": "2010",
+              "journal-title": "Arch. Comput. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0090",
+              "series-title": "Linear System Theory and Design",
+              "author": "Chen",
+              "year": "1984"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0095",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Y. Chen, L. Durlofsky, An ensemble level upscaling approach for efficient estimation of fine-scale production statistics using coarse-scale simulations, SPE paper 106086, presented at the SPE Reservoir Simulation Symposium, Houston, Feb. 26–28, 2007.",
+              "DOI": "10.2118/106086-MS"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0100",
+              "doi-asserted-by": "crossref",
+              "first-page": "1041",
+              "DOI": "10.1016/S0309-1708(03)00101-5",
+              "article-title": "A coupled local-global upscaling approach for simulating flow in highly heterogeneous formations",
+              "volume": "26",
+              "author": "Chen",
+              "year": "2003",
+              "journal-title": "Adv. Water Resour."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0105",
+              "doi-asserted-by": "crossref",
+              "first-page": "541",
+              "DOI": "10.1090/S0025-5718-02-01441-2",
+              "article-title": "A mixed multiscale finite element method for elliptic problems with oscillating coefficients",
+              "volume": "72",
+              "author": "Chen",
+              "year": "2002",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0110",
+              "doi-asserted-by": "crossref",
+              "unstructured": "M. Dryja, On discontinuous Galerkin methods for elliptic problems with discontinuous coefficients, Comput. Methods Appl. Math. 3 (2003) 76–85 (electronic).",
+              "DOI": "10.2478/cmam-2003-0007"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0115",
+              "doi-asserted-by": "crossref",
+              "first-page": "699",
+              "DOI": "10.1029/91WR00107",
+              "article-title": "Numerical calculation of equivalent grid block permeability tensors for heterogeneous porous media",
+              "volume": "27",
+              "author": "Durlofsky",
+              "year": "1991",
+              "journal-title": "Water Resour. Res."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0120",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Y. Efendiev, J. Galvis, A domain decomposition preconditioner for multiscale high-contrast problems, in: Y. Huang, R. Kornhuber, O. Widlund, J. Xu (Eds.), Domain Decomposition Methods in Science and Engineering XIX, Vol. 78 of Lecture Notes in Computational Science and Engineering, Springer-Verlag, 2011, Part 2, pp. 189–196.",
+              "DOI": "10.1007/978-3-642-11304-8_20"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0125",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Y. Efendiev, J. Galvis. Coarse-grid multiscale model reduction techniques for flows in heterogeneous media and applications, Chapter of Numerical Analysis of Multiscale Problems, Lecture Notes in Computational Science and, Engineering, vol. 83, pp. 97–125.",
+              "DOI": "10.1007/978-3-642-22061-6_4"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0130",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Y. Efendiev, J. Galvis, P. Vassielvski, Spectral element agglomerate algebraic multigrid methods for elliptic problems with high-Contrast coefficients, in: Y. Huang, R. Kornhuber, O. Widlund, J. Xu (Eds.), Domain Decomposition Methods in Science and Engineering XIX, Vol. 78 of Lecture Notes in Computational Science and Engineering, Springer-Verlag, 2011, Part 3, pp. 407–414.",
+              "DOI": "10.1007/978-3-642-11304-8_47"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0135",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Y. Efendiev, J. Galvis, R. Lazarov, J. Willems, Robust domain decomposition preconditioners for abstract symmetric positive definite bilinear forms, ESAIM: Mathematical Modelling and Numerical Analysis, vol. 46, September 2012, pp. 1175–1199.",
+              "DOI": "10.1051/m2an/2011073"
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.jcp.2013.04.045_b0145",
+              "doi-asserted-by": "crossref",
+              "first-page": "415",
+              "DOI": "10.2478/cmam-2012-0031",
+              "article-title": "Robust two-level domain decomposition preconditioners for high-contrast anisotropic flows in multiscale media",
+              "volume": "12",
+              "author": "Efendiev",
+              "year": "2012",
+              "journal-title": "Comput. Methods Appl. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0290",
+              "unstructured": "Y. Efendiev, J. Galvis, R. Lazarov, M. Moon, M. Sarkis, Generalized multiscale finite element method, Symmetric Interior Penalty Coupling, submitted."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.jcp.2013.04.045_b0150",
+              "doi-asserted-by": "crossref",
+              "first-page": "1317",
+              "DOI": "10.1137/110853030",
+              "article-title": "A systematic coarse-scale model reduction technique for parameter-dependent flows in highly heterogeneous media and its applications",
+              "volume": "10",
+              "author": "Efendiev",
+              "year": "2012",
+              "journal-title": "SIAM MMS"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0155",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Y. Efendiev, J. Galvis, X.H. Wu, Multiscale finite element methods for high-contrast problems using local spectral basis functions, J. Comput. Phys. 230 (4) (2011) 937–955.",
+              "DOI": "10.1016/j.jcp.2010.09.026"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0160",
+              "unstructured": "Y. Efendiev, J. Galvis, G. Li, M. Presho, Generalized Multiscale Finite Element Methods. Oversampling Strategies, Int. J. Multiscale Comput. Eng., accepted for publication."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2013.04.045_b0165",
+              "doi-asserted-by": "crossref",
+              "first-page": "155",
+              "DOI": "10.1016/j.jcp.2006.05.015",
+              "article-title": "Accurate multiscale finite element methods for two-phase flow simulations",
+              "volume": "220",
+              "author": "Efendiev",
+              "year": "2006",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0170",
+              "series-title": "Multiscale finite element methods, Theory and applications",
+              "author": "Efendiev",
+              "year": "2009"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0175",
+              "doi-asserted-by": "crossref",
+              "first-page": "888",
+              "DOI": "10.1137/S0036142997330329",
+              "article-title": "Convergence of a nonconforming multiscale finite element method",
+              "volume": "37",
+              "author": "Efendiev",
+              "year": "2000",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.jcp.2013.04.045_b0180",
+              "doi-asserted-by": "crossref",
+              "first-page": "1461",
+              "DOI": "10.1137/090751190",
+              "article-title": "Domain decomposition preconditioners for multiscale flows in high contrast media",
+              "volume": "8",
+              "author": "Galvis",
+              "year": "2010",
+              "journal-title": "SIAM J. Multiscale Model. Simul."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.jcp.2013.04.045_b0185",
+              "doi-asserted-by": "crossref",
+              "first-page": "1621",
+              "DOI": "10.1137/100790112",
+              "article-title": "Domain decomposition preconditioners for multiscale flows in high-contrast media: Reduced dimension coarse spaces",
+              "volume": "8",
+              "author": "Galvis",
+              "year": "2010",
+              "journal-title": "SIAM J. Multiscale Model. Simul."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0195",
+              "series-title": "Linear systems theory",
+              "author": "Hespanha",
+              "year": "2009"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0200",
+              "doi-asserted-by": "crossref",
+              "first-page": "169",
+              "DOI": "10.1006/jcph.1997.5682",
+              "article-title": "A multiscale finite element method for elliptic problems in composite materials and porous media",
+              "volume": "134",
+              "author": "Hou",
+              "year": "1997",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0205",
+              "doi-asserted-by": "crossref",
+              "first-page": "3",
+              "DOI": "10.1016/S0045-7825(98)00079-6",
+              "article-title": "The variational multiscale method - a paradigm for computational mechanics",
+              "volume": "166",
+              "author": "Hughes",
+              "year": "1998",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0210",
+              "doi-asserted-by": "crossref",
+              "first-page": "47",
+              "DOI": "10.1016/S0021-9991(03)00075-5",
+              "article-title": "Multi-scale finite volume method for elliptic problems in subsurface flow simulation",
+              "volume": "187",
+              "author": "Jenny",
+              "year": "2003",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0215",
+              "doi-asserted-by": "crossref",
+              "unstructured": "S. Krogstad, A sparse basis POD for model reduction of multiphase compressible flow, SPE 141973. This paper was prepared for presentation at the 2011 SPE Reservoir Simulation Symposium held in The Woodlands, Texas, USA, February 2011.",
+              "DOI": "10.2118/141973-MS"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0220",
+              "doi-asserted-by": "crossref",
+              "first-page": "616",
+              "DOI": "10.1016/j.jcp.2006.01.001",
+              "article-title": "Multi-scale finite-volume method for compressible multi-phase flow in porous media",
+              "volume": "216",
+              "author": "Lunati",
+              "year": "2006",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0230",
+              "series-title": "Domain decomposition methods for the numerical solution of partial differential equations, volume 61 of Lecture Notes in Computational Science and Engineering",
+              "author": "Mathew",
+              "year": "2008"
+            },
+            {
+              "issue": "23",
+              "key": "10.1016/j.jcp.2013.04.045_b0235",
+              "doi-asserted-by": "crossref",
+              "first-page": "9807",
+              "DOI": "10.1016/j.jcp.2008.07.025",
+              "article-title": "A multiscale reduced-basis method for parameterized elliptic partial differential equations with multiple scales",
+              "volume": "227",
+              "author": "Nguyen",
+              "year": "2008",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0240",
+              "doi-asserted-by": "crossref",
+              "unstructured": "H. Owhadi, L. Zhang, Metric based up-scaling, Commun. Pure Appl. Math. LX (2007) 675–723.",
+              "DOI": "10.1002/cpa.20163"
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.jcp.2013.04.045_b0245",
+              "doi-asserted-by": "crossref",
+              "first-page": "1373",
+              "DOI": "10.1137/100813968",
+              "article-title": "Localized bases for finite dimensional homogenization approximations with non-separated scales and high-contrast",
+              "volume": "9",
+              "author": "Owhadi",
+              "year": "2011",
+              "journal-title": "SIAM J. Multiscale Model. Simul."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0250",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rivière, Béatrice, Discontinuous Galerkin methods for solving elliptic and parabolic equation, vol. 35 of Frontiers in Applied Mathematics, Society for Industrial and Applied Mathematics (SIAM), Philadelphia, 2008.",
+              "DOI": "10.1137/1.9780898717440"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0255",
+              "doi-asserted-by": "crossref",
+              "unstructured": "G. Rozza, D.B.P Huynh, A.T. Patera, Reduced basis approximation and a posteriori error estimation for affinely parametrized elliptic coercive partial differential equations, Application to transport and continuum mechanics, Arch. Comput. Methods Eng. 15 (3) (2008) 229–275.",
+              "DOI": "10.1007/s11831-008-9019-9"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0265",
+              "series-title": "Domain decomposition methods—algorithms and theory, volume 34 of Springer Series in Computational Mathematics",
+              "author": "Toselli",
+              "year": "2005"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0270",
+              "unstructured": "S. Volkwein, Proper orthogonal decomposition surrogate models for nonlinear dynamical systems: error estimates and suboptimal control in reduction of large-scale systems, in: P. Benner, V. Mehrmann, D.C. Sorensen (Eds.), Lecture Notes in Computational Science and Engineering, vol. 45, 2005, pp. 261–306."
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0275",
+              "first-page": "185",
+              "article-title": "Analysis of upscaling absolute permeability",
+              "volume": "2",
+              "author": "Wu",
+              "year": "2002",
+              "journal-title": "Discr. Contin. Dyn. Syst., Ser. B"
+            },
+            {
+              "key": "10.1016/j.jcp.2013.04.045_b0280",
+              "doi-asserted-by": "crossref",
+              "first-page": "121",
+              "DOI": "10.1007/s00791-004-0147-y",
+              "article-title": "On an energy minimizing basis for algebraic multigrid methods",
+              "volume": "7",
+              "author": "Xu",
+              "year": "2004",
+              "journal-title": "Comput. Visual Sci."
+            }
+          ],
+          "container-title": [
+            "Journal of Computational Physics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999113003392?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999113003392?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                2,
+                22
+              ]
+            ],
+            "date-time": "2023-02-22T00:59:51Z",
+            "timestamp": 1677027591000
+          },
+          "score": 48.141056,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0021999113003392"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2013,
+                10
+              ]
+            ]
+          },
+          "references-count": 52,
+          "alternative-id": [
+            "S0021999113003392"
+          ],
+          "URL": "https://doi.org/10.1016/j.jcp.2013.04.045",
+          "ISSN": [
+            "0021-9991"
+          ],
+          "issn-type": [
+            {
+              "value": "0021-9991",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2013,
+                10
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "Generalized multiscale finite element methods (GMsFEM)",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Journal of Computational Physics",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.jcp.2013.04.045",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "Copyright © 2013 Elsevier Inc. All rights reserved.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ]
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2026-11-15T10:20:21Z",
+            "timestamp": 1794738021949,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Cham",
+          "reference-count": 0,
+          "publisher": "Springer International Publishing",
+          "isbn-type": [
+            {
+              "value": "9783031204081",
+              "type": "print"
+            },
+            {
+              "value": "9783031204098",
+              "type": "electronic"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "link.springer.com"
+            ],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "DOI": "10.1007/978-3-031-20409-8_12",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:23Z",
+            "timestamp": 1686128603000
+          },
+          "page": "265-384",
+          "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "GMsFEM for selected applications"
+          ],
+          "prefix": "10.1007",
+          "author": [
+            {
+              "given": "Eric",
+              "family": "Chung",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Yalchin",
+              "family": "Efendiev",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Thomas Y.",
+              "family": "Hou",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                8
+              ]
+            ]
+          },
+          "container-title": [
+            "Applied Mathematical Sciences",
+            "Multiscale Model Reduction"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://link.springer.com/content/pdf/10.1007/978-3-031-20409-8_12",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:47Z",
+            "timestamp": 1686128627000
+          },
+          "score": 41.83512,
+          "resource": {
+            "primary": {
+              "URL": "https://link.springer.com/10.1007/978-3-031-20409-8_12"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "ISBN": [
+            "9783031204081",
+            "9783031204098"
+          ],
+          "references-count": 0,
+          "URL": "https://doi.org/10.1007/978-3-031-20409-8_12",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1007/978-3-031-20409-8",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "ISSN": [
+            "0066-5452",
+            "2196-968X"
+          ],
+          "issn-type": [
+            {
+              "value": "0066-5452",
+              "type": "print"
+            },
+            {
+              "value": "2196-968X",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "8 June 2023",
+              "order": 1,
+              "name": "first_online",
+              "label": "First Online",
+              "group": {
+                "name": "ChapterHistory",
+                "label": "Chapter History"
+              }
+            }
+          ]
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2026-11-15T10:20:22Z",
+            "timestamp": 1794738022382,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Cham",
+          "reference-count": 0,
+          "publisher": "Springer International Publishing",
+          "isbn-type": [
+            {
+              "value": "9783031204081",
+              "type": "print"
+            },
+            {
+              "value": "9783031204098",
+              "type": "electronic"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "link.springer.com"
+            ],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "DOI": "10.1007/978-3-031-20409-8_16",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:23Z",
+            "timestamp": 1686128603000
+          },
+          "page": "439-456",
+          "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Global-local multiscale model reduction using GMsFEM"
+          ],
+          "prefix": "10.1007",
+          "author": [
+            {
+              "given": "Eric",
+              "family": "Chung",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Yalchin",
+              "family": "Efendiev",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Thomas Y.",
+              "family": "Hou",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                8
+              ]
+            ]
+          },
+          "container-title": [
+            "Applied Mathematical Sciences",
+            "Multiscale Model Reduction"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://link.springer.com/content/pdf/10.1007/978-3-031-20409-8_16",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:54Z",
+            "timestamp": 1686128634000
+          },
+          "score": 41.831127,
+          "resource": {
+            "primary": {
+              "URL": "https://link.springer.com/10.1007/978-3-031-20409-8_16"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "ISBN": [
+            "9783031204081",
+            "9783031204098"
+          ],
+          "references-count": 0,
+          "URL": "https://doi.org/10.1007/978-3-031-20409-8_16",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1007/978-3-031-20409-8",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "ISSN": [
+            "0066-5452",
+            "2196-968X"
+          ],
+          "issn-type": [
+            {
+              "value": "0066-5452",
+              "type": "print"
+            },
+            {
+              "value": "2196-968X",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "8 June 2023",
+              "order": 1,
+              "name": "first_online",
+              "label": "First Online",
+              "group": {
+                "name": "ChapterHistory",
+                "label": "Chapter History"
+              }
+            }
+          ]
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2026-11-15T10:20:22Z",
+            "timestamp": 1794738022486,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Cham",
+          "reference-count": 0,
+          "publisher": "Springer International Publishing",
+          "isbn-type": [
+            {
+              "value": "9783031204081",
+              "type": "print"
+            },
+            {
+              "value": "9783031204098",
+              "type": "electronic"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "link.springer.com"
+            ],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "DOI": "10.1007/978-3-031-20409-8_14",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:23Z",
+            "timestamp": 1686128603000
+          },
+          "page": "397-411",
+          "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "GMsFEM for nonlinear problems"
+          ],
+          "prefix": "10.1007",
+          "author": [
+            {
+              "given": "Eric",
+              "family": "Chung",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Yalchin",
+              "family": "Efendiev",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Thomas Y.",
+              "family": "Hou",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                8
+              ]
+            ]
+          },
+          "container-title": [
+            "Applied Mathematical Sciences",
+            "Multiscale Model Reduction"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://link.springer.com/content/pdf/10.1007/978-3-031-20409-8_14",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:55Z",
+            "timestamp": 1686128635000
+          },
+          "score": 41.588303,
+          "resource": {
+            "primary": {
+              "URL": "https://link.springer.com/10.1007/978-3-031-20409-8_14"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "ISBN": [
+            "9783031204081",
+            "9783031204098"
+          ],
+          "references-count": 0,
+          "URL": "https://doi.org/10.1007/978-3-031-20409-8_14",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1007/978-3-031-20409-8",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "ISSN": [
+            "0066-5452",
+            "2196-968X"
+          ],
+          "issn-type": [
+            {
+              "value": "0066-5452",
+              "type": "print"
+            },
+            {
+              "value": "2196-968X",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "8 June 2023",
+              "order": 1,
+              "name": "first_online",
+              "label": "First Online",
+              "group": {
+                "name": "ChapterHistory",
+                "label": "Chapter History"
+              }
+            }
+          ]
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2026-11-15T10:19:14Z",
+            "timestamp": 1794737954749,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Cham",
+          "reference-count": 0,
+          "publisher": "Springer International Publishing",
+          "isbn-type": [
+            {
+              "value": "9783031204081",
+              "type": "print"
+            },
+            {
+              "value": "9783031204098",
+              "type": "electronic"
+            }
+          ],
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "link.springer.com"
+            ],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "DOI": "10.1007/978-3-031-20409-8_9",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:23Z",
+            "timestamp": 1686128603000
+          },
+          "page": "213-228",
+          "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 1,
+          "title": [
+            "Space-time GMsFEM"
+          ],
+          "prefix": "10.1007",
+          "author": [
+            {
+              "given": "Eric",
+              "family": "Chung",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Yalchin",
+              "family": "Efendiev",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Thomas Y.",
+              "family": "Hou",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                8
+              ]
+            ]
+          },
+          "container-title": [
+            "Applied Mathematical Sciences",
+            "Multiscale Model Reduction"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://link.springer.com/content/pdf/10.1007/978-3-031-20409-8_9",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T09:03:40Z",
+            "timestamp": 1686128620000
+          },
+          "score": 41.3493,
+          "resource": {
+            "primary": {
+              "URL": "https://link.springer.com/10.1007/978-3-031-20409-8_9"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "ISBN": [
+            "9783031204081",
+            "9783031204098"
+          ],
+          "references-count": 0,
+          "URL": "https://doi.org/10.1007/978-3-031-20409-8_9",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1007/978-3-031-20409-8",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "ISSN": [
+            "0066-5452",
+            "2196-968X"
+          ],
+          "issn-type": [
+            {
+              "value": "0066-5452",
+              "type": "print"
+            },
+            {
+              "value": "2196-968X",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "8 June 2023",
+              "order": 1,
+              "name": "first_online",
+              "label": "First Online",
+              "group": {
+                "name": "ChapterHistory",
+                "label": "Chapter History"
+              }
+            }
+          ]
+        }
+      ],
+      "items-per-page": 5,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

@@ -1,0 +1,4137 @@
+{
+  "meta": {
+    "query": "neural basis arbitrary geometry Galerkin eigenvalue",
+    "url": "https://api.crossref.org/works?query.bibliographic=neural+basis+arbitrary+geometry+Galerkin+eigenvalue&rows=8",
+    "utc": "2026-12-03T06:30:27.117664+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 1372045,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                18
+              ]
+            ],
+            "date-time": "2026-11-18T00:46:37Z",
+            "timestamp": 1794962797177,
+            "version": "4.9.1"
+          },
+          "reference-count": 36,
+          "publisher": "American Physical Society (APS)",
+          "issue": "1",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    1,
+                    11
+                  ]
+                ],
+                "date-time": "2024-01-11T00:00:00Z",
+                "timestamp": 1704931200000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100000266",
+              "name": "Engineering and Physical Sciences Research Council",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "EP/N031776/1"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "EP/N031776/1"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100000266",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "journals.aps.org"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Phys. Rev. Research"
+          ],
+          "accepted": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                8
+              ]
+            ]
+          },
+          "abstract": "<jats:p>Systems with an effectively non-Hermitian Hamiltonian display an enhanced sensitivity to parametric and dynamic perturbations, which arises from the nonorthogonality of their eigenstates. This enhanced sensitivity can be quantified by the phase rigidity, which mathematically corresponds to the eigenvalue condition number and physically also determines the Petermann factor of quantum noise theory. Here, we derive an exact nonperturbative expression for this sensitivity measure that applies to arbitrary eigenvalue configurations. The expression separates spectral correlations from additional geometric data and retains a simple asymptotic behavior close to exceptional points (EPs) of any order, while capturing the role of additional states in the system. This reveals that such states can have a sizable effect even if they are spectrally well separated and identifies the specific matrix whose elements determine this nonperturbative effect. The employed algebraic approach, which follows the eigenvectors-from-eigenvalues school of thought, also provides direct insights into the geometry of the states near an EP. For instance, it can be used to show that the phase rigidity follows a striking equipartition principle in the quasidegenerate subspace of a system.</jats:p>\n                  <jats:sec>\n                    <jats:title/>\n                    <jats:supplementary-material>\n                      <jats:permissions>\n                        <jats:copyright-statement>Published by the American Physical Society</jats:copyright-statement>\n                        <jats:copyright-year>2024</jats:copyright-year>\n                      </jats:permissions>\n                    </jats:supplementary-material>\n                  </jats:sec>",
+          "DOI": "10.1103/physrevresearch.6.013044",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                11
+              ]
+            ],
+            "date-time": "2024-01-11T10:02:20Z",
+            "timestamp": 1704967340000
+          },
+          "update-policy": "https://doi.org/10.1103/crossmark-policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 14,
+          "title": [
+            "Eigenvalue sensitivity from eigenstate geometry near and beyond arbitrary-order exceptional points"
+          ],
+          "prefix": "10.1103",
+          "volume": "6",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0002-7959-0992",
+              "authenticated-orcid": true,
+              "given": "Henning",
+              "family": "Schomerus",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Department of Physics, Lancaster University, Lancaster LA1 4YB, United Kingdom"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "16",
+          "published-online": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                11
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "PhysRevResearch.6.013044Cc1R1",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1017/CBO9780511976186",
+              "volume-title": "Non-Hermitian Quantum Mechanics",
+              "author": "N. Moiseyev",
+              "year": "2011"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc2R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1080/00018732.2021.1876991"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc3R1",
+              "volume-title": "Perturbation Theory for Linear Operators",
+              "author": "T. Kato",
+              "year": "2013"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc4R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevE.61.929"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc5R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/B:CJOP.0000044002.05657.04"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc6R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1088/0305-4470/37/6/034"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc7R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevLett.112.203901"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc8R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1364/PRJ.396115"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc9R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevResearch.2.013058"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc10R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1038/s41467-022-30715-8"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc11R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevLett.125.180403"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc12R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevE.55.R1"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc13R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/JQE.1979.1070064"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc14R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevA.39.1253"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc15R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevA.61.023810"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc16R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1080/09500340308234532"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc17R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevA.84.063833"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc18R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevResearch.4.033226"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc19R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevLett.77.4314"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc20R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevLett.77.627"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc21R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1364/OPTICA.412596"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc22R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1038/s41566-018-0213-5"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc23R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1038/s41467-020-15341-6"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc24R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1038/s41467-020-16863-9"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc25R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1038/s41467-020-19090-4"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc26R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1038/nature18605"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc27R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/RevModPhys.93.015005"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc28R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevX.9.041015"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc29R1",
+              "volume-title": "The Graduate Students Guide to Numerical Analysis 98: Lecture Notes from the VIII EPSRC Summer School in Numerical Analysis",
+              "author": "L. N. Trefethen",
+              "year": "2005"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc30R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevLett.81.3367"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc31R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevResearch.1.033182"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc32R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevA.106.063509"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc33R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevResearch.4.033179"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc34R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/bull/1722"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc35R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1103/PhysRevResearch.5.033042"
+            },
+            {
+              "key": "PhysRevResearch.6.013044Cc38R1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1088/0305-4470/29/13/029"
+            }
+          ],
+          "container-title": [
+            "Physical Review Research"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://link.aps.org/article/10.1103/PhysRevResearch.6.013044",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "syndication"
+            },
+            {
+              "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.6.013044/fulltext",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2024-11-12T18:15:12Z",
+            "timestamp": 1731435312000
+          },
+          "score": 26.603462,
+          "resource": {
+            "primary": {
+              "URL": "https://link.aps.org/doi/10.1103/PhysRevResearch.6.013044"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                11
+              ]
+            ]
+          },
+          "references-count": 36,
+          "journal-issue": {
+            "issue": "1",
+            "published-print": {
+              "date-parts": [
+                [
+                  2024,
+                  1
+                ]
+              ]
+            }
+          },
+          "URL": "https://doi.org/10.1103/physrevresearch.6.013044",
+          "ISSN": [
+            "2643-1564"
+          ],
+          "issn-type": [
+            {
+              "value": "2643-1564",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                11
+              ]
+            ]
+          },
+          "article-number": "013044"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                13
+              ]
+            ],
+            "date-time": "2026-11-13T06:53:57Z",
+            "timestamp": 1794552837758,
+            "version": "4.9.1"
+          },
+          "publisher-location": "San Diego, California, USA",
+          "reference-count": 0,
+          "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "DOI": "10.52202/079017-4387",
+          "type": "proceedings-article",
+          "created": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                3
+              ]
+            ],
+            "date-time": "2025-11-03T11:20:56Z",
+            "timestamp": 1762168856000
+          },
+          "page": "138197-138249",
+          "source": "Crossref",
+          "is-referenced-by-count": 2,
+          "title": [
+            "Bounds for the smallest eigenvalue of the NTK for arbitrary spherical data of arbitrary dimension"
+          ],
+          "prefix": "10.52202",
+          "author": [
+            {
+              "given": "Kedar",
+              "family": "Karhadkar",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Michael",
+              "family": "Murray",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Guido",
+              "family": "Montúfar",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "29733",
+          "event": {
+            "name": "Advances in Neural Information Processing Systems 37",
+            "theme": "38th Conference on Neural Information Processing Systems (NeurIPS 2024)",
+            "location": "Vancouver, BC, Canada",
+            "acronym": "NeurIPS 2024",
+            "number": "37",
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  12,
+                  10
+                ]
+              ]
+            },
+            "end": {
+              "date-parts": [
+                [
+                  2024,
+                  12,
+                  15
+                ]
+              ]
+            }
+          },
+          "container-title": [
+            "Advances in Neural Information Processing Systems 37"
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2026-06-19T15:47:48Z",
+            "timestamp": 1781884068000
+          },
+          "score": 26.216972,
+          "resource": {
+            "primary": {
+              "URL": "http://www.proceedings.com/079017-4387.html"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "references-count": 0,
+          "URL": "https://doi.org/10.52202/079017-4387",
+          "published": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                23
+              ]
+            ],
+            "date-time": "2024-10-23T07:08:16Z",
+            "timestamp": 1729667296263,
+            "version": "3.28.0"
+          },
+          "publisher-location": "Reston, Virigina",
+          "reference-count": 25,
+          "publisher": "American Institute of Aeronautics and Astronautics",
+          "content-domain": {
+            "domain": [
+              "arc.aiaa.org"
+            ],
+            "crossmark-restriction": true
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2007,
+                6,
+                25
+              ]
+            ]
+          },
+          "DOI": "10.2514/6.2007-4080",
+          "type": "proceedings-article",
+          "created": {
+            "date-parts": [
+              [
+                2012,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2012-12-19T17:55:20Z",
+            "timestamp": 1355939720000
+          },
+          "update-policy": "http://dx.doi.org/10.2514/aiaa_crossmarkpolicy",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "A Discontinuous Galerkin Method Using Taylor Basis for Compressible Flows on Arbitrary Grids"
+          ],
+          "prefix": "10.2514",
+          "author": [
+            {
+              "given": "Hong",
+              "family": "Luo",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "North Carolina State University"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Joseph",
+              "family": "Baum",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "SAIC"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Rainald",
+              "family": "Lohner",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "GMU"
+                }
+              ],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "1387",
+          "published-online": {
+            "date-parts": [
+              [
+                2007,
+                6,
+                15
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "p_1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1998.5892"
+            },
+            {
+              "key": "p_2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-642-59721-3_1"
+            },
+            {
+              "key": "p_3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/2.436"
+            },
+            {
+              "key": "p_4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1997.5454"
+            },
+            {
+              "key": "p_5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1996.5572"
+            },
+            {
+              "key": "p_6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2005.06.019"
+            },
+            {
+              "key": "p_7",
+              "unstructured": "7H. Luo, J. D. Baum, and R. Löhner, \"A Hermite WENO-based Limiter for Discontinuous Galerkin Method on Unstructured Grids\", Journal of Computational Physics, doi: 10.1016/j.jcp.200612.017."
+            },
+            {
+              "volume": "2007",
+              "journal-title": "International Journal for Numerical Methods in Engineering",
+              "author": "Luo H.",
+              "key": "p_8"
+            },
+            {
+              "key": "p_9",
+              "first-page": "2006",
+              "author": "Luo H.",
+              "year": "2006",
+              "journal-title": "AIAA Paper"
+            },
+            {
+              "key": "p_10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1998.6076"
+            },
+            {
+              "key": "p_11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0021-9991(74)90019-9"
+            },
+            {
+              "key": "p_12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0021-9991(87)90031-3"
+            },
+            {
+              "key": "p_13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1994.1187"
+            },
+            {
+              "key": "p_14",
+              "first-page": "115",
+              "volume": "193",
+              "author": "Qiu J.",
+              "year": "2003",
+              "journal-title": "SIAM Journal of Scientific Computing"
+            },
+            {
+              "key": "p_15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0021-9991(77)90095-X"
+            },
+            {
+              "key": "p_16",
+              "first-page": "87",
+              "author": "Allmaras S. R.",
+              "year": "1987",
+              "journal-title": "AIAA Paper"
+            },
+            {
+              "key": "p_17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/(SICI)1097-0363(19990915)31:1<121::AID-FLD959>3.0.CO;2-S"
+            },
+            {
+              "volume-title": "Conference on Computational Fluid Dynamics",
+              "year": "2004",
+              "author": "Huynh H.T.",
+              "key": "p_18"
+            },
+            {
+              "key": "p_19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF01414629"
+            },
+            {
+              "key": "p_20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1997.5793"
+            },
+            {
+              "key": "p_21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/1.7575"
+            },
+            {
+              "key": "p_22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1998.6165"
+            },
+            {
+              "key": "p_23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0021-9991(84)90142-6"
+            },
+            {
+              "key": "p_24",
+              "first-page": "1989",
+              "author": "Barth T. J.",
+              "year": "1989",
+              "journal-title": "AIAA Paper"
+            },
+            {
+              "key": "p_26",
+              "unstructured": "Figure 17"
+            }
+          ],
+          "event": {
+            "name": "18th AIAA Computational Fluid Dynamics Conference",
+            "location": "Miami, Florida"
+          },
+          "container-title": [
+            "18th AIAA Computational Fluid Dynamics Conference"
+          ],
+          "link": [
+            {
+              "URL": "http://arc.aiaa.org/doi/pdf/10.2514/6.2007-4080",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2021-03-16T01:40:42Z",
+            "timestamp": 1615858842000
+          },
+          "score": 25.839687,
+          "resource": {
+            "primary": {
+              "URL": "https://arc.aiaa.org/doi/10.2514/6.2007-4080"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2007,
+                6,
+                15
+              ]
+            ]
+          },
+          "references-count": 25,
+          "alternative-id": [
+            "10.2514/6.2007-4080",
+            "10.2514/MCFD07"
+          ],
+          "URL": "https://doi.org/10.2514/6.2007-4080",
+          "published": {
+            "date-parts": [
+              [
+                2007,
+                6,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                11
+              ]
+            ],
+            "date-time": "2026-11-11T02:10:14Z",
+            "timestamp": 1794363014969,
+            "version": "4.9.0"
+          },
+          "publisher-location": "Berlin, Heidelberg",
+          "reference-count": 4,
+          "publisher": "Springer Berlin Heidelberg",
+          "isbn-type": [
+            {
+              "value": "9783540851806",
+              "type": "print"
+            },
+            {
+              "value": "9783540851813",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2009
+              ]
+            ]
+          },
+          "DOI": "10.1007/978-3-540-85181-3_34",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2009,
+                4,
+                3
+              ]
+            ],
+            "date-time": "2009-04-03T09:25:00Z",
+            "timestamp": 1238750700000
+          },
+          "page": "1005-1010",
+          "source": "Crossref",
+          "is-referenced-by-count": 1,
+          "title": [
+            "A discontinuous Galerkin method using Taylor basis for computing shock waves on arbitrary grids"
+          ],
+          "prefix": "10.1007",
+          "author": [
+            {
+              "given": "H.",
+              "family": "Luo",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "J.D.",
+              "family": "Baum",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "R.",
+              "family": "Löhner",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "reference": [
+            {
+              "key": "34_CR1",
+              "doi-asserted-by": "publisher",
+              "first-page": "199",
+              "DOI": "10.1006/jcph.1998.5892",
+              "volume": "141",
+              "author": "B. Cockburn",
+              "year": "1998",
+              "unstructured": "Cockburn B. and C. W. Shu C. W. : The Runge-Kutta Discontinuous Galerkin Method for conservation laws V: Multidimensional System. journal of computational physics, Vol. 141, pp. 199-224, 1998.",
+              "journal-title": "journal of computational physics"
+            },
+            {
+              "key": "34_CR2",
+              "unstructured": "Luo H., Baum J.D., and Löhner R. : A Hermit WENO-based limiter for DG method on unstructured grids. journal of computational physics, doi:10.1016/j.jcp.2006,12.017, 2007."
+            },
+            {
+              "key": "34_CR3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Luo H., Baum J.D., and Löhner R. : On the computation of steady-state compressible flows using a discontinuous Galerkin method. International Journal for Numerical Methods in Engineering, doi:10.1002/nme.208, 2007.",
+              "DOI": "10.1002/nme.208"
+            },
+            {
+              "issue": "2",
+              "key": "34_CR4",
+              "doi-asserted-by": "publisher",
+              "first-page": "767",
+              "DOI": "10.1016/j.jcp.2005.06.019",
+              "volume": "211",
+              "author": "H. Luo",
+              "year": "2006",
+              "unstructured": "Luo H., Baum J.D., and Löhner R. : A p-multigrid Discontinuous Galerkin Method for the Euler Equations on Unstructured Grids. journal of computational physics, Vol. 211, No. 2, pp. 767-783, 2006.",
+              "journal-title": "journal of computational physics"
+            }
+          ],
+          "container-title": [
+            "Shock Waves"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/978-3-540-85181-3_34.pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                27
+              ]
+            ],
+            "date-time": "2021-04-27T07:22:52Z",
+            "timestamp": 1619508172000
+          },
+          "score": 25.485912,
+          "resource": {
+            "primary": {
+              "URL": "http://link.springer.com/10.1007/978-3-540-85181-3_34"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2009
+              ]
+            ]
+          },
+          "ISBN": [
+            "9783540851806",
+            "9783540851813"
+          ],
+          "references-count": 4,
+          "URL": "https://doi.org/10.1007/978-3-540-85181-3_34",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1007/978-3-540-85181-3",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2009
+              ]
+            ]
+          }
+        },
+        {
+          "institution": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03nh7d505",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Ecole centrale de Nantes"
+            }
+          ],
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                28
+              ]
+            ],
+            "date-time": "2026-09-28T14:02:05Z",
+            "timestamp": 1790604125040,
+            "version": "4.1.0"
+          },
+          "reference-count": 82,
+          "publisher": "Agence Bibliographique de l'Enseignement Supérieur",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "abstract": "<jats:title>Méthode de Points Matériels Galerkin Discontinus Arbitraire Précis à Haut Ordre</jats:title>\n                <jats:p xml:lang=\"fr\">L'objectif principal de cette thèse est d'étendre la DGMPM de premier ordre à des approximations précises arbitraires d'ordreélevé. Ceci est réalisé en adaptant l'approche ADER (Arbitrary High-Order Schemes using DERivatives) à la discrétisation spatiale particulière de la DGMPM. Tout d'abord, l'étape de prédiction permet la conception d'une projection particule vers grille de précision arbitraire, cohérente avec celle de l'approximation de Galerkin discontinue nodale définie aux points matériels. Cette opération est effectuée à l'aide d'une approximation des moindres carrés mobiles pour le champ prédicteur ADER. D'autre part, les degrés de liberté du champ prédicteur étant maintenant définis aux points matériels, le calcul de laréponse constitutive du matériau est assurée d'y être toujours calculée. Ceci est d'une importance cruciale pour les modèles constitutifs dépendants de l'histoire car tout transfert diffusif de variables internes est évité. Enfin, une formulation lagrangienne totale des équations est conservée, permettant le précalcul des approximations de Galerkin discontinue nodale et du champ prédicteur ADER une fois pour toute, jusqu'à ce que la grille arbitraire soit cassée si nécessaire. Enfin,certaines applications numériques sont réalisées, montrant les performances de l’ADER-DGMPM.</jats:p>",
+          "DOI": "10.70675/d2236851z93c3z4762z91d6z21e3da45fc84",
+          "type": "dissertation",
+          "created": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                8
+              ]
+            ],
+            "date-time": "2026-04-08T07:52:09Z",
+            "timestamp": 1775634729000
+          },
+          "approved": {
+            "date-parts": [
+              [
+                2023,
+                9,
+                19
+              ]
+            ]
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Arbitrary High Order Accurate Discontinuous Galerkin Material Point Method"
+          ],
+          "prefix": "10.70675",
+          "author": [
+            {
+              "given": "Alaa",
+              "family": "Lakiss",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "id": [
+                    {
+                      "id": "https://ror.org/03nh7d505",
+                      "id-type": "ROR",
+                      "asserted-by": "publisher"
+                    }
+                  ],
+                  "name": "Ecole centrale de Nantes"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "51494",
+          "reference": [
+            {
+              "key": "204873_62_16",
+              "doi-asserted-by": "crossref",
+              "unstructured": "LeVeque R. J., Finite volume methods for hyperbolic problems, Cambridge university press, 2002",
+              "DOI": "10.1017/CBO9780511791253",
+              "type": "book"
+            },
+            {
+              "key": "204873_64_4",
+              "unstructured": "Toro E.F., Riemann solvers and numerical methods for fluid dynamics: a practical introduction, Springer Science & Business Media, 2013",
+              "type": "book"
+            },
+            {
+              "key": "204873_63_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ortega A. L., Lombardini M., Pullin D., Meiron D. I., Numerical simulation of elastic-plastic solid mechanics using an eulerian stretch tensor approach and hlld riemann solver, in: Journal of Computational Physics, vol. 257, p. 414-441, 2014",
+              "DOI": "10.1016/j.jcp.2013.10.007",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_12",
+              "unstructured": "Belytschko T., Liu W. K., Moran B., Elkhodary K., Nonlinear finite elements for continua and structures, John wiley & sons, 2014",
+              "type": "book"
+            },
+            {
+              "key": "204873_66_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hesthaven J. S., Warburton T., Nodal discontinuous Galerkin methods: algorithms, analysis, and applications, Springer Science & Business Media, 2007",
+              "DOI": "10.1007/978-0-387-72067-8",
+              "type": "book"
+            },
+            {
+              "key": "204873_63_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Sulsky D., Chen Z., Schreyer H. L., A particle method for history-dependent materials, in: Computer methods in applied mechanics and engineering, vol. 118, n° 1-2, p. 179-196, 1994",
+              "DOI": "10.1016/0045-7825(94)90112-0",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cockburn B., Discontinuous galerkin methods for convection-dominated problems, in: High-order methods for computational physics, p. 69-224, Springer, 1999",
+              "DOI": "10.1007/978-3-662-03882-6_2",
+              "type": "book-chapter"
+            },
+            {
+              "key": "204873_64_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gassner G., Dumbser M., Hindenlang F., Munz C.-D., Explicit one-step time discretizations for discontinuous galerkin and finite volume schemes based on local predictors, in: Journal of Computational Physics, vol. 230, n° 11, p. 4232-4247, 2011",
+              "DOI": "10.1016/j.jcp.2010.10.024",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Lee C.H., Gil A.J., Bonet J., Development of a cell centred upwind finite volume algorithm for a new conservation law formulation in structural dynamics, in: Computers & Structures, vol. 118, p. 13-38, 2013",
+              "DOI": "10.1016/j.compstruc.2012.12.008",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Renaud A., Heuzé T., Stainier L., A discontinuous galerkin material point method for the solution of impact problems in solid dynamics, in: Journal of computational physics, vol. 369, p. 80-102, 2018",
+              "DOI": "10.1016/j.jcp.2018.05.001",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_17",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chavent G., Salzano G., A finite-element method for the 1-d water flooding problem with gravity, in: Journal of Computational Physics, vol. 45, n° 3, p. 307-344, 1982",
+              "DOI": "10.1016/0021-9991(82)90107-3",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Haider J., Lee C. H., Gil A. J., Bonet J., A first-order hyperbolic framework for large strain computational solid dynamics: An upwind cell centred total lagrangian scheme, in: International Journal for Numerical Methods in Engineering, vol. 109, n° 3, p. 407-456, 2017",
+              "DOI": "10.1002/nme.5293",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Clain S., Diot S., Loubère R., A high-order finite volume method for systems of conservation laws-multi-dimensional optimal order detection (mood), in: Journal of computational Physics, vol. 230, n° 10, p. 4028-4050, 2011",
+              "DOI": "10.1016/j.jcp.2011.02.026",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Trangenstein J., Colella P., A higher-order godunov method for modeling finite deformation in elastic-plastic solids, in: Communications on Pure and Applied Mathematics, vol. 44, p. 41-100, 1991",
+              "DOI": "10.1002/cpa.3160440103",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hammerquist C. C., Nairn J. A., A new method for material point method particle updates that reduces noise and enhances stability, in: Computer methods in applied mechanics and engineering, vol. 318, p. 724-738, 2017",
+              "DOI": "10.1016/j.cma.2017.01.035",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dumbser M., Zanotti O., Loubère R., Diot S., A posteriori subcell limiting of the discontinuous galerkin finite element method for hyperbolic conservation laws, in: Journal of Computational Physics, vol. 278, p. 47-75, 2014",
+              "DOI": "10.1016/j.jcp.2014.08.009",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dumbser M., Loubère R., A simple robust and accurate a posteriori sub-cell finite volume limiter for the discontinuous galerkin method on unstructured meshes, in: Journal of Computational Physics, vol. 319, p. 163-199, 2016",
+              "DOI": "10.1016/j.jcp.2016.05.002",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Heuzé T., Stainier L., A variational formulation of thermomechanical constitutive update for hyperbolic conservation laws, in: Computer Methods in Applied Mechanics and Engineering, vol. 394, p. 114893, 2022",
+              "DOI": "10.1016/j.cma.2022.114893",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Fambri F., Dumbser M., Köppel S., Rezzolla L., Zanotti O., Ader discontinuous galerkin schemes for general-relativistic ideal magnetohydrodynamics, in: Monthly Notices of the Royal Astronomical Society, vol. 477, n° 4, p. 4543-4564, 2018",
+              "DOI": "10.1093/mnras/sty734",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_66_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hidalgo A., Dumbser M., Ader schemes for nonlinear systems of stiff advection-diffusion-reaction equations, in: Journal of Scientific Computing, vol. 48, n° 1, p. 173-189, 2011",
+              "DOI": "10.1007/s10915-010-9426-6",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Titarev V. A., Toro E. F., Ader: Arbitrary high order godunov approach, in: Journal of Scientific Computing, vol. 17, n° 1, p. 609-618, 2002",
+              "DOI": "10.1023/A:1015126814947",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_61_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Marsh G., Aero engines lose weight thanks to composites, in: Reinforced Plastics, vol. 56, n° 6, p. 32-35, 2012",
+              "DOI": "10.1016/S0034-3617(12)70146-7",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Hirt C.W., Amsden A.A., Cook J., An arbitrary lagrangian-eulerian computing method for all flow speeds, in: Journal of computational physics, vol. 14, n° 3, p. 227-253, 1974",
+              "DOI": "10.1016/0021-9991(74)90051-5",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_61_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Donea J., Giuliani S., Halleux J.-P., An arbitrary lagrangian-eulerian finite element method for transient dynamic fluid-structure interactions, in: Computer methods in applied mechanics and engineering, vol. 33, n° 1-3, p. 689-723, 1982",
+              "DOI": "10.1016/0045-7825(82)90128-1",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_11",
+              "unstructured": "Renardy M., Rogers R.C., An introduction to Partial Differential Equations, Springer-Verlag, 1993",
+              "type": "book"
+            },
+            {
+              "key": "204873_63_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Love E., Sulsky D., An unconditionally stable, energy-momentum consistent implementation of the material-point method, in: Computer Methods in Applied Mechanics and Engineering, vol. 195, n° 33, p. 3903-3925, 2006",
+              "DOI": "10.1016/j.cma.2005.06.027",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Berger M., Aftosmis M., Muman S., Analysis of slope limiters on irregular grids, in: 43rd AIAA Aerospace Sciences Meeting and Exhibit, p. 490, 2005",
+              "DOI": "10.2514/6.2005-490",
+              "type": "other"
+            },
+            {
+              "key": "204873_63_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Giuliani A., Krivodonova L., Analysis of slope limiters on unstructured triangular meshes, in: Journal of Computational Physics, vol. 374, p. 1-26, 2018",
+              "DOI": "10.1016/j.jcp.2018.07.031",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_6",
+              "unstructured": "Kolgan V., Application of the minimum-derivative principle in the construction of finite-difference schemes for numerical analysis of discontinuous solutions in gas dynamics, in: Uchenye Zapiski TsaGI (Sci. Notes Central Inst. Aerodyn), vol. 3, n° 6, p. 68-77, 1972",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Taube A., Dumbser M., Balsara D. S., Munz C.-D., Arbitrary high-order discontinuous galerkin schemes for the magnetohydrodynamic equations, in: Journal of Scientific Computing, vol. 30, n° 3, p. 441-464, 2007",
+              "DOI": "10.1007/s10915-006-9101-0",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Park H., B-spline surface fitting based on adaptive knot placement using dominant columns, in: Computer-Aided Design, vol. 43, n° 3, p. 258-264, 2011",
+              "DOI": "10.1016/j.cad.2010.12.001",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_61_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Liu J., Li Y., Gao X., Bird strike on a flat plate: Experiments and numerical simulations, in: International Journal of Impact Engineering, vol. 70, p. 21-37, 2014",
+              "DOI": "10.1016/j.ijimpeng.2014.03.006",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_61_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Pakozdi C., Kendon T. E., Stansberg C.-T., Breaking wave impact on a platform column: An introductory cfd study, in: International Conference on Offshore Mechanics and Arctic Engineering, vol. 44335, p. 645-654, 2011",
+              "DOI": "10.1115/OMAE2011-49976",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Waters R.D., Bortree D.S., Building a better workplace for teen volunteers through inclusive behaviors, in: Nonprofit Management and Leadership, vol. 20, n° 3, p. 337-355, 2010",
+              "DOI": "10.1002/nml.257",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dumbser M., Munz C.-D., Building blocks for arbitrary high order discontinuous galerkin schemes, in: Journal of Scientific Computing, vol. 27, n° 1, p. 215-230, 2006",
+              "DOI": "10.1007/s10915-005-9025-0",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dumbser M., Boscheri W., Semplice M., Russo G., Central weighted eno schemes for hyperbolic conservation laws on fixed and moving unstructured meshes, in: SIAM Journal on Scientific Computing, vol. 39, n° 6, p. A2564-A2591, 2017",
+              "DOI": "10.1137/17M1111036",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Levy D., Puppo G., Russo G., Central weno schemes for hyperbolic systems of conservation laws, in: ESAIM: Mathematical Modelling and Numerical Analysis, vol. 33, n° 3, p. 547-571, 1999",
+              "DOI": "10.1051/m2an:1999152",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_5",
+              "unstructured": "Simo J.C., Hughes T.J., Computational inelasticity, vol. 7, Springer Science & Business Media, 2006",
+              "type": "book"
+            },
+            {
+              "key": "204873_62_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Kluth G., Després B., Discretization of hyperelasticity on unstructured mesh with a cell-centered lagrangian scheme, in: Journal of Computational Physics, vol. 229, n° 24, p. 9092-9118, 2010",
+              "DOI": "10.1016/j.jcp.2010.08.024",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_16",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Shu C.-W., Osher S., Efficient implementation of essentially non-oscillatory shock-capturing schemes, in: Journal of computational physics, vol. 77, n° 2, p. 439-471, 1988",
+              "DOI": "10.1016/0021-9991(88)90177-5",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_61_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Barton P. T., Deiterding R., Meiron D., Pullin D., Eulerian adaptive finite-difference method for high-velocity impact and penetration problems, in: Journal of Computational Physics, vol. 240, p. 76-99, 2013",
+              "DOI": "10.1016/j.jcp.2013.01.013",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_16",
+              "unstructured": "Steffen M., Wallstedt P., Guilkey J., Kirby R., Berzins M., Examination and analysis of implementation choices within the material point method (mpm), in: Computer Modeling in Engineering and Sciences, vol. 31, n° 2, p. 107-127, 2008",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_6",
+              "unstructured": "Godunov S. K., Finite difference method for numerical computation of discontinuous solutions of the equations of fluid dynamics, in: Mathematicheskii Sborník, vol. 47(89), n° 3, p. 271-306, 1959",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dumbser M., Enaux C., Toro E. F., Finite volume schemes of very high order of accuracy for stiff hyperbolic balance laws, in: Journal of Computational Physics, vol. 227, n° 8, p. 3971-4001, 2008",
+              "DOI": "10.1016/j.jcp.2007.12.005",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Brackbill J. U., Kothe D. B., Ruppel H. M., Flip: a low-dissipation, particle-in-cell method for fluid flow, in: Computer Physics Communications, vol. 48, n° 1, p. 25-38, 1988",
+              "DOI": "10.1016/0010-4655(88)90020-3",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_17",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Belytschko T., Gu L., Lu Y., Fracture and crack growth by element free galerkin methods, in: Modelling and Simulation in Materials Science and Engineering, vol. 2, n° 3A, p. 519, 1994",
+              "DOI": "10.1088/0965-0393/2/3A/007",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Busto S., Chiocchetti S., Dumbser M., Gaburro E., Peshkov I., High order ader schemes for continuum mechanics, in: Frontiers in Physics, vol. 8, p. 32, 2020",
+              "DOI": "10.3389/fphy.2020.00032",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Boscheri W., Dumbser M., Zanotti O., High order cell-centered lagrangian-type finite volume schemes with time-accurate local time stepping on unstructured triangular meshes, in: Journal of Computational Physics, vol. 291, p. 120-150, 2015",
+              "DOI": "10.1016/j.jcp.2015.02.052",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Harten A., High resolution schemes for hyperbolic conservation laws, in: Journal of computational physics, vol. 135, n° 2, p. 260-278, 1997",
+              "DOI": "10.1006/jcph.1997.5713",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_8",
+              "unstructured": "Sweby P. K., High resolution tvd schemes using flux limiters, 1985",
+              "type": "other"
+            },
+            {
+              "key": "204873_61_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ivančević D., Smojver I., Hybrid approach in bird strike damage prediction on aeronautical composite structures, in: Composite Structures, vol. 94, n° 1, p. 15-23, 2011",
+              "DOI": "10.1016/j.compstruct.2011.07.028",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_11",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dyer S. A., He X., Least-squares fitting of data by polynomials, in: IEEE Instrumentation & Measurement Magazine, vol. 4, n° 4, p. 46-51, 2001",
+              "DOI": "10.1109/5289.975465",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Dyer S. A., Dyer J. S., Least-squares fitting of data by rational functions: Levy's method (part 1) [by the numbers], in: IEEE Instrumentation & Measurement Magazine, vol. 12, n° 6, p. 40-43, 2009",
+              "DOI": "10.1109/MIM.2009.5338261",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_13",
+              "unstructured": "Marsden J.E., Hughes T.J., Mathematical foundations of elasticity, Courier corporation, 1994",
+              "type": "book"
+            },
+            {
+              "key": "204873_61_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Belytschko T., Krongauz Y., Organ D., Fleming M., Krysl P., Meshless methods: an overview and recent developments, in: Computer methods in applied mechanics and engineering, vol. 139, n° 1-4, p. 3-47, 1996",
+              "DOI": "10.1016/S0045-7825(96)01078-X",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gavrilyuk S.L., Favrie N., Saurel R., Modelling wave dynamics of compressible elastic materials, in: Journal of computational physics, vol. 227, n° 5, p. 2941-2969, 2008",
+              "DOI": "10.1016/j.jcp.2007.11.030",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_18",
+              "unstructured": "Trangenstein J.A., Numerical solution of hyperbolic partial differential equations, Cambridge University Press, 2009",
+              "type": "book"
+            },
+            {
+              "key": "204873_62_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Jameson A., Schmidt W., Turkel E., Numerical solution of the euler equations by finite volume methods using runge kutta time stepping schemes, in: 14th fluid and plasma dynamics conference, p. 1259, 1981",
+              "DOI": "10.2514/6.1981-1259",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bae S.-H., Choi B. K., Nurbs surface fitting using orthogonal coordinate transform for rapid product development, in: Computer-Aided Design, vol. 34, n° 10, p. 683-690, 2002",
+              "DOI": "10.1016/S0010-4485(01)00198-1",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Busto S., Dumbser M., Escalante C., Favrie N., Gavrilyuk S., On high order ader discontinuous galerkin schemes for first order hyperbolic reformulations of nonlinear dispersive systems, in: Journal of Scientific Computing, vol. 87, n° 2, p. 1-47, 2021",
+              "DOI": "10.1007/s10915-021-01429-8",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Venkatakrishnan V., On the accuracy of limiters and convergence to steady state solutions, in: 31st Aerospace Sciences Meeting, p. 880, 1993",
+              "DOI": "10.2514/6.1993-880",
+              "type": "other"
+            },
+            {
+              "key": "204873_65_16",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Liu S., Wang C. C., Quasi-interpolation for surface reconstruction from scattered data with radial basis function, in: Computer Aided Geometric Design, vol. 29, n° 7, p. 435-447, 2012",
+              "DOI": "10.1016/j.cagd.2012.03.011",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_6",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Zhu J., Qiu J., Shu C.-W., Dumbser M., Runge-kutta discontinuous galerkin method using weno limiters ii: unstructured meshes, in: Journal of Computational Physics, vol. 227, n° 9, p. 4330-4353, 2008",
+              "DOI": "10.1016/j.jcp.2007.12.024",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_8",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cockburn B., Shu C.-W., Runge-kutta discontinuous galerkin methods for convection-dominated problems, in: Journal of scientific computing, vol. 16, n° 3, p. 173-261, 2001",
+              "DOI": "10.1023/A:1012873910884",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_61_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Liu M., Liu G., Smoothed particle hydrodynamics (sph): an overview and recent developments, in: Archives of computational methods in engineering, vol. 17, n° 1, p. 25-76, 2010",
+              "DOI": "10.1007/s11831-010-9040-7",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_66_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Belytschko T., Krongauz Y., Fleming M., Organ D., Liu W. K. S., Smoothing and accelerated computations in the element free galerkin method, in: Journal of computational and applied mathematics, vol. 74, n° 1-2, p. 111-126, 1996",
+              "DOI": "10.1016/0377-0427(96)00020-9",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Toro E., Titarev V., Solution of the generalized riemann problem for advection-reaction equations, in: Proceedings of the Royal Society of London. Series A: Mathematical, Physical and Engineering Sciences, vol. 458, n° 2018, p. 271-281, 2002",
+              "DOI": "10.1098/rspa.2001.0926",
+              "type": "other"
+            },
+            {
+              "key": "204873_64_14",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Castro C., Käser M., Toro E., Space-time adaptive numerical methods for geophysical applications, in: Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, vol. 367, n° 1907, p. 4613-4631, 2009",
+              "DOI": "10.1098/rsta.2009.0158",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Van der Vegt J. J., Van der Ven H., Space-time discontinuous galerkin finite element method with dynamic grid motion for inviscid compressible flows: I. general formulation, in: Journal of Computational Physics, vol. 182, n° 2, p. 546-585, 2002",
+              "DOI": "10.1006/jcph.2002.7185",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_62_7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Renaud A., Heuzé T., Stainier L., Stability properties of the discontinuous galerkin material point method for hyperbolic problems in one and two space dimensions, in: International Journal for Numerical Methods in Engineering, vol. 121, n° 4, p. 664-689, 2020",
+              "DOI": "10.1002/nme.6239",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_5",
+              "unstructured": "Lax P., Systems of conservation laws, LOS ALAMOS NATIONAL LAB NM, 1959",
+              "type": "other"
+            },
+            {
+              "key": "204873_63_10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Barth T., Jespersen D., The design and application of upwind schemes on unstructured meshes, in: 27th Aerospace sciences meeting, p. 366, 1989",
+              "DOI": "10.2514/6.1989-366",
+              "type": "other"
+            },
+            {
+              "key": "204873_62_4",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Renaud A., Heuzé T., Stainier L., The discontinuous galerkin material point method for variational hyperelastic-plastic solids, in: Computer Methods in Applied Mechanics and Engineering, vol. 365, p. 112987, 2020",
+              "DOI": "10.1016/j.cma.2020.112987",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Zhang X., Chen Z., Liu Y., The material point method: a continuum-based particle method for extreme loading cases, Academic Press, 2016",
+              "DOI": "10.1016/B978-0-12-407716-4.00003-X",
+              "type": "book"
+            },
+            {
+              "key": "204873_64_1",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Andrews M. J., O'Rourke P. J., The multiphase particle-in-cell (mp-pic) method for dense particulate flows, in: International Journal of Multiphase Flow, vol. 22, n° 2, p. 379-402, 1996",
+              "DOI": "10.1016/0301-9322(95)00072-0",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_66_3",
+              "unstructured": "Ayachit U., The paraview guide: a parallel visualization application, Kitware, Inc., 2015",
+              "type": "book"
+            },
+            {
+              "key": "204873_65_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bungartz H.-J., Mehl M., Neckel T., Weinzierl T., The pde framework peano applied to fluid dynamics: an efficient implementation of a parallel multiscale fluid dynamics solver on octree-like adaptive cartesian grids, in: Computational Mechanics, vol. 46, n° 1, p. 103-114, 2010",
+              "DOI": "10.1007/s00466-009-0436-x",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_9",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cockburn B., Shu C.-W., The runge-kutta discontinuous galerkin method for conservation laws v: multidimensional systems, 1997",
+              "DOI": "10.1006/jcph.1998.5892",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_64_17",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Van Leer B., Towards the ultimate conservative difference scheme. v. a second-order sequel to godunov's method, in: Journal of computational Physics, vol. 32, n° 1, p. 101-136, 1979",
+              "DOI": "10.1016/0021-9991(79)90145-1",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_15",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Lasser D., Triangular subpatches of rectangular bézier surfaces, in: Computers & Mathematics with Applications, vol. 55, n° 8, p. 1706-1719, 2008",
+              "DOI": "10.1016/j.camwa.2007.04.049",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_63_3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cockburn B., Shu C.-W., Tvb runge-kutta local projection discontinuous galerkin finite element method for conservation laws. ii. general framework, in: Mathematics of computation, vol. 52, n° 186, p. 411-435, 1989",
+              "DOI": "10.1090/S0025-5718-1989-0983311-4",
+              "type": "journal-article"
+            },
+            {
+              "key": "204873_65_0",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Harten A., Engquist B., Osher S., Chakravarthy S. R., Uniformly high order accurate essentially non-oscillatory schemes, iii, in: Upwind and high-resolution schemes, p. 218-290, Springer, 1987",
+              "DOI": "10.1007/978-3-642-60543-7_12",
+              "type": "other"
+            }
+          ],
+          "contributor": [
+            {
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                null
+              ]
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                28
+              ]
+            ],
+            "date-time": "2026-09-28T13:22:43Z",
+            "timestamp": 1790601763000
+          },
+          "score": 23.878601,
+          "degree": [
+            "Doctorat ès Mécanique des solides, des matériaux des structures et des surfaces",
+            "PhD"
+          ],
+          "resource": {
+            "primary": {
+              "URL": "https://theses.fr/2023ECDN0019"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                null
+              ]
+            ]
+          },
+          "references-count": 82,
+          "alternative-id": [
+            "2023ECDN0019"
+          ],
+          "URL": "https://doi.org/10.70675/d2236851z93c3z4762z91d6z21e3da45fc84"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                2
+              ]
+            ],
+            "date-time": "2026-10-02T01:29:33Z",
+            "timestamp": 1790904573039,
+            "version": "4.1.0"
+          },
+          "reference-count": 102,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-017"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-037"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-012"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-029"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2023,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "2023-01-01T00:00:00Z",
+                "timestamp": 1672531200000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-004"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/501100001809",
+              "name": "National Natural Science Foundation of China",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "12071046"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "12071046"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001809",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001809",
+              "name": "National Natural Science Foundation of China",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "12072043"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "12072043"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001809",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001809",
+              "name": "National Natural Science Foundation of China",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "12201056"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "12201056"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001809",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001809",
+              "name": "National Natural Science Foundation of China",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "12272060"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "12272060"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001809",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Journal of Computational Physics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2023,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.jcp.2022.111745",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                8
+              ]
+            ],
+            "date-time": "2022-11-08T16:15:46Z",
+            "timestamp": 1667924146000
+          },
+          "page": "111745",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 10,
+          "special_numbering": "C",
+          "title": [
+            "A cell-centered discontinuous Galerkin multi-material arbitrary Lagrangian-Eulerian method in axisymmetric geometry"
+          ],
+          "prefix": "10.1016",
+          "volume": "473",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0003-1067-2620",
+              "authenticated-orcid": false,
+              "given": "Fang",
+              "family": "Qing",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Zupeng",
+              "family": "Jia",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Liqi",
+              "family": "Liu",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "227",
+              "DOI": "10.1016/0021-9991(74)90051-5",
+              "article-title": "An arbitrary Lagrangian-Eulerian computing method for all flow speeds",
+              "volume": "14",
+              "author": "Hirt",
+              "year": "1974",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0020",
+              "doi-asserted-by": "crossref",
+              "first-page": "281",
+              "DOI": "10.1016/0021-9991(80)90161-8",
+              "article-title": "Use of artificial viscosity in multidimensional shock wave problems",
+              "volume": "36",
+              "author": "Wilkins",
+              "year": "1980",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0030",
+              "doi-asserted-by": "crossref",
+              "first-page": "227",
+              "DOI": "10.1006/jcph.1998.6029",
+              "article-title": "The construction of compatible hydrodynamics algorithms utilizing conservation of total energy",
+              "volume": "146",
+              "author": "Caramana",
+              "year": "1998",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0040",
+              "doi-asserted-by": "crossref",
+              "first-page": "940",
+              "DOI": "10.4208/cicp.170310.251110a",
+              "article-title": "Staggered Lagrangian discretization based on cell-centered Riemann solver and associated hydrodynamics scheme",
+              "volume": "10",
+              "author": "Maire",
+              "year": "2011",
+              "journal-title": "Commun. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0050",
+              "doi-asserted-by": "crossref",
+              "first-page": "568",
+              "DOI": "10.1016/j.jcp.2013.12.013",
+              "article-title": "A Lagrangian staggered grid Godunov-like approach for hydrodynamics",
+              "volume": "259",
+              "author": "Morgan",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0060",
+              "series-title": "Resolution Numerique des Problemes Multidimensionnels de la Dynamique des Gaz",
+              "author": "Godunov",
+              "year": "1979"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0070",
+              "doi-asserted-by": "crossref",
+              "first-page": "6",
+              "DOI": "10.1006/jcph.1999.6271",
+              "article-title": "Reminiscences about difference schemes",
+              "volume": "153",
+              "author": "Godunov",
+              "year": "1999",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0080",
+              "doi-asserted-by": "crossref",
+              "first-page": "327",
+              "DOI": "10.1007/s00205-005-0375-4",
+              "article-title": "Lagrangian gas dynamics in two dimensions and Lagrangian systems",
+              "volume": "178",
+              "author": "Despres",
+              "year": "2005",
+              "journal-title": "Arch. Ration. Mech. Anal."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0090",
+              "doi-asserted-by": "crossref",
+              "first-page": "1567",
+              "DOI": "10.1016/j.jcp.2007.09.017",
+              "article-title": "A high order ENO conservative Lagrangian type scheme for the compressible Euler equations",
+              "volume": "227",
+              "author": "Cheng",
+              "year": "2007",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.jcp.2022.111745_br0100",
+              "doi-asserted-by": "crossref",
+              "first-page": "1781",
+              "DOI": "10.1137/050633019",
+              "article-title": "A cell-centered Lagrangian scheme for two-dimensional compressible flow problems",
+              "volume": "29",
+              "author": "Maire",
+              "year": "2007",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.jcp.2022.111745_br0110",
+              "doi-asserted-by": "crossref",
+              "first-page": "2391",
+              "DOI": "10.1016/j.jcp.2008.12.007",
+              "article-title": "A high-order cell-centered Lagrangian scheme for two-dimensional compressible fluid flows on unstructured meshes",
+              "volume": "228",
+              "author": "Maire",
+              "year": "2009",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0120",
+              "doi-asserted-by": "crossref",
+              "first-page": "774",
+              "DOI": "10.4208/cicp.OA-2017-0068",
+              "article-title": "A high-resolution cell-centered Lagrangian method with a vorticity-based adaptive nodal solver for two-dimensional compressible Euler equations",
+              "volume": "24",
+              "author": "Qi",
+              "year": "2018",
+              "journal-title": "Commun. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0130",
+              "doi-asserted-by": "crossref",
+              "first-page": "645",
+              "DOI": "10.1002/fld.665",
+              "article-title": "A Lagrangian discontinuous Galerkin-type method on unstructured meshes to solve hydrodynamics problems",
+              "volume": "44",
+              "author": "Loubère",
+              "year": "2004",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.jcp.2022.111745_br0140",
+              "doi-asserted-by": "crossref",
+              "first-page": "2496",
+              "DOI": "10.1016/j.jcp.2010.12.023",
+              "article-title": "A new high-order discontinuous Galerkin spectral finite element method for Lagrangian gas dynamics in two-dimensions",
+              "volume": "230",
+              "author": "Jia",
+              "year": "2011",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0150",
+              "doi-asserted-by": "crossref",
+              "first-page": "64",
+              "DOI": "10.1016/j.compfluid.2012.05.001",
+              "article-title": "Cell-centered discontinuous Galerkin discretization for two-dimensional Lagrangian hydrodynamics",
+              "volume": "64",
+              "author": "Vilar",
+              "year": "2012",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0160",
+              "doi-asserted-by": "crossref",
+              "first-page": "188",
+              "DOI": "10.1016/j.jcp.2014.07.030",
+              "article-title": "A discontinuous Galerkin discretization for solving the two-dimensional gas dynamics equations written under total Lagrangian formulation on general unstructured grids",
+              "volume": "276",
+              "author": "Vilar",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0170",
+              "doi-asserted-by": "crossref",
+              "first-page": "385",
+              "DOI": "10.1016/j.jcp.2016.02.027",
+              "article-title": "Positivity-preserving cell-centered Lagrangian schemes for multi-material compressible flows: From first-order to high-orders. Part i: The one-dimensional case",
+              "volume": "312",
+              "author": "Vilar",
+              "year": "2016",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0180",
+              "doi-asserted-by": "crossref",
+              "first-page": "416",
+              "DOI": "10.1016/j.jcp.2016.01.037",
+              "article-title": "Positivity-preserving cell-centered Lagrangian schemes for multi-material compressible flows: From first-order to high-orders. Part II: The two-dimensional case",
+              "volume": "312",
+              "author": "Vilar",
+              "year": "2016",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.jcp.2022.111745_br0190",
+              "doi-asserted-by": "crossref",
+              "first-page": "152",
+              "DOI": "10.1016/j.compfluid.2014.03.018",
+              "article-title": "The cell-centered discontinuous Galerkin method for Lagrangian compressible Euler equations in two-dimensions",
+              "volume": "96",
+              "author": "Li",
+              "year": "2014",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0200",
+              "doi-asserted-by": "crossref",
+              "first-page": "68",
+              "DOI": "10.1016/j.compfluid.2017.12.007",
+              "article-title": "A Lagrangian discontinuous Galerkin hydrodynamic method",
+              "volume": "163",
+              "author": "Liu",
+              "year": "2018",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0210",
+              "doi-asserted-by": "crossref",
+              "first-page": "253",
+              "DOI": "10.1016/j.jcp.2018.06.073",
+              "article-title": "Lagrangian discontinuous Galerkin hydrodynamic methods in axisymmetric coordinates",
+              "volume": "373",
+              "author": "Liu",
+              "year": "2018",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0220",
+              "series-title": "AIAA AVIATION Forum",
+              "article-title": "A comparative study of two different methods for RZ axisymmetric coordinates in the context of Lagrangian discontinuous Galerkin hydrodynamics",
+              "author": "Liu",
+              "year": "2018"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0230",
+              "doi-asserted-by": "crossref",
+              "first-page": "258",
+              "DOI": "10.1016/j.camwa.2018.03.040",
+              "article-title": "An updated Lagrangian discontinuous Galerkin hydrodynamic method for gas dynamics",
+              "volume": "78",
+              "author": "Wu",
+              "year": "2019",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0240",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.compfluid.2020.104522",
+              "article-title": "A reconstructed discontinuous Galerkin method for compressible flows in Lagrangian formulation",
+              "volume": "202",
+              "author": "Wang",
+              "year": "2020",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0250",
+              "doi-asserted-by": "crossref",
+              "first-page": "212",
+              "DOI": "10.1007/s40314-021-01575-7",
+              "article-title": "A cell-centered Lagrangian discontinuous Galerkin method using WENO and HWENO limiter for compressible Euler equations in two dimensions",
+              "volume": "40",
+              "author": "Qing",
+              "year": "2021",
+              "journal-title": "Comput. Appl. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0260",
+              "series-title": "AIAA SciTech Forum",
+              "first-page": "8",
+              "article-title": "A Lagrangian discontinuous Galerkin hydrodynamic method for higher-order triangular elements",
+              "author": "Morgan",
+              "year": "2018"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0270",
+              "doi-asserted-by": "crossref",
+              "first-page": "110",
+              "DOI": "10.1016/j.jcp.2019.02.008",
+              "article-title": "A high-order Lagrangian discontinuous Galerkin hydrodynamic method for quadratic cells using a subcell mesh stabilization scheme",
+              "volume": "386",
+              "author": "Liu",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0280",
+              "doi-asserted-by": "crossref",
+              "first-page": "467",
+              "DOI": "10.1016/j.cma.2019.05.006",
+              "article-title": "A higher-order Lagrangian discontinuous Galerkin hydrodynamic method for solid dynamics",
+              "volume": "353",
+              "author": "Lieberman",
+              "year": "2019",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0290",
+              "doi-asserted-by": "crossref",
+              "first-page": "318",
+              "DOI": "10.1016/j.camwa.2018.08.020",
+              "article-title": "A higher-order Lagrangian discontinuous Galerkin hydrodynamic method for elastic-plastic flows",
+              "volume": "78",
+              "author": "Lieberman",
+              "year": "2019",
+              "journal-title": "Comput. Math. Appl."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0300",
+              "article-title": "A multiphase Lagrangian discontinuous Galerkin hydrodynamic method for high-explosive detonation physics",
+              "volume": "4",
+              "author": "Lieberman",
+              "year": "2020",
+              "journal-title": "Appl. Eng. Sci."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0310",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114103",
+              "article-title": "Simulation of dynamic crystal plasticity with a Lagrangian discontinuous Galerkin hydrodynamic method",
+              "volume": "386",
+              "author": "Lieberman",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0320",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cam.2021.113890",
+              "article-title": "A fourth-order Lagrangian discontinuous Galerkin method using a hierarchical orthogonal basis on curvilinear grids",
+              "volume": "404",
+              "author": "Liu",
+              "year": "2022",
+              "journal-title": "J. Comput. Appl. Math."
+            },
+            {
+              "issue": "10",
+              "key": "10.1016/j.jcp.2022.111745_br0330",
+              "doi-asserted-by": "crossref",
+              "first-page": "737",
+              "DOI": "10.1002/fld.3947",
+              "article-title": "High-order ADER-WENO ALE schemes on unstructured triangular meshes-application of several node solvers to hydrodynamics and magnetohydrodynamics",
+              "volume": "76",
+              "author": "Boscheri",
+              "year": "2014",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0340",
+              "doi-asserted-by": "crossref",
+              "first-page": "484",
+              "DOI": "10.1016/j.jcp.2014.06.059",
+              "article-title": "A direct arbitrary-Lagrangian-Eulerian ADER-WENO finite volume scheme on unstructured tetrahedral meshes for conservative and non-conservative hyperbolic systems in 3D",
+              "volume": "275",
+              "author": "Boscheri",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0350",
+              "doi-asserted-by": "crossref",
+              "first-page": "56",
+              "DOI": "10.1016/j.jcp.2015.03.015",
+              "article-title": "Direct arbitrary-Lagrangian-Eulerian ADER-MOOD finite volume schemes for multidimensional hyperbolic conservation laws",
+              "volume": "292",
+              "author": "Boscheri",
+              "year": "2015",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0360",
+              "doi-asserted-by": "crossref",
+              "first-page": "111",
+              "DOI": "10.1016/j.compfluid.2016.05.004",
+              "article-title": "Cell centered direct arbitrary-Lagrangian-Eulerian ADER-WENO finite volume schemes for nonlinear hyperelasticity",
+              "volume": "134–135",
+              "author": "Boscheri",
+              "year": "2016",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0370",
+              "doi-asserted-by": "crossref",
+              "first-page": "449",
+              "DOI": "10.1016/j.jcp.2017.06.022",
+              "article-title": "Arbitrary-Lagrangian-Eulerian discontinuous Galerkin schemes with a posteriori subcell finite volume limiting on moving unstructured meshes",
+              "volume": "346",
+              "author": "Boscheri",
+              "year": "2017",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0380",
+              "doi-asserted-by": "crossref",
+              "first-page": "451",
+              "DOI": "10.1016/j.jcp.2019.07.015",
+              "article-title": "An arbitrary Lagrangian-Eulerian RKDG method for compressible Euler equations on unstructured meshes: single-material flow",
+              "volume": "396",
+              "author": "Zhao",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0390",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.compfluid.2020.104589",
+              "article-title": "An arbitrary Lagrangian-Eulerian RKDG method for multi-material flows on adaptive unstructured meshes",
+              "volume": "207",
+              "author": "Zhao",
+              "year": "2020",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0400",
+              "doi-asserted-by": "crossref",
+              "first-page": "305",
+              "DOI": "10.1016/0045-7825(89)90003-0",
+              "article-title": "An efficient, accurate, simple ALE method for nonlinear finite element programs",
+              "volume": "72",
+              "author": "Benson",
+              "year": "1989",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0410",
+              "doi-asserted-by": "crossref",
+              "first-page": "235",
+              "DOI": "10.1016/0045-7825(92)90042-I",
+              "article-title": "Computational methods in Lagrangian and Eulerian hydrocodes",
+              "volume": "99",
+              "author": "Benson",
+              "year": "1992",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0420",
+              "doi-asserted-by": "crossref",
+              "first-page": "198",
+              "DOI": "10.1006/jcph.1997.5727",
+              "article-title": "Introduction to an arbitrary Lagrangian-Eulerian computing method for all flow speeds",
+              "volume": "135",
+              "author": "Margolin",
+              "year": "1997",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0430",
+              "doi-asserted-by": "crossref",
+              "first-page": "1161",
+              "DOI": "10.1002/fld.1557",
+              "article-title": "A cell-centered arbitrary Lagrangian-Eulerian (ALE) method",
+              "volume": "56",
+              "author": "Maire",
+              "year": "2008",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "issue": "12",
+              "key": "10.1016/j.jcp.2022.111745_br0440",
+              "doi-asserted-by": "crossref",
+              "first-page": "4724",
+              "DOI": "10.1016/j.jcp.2010.03.011",
+              "article-title": "ReALE: a reconnection-based arbitrary-Lagrangian-Eulerian method",
+              "volume": "229",
+              "author": "Loubère",
+              "year": "2010",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "C",
+              "key": "10.1016/j.jcp.2022.111745_br0450",
+              "doi-asserted-by": "crossref",
+              "first-page": "603",
+              "DOI": "10.1016/j.jcp.2016.07.001",
+              "article-title": "Arbitrary Lagrangian-Eulerian methods for modeling high-speed compressible multimaterial flows",
+              "volume": "322",
+              "author": "Barlow",
+              "year": "2016",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0460",
+              "doi-asserted-by": "crossref",
+              "first-page": "1464",
+              "DOI": "10.4208/cicp.OA-2019-0207",
+              "article-title": "A high-order cell-centered discontinuous Galerkin multi-material arbitrary Lagrangian-Eulerian method",
+              "volume": "28",
+              "author": "Qing",
+              "year": "2020",
+              "journal-title": "Commun. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0470",
+              "doi-asserted-by": "crossref",
+              "first-page": "591",
+              "DOI": "10.1016/S0045-7825(99)00341-2",
+              "article-title": "Multi-material ALE methods in unstructured grids",
+              "volume": "187",
+              "author": "Peery",
+              "year": "2000",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0480",
+              "series-title": "CALE mixed zone pressure relaxation model",
+              "author": "Tipton",
+              "year": "1989"
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/j.jcp.2022.111745_br0490",
+              "doi-asserted-by": "crossref",
+              "first-page": "1497",
+              "DOI": "10.1002/fld.1574",
+              "article-title": "Closure models for multimaterial cells in arbitrary Lagrangian-Eulerian hydrocodes",
+              "volume": "56",
+              "author": "Shashkov",
+              "year": "2008",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0500",
+              "doi-asserted-by": "crossref",
+              "first-page": "201",
+              "DOI": "10.1016/0021-9991(81)90145-5",
+              "article-title": "Volume of fluid (VOF) method for the dynamics of free boundaries",
+              "volume": "39",
+              "author": "Hirt",
+              "year": "1981",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0510",
+              "article-title": "Time-Dependent Multi-Material Flow with Large Fluid Distortion",
+              "author": "Youngs",
+              "year": "1982"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0520",
+              "doi-asserted-by": "crossref",
+              "first-page": "112",
+              "DOI": "10.1006/jcph.1998.5906",
+              "article-title": "Reconstructing volume tracking",
+              "volume": "141",
+              "author": "Rider",
+              "year": "1998",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0530",
+              "series-title": "Moment-of-fluid interface reconstruction",
+              "author": "Dyadechko",
+              "year": "2005"
+            },
+            {
+              "issue": "11",
+              "key": "10.1016/j.jcp.2022.111745_br0540",
+              "doi-asserted-by": "crossref",
+              "first-page": "5361",
+              "DOI": "10.1016/j.jcp.2007.12.029",
+              "article-title": "Reconstruction of multi-material interfaces from moment data",
+              "volume": "227",
+              "author": "Dyadechko",
+              "year": "2008",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/j.jcp.2022.111745_br0550",
+              "doi-asserted-by": "crossref",
+              "first-page": "2792",
+              "DOI": "10.1016/j.jcp.2008.12.031",
+              "article-title": "Adaptive moment-of-fluid method",
+              "volume": "228",
+              "author": "Ahn",
+              "year": "2009",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.jcp.2022.111745_br0560",
+              "doi-asserted-by": "crossref",
+              "first-page": "2432",
+              "DOI": "10.1016/j.jcp.2009.07.009",
+              "article-title": "A comparative study of interface reconstruction methods for multi-material ALE simulations",
+              "volume": "229",
+              "author": "Kucharik",
+              "year": "2010",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0570",
+              "doi-asserted-by": "crossref",
+              "first-page": "162",
+              "DOI": "10.1016/j.jcp.2018.10.032",
+              "article-title": "A robust MoF method applicable to severely deformed polygonal mesh",
+              "volume": "377",
+              "author": "Qing",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0580",
+              "doi-asserted-by": "crossref",
+              "first-page": "29",
+              "DOI": "10.1016/0021-9991(89)90034-X",
+              "article-title": "A general topology Godunov method",
+              "volume": "82",
+              "author": "Dukowicz",
+              "year": "1989",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0590",
+              "doi-asserted-by": "crossref",
+              "first-page": "342",
+              "DOI": "10.1016/0021-9991(82)90020-1",
+              "article-title": "Adaptive zoning for singular problems in two dimensions",
+              "volume": "46",
+              "author": "Brackbill",
+              "year": "1982",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0610",
+              "doi-asserted-by": "crossref",
+              "first-page": "401",
+              "DOI": "10.1002/(SICI)1097-0207(20000530)48:3<401::AID-NME880>3.0.CO;2-D",
+              "article-title": "Achieving finite element mesh quality via optimization of the Jacobian matrix norm and associated quantities. Part I - A framework for surface mesh optimization",
+              "volume": "48",
+              "author": "Knupp",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/j.jcp.2022.111745_br0600",
+              "doi-asserted-by": "crossref",
+              "first-page": "1165",
+              "DOI": "10.1002/(SICI)1097-0207(20000720)48:8<1165::AID-NME940>3.0.CO;2-Y",
+              "article-title": "Achieving finite element mesh quality via optimization of the Jacobian matrix norm and associated quantities. Part II - A framework for volume mesh optimization and the condition number of the Jacobian matrix",
+              "volume": "48",
+              "author": "Knupp",
+              "year": "2000",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0620",
+              "doi-asserted-by": "crossref",
+              "first-page": "93",
+              "DOI": "10.1006/jcph.2001.6969",
+              "article-title": "Reference Jacobian optimization-based rezone strategies for arbitrary Lagrangian Eulerian methods",
+              "volume": "176",
+              "author": "Knupp",
+              "year": "2002",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0630",
+              "doi-asserted-by": "crossref",
+              "first-page": "217",
+              "DOI": "10.1016/S0168-874X(02)00070-7",
+              "article-title": "Algebraic mesh quality metrics for unstructured initial meshes",
+              "volume": "39",
+              "author": "Knupp",
+              "year": "2003",
+              "journal-title": "Finite Elem. Anal. Des."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0640",
+              "doi-asserted-by": "crossref",
+              "first-page": "462",
+              "DOI": "10.1016/S0021-9991(03)00187-6",
+              "article-title": "An efficient linearity-and-bound-preserving remapping method",
+              "volume": "188",
+              "author": "Kucharik",
+              "year": "2003",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0650",
+              "doi-asserted-by": "crossref",
+              "first-page": "105",
+              "DOI": "10.1016/j.jcp.2005.03.019",
+              "article-title": "A subcell remapping method on staggered polygonal grids for arbitrary-Lagrangian-Eulerian methods",
+              "volume": "209",
+              "author": "Loubère",
+              "year": "2005",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0660",
+              "doi-asserted-by": "crossref",
+              "first-page": "224",
+              "DOI": "10.1016/j.compfluid.2006.01.014",
+              "article-title": "An efficient linearity and bound preserving conservative interpolation (remapping) on polyhedral meshes",
+              "volume": "36",
+              "author": "Garimella",
+              "year": "2007",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.jcp.2022.111745_br0670",
+              "doi-asserted-by": "crossref",
+              "first-page": "1042",
+              "DOI": "10.1016/j.apnum.2007.04.015",
+              "article-title": "A high order accurate conservative remapping method on staggered meshes",
+              "volume": "58",
+              "author": "Cheng",
+              "year": "2008",
+              "journal-title": "Appl. Numer. Math."
+            },
+            {
+              "issue": "7",
+              "key": "10.1016/j.jcp.2022.111745_br0680",
+              "doi-asserted-by": "crossref",
+              "first-page": "2851",
+              "DOI": "10.1016/j.jcp.2011.12.033",
+              "article-title": "One-step hybrid remapping algorithm for multi-material arbitrary Lagrangian-Eulerian methods",
+              "volume": "231",
+              "author": "Kucharik",
+              "year": "2012",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.jcp.2022.111745_br0690",
+              "doi-asserted-by": "crossref",
+              "first-page": "305",
+              "DOI": "10.1137/0908037",
+              "article-title": "Accurate conservative remapping (rezoning) for arbitrary Lagrangian-Eulerian computations",
+              "volume": "8",
+              "author": "Dukowicz",
+              "year": "1987",
+              "journal-title": "SIAM J. Sci. Stat. Comput."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0700",
+              "doi-asserted-by": "crossref",
+              "first-page": "433",
+              "DOI": "10.1006/jcph.1998.6125",
+              "article-title": "Conservative remapping and region overlays by intersecting arbitrary polyhedra",
+              "volume": "148",
+              "author": "Grandy",
+              "year": "1999",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "41",
+              "key": "10.1016/j.jcp.2022.111745_br0710",
+              "doi-asserted-by": "crossref",
+              "first-page": "2797",
+              "DOI": "10.1016/j.cma.2011.04.025",
+              "article-title": "Conservative interpolation on unstructured polyhedral meshes: an extension of the supermesh approach to cell-centered finite-volume variables",
+              "volume": "200",
+              "author": "Menon",
+              "year": "2011",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0720",
+              "doi-asserted-by": "crossref",
+              "first-page": "513",
+              "DOI": "10.1016/j.jcp.2012.11.004",
+              "article-title": "An effective integration of methods for second-order three-dimensional multi-material ALE method on unstructured hexahedral meshes using MOF interface reconstruction",
+              "volume": "236",
+              "author": "Jia",
+              "year": "2013",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0730",
+              "doi-asserted-by": "crossref",
+              "first-page": "268",
+              "DOI": "10.1016/j.jcp.2013.10.050",
+              "article-title": "Conservative multi-material remap for staggered multi-material arbitrary Lagrangian-Eulerian methods",
+              "volume": "258",
+              "author": "Kucharik",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0740",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/j.jcp.2017.02.029",
+              "article-title": "A robust and efficient polyhedron subdivision and intersection algorithm for three-dimensional MMALE remapping",
+              "volume": "338",
+              "author": "Chen",
+              "year": "2017",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/j.jcp.2022.111745_br0750",
+              "doi-asserted-by": "crossref",
+              "first-page": "953",
+              "DOI": "10.1002/fld.1593",
+              "article-title": "A compatible finite element multi-material ALE hydrodynamics algorithm",
+              "volume": "56",
+              "author": "Barlow",
+              "year": "2008",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0760",
+              "doi-asserted-by": "crossref",
+              "first-page": "5755",
+              "DOI": "10.1016/j.jcp.2010.04.019",
+              "article-title": "A two-dimensional unstructured cell-centered multi-material ALE scheme using VOF interface reconstruction",
+              "volume": "229",
+              "author": "Galera",
+              "year": "2010",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0770",
+              "doi-asserted-by": "crossref",
+              "first-page": "237",
+              "DOI": "10.1016/j.compfluid.2010.09.038",
+              "article-title": "A 2D unstructured multi-material cell-centered arbitrary Lagrangian-Eulerian (CCALE) scheme using MOF interface reconstruction",
+              "volume": "46",
+              "author": "Galera",
+              "year": "2011",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0780",
+              "doi-asserted-by": "crossref",
+              "first-page": "161",
+              "DOI": "10.1016/j.compfluid.2010.06.017",
+              "article-title": "Multi-material ALE computation in inertial confinement fussion code CHIC",
+              "volume": "46",
+              "author": "Breil",
+              "year": "2011",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.jcp.2022.111745_br0790",
+              "first-page": "523",
+              "article-title": "A 2D cell-centered MMALE method based on MOF interface reconstruction",
+              "volume": "33",
+              "author": "Jia",
+              "year": "2016",
+              "journal-title": "Chin. J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0800",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.compfluid.2020.104592",
+              "article-title": "3D cell-centered hydrodynamics with subscale closure model and multi-material remap",
+              "volume": "207",
+              "author": "Chiravalle",
+              "year": "2020",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.jcp.2022.111745_br0810",
+              "doi-asserted-by": "crossref",
+              "first-page": "666",
+              "DOI": "10.4208/jcm.2005-m2019-0173",
+              "article-title": "A cell-centered ALE method with HLLC-2D Riemann solver in 2D cylindrical geometry",
+              "volume": "39",
+              "author": "Ren",
+              "year": "2021",
+              "journal-title": "J. Comput. Math."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0820",
+              "doi-asserted-by": "crossref",
+              "first-page": "2251",
+              "DOI": "10.1093/mnras/sty542",
+              "article-title": "Well balanced arbitrary-Lagrangian-Eulerian finite volume schemes on moving nonconforming meshes for the Euler equations of gasdynamics with gravity",
+              "volume": "477",
+              "author": "Gaburro",
+              "year": "2018",
+              "journal-title": "Mon. Not. R. Astron. Soc."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0830",
+              "doi-asserted-by": "crossref",
+              "first-page": "330",
+              "DOI": "10.4208/cicp.190912.080513a",
+              "article-title": "A multi-material CCALE-MOF approach in cylindrical geometry",
+              "volume": "15",
+              "author": "Friess",
+              "year": "2014",
+              "journal-title": "Commun. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0840",
+              "doi-asserted-by": "crossref",
+              "first-page": "83",
+              "DOI": "10.1016/j.compfluid.2016.06.002",
+              "article-title": "High order accurate conservative remapping scheme on polygonal meshes using a posteriori MOOD limiting",
+              "volume": "136",
+              "author": "Blanchard",
+              "year": "2016",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "18",
+              "key": "10.1016/j.jcp.2022.111745_br0850",
+              "doi-asserted-by": "crossref",
+              "first-page": "6882",
+              "DOI": "10.1016/j.jcp.2009.06.018",
+              "article-title": "A high-order cell-centered Lagrangian scheme for compressible fluid flows in two-dimensional cylindrical geometry",
+              "volume": "228",
+              "author": "Maire",
+              "year": "2009",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0860",
+              "doi-asserted-by": "crossref",
+              "first-page": "473",
+              "DOI": "10.1006/jcph.2001.6914",
+              "article-title": "Simple modifications of monotonicity-preserving limiter",
+              "volume": "174",
+              "author": "Rider",
+              "year": "2001",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "10",
+              "key": "10.1016/j.jcp.2022.111745_br0870",
+              "doi-asserted-by": "crossref",
+              "first-page": "4028",
+              "DOI": "10.1016/j.jcp.2011.02.026",
+              "article-title": "A high-order finite volume method for systems of conservation laws–Multi-dimensional Optimal Order Detection (MOOD)",
+              "volume": "230",
+              "author": "Clain",
+              "year": "2011",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "8",
+              "key": "10.1016/j.jcp.2022.111745_br0880",
+              "doi-asserted-by": "crossref",
+              "first-page": "43",
+              "DOI": "10.1016/j.compfluid.2012.05.004",
+              "article-title": "Improved detection criteria for the multi-dimensional optimal order detection (MOOD) on unstructured meshes with very high-order polynomials",
+              "volume": "64",
+              "author": "Diot",
+              "year": "2012",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0890",
+              "doi-asserted-by": "crossref",
+              "first-page": "311",
+              "DOI": "10.4208/cicp.OA-2018-0069",
+              "article-title": "Central WENO subcell finite volume limiters for ADER discontinuous Galerkin schemes on fixed and moving unstructured meshes",
+              "volume": "25",
+              "author": "Boscheri",
+              "year": "2019",
+              "journal-title": "Commun. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0900",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.112921",
+              "article-title": "WENO schemes on unstructured meshes using a relaxed a posteriori MOOD limiting approach",
+              "volume": "363",
+              "author": "Farmakis",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0910",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2021.110779",
+              "article-title": "A 3D cell-centered ADER MOOD finite volume method for solving updated Lagrangian hyperelasticity on unstructured grids",
+              "volume": "449",
+              "author": "Boscheri",
+              "year": "2022",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br0920",
+              "doi-asserted-by": "crossref",
+              "first-page": "199",
+              "DOI": "10.1006/jcph.1998.5892",
+              "article-title": "The Runge-Kutta discontinuous Galerkin method for conservation laws V: multidimensional systems",
+              "volume": "141",
+              "author": "Cockburn",
+              "year": "1998",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0930",
+              "series-title": "Lecture Notes in Computational Science and Engineering",
+              "doi-asserted-by": "crossref",
+              "first-page": "274",
+              "DOI": "10.1007/BFb0052508",
+              "article-title": "An introduction to recent developments in theory and numerics for conservation laws",
+              "author": "Barth",
+              "year": "1998"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0940",
+              "series-title": "16th AIAA Computational Fluid Dynamics Conference",
+              "first-page": "3986",
+              "article-title": "Revisiting the least-squares procedure for gradient reconstruction on unstructured meshes",
+              "author": "Mavriplis",
+              "year": "2003"
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.jcp.2022.111745_br0950",
+              "first-page": "343",
+              "article-title": "A finite volume ALE method based on approximate Riemann solution",
+              "volume": "24",
+              "author": "Jia",
+              "year": "2007",
+              "journal-title": "Chin. J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0960",
+              "doi-asserted-by": "crossref",
+              "first-page": "3",
+              "DOI": "10.1088/0029-5515/16/1/001",
+              "article-title": "Laser-driven compression of hollow shells: power requirements and stability limitations",
+              "volume": "16",
+              "author": "Kidder",
+              "year": "1976",
+              "journal-title": "Nucl. Fusion"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0970",
+              "doi-asserted-by": "crossref",
+              "first-page": "78",
+              "DOI": "10.1016/0021-9991(87)90074-X",
+              "article-title": "Errors for calculations of strong shocks using an artificial viscosity and an artificial heat flux",
+              "volume": "72",
+              "author": "Noh",
+              "year": "1987",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br0980",
+              "series-title": "Similarity and Dimensional Methods in Mechanics",
+              "author": "Sedov",
+              "year": "1959"
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.jcp.2022.111745_br0990",
+              "doi-asserted-by": "crossref",
+              "first-page": "59",
+              "DOI": "10.1016/j.compfluid.2010.08.024",
+              "article-title": "ReALE: a reconnection arbitrary-Lagrangian-Eulerian method in cylindrical geometry",
+              "volume": "46",
+              "author": "Loubère",
+              "year": "2011",
+              "journal-title": "Comput. Fluids"
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br1000",
+              "doi-asserted-by": "crossref",
+              "first-page": "41",
+              "DOI": "10.1017/S0022112087002003",
+              "article-title": "Interaction of weak shock waves with cylindrical and spherical gas inhomogeneities",
+              "volume": "181",
+              "author": "Haas",
+              "year": "1987",
+              "journal-title": "J. Fluid Mech."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.jcp.2022.111745_br1010",
+              "doi-asserted-by": "crossref",
+              "first-page": "154",
+              "DOI": "10.1016/j.jcp.2014.02.039",
+              "article-title": "Compatible, total energy conserving and symmetry preserving arbitrary Lagrangian-Eulerian hydrodynamics in 2D rz-cylindrical coordinates",
+              "volume": "268",
+              "author": "Kenamond",
+              "year": "2014",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.jcp.2022.111745_br1020",
+              "first-page": "82",
+              "article-title": "The use of nonregular nets for solving two-dimensional nonstationary problems in gas dynamics",
+              "author": "Sofronov",
+              "year": "1984",
+              "journal-title": "Numer. Methods Fluid Dyn."
+            }
+          ],
+          "container-title": [
+            "Journal of Computational Physics"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999122008087?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0021999122008087?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2024-10-07T18:16:21Z",
+            "timestamp": 1728324981000
+          },
+          "score": 23.719975,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0021999122008087"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023,
+                1
+              ]
+            ]
+          },
+          "references-count": 102,
+          "alternative-id": [
+            "S0021999122008087"
+          ],
+          "URL": "https://doi.org/10.1016/j.jcp.2022.111745",
+          "ISSN": [
+            "0021-9991"
+          ],
+          "issn-type": [
+            {
+              "value": "0021-9991",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023,
+                1
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "A cell-centered discontinuous Galerkin multi-material arbitrary Lagrangian-Eulerian method in axisymmetric geometry",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Journal of Computational Physics",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.jcp.2022.111745",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2022 Elsevier Inc. All rights reserved.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ],
+          "article-number": "111745"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                28
+              ]
+            ],
+            "date-time": "2026-05-28T04:30:49Z",
+            "timestamp": 1779942649369,
+            "version": "3.53.1"
+          },
+          "reference-count": 21,
+          "publisher": "IEEE",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    3,
+                    15
+                  ]
+                ],
+                "date-time": "2024-03-15T00:00:00Z",
+                "timestamp": 1710460800000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-029"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    3,
+                    15
+                  ]
+                ],
+                "date-time": "2024-03-15T00:00:00Z",
+                "timestamp": 1710460800000
+              },
+              "content-version": "stm-asf",
+              "delay-in-days": 0,
+              "URL": "https://doi.org/10.15223/policy-037"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                15
+              ]
+            ]
+          },
+          "DOI": "10.1109/southeastcon52093.2024.10500298",
+          "type": "proceedings-article",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                24
+              ]
+            ],
+            "date-time": "2024-04-24T17:22:34Z",
+            "timestamp": 1713979354000
+          },
+          "page": "405-411",
+          "source": "Crossref",
+          "is-referenced-by-count": 2,
+          "title": [
+            "Physics Informed Neural Network for Solving the Shallow Water Equations on Grids of Arbitrary Geometry"
+          ],
+          "prefix": "10.1109",
+          "author": [
+            {
+              "given": "Hannah",
+              "family": "Cho",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Pacific Academy,Tustin,CA,USA"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "263",
+          "reference": [
+            {
+              "key": "ref1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/72.712178"
+            },
+            {
+              "key": "ref2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2018.10.045"
+            },
+            {
+              "key": "ref3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1186/s40323-022-00219-7"
+            },
+            {
+              "key": "ref4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/bdcat56447.2022.00032"
+            },
+            {
+              "key": "ref5",
+              "doi-asserted-by": "crossref",
+              "first-page": "85",
+              "DOI": "10.1109/SoutheastCon51012.2023.10115101",
+              "article-title": "PINN-IT: A Python Framework for Automatically Creating Neural Network Based Solvers",
+              "volume-title": "IEEE SoutheastCon 2023",
+              "author": "Lew",
+              "year": "2023"
+            },
+            {
+              "key": "ref6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1093/gji/ggab010"
+            },
+            {
+              "key": "ref7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3389/feart.2023.1227828"
+            },
+            {
+              "key": "ref8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10596-023-10232-3"
+            },
+            {
+              "key": "ref9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3390/s23052792"
+            },
+            {
+              "key": "ref10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1029/2021JB023120"
+            },
+            {
+              "key": "ref11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1121/10.0009057"
+            },
+            {
+              "key": "ref12",
+              "author": "Yokota",
+              "year": "2023",
+              "journal-title": "Physics-informed Neural Net-work for Acoustic Resonance Analysis"
+            },
+            {
+              "key": "ref13",
+              "author": "Ren",
+              "year": "2023",
+              "journal-title": "Physics- informed neural network for seismic wave inversion in layered semi-infinite domain"
+            },
+            {
+              "key": "ref14",
+              "article-title": "Physics-informed machine learning: from concepts to real-world applications",
+              "volume-title": "Ph.D dissertation, Center for Autonomous Intelligent Machines and Systems, Univ. of Oxford, Oxford, United Kingdom",
+              "author": "Moseley",
+              "year": "2022"
+            },
+            {
+              "key": "ref15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2022.111510"
+            },
+            {
+              "key": "ref16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1186/s40323-022-00221-z"
+            },
+            {
+              "key": "ref17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1631/fitee.2000435"
+            },
+            {
+              "key": "ref18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1201/b11804"
+            },
+            {
+              "key": "ref19",
+              "article-title": "Parallel Neural Network Training",
+              "volume-title": "Proceedings of the 1993 AAAI Spring Symposium on Innovative Applications of Massive Parallelism",
+              "author": "Andert",
+              "year": "1993"
+            },
+            {
+              "key": "ref20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3389/fcvm.2021.768419"
+            },
+            {
+              "key": "ref21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1088/1748-9326/abfde9"
+            }
+          ],
+          "event": {
+            "name": "SoutheastCon 2024",
+            "location": "Atlanta, GA, USA",
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  3,
+                  15
+                ]
+              ]
+            },
+            "end": {
+              "date-parts": [
+                [
+                  2024,
+                  3,
+                  24
+                ]
+              ]
+            }
+          },
+          "container-title": [
+            "SoutheastCon 2024"
+          ],
+          "link": [
+            {
+              "URL": "http://xplorestaging.ieee.org/ielx7/10500015/10500024/10500298.pdf?arnumber=10500298",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                25
+              ]
+            ],
+            "date-time": "2024-04-25T05:03:22Z",
+            "timestamp": 1714021402000
+          },
+          "score": 23.374083,
+          "resource": {
+            "primary": {
+              "URL": "https://ieeexplore.ieee.org/document/10500298/"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                15
+              ]
+            ]
+          },
+          "references-count": 21,
+          "URL": "https://doi.org/10.1109/southeastcon52093.2024.10500298",
+          "published": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                18
+              ]
+            ],
+            "date-time": "2026-09-18T09:21:15Z",
+            "timestamp": 1789723275097,
+            "version": "4.0.1"
+          },
+          "reference-count": 47,
+          "publisher": "EDP Sciences",
+          "issue": "5",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "ESAIM: M2AN"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2017,
+                9
+              ]
+            ]
+          },
+          "DOI": "10.1051/m2an/2016081",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2016,
+                12,
+                20
+              ]
+            ],
+            "date-time": "2016-12-20T02:37:13Z",
+            "timestamp": 1482201433000
+          },
+          "page": "1733-1753",
+          "source": "Crossref",
+          "is-referenced-by-count": 6,
+          "title": [
+            "<i>A posteriori</i>\n                    error estimates for discontinuous Galerkin methods using non-polynomial basis functions. Part II: Eigenvalue problems"
+          ],
+          "prefix": "10.1051",
+          "volume": "51",
+          "author": [
+            {
+              "given": "Lin",
+              "family": "Lin",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Benjamin",
+              "family": "Stamm",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "250",
+          "published-online": {
+            "date-parts": [
+              [
+                2017,
+                10,
+                23
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "R1",
+              "doi-asserted-by": "crossref",
+              "first-page": "3483",
+              "DOI": "10.1016/j.cma.2005.06.023",
+              "volume": "195",
+              "author": "Antonietti",
+              "year": "2005",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "R2",
+              "first-page": "93",
+              "volume": "17",
+              "author": "Armentano",
+              "year": "2004",
+              "journal-title": "Electron. Trans. Numer. Anal."
+            },
+            {
+              "key": "R3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "I. Babuška and J. Osborn, Eigenvalue problems. In Handbook of numerical analysis, Vol. II. Handb. Numer. Anal., II. North-Holland, Amsterdam (1991) 641–787.",
+              "DOI": "10.1016/S1570-8659(05)80042-0"
+            },
+            {
+              "key": "R4",
+              "doi-asserted-by": "crossref",
+              "first-page": "483",
+              "DOI": "10.1103/PhysRev.124.483",
+              "volume": "124",
+              "author": "Bazley",
+              "year": "1961",
+              "journal-title": "Phys. Rev."
+            },
+            {
+              "key": "R5",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1017/S0962492910000012",
+              "volume": "19",
+              "author": "Boffi",
+              "year": "2010",
+              "journal-title": "Acta Numer."
+            },
+            {
+              "key": "R6",
+              "doi-asserted-by": "crossref",
+              "first-page": "2198",
+              "DOI": "10.1137/050636887",
+              "volume": "44",
+              "author": "Buffa",
+              "year": "2006",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R7",
+              "doi-asserted-by": "crossref",
+              "first-page": "317",
+              "DOI": "10.1016/j.cam.2006.01.042",
+              "volume": "204",
+              "author": "Buffa",
+              "year": "2007",
+              "journal-title": "J. Comput. Appl. Math."
+            },
+            {
+              "key": "R8",
+              "doi-asserted-by": "crossref",
+              "first-page": "341",
+              "DOI": "10.1051/m2an/2011038",
+              "volume": "46",
+              "author": "Cancès",
+              "year": "2012",
+              "journal-title": "ESAIM: M2AN"
+            },
+            {
+              "key": "R9",
+              "doi-asserted-by": "crossref",
+              "first-page": "941",
+              "DOI": "10.1016/j.crma.2014.09.014",
+              "volume": "352",
+              "author": "Cancès",
+              "year": "2014",
+              "journal-title": "C. R. Math., Acad. Sci. Paris"
+            },
+            {
+              "key": "R10",
+              "doi-asserted-by": "crossref",
+              "first-page": "2228",
+              "DOI": "10.1137/15M1038633",
+              "volume": "55",
+              "author": "Cancès",
+              "year": "2017",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R11",
+              "doi-asserted-by": "crossref",
+              "first-page": "2605",
+              "DOI": "10.1090/S0025-5718-2014-02833-0",
+              "volume": "83",
+              "author": "Carstensen",
+              "year": "2014",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "R12",
+              "doi-asserted-by": "crossref",
+              "first-page": "1219",
+              "DOI": "10.1142/S0218202503002878",
+              "volume": "13",
+              "author": "Durán",
+              "year": "2003",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            },
+            {
+              "key": "R13",
+              "doi-asserted-by": "crossref",
+              "first-page": "94",
+              "DOI": "10.1093/imanum/drw001",
+              "volume": "37",
+              "author": "Dusson",
+              "year": "2017",
+              "journal-title": "IMA J. Numer. Anal."
+            },
+            {
+              "key": "R14",
+              "doi-asserted-by": "crossref",
+              "first-page": "87",
+              "DOI": "10.4310/CMS.2003.v1.n1.a8",
+              "volume": "1",
+              "author": "Engquist",
+              "year": "2003",
+              "journal-title": "Commun. Math. Sci."
+            },
+            {
+              "key": "R15",
+              "doi-asserted-by": "crossref",
+              "first-page": "691",
+              "DOI": "10.2140/pjm.1955.5.691",
+              "volume": "5",
+              "author": "Forsythe",
+              "year": "1955",
+              "journal-title": "Pacific J. Math."
+            },
+            {
+              "key": "R16",
+              "doi-asserted-by": "crossref",
+              "first-page": "427",
+              "DOI": "10.1137/1008101",
+              "volume": "8",
+              "author": "Fox",
+              "year": "1966",
+              "journal-title": "SIAM Rev."
+            },
+            {
+              "key": "R17",
+              "doi-asserted-by": "crossref",
+              "first-page": "3265",
+              "DOI": "10.1063/1.447079",
+              "volume": "80",
+              "author": "Frisch",
+              "year": "1984",
+              "journal-title": "J. Chem. Phys."
+            },
+            {
+              "key": "R18",
+              "doi-asserted-by": "crossref",
+              "first-page": "1250030",
+              "DOI": "10.1142/S0218202512500303",
+              "volume": "22",
+              "author": "Giani",
+              "year": "2012",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            },
+            {
+              "key": "R19",
+              "unstructured": "F. Goerisch and Z.Q. He, The determination of guaranteed bounds to eigenvalues with the use of variational methods. I. In Computer arithmetic and self-validating numerical methods Basel (1989). Vol. 7 of Notes Rep. Math. Sci. Engrg. Academic Press, Boston, MA (1990) 137–153."
+            },
+            {
+              "key": "R20",
+              "doi-asserted-by": "crossref",
+              "first-page": "739",
+              "DOI": "10.1090/S0025-5718-08-02181-9",
+              "volume": "78",
+              "author": "Grubišić",
+              "year": "2009",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "R21",
+              "doi-asserted-by": "crossref",
+              "first-page": "107",
+              "DOI": "10.1023/A:1014291224961",
+              "volume": "15",
+              "author": "Heuveline",
+              "year": "2001",
+              "journal-title": "Adv. Comput. Math."
+            },
+            {
+              "key": "R22",
+              "doi-asserted-by": "crossref",
+              "first-page": "264",
+              "DOI": "10.1137/090761057",
+              "volume": "49",
+              "author": "Hiptmair",
+              "year": "2011",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R23",
+              "doi-asserted-by": "crossref",
+              "first-page": "169",
+              "DOI": "10.1006/jcph.1997.5682",
+              "volume": "134",
+              "author": "Hou",
+              "year": "1997",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "R24",
+              "doi-asserted-by": "crossref",
+              "first-page": "196",
+              "DOI": "10.1007/s10915-014-9821-5",
+              "volume": "61",
+              "author": "Hu",
+              "year": "2014",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "R25",
+              "doi-asserted-by": "crossref",
+              "first-page": "574",
+              "DOI": "10.1007/s10915-013-9744-6",
+              "volume": "58",
+              "author": "Hu",
+              "year": "2014",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "R26",
+              "doi-asserted-by": "crossref",
+              "unstructured": "J.D. Joannopoulos, S.G. Johnson, J.N. Winn and R.D. Meade, Photonic crystals: molding the flow of light. Princeton Univ. Pr. (2011).",
+              "DOI": "10.2307/j.ctvcm4gz9"
+            },
+            {
+              "key": "R27",
+              "doi-asserted-by": "crossref",
+              "first-page": "235111",
+              "DOI": "10.1103/PhysRevB.64.235111",
+              "volume": "64",
+              "author": "Junquera",
+              "year": "2001",
+              "journal-title": "Phys. Rev. B"
+            },
+            {
+              "key": "R28",
+              "doi-asserted-by": "crossref",
+              "first-page": "334",
+              "DOI": "10.1143/JPSJ.4.334",
+              "volume": "4",
+              "author": "Kato",
+              "year": "1949",
+              "journal-title": "J. Phys. Soc. Jpn"
+            },
+            {
+              "key": "R29",
+              "doi-asserted-by": "crossref",
+              "first-page": "1741",
+              "DOI": "10.4310/CMS.2015.v13.n7.a5",
+              "volume": "13",
+              "author": "Kaye",
+              "year": "2015",
+              "journal-title": "Commun. Math. Sci."
+            },
+            {
+              "key": "R30",
+              "doi-asserted-by": "crossref",
+              "first-page": "A1133",
+              "DOI": "10.1103/PhysRev.140.A1133",
+              "volume": "140",
+              "author": "Kohn",
+              "year": "1965",
+              "journal-title": "Phys. Rev."
+            },
+            {
+              "key": "R31",
+              "doi-asserted-by": "crossref",
+              "first-page": "768",
+              "DOI": "10.1137/0509056",
+              "volume": "9",
+              "author": "Kuttler",
+              "year": "1978",
+              "journal-title": "SIAM J. Math. Anal."
+            },
+            {
+              "key": "R32",
+              "unstructured": "J.R. Kuttler and V.G. Sigillito, Estimating eigenvalues with a posteriori/a priori inequalities. Vol. 135 of Research Notes in Mathematics. Pitman (Advanced Publishing Program), Boston, MA (1985)."
+            },
+            {
+              "key": "R33",
+              "doi-asserted-by": "crossref",
+              "first-page": "135",
+              "DOI": "10.1515/jnum-2013-0005",
+              "volume": "21",
+              "author": "Kuznetsov",
+              "year": "2013",
+              "journal-title": "J. Numer. Math."
+            },
+            {
+              "key": "R34",
+              "doi-asserted-by": "crossref",
+              "first-page": "608",
+              "DOI": "10.1137/S0036142997320164",
+              "volume": "38",
+              "author": "Larson",
+              "year": "2000",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R35",
+              "doi-asserted-by": "crossref",
+              "first-page": "2140",
+              "DOI": "10.1016/j.jcp.2011.11.032",
+              "volume": "231",
+              "author": "Lin",
+              "year": "2012",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "R36",
+              "doi-asserted-by": "crossref",
+              "first-page": "1193",
+              "DOI": "10.1051/m2an/2015069",
+              "volume": "50",
+              "author": "Lin",
+              "year": "2016",
+              "journal-title": "ESAIM: M2AN"
+            },
+            {
+              "key": "R37",
+              "doi-asserted-by": "crossref",
+              "first-page": "1634",
+              "DOI": "10.1137/120878446",
+              "volume": "51",
+              "author": "Liu",
+              "year": "2013",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R38",
+              "doi-asserted-by": "crossref",
+              "first-page": "785",
+              "DOI": "10.1142/S0218202500000409",
+              "volume": "10",
+              "author": "Maday",
+              "year": "2000",
+              "journal-title": "Math. Models Methods Appl. Sci."
+            },
+            {
+              "key": "R39",
+              "doi-asserted-by": "crossref",
+              "first-page": "64",
+              "DOI": "10.1137/0705004",
+              "volume": "5",
+              "author": "Moler",
+              "year": "1968",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R40",
+              "unstructured": "M. Plum, Guaranteed numerical bounds for eigenvalues. In Spectral theory and computational methods of Sturm-Liouville problems Knoxville, TN (1996). Vol. 191 of Lect. Notes Pure Appl. Math. Dekker, New York (1997) 313–332."
+            },
+            {
+              "key": "R41",
+              "doi-asserted-by": "crossref",
+              "first-page": "303",
+              "DOI": "10.1515/jnum.2010.015",
+              "volume": "18",
+              "author": "Rannacher",
+              "year": "2010",
+              "journal-title": "J. Numer. Math."
+            },
+            {
+              "key": "R42",
+              "doi-asserted-by": "crossref",
+              "first-page": "308",
+              "DOI": "10.1137/13091467X",
+              "volume": "52",
+              "author": "Šebestová",
+              "year": "2014",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "R43",
+              "doi-asserted-by": "crossref",
+              "first-page": "201",
+              "DOI": "10.1007/BF01396975",
+              "volume": "54",
+              "author": "Still",
+              "year": "1988",
+              "journal-title": "Numer. Math."
+            },
+            {
+              "key": "R44",
+              "doi-asserted-by": "crossref",
+              "first-page": "796",
+              "DOI": "10.1002/nme.1575",
+              "volume": "66",
+              "author": "Tezaur",
+              "year": "2006",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "R45",
+              "doi-asserted-by": "crossref",
+              "first-page": "445",
+              "DOI": "10.2307/2153518",
+              "volume": "62",
+              "author": "Verfürth",
+              "year": "1994",
+              "journal-title": "Math. Comput."
+            },
+            {
+              "key": "R46",
+              "doi-asserted-by": "crossref",
+              "first-page": "613",
+              "DOI": "10.1002/cpa.3160090329",
+              "volume": "9",
+              "author": "Weinberger",
+              "year": "1956",
+              "journal-title": "Commun. Pure Appl. Math."
+            },
+            {
+              "key": "R47",
+              "doi-asserted-by": "crossref",
+              "first-page": "284",
+              "DOI": "10.1007/s10915-014-9855-8",
+              "volume": "62",
+              "author": "Yang",
+              "year": "2015",
+              "journal-title": "J. Sci. Comput."
+            }
+          ],
+          "container-title": [
+            "ESAIM: Mathematical Modelling and Numerical Analysis"
+          ],
+          "link": [
+            {
+              "URL": "http://www.esaim-m2an.org/10.1051/m2an/2016081/pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                27
+              ]
+            ],
+            "date-time": "2020-09-27T23:07:22Z",
+            "timestamp": 1601248042000
+          },
+          "score": 22.695251,
+          "resource": {
+            "primary": {
+              "URL": "http://www.esaim-m2an.org/10.1051/m2an/2016081"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2017,
+                9
+              ]
+            ]
+          },
+          "references-count": 47,
+          "journal-issue": {
+            "issue": "5"
+          },
+          "alternative-id": [
+            "m2an160029"
+          ],
+          "URL": "https://doi.org/10.1051/m2an/2016081",
+          "ISSN": [
+            "0764-583X",
+            "1290-3841"
+          ],
+          "issn-type": [
+            {
+              "value": "0764-583X",
+              "type": "print"
+            },
+            {
+              "value": "1290-3841",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2017,
+                9
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 8,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

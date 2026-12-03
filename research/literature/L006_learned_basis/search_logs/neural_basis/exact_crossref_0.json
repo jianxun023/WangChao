@@ -1,0 +1,1365 @@
+{
+  "meta": {
+    "query": "N-Adaptive Ritz Method A Neural Network Enriched Partition of Unity for Boundary Value Problems",
+    "url": "https://api.crossref.org/works?query.title=N-Adaptive+Ritz+Method+A+Neural+Network+Enriched+Partition+of+Unity+for+Boundary+Value+Problems&rows=3",
+    "utc": "2026-12-03T06:31:40.417949+00:00",
+    "status": 200
+  },
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 5421870,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                17
+              ]
+            ],
+            "date-time": "2024-03-17T00:26:33Z",
+            "timestamp": 1710635193173
+          },
+          "posted": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "group-title": "SSRN",
+          "reference-count": 0,
+          "publisher": "Elsevier BV",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "DOI": "10.2139/ssrn.4761762",
+          "type": "posted-content",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2024-03-16T17:18:42Z",
+            "timestamp": 1710609522000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "N-Adaptive Ritz Method: A Neural Network Enriched Partition of Unity for Boundary Value Problems"
+          ],
+          "prefix": "10.2139",
+          "author": [
+            {
+              "given": "Jonghyuk",
+              "family": "Baek",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Yanran",
+              "family": "Wang",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Jiun-Shyan",
+              "family": "Chen",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2024-03-16T17:18:45Z",
+            "timestamp": 1710609525000
+          },
+          "score": 66.04152,
+          "resource": {
+            "primary": {
+              "URL": "https://www.ssrn.com/abstract=4761762"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "references-count": 0,
+          "URL": "https://doi.org/10.2139/ssrn.4761762",
+          "published": {
+            "date-parts": [
+              [
+                2024
+              ]
+            ]
+          },
+          "subtype": "preprint"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                13
+              ]
+            ],
+            "date-time": "2026-11-13T23:42:09Z",
+            "timestamp": 1794613329011,
+            "version": "4.9.1"
+          },
+          "reference-count": 68,
+          "publisher": "Elsevier BV",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    8,
+                    1
+                  ]
+                ],
+                "date-time": "2024-08-01T00:00:00Z",
+                "timestamp": 1722470400000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    8,
+                    1
+                  ]
+                ],
+                "date-time": "2024-08-01T00:00:00Z",
+                "timestamp": 1722470400000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/legal/tdmrep-license"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2024,
+                    5,
+                    19
+                  ]
+                ],
+                "date-time": "2024-05-19T00:00:00Z",
+                "timestamp": 1716076800000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "http://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "funder": [
+            {
+              "DOI": "10.13039/100006168",
+              "name": "National Nuclear Security Administration",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "DE-NA0003525"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "DE-NA0003525"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/100006168",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100000001",
+              "name": "National Science Foundation",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "CMMI-1826221"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "CMMI-1826221"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/100000001",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100000015",
+              "name": "U.S. Department of Energy",
+              "doi-asserted-by": "publisher",
+              "id": [
+                {
+                  "id": "10.13039/100000015",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100006234",
+              "name": "Sandia National Laboratories",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "1655264"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "1655264"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/100006234",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "elsevier.com",
+              "sciencedirect.com"
+            ],
+            "crossmark-restriction": true
+          },
+          "short-container-title": [
+            "Computer Methods in Applied Mechanics and Engineering"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2024,
+                8
+              ]
+            ]
+          },
+          "DOI": "10.1016/j.cma.2024.117070",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                14
+              ]
+            ],
+            "date-time": "2024-06-14T17:58:13Z",
+            "timestamp": 1718387893000
+          },
+          "page": "117070",
+          "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 10,
+          "special_numbering": "C",
+          "title": [
+            "N-adaptive ritz method: A neural network enriched partition of unity for boundary value problems"
+          ],
+          "prefix": "10.1016",
+          "volume": "428",
+          "author": [
+            {
+              "given": "Jonghyuk",
+              "family": "Baek",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Yanran",
+              "family": "Wang",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0002-6871-8815",
+              "authenticated-orcid": false,
+              "given": "Jiun-Shyan",
+              "family": "Chen",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2024.117070_bib0001",
+              "doi-asserted-by": "crossref",
+              "first-page": "251",
+              "DOI": "10.1016/0893-6080(91)90009-T",
+              "article-title": "Approximation capabilities of multilayer feedforward networks",
+              "volume": "4",
+              "author": "Hornik",
+              "year": "1991",
+              "journal-title": "Neural Netw."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2024.117070_bib0002",
+              "doi-asserted-by": "crossref",
+              "first-page": "930",
+              "DOI": "10.1109/18.256500",
+              "article-title": "Universal approximation bounds for superpositions of a sigmoidal function",
+              "volume": "39",
+              "author": "Barron",
+              "year": "1993",
+              "journal-title": "IEEE Trans. Inf. Theory"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0003",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.113299",
+              "article-title": "Geometric deep learning for computational mechanics Part I: anisotropic hyperelasticity",
+              "volume": "371",
+              "author": "Vlassis",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0004",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.113695",
+              "article-title": "Sobolev training of thermodynamic-informed neural networks for interpretable elasto-plasticity models with level set hardening",
+              "volume": "377",
+              "author": "Vlassis",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0005",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.jcp.2020.110072",
+              "article-title": "Learning constitutive relations using symmetric positive definite neural networks",
+              "volume": "428",
+              "author": "Xu",
+              "year": "2021",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0006",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2022.115348",
+              "article-title": "Thermodynamically consistent machine-learned internal state variable approach for data-driven modeling of path-dependent materials",
+              "volume": "402",
+              "author": "He",
+              "year": "2022",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0007",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.compgeo.2023.105254",
+              "article-title": "Machine learning based modeling of path-dependent materials for finite element analysis",
+              "volume": "156",
+              "author": "He",
+              "year": "2023",
+              "journal-title": "Comput. Geotech."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0008",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2023.116317",
+              "article-title": "A neural kernel method for capturing multiscale high-dimensional micromorphic plasticity of materials with internal structures",
+              "volume": "416",
+              "author": "Xiong",
+              "year": "2023",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0009",
+              "doi-asserted-by": "crossref",
+              "first-page": "81",
+              "DOI": "10.1016/j.cma.2016.02.001",
+              "article-title": "Data-driven computational mechanics",
+              "volume": "304",
+              "author": "Kirchdoerfer",
+              "year": "2016",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2024.117070_bib0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "47",
+              "DOI": "10.1007/s11831-016-9197-9",
+              "article-title": "A manifold learning approach to data-driven computational elasticity and inelasticity",
+              "volume": "25",
+              "author": "Ibañez",
+              "year": "2018",
+              "journal-title": "Arch. Comput. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0011",
+              "doi-asserted-by": "crossref",
+              "first-page": "81",
+              "DOI": "10.1016/j.cma.2019.02.016",
+              "article-title": "Model-free data-driven inelasticity",
+              "volume": "350",
+              "author": "Eggersmann",
+              "year": "2019",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0012",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2019.112791",
+              "article-title": "A physics-constrained data-driven approach based on locally convex reconstruction for noisy database",
+              "volume": "363",
+              "author": "He",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "5",
+              "key": "10.1016/j.cma.2024.117070_bib0013",
+              "doi-asserted-by": "crossref",
+              "first-page": "e19",
+              "DOI": "10.1017/dce.2020.20",
+              "article-title": "Physics-constrained local convexity data-driven modeling of anisotropic nonlinear elastic solids",
+              "volume": "1",
+              "author": "He",
+              "year": "2020",
+              "journal-title": "Data Centr. Eng"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0014",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114034",
+              "article-title": "Deep autoencoders for physics-constrained data-driven nonlinear materials modeling",
+              "volume": "385",
+              "author": "He",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0015",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2022.115857",
+              "article-title": "Distance-preserving manifold denoising for data-driven mechanics",
+              "volume": "405",
+              "author": "Bahmani",
+              "year": "2023",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0016",
+              "doi-asserted-by": "crossref",
+              "first-page": "319",
+              "DOI": "10.1016/j.cma.2016.04.004",
+              "article-title": "Self-consistent clustering analysis: an efficient multi-scale scheme for inelastic heterogeneous materials",
+              "volume": "306",
+              "author": "Liu",
+              "year": "2016",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0017",
+              "doi-asserted-by": "crossref",
+              "first-page": "337",
+              "DOI": "10.1016/j.cma.2018.01.036",
+              "article-title": "A multiscale multi-permeability poroplasticity model linked by recursive homogenizations and deep learning",
+              "volume": "334",
+              "author": "Wang",
+              "year": "2018",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2024.117070_bib0018",
+              "doi-asserted-by": "crossref",
+              "first-page": "e3571",
+              "DOI": "10.1002/cnm.3571",
+              "article-title": "Multiscale modeling of passive material influences on deformation and force output of skeletal muscles",
+              "volume": "38",
+              "author": "He",
+              "year": "2022",
+              "journal-title": "Int. J. Numer. Method. Biomed. Eng."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2024.117070_bib0019",
+              "doi-asserted-by": "crossref",
+              "first-page": "191",
+              "DOI": "10.1007/s11831-022-09795-8",
+              "article-title": "A state-of-the-art review on machine learning-based multiscale modeling, simulation, homogenization and design of materials",
+              "volume": "30",
+              "author": "Bishara",
+              "year": "2023",
+              "journal-title": "Arch. Comput. Methods Eng."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2024.117070_bib0020",
+              "article-title": "LS-DYNA machine learning–based multiscale method for nonlinear modeling of short fiber–reinforced composites",
+              "volume": "149",
+              "author": "Wei",
+              "year": "2023",
+              "journal-title": "J. Eng. Mech."
+            },
+            {
+              "issue": "18",
+              "key": "10.1016/j.cma.2024.117070_bib0021",
+              "doi-asserted-by": "crossref",
+              "first-page": "4422",
+              "DOI": "10.1002/nme.7040",
+              "article-title": "A neural network‑enhanced reproducing kernel particle method for modeling strain localization",
+              "volume": "123",
+              "author": "Baek",
+              "year": "2022",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0022",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2023.116590",
+              "article-title": "A neural network-based enrichment of reproducing kernel approximation for modeling brittle fracture",
+              "volume": "419",
+              "author": "Baek",
+              "year": "2024",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2024.117070_bib0023",
+              "doi-asserted-by": "crossref",
+              "first-page": "215",
+              "DOI": "10.1016/S0045-7949(99)00211-4",
+              "article-title": "Generalized finite element methods for three-dimensional structural mechanics problems",
+              "volume": "77",
+              "author": "Duarte",
+              "year": "2000",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "issue": "6–8",
+              "key": "10.1016/j.cma.2024.117070_bib0024",
+              "doi-asserted-by": "crossref",
+              "first-page": "487",
+              "DOI": "10.1016/j.cma.2007.08.017",
+              "article-title": "Analysis and applications of a generalized finite element method with global–local enrichment functions",
+              "volume": "197",
+              "author": "Duarte",
+              "year": "2008",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2024.117070_bib0025",
+              "first-page": "1",
+              "article-title": "Theano: a CPU and GPU math expression compiler",
+              "volume": "4",
+              "author": "Bergstra",
+              "year": "2010",
+              "journal-title": "Proc. Python Sci. Comput. Conf."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0026",
+              "series-title": "Proc. 12th USENIX Symp. Oper. Syst. Des. Implementation, OSDI 2016",
+              "first-page": "265",
+              "article-title": "TensorFlow: a system for large-scale machine learning",
+              "author": "Abadi",
+              "year": "2016"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0027",
+              "unstructured": "T. Chen, M. Li, Y. Li, M. Lin, N. Wang, M. Wang, T. Xiao, B. Xu, C. Zhang, and Z. Zhang, “MXNet: a flexible and efficient machine learning library for heterogeneous distributed systems,” 2015, Available: https://arxiv.org/abs/1512.01274v1."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0028",
+              "series-title": "Deep Learning With Python",
+              "author": "Chollet",
+              "year": "2021"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0029",
+              "first-page": "1",
+              "article-title": "Automatic differentiation in machine learning: a survey",
+              "volume": "18",
+              "author": "Baydin",
+              "year": "2018",
+              "journal-title": "J. Mach. Learn. Res."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2024.117070_bib0030",
+              "doi-asserted-by": "crossref",
+              "first-page": "79",
+              "DOI": "10.1162/neco.1991.3.1.79",
+              "article-title": "Adaptive mixtures of local experts",
+              "volume": "3",
+              "author": "Jacobs",
+              "year": "1991",
+              "journal-title": "Neural Comput"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0031",
+              "unstructured": "K. Lee, N.A. Trask, R.G. Patel, M.A. Gulian, and E.C. Cyr, “Partition of unity networks: deep hp-approximation,” arXiv preprint arXiv:2101.11256, 2021."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0032",
+              "first-page": "1",
+              "article-title": "Hierarchical partition of unity networks: fast multilevel training",
+              "volume": "145",
+              "author": "Trask",
+              "year": "2022",
+              "journal-title": "Proc. Mach. Learn. Res."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0033",
+              "doi-asserted-by": "crossref",
+              "first-page": "686",
+              "DOI": "10.1016/j.jcp.2018.10.045",
+              "article-title": "Physics-informed neural networks: a deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+              "volume": "378",
+              "author": "Raissi",
+              "year": "2019",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0034",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.113552",
+              "article-title": "SciANN: a Keras/TensorFlow wrapper for scientific computations and physics-informed deep learning using artificial neural networks",
+              "volume": "373",
+              "author": "Haghighat",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0035",
+              "doi-asserted-by": "crossref",
+              "first-page": "1339",
+              "DOI": "10.1016/j.jcp.2018.08.029",
+              "article-title": "DGM: a deep learning algorithm for solving partial differential equations",
+              "volume": "375",
+              "author": "Sirignano",
+              "year": "2018",
+              "journal-title": "J. Comput. Phys."
+            },
+            {
+              "issue": "1",
+              "key": "10.1016/j.cma.2024.117070_bib0036",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1007/s40304-018-0127-z",
+              "article-title": "The deep ritz method: a deep learning-based numerical algorithm for solving variational problems",
+              "volume": "6",
+              "author": "Weinan",
+              "year": "2018",
+              "journal-title": "Commun. Math. Stat."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0037",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2019.112790",
+              "article-title": "An energy approach to the solution of partial differential equations in computational mechanics via machine learning: concepts, implementation and applications",
+              "volume": "362",
+              "author": "Samaniego",
+              "year": "2020",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0038",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.euromechsol.2019.103874",
+              "article-title": "A deep energy method for finite deformation hyperelasticity",
+              "volume": "80",
+              "author": "Nguyen-Thanh",
+              "year": "2020",
+              "journal-title": "Eur. J. Mech. A/Solids"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0039",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2021.114096",
+              "article-title": "Parametric deep energy approach for elasticity accounting for strain gradient effects",
+              "volume": "386",
+              "author": "Nguyen-Thanh",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0040",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1016/j.cma.2020.113452",
+              "article-title": "Hierarchical deep learning Neural Network (HiDeNN): an artificial intelligence (AI) framework for computational science and engineering",
+              "volume": "373",
+              "author": "Saha",
+              "year": "2021",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1–4",
+              "key": "10.1016/j.cma.2024.117070_bib0041",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1016/S0045-7825(96)01087-0",
+              "article-title": "The partition of unity finite element method: basic theory and applications",
+              "volume": "139",
+              "author": "Melenk",
+              "year": "1996",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0042",
+              "doi-asserted-by": "crossref",
+              "first-page": "727",
+              "DOI": "10.1002/(SICI)1097-0207(19970228)40:4<727::AID-NME86>3.0.CO;2-N",
+              "article-title": "The partition of unity method",
+              "volume": "40",
+              "author": "Babuška",
+              "year": "1997",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "1–4",
+              "key": "10.1016/j.cma.2024.117070_bib0043",
+              "doi-asserted-by": "crossref",
+              "first-page": "237",
+              "DOI": "10.1016/S0045-7825(96)01085-7",
+              "article-title": "An h-p adaptive method using clouds",
+              "volume": "139",
+              "author": "Duarte",
+              "year": "1996",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0044",
+              "doi-asserted-by": "crossref",
+              "first-page": "673",
+              "DOI": "10.1002/(SICI)1098-2426(199611)12:6<673::AID-NUM3>3.0.CO;2-P",
+              "article-title": "H-p clouds-An h-p meshless method",
+              "volume": "12",
+              "author": "Duarte",
+              "year": "1996",
+              "journal-title": "Numer. Methods Partial Differ. Equations An Int. J."
+            },
+            {
+              "issue": "39–41",
+              "key": "10.1016/j.cma.2024.117070_bib0045",
+              "doi-asserted-by": "crossref",
+              "first-page": "4135",
+              "DOI": "10.1016/j.cma.2004.10.008",
+              "article-title": "Isogeometric analysis: CAD, finite elements, NURBS, exact geometry and mesh refinement",
+              "volume": "194",
+              "author": "Hughes",
+              "year": "2005",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2024.117070_bib0046",
+              "doi-asserted-by": "crossref",
+              "first-page": "229",
+              "DOI": "10.1002/nme.1620370205",
+              "article-title": "Element-free Galerkin methods",
+              "volume": "37",
+              "author": "Belytschko",
+              "year": "1994",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "8–9",
+              "key": "10.1016/j.cma.2024.117070_bib0047",
+              "doi-asserted-by": "crossref",
+              "first-page": "1081",
+              "DOI": "10.1002/fld.1650200824",
+              "article-title": "Reproducing kernel particle methods",
+              "volume": "20",
+              "author": "Liu",
+              "year": "1995",
+              "journal-title": "Int. J. Numer. Methods Fluids"
+            },
+            {
+              "issue": "1–4",
+              "key": "10.1016/j.cma.2024.117070_bib0048",
+              "doi-asserted-by": "crossref",
+              "first-page": "195",
+              "DOI": "10.1016/S0045-7825(96)01083-3",
+              "article-title": "Reproducing kernel particle methods for large deformation analysis of non-linear structures",
+              "volume": "139",
+              "author": "Chen",
+              "year": "1996",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0049",
+              "first-page": "1483",
+              "article-title": "Enriched element-free Galerkin methods for crack tip fields",
+              "volume": "29",
+              "author": "Fleming",
+              "year": "1996",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2024.117070_bib0050",
+              "doi-asserted-by": "crossref",
+              "first-page": "173",
+              "DOI": "10.1016/S0045-7949(98)00205-3",
+              "article-title": "Smoothing, enrichment and contact in the element-free Galerkin method",
+              "volume": "71",
+              "author": "Belytschko",
+              "year": "1999",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "issue": "4",
+              "key": "10.1016/j.cma.2024.117070_bib0051",
+              "article-title": "Meshfree methods: progress made after 20 years",
+              "volume": "143",
+              "author": "Chen",
+              "year": "2017",
+              "journal-title": "Am. Soc. Civ. Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0052",
+              "series-title": "Meshfree and Particle methods: Fundamentals and Applications",
+              "author": "Belytschko",
+              "year": "2024"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0053",
+              "series-title": "4th Int. Conf. Learn. Represent. ICLR 2016 - Conf. Track Proc",
+              "article-title": "Fast and accurate deep network learning by exponential linear units (ELUs)",
+              "author": "Clevert",
+              "year": "2015"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0054",
+              "series-title": "Proceedings of the IEEE conference on computer vision and pattern recognition",
+              "first-page": "770",
+              "article-title": "Deep residual learning for image recognition",
+              "author": "He",
+              "year": "2016"
+            },
+            {
+              "issue": "6",
+              "key": "10.1016/j.cma.2024.117070_bib0055",
+              "doi-asserted-by": "crossref",
+              "first-page": "1323",
+              "DOI": "10.1002/nme.336",
+              "article-title": "Convergence analysis of a hierarchical enrichment of Dirichlet boundary conditions in a mesh-free method",
+              "volume": "53",
+              "author": "Han",
+              "year": "2002",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0056",
+              "doi-asserted-by": "crossref",
+              "first-page": "935",
+              "DOI": "10.1002/nme.592",
+              "article-title": "A reproducing kernel method with nodal interpolation property",
+              "volume": "56",
+              "author": "Chen",
+              "year": "2003",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "10",
+              "key": "10.1016/j.cma.2024.117070_bib0057",
+              "doi-asserted-by": "crossref",
+              "first-page": "1733",
+              "DOI": "10.1007/s11425-018-9387-x",
+              "article-title": "Exponential convergence of the deep neural network approximation for analytic functions",
+              "volume": "61",
+              "author": "Weinan",
+              "year": "2018",
+              "journal-title": "Sci. China Math."
+            },
+            {
+              "issue": "2",
+              "key": "10.1016/j.cma.2024.117070_bib0058",
+              "doi-asserted-by": "crossref",
+              "first-page": "435",
+              "DOI": "10.1002/1097-0207(20010120)50:2<435::AID-NME32>3.0.CO;2-A",
+              "article-title": "Stabilized conforming nodal integration for Galerkin mesh-free methods",
+              "volume": "50",
+              "author": "Chen",
+              "year": "2001",
+              "journal-title": "Int. J. Numer. Methods Eng."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2024.117070_bib0059",
+              "doi-asserted-by": "crossref",
+              "first-page": "316",
+              "DOI": "10.1007/s00466-003-0434-3",
+              "article-title": "Filters, reproducing kernel, and adaptive meshfree method",
+              "volume": "31",
+              "author": "You",
+              "year": "2003",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0060",
+              "series-title": "Meshfree Methods for Partial Differential Equations",
+              "first-page": "251",
+              "article-title": "Adaptive Galerkin Particle Method",
+              "author": "Lu",
+              "year": "2003"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0061",
+              "first-page": "1",
+              "article-title": "Support vector machine guided reproducing kernel particle method for image-based modeling of microstructures",
+              "volume": "2023",
+              "author": "Wang",
+              "year": "2023",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0062",
+              "unstructured": "D.P. Kingma and J.L. Ba, “Adam: a method for stochastic optimization,” 2015, Available: https://arxiv.org/abs/1412.6980v9."
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0063",
+              "series-title": "The Finite Element Method: Linear Static and Dynamic Finite Element Analysis",
+              "author": "Hughes",
+              "year": "2012"
+            },
+            {
+              "key": "10.1016/j.cma.2024.117070_bib0064",
+              "first-page": "797",
+              "article-title": "Die Theorie der Elastizit t und die bed Rfnisse der Festigkeitslehre",
+              "volume": "42",
+              "author": "Kirsch",
+              "year": "1898",
+              "journal-title": "Zeitshrift des Vereines Dtsch. Ingenieure"
+            },
+            {
+              "issue": "37–40",
+              "key": "10.1016/j.cma.2024.117070_bib0065",
+              "doi-asserted-by": "crossref",
+              "first-page": "3534",
+              "DOI": "10.1016/j.cma.2006.10.053",
+              "article-title": "A fully automatic hp-adaptivity for elliptic PDEs in three dimensions",
+              "volume": "196",
+              "author": "Kurtz",
+              "year": "2007",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "1–2",
+              "key": "10.1016/j.cma.2024.117070_bib0066",
+              "doi-asserted-by": "crossref",
+              "first-page": "181",
+              "DOI": "10.1016/0045-7825(89)90131-X",
+              "article-title": "Toward a universal h-p adaptive finite element strategy part 3. design of h-p meshes",
+              "volume": "77",
+              "author": "Rachowicz",
+              "year": "1989",
+              "journal-title": "Comput. Methods Appl. Mech. Eng."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2024.117070_bib0067",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1007/s004660050361",
+              "article-title": "A Lagrangian reproducing kernel particle method for metal forming analysis",
+              "volume": "22",
+              "author": "Chen",
+              "year": "1998",
+              "journal-title": "Comput. Mech."
+            },
+            {
+              "issue": "3",
+              "key": "10.1016/j.cma.2024.117070_bib0068",
+              "doi-asserted-by": "crossref",
+              "first-page": "554",
+              "DOI": "10.1002/num.20539",
+              "article-title": "Error analysis of collocation method based on reproducing kernel approximation",
+              "volume": "27",
+              "author": "Hu",
+              "year": "2011",
+              "journal-title": "Numer. Methods Partial Differ. Equ."
+            }
+          ],
+          "container-title": [
+            "Computer Methods in Applied Mechanics and Engineering"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0045782524003268?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0045782524003268?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2025-02-01T02:21:11Z",
+            "timestamp": 1738376471000
+          },
+          "score": 65.94251,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0045782524003268"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024,
+                8
+              ]
+            ]
+          },
+          "references-count": 68,
+          "alternative-id": [
+            "S0045782524003268"
+          ],
+          "URL": "https://doi.org/10.1016/j.cma.2024.117070",
+          "ISSN": [
+            "0045-7825"
+          ],
+          "issn-type": [
+            {
+              "value": "0045-7825",
+              "type": "print"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2024,
+                8
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "Elsevier",
+              "name": "publisher",
+              "label": "This article is maintained by"
+            },
+            {
+              "value": "N-adaptive ritz method: A neural network enriched partition of unity for boundary value problems",
+              "name": "articletitle",
+              "label": "Article Title"
+            },
+            {
+              "value": "Computer Methods in Applied Mechanics and Engineering",
+              "name": "journaltitle",
+              "label": "Journal Title"
+            },
+            {
+              "value": "https://doi.org/10.1016/j.cma.2024.117070",
+              "name": "articlelink",
+              "label": "CrossRef DOI link to publisher maintained version"
+            },
+            {
+              "value": "article",
+              "name": "content_type",
+              "label": "Content Type"
+            },
+            {
+              "value": "© 2024 The Author(s). Published by Elsevier B.V.",
+              "name": "copyright",
+              "label": "Copyright"
+            }
+          ],
+          "article-number": "117070"
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                25
+              ]
+            ],
+            "date-time": "2025-09-25T18:08:29Z",
+            "timestamp": 1758823709438
+          },
+          "reference-count": 0,
+          "publisher": "Springer Science and Business Media LLC",
+          "issue": "3",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2002,
+                    9,
+                    1
+                  ]
+                ],
+                "date-time": "2002-09-01T00:00:00Z",
+                "timestamp": 1030838400000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "http://www.springer.com/tdm"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Computational Mechanics"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2002,
+                9,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1007/s00466-002-0335-x",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2003,
+                2,
+                20
+              ]
+            ],
+            "date-time": "2003-02-20T15:25:44Z",
+            "timestamp": 1045754744000
+          },
+          "page": "212-225",
+          "source": "Crossref",
+          "is-referenced-by-count": 8,
+          "title": [
+            "On using enriched cover function in the Partition-of-unity method for singular boundary-value problems"
+          ],
+          "prefix": "10.1007",
+          "volume": "29",
+          "author": [
+            {
+              "given": "X.",
+              "family": "Liu",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "C. K.",
+              "family": "Lee",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "S. C.",
+              "family": "Fan",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "container-title": [
+            "Computational Mechanics"
+          ],
+          "link": [
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/s00466-002-0335-x.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/article/10.1007/s00466-002-0335-x/fulltext.html",
+              "content-type": "text/html",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/s00466-002-0335-x",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                29
+              ]
+            ],
+            "date-time": "2019-05-29T00:29:01Z",
+            "timestamp": 1559089741000
+          },
+          "score": 40.5643,
+          "resource": {
+            "primary": {
+              "URL": "http://link.springer.com/10.1007/s00466-002-0335-x"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2002,
+                9,
+                1
+              ]
+            ]
+          },
+          "references-count": 0,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2002,
+                  9,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "EGBPXK0LLE402G8C"
+          ],
+          "URL": "https://doi.org/10.1007/s00466-002-0335-x",
+          "ISSN": [
+            "0178-7675",
+            "1432-0924"
+          ],
+          "issn-type": [
+            {
+              "value": "0178-7675",
+              "type": "print"
+            },
+            {
+              "value": "1432-0924",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2002,
+                9,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 3,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

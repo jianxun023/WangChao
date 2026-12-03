@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2502.04947v5",
+    "url": "https://arxiv.org/pdf/2502.04947v5",
+    "utc": "2026-12-03T06:31:25.446222+00:00",
+    "status": 200,
+    "path": "/tmp/L006_neural_basis/2502.04947v5.pdf",
+    "size": 4438592,
+    "sha256": "f53ef428e4f202c14ce6d09014ed6d4730a547a2dc3ca732c26be1e7e4214bdd"
+  },
+  {
+    "id": "2401.08544v1",
+    "url": "https://arxiv.org/pdf/2401.08544v1",
+    "utc": "2026-12-03T06:31:25.447178+00:00",
+    "status": 200,
+    "path": "/tmp/L006_neural_basis/2401.08544v1.pdf",
+    "size": 14478297,
+    "sha256": "7b45ae382cf9596984f1300d4e99f9d3e0c659cbcca605c581ae0df6c3146388"
+  },
+  {
+    "id": "2405.06488v2",
+    "url": "https://arxiv.org/pdf/2405.06488v2",
+    "utc": "2026-12-03T06:31:25.447778+00:00",
+    "status": 200,
+    "path": "/tmp/L006_neural_basis/2405.06488v2.pdf",
+    "size": 1481558,
+    "sha256": "0e779bc1ff8fdb0f94e9a495d76f359e01929f09d9779f4055fde74c791b872c"
+  },
+  {
+    "id": "2411.04591v2",
+    "url": "https://arxiv.org/pdf/2411.04591v2",
+    "utc": "2026-12-03T06:31:25.448975+00:00",
+    "status": 200,
+    "path": "/tmp/L006_neural_basis/2411.04591v2.pdf",
+    "size": 2880102,
+    "sha256": "41259869284945cb3083860baedbae17639b7907a625a4e0146c1ba1d6e086bf"
+  }
+]

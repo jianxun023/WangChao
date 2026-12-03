@@ -1,0 +1,1354 @@
+{
+  "query": "localized orthogonal decomposition Maxwell eigenvalue multiscale",
+  "url": "https://api.crossref.org/works?query.bibliographic=localized+orthogonal+decomposition+Maxwell+eigenvalue+multiscale&rows=5",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 461026,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2026-11-14T10:07:52Z",
+            "timestamp": 1794650872751,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Philadelphia, PA",
+          "reference-count": 0,
+          "publisher": "Society for Industrial and Applied Mathematics",
+          "isbn-type": [
+            {
+              "value": "9781611976441",
+              "type": "print"
+            },
+            {
+              "value": "9781611976458",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1137/1.9781611976458.ch8",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2020-11-23T11:47:28Z",
+            "timestamp": 1606132048000
+          },
+          "page": "73-83",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Chapter 8: Eigenvalue Problems"
+          ],
+          "prefix": "10.1137",
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ]
+          },
+          "container-title": [
+            "Numerical Homogenization by Localized Orthogonal Decomposition"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/1.9781611976458.ch8",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T20:27:43Z",
+            "timestamp": 1787344063000
+          },
+          "score": 40.29694,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/1.9781611976458.ch8"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "ISBN": [
+            "9781611976441",
+            "9781611976458"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1137/1.9781611976458.ch8",
+            "10.1137/1.9781611976458"
+          ],
+          "URL": "https://doi.org/10.1137/1.9781611976458.ch8",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1137/1.9781611976458",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2026-11-14T10:07:52Z",
+            "timestamp": 1794650872063,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Philadelphia, PA",
+          "reference-count": 0,
+          "publisher": "Society for Industrial and Applied Mathematics",
+          "isbn-type": [
+            {
+              "value": "9781611976441",
+              "type": "print"
+            },
+            {
+              "value": "9781611976458",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1137/1.9781611976458.ch1",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2020-11-23T11:47:28Z",
+            "timestamp": 1606132048000
+          },
+          "page": "1-4",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Chapter 1: Multiscale Problems and Numerical Homogenization"
+          ],
+          "prefix": "10.1137",
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ]
+          },
+          "container-title": [
+            "Numerical Homogenization by Localized Orthogonal Decomposition"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/1.9781611976458.ch1",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T20:27:42Z",
+            "timestamp": 1787344062000
+          },
+          "score": 36.731625,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/1.9781611976458.ch1"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "ISBN": [
+            "9781611976441",
+            "9781611976458"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1137/1.9781611976458.ch1",
+            "10.1137/1.9781611976458"
+          ],
+          "URL": "https://doi.org/10.1137/1.9781611976458.ch1",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1137/1.9781611976458",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2026-11-14T10:07:52Z",
+            "timestamp": 1794650872057,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Philadelphia, PA",
+          "reference-count": 0,
+          "publisher": "Society for Industrial and Applied Mathematics",
+          "isbn-type": [
+            {
+              "value": "9781611976441",
+              "type": "print"
+            },
+            {
+              "value": "9781611976458",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1137/1.9781611976458.ch5",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2020-11-23T11:47:28Z",
+            "timestamp": 1606132048000
+          },
+          "page": "45-53",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Chapter 5: Localized Orthogonal Decomposition Method"
+          ],
+          "prefix": "10.1137",
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ]
+          },
+          "container-title": [
+            "Numerical Homogenization by Localized Orthogonal Decomposition"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/1.9781611976458.ch5",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T20:27:42Z",
+            "timestamp": 1787344062000
+          },
+          "score": 35.683327,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/1.9781611976458.ch5"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "ISBN": [
+            "9781611976441",
+            "9781611976458"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1137/1.9781611976458.ch5",
+            "10.1137/1.9781611976458"
+          ],
+          "URL": "https://doi.org/10.1137/1.9781611976458.ch5",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1137/1.9781611976458",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2026-11-14T01:50:56Z",
+            "timestamp": 1794621056998,
+            "version": "4.9.1"
+          },
+          "reference-count": 43,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "2",
+          "funder": [
+            {
+              "DOI": "10.13039/501100000781",
+              "name": "European Research Council (ERC) under the European Union’s Horizon 2020 Research and Innovation Programme",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "865751"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "865751"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100000781",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Multiscale Model. Simul."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                30
+              ]
+            ]
+          },
+          "abstract": "<jats:p>Abstract.</jats:p>\n                  <jats:p>We introduce a novel multi-resolution localized orthogonal decomposition (LOD) for time-harmonic acoustic scattering problems that can be modeled by the Helmholtz equation. The method merges the concepts of LOD and operator-adapted wavelets (gamblets) and proves its applicability for a class of complex-valued, non-hermitian, and indefinite problems. It computes hierarchical bases that block-diagonalize the Helmholtz operator and thereby decouples the discretization scales. Sparsity is preserved by a novel localization strategy that improves stability properties even in the elliptic case. We present a rigorous stability and a priori error analysis of the proposed method for homogeneous media. In addition, we investigate the fast solvability of the blocks by a standard iterative method. A sequence of numerical experiments illustrates the sharpness of the theoretical findings and demonstrates the applicability to scattering problems in heterogeneous media.</jats:p>",
+          "DOI": "10.1137/21m1414607",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                24
+              ]
+            ],
+            "date-time": "2022-06-24T17:20:11Z",
+            "timestamp": 1656091211000
+          },
+          "page": "657-684",
+          "source": "Crossref",
+          "is-referenced-by-count": 24,
+          "title": [
+            "Multi-Resolution Localized Orthogonal Decomposition for Helmholtz Problems"
+          ],
+          "prefix": "10.1137",
+          "volume": "20",
+          "author": [
+            {
+              "given": "Moritz",
+              "family": "Hauck",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Institute of Mathematics, University of Augsburg, Universitätsstr. 12a, 86159 Augsburg, Germany (, )."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0001-7213-556X",
+              "authenticated-orcid": true,
+              "given": "Daniel",
+              "family": "Peterseim",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Institute of Mathematics, University of Augsburg, Universitätsstr. 12a, 86159 Augsburg, Germany (, )."
+                },
+                {
+                  "name": "Centre for Advanced Analytics and Predictive Sciences CAAPS, University of Augsburg, Universitätsstr. 12a, 86159 Augsburg, Germany."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                24
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "ref1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492921000015"
+            },
+            {
+              "key": "ref2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0524016"
+            },
+            {
+              "key": "ref3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/num.20643"
+            },
+            {
+              "key": "ref4",
+              "unstructured": "D. Brown  and \nD. Gallistl , Multiscale Sub-grid Correction Method for Time-Harmonic High-Frequency Elastodynamics with Wavenumber Explicit Bounds, preprint, arXiv:1608.04243, 2016."
+            },
+            {
+              "key": "ref5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-51954-8_6"
+            },
+            {
+              "key": "ref6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-0-387-75934-0"
+            },
+            {
+              "key": "ref7",
+              "doi-asserted-by": "crossref",
+              "unstructured": "T. Chaumont-Frelet , \nD. Gallistl , \nS. Nicaise , and \nJ. Tomezyk , Wavenumber explicit convergence analysis for finite element discretizations of time-harmonic wave propagation problems with perfectly matched layers, Commun. Math. Sci., 20 (2022), pp. 1–52.",
+              "DOI": "10.4310/CMS.2022.v20.n1.a1"
+            },
+            {
+              "key": "ref8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-642-22980-0"
+            },
+            {
+              "key": "ref9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2016066"
+            },
+            {
+              "key": "ref10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2019.02.040"
+            },
+            {
+              "key": "ref11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-642-22061-6_9"
+            },
+            {
+              "key": "ref12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/1977110403411"
+            },
+            {
+              "key": "ref13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/20M132571X"
+            },
+            {
+              "key": "ref14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-015-0700-2"
+            },
+            {
+              "key": "ref15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1133932"
+            },
+            {
+              "key": "ref16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2015.06.017"
+            },
+            {
+              "key": "ref17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jde.2018.08.048"
+            },
+            {
+              "key": "ref18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3457"
+            },
+            {
+              "key": "ref19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/16M109781X"
+            },
+            {
+              "key": "ref20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2007.v5.n3.a8"
+            },
+            {
+              "key": "ref21",
+              "volume-title": "Matrix Analysis",
+              "author": "Horn R. A.",
+              "year": "1990"
+            },
+            {
+              "key": "ref22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/120900332"
+            },
+            {
+              "key": "ref23",
+              "unstructured": "M. Hauck  and \nD. Peterseim , Super-localization of Elliptic Multiscale Problems, preprint, https://arxiv.org/abs/2107.13211, 2021."
+            },
+            {
+              "key": "ref24",
+              "volume-title": "Texts Appl. Math.",
+              "volume": "44",
+              "author": "Knabner P.",
+              "year": "2003"
+            },
+            {
+              "key": "ref25",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1093/imanum/drx027"
+            },
+            {
+              "key": "ref26",
+              "unstructured": "J. Liesen  and \nP. Tichý , The Field of Values Bound on Ideal GMRES, preprint, arXiv:1211.5969, 2020."
+            },
+            {
+              "key": "ref27",
+              "unstructured": "R. Maier , Computational Multiscale Methods in Unstructured Heterogeneous Media, Ph.D. thesis, University of Augsburg, Augsburg, Germany, 2020."
+            },
+            {
+              "key": "ref28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/20M1364321"
+            },
+            {
+              "key": "ref29",
+              "unstructured": "J. M. Melenk , On Generalized Finite Element Methods, Ph.D. thesis, University of Maryland, College Park, MD, 1995."
+            },
+            {
+              "key": "ref30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02868-8"
+            },
+            {
+              "key": "ref31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/1.9781611976458"
+            },
+            {
+              "key": "ref32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3722"
+            },
+            {
+              "key": "ref33",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/9781108594967"
+            },
+            {
+              "key": "ref34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1013894"
+            },
+            {
+              "key": "ref35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2017.06.037"
+            },
+            {
+              "key": "ref36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-41640-3_11"
+            },
+            {
+              "key": "ref37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3156"
+            },
+            {
+              "key": "ref38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3529"
+            },
+            {
+              "key": "ref39",
+              "unstructured": "L. G. Ramos  and \nR. Nabben , A Two-Level Shifted Laplace Preconditioner for Helmholtz Problems: Field-of-Values Analysis and Wavenumber-Independent Convergence, preprint, arXiv:2006.08750, 2020."
+            },
+            {
+              "key": "ref40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/1.9780898718003"
+            },
+            {
+              "key": "ref41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-1974-0373326-0"
+            },
+            {
+              "key": "ref42",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00033-018-1031-9"
+            },
+            {
+              "key": "ref43",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s11075-006-9046-2"
+            }
+          ],
+          "container-title": [
+            "Multiscale Modeling &amp; Simulation"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/21M1414607",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T12:50:56Z",
+            "timestamp": 1787230256000
+          },
+          "score": 34.78376,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/21M1414607"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                24
+              ]
+            ]
+          },
+          "references-count": 43,
+          "journal-issue": {
+            "issue": "2",
+            "published-print": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  30
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/21M1414607"
+          ],
+          "URL": "https://doi.org/10.1137/21m1414607",
+          "ISSN": [
+            "1540-3459",
+            "1540-3467"
+          ],
+          "issn-type": [
+            {
+              "value": "1540-3459",
+              "type": "print"
+            },
+            {
+              "value": "1540-3467",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                24
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2026-11-12T18:00:51Z",
+            "timestamp": 1794506451845,
+            "version": "4.9.1"
+          },
+          "reference-count": 50,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "1",
+          "funder": [
+            {
+              "DOI": "10.13039/501100004359",
+              "name": "Vetenskapsrådet",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "2020-04170"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "2020-04170"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100004359",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100004063",
+              "name": "Knut and Alice Wallenberg Foundation",
+              "doi-asserted-by": "crossref",
+              "id": [
+                {
+                  "id": "10.13039/501100004063",
+                  "id-type": "DOI",
+                  "asserted-by": "crossref"
+                }
+              ]
+            },
+            {
+              "name": "Chalmers AI Research Centre"
+            },
+            {
+              "DOI": "10.13039/501100004359",
+              "name": "Vetenskapsrådet",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "2019-03517"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "2019-03517"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100004359",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Multiscale Model. Simul."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                31
+              ]
+            ]
+          },
+          "abstract": "<jats:p>Abstract.</jats:p>\n                  <jats:p>A multiscale method is proposed for a parabolic stochastic partial differential equation with additive noise and highly oscillatory diffusion. The framework is based on the localized orthogonal decomposition (LOD) method and computes a coarse-scale representation of the elliptic operator, enriched by fine-scale information on the diffusion. Optimal order strong convergence is derived. The LOD technique is combined with a (multilevel) Monte Carlo estimator and the weak error is analyzed. Numerical examples that confirm the theoretical findings are provided, and the computational efficiency of the method is highlighted.</jats:p>",
+          "DOI": "10.1137/23m1569216",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                18
+              ]
+            ],
+            "date-time": "2024-01-18T04:01:51Z",
+            "timestamp": 1705550511000
+          },
+          "page": "204-229",
+          "source": "Crossref",
+          "is-referenced-by-count": 4,
+          "title": [
+            "Localized Orthogonal Decomposition for a Multiscale Parabolic Stochastic Partial Differential Equation"
+          ],
+          "prefix": "10.1137",
+          "volume": "22",
+          "author": [
+            {
+              "ORCID": "https://orcid.org/0000-0003-2661-533X",
+              "authenticated-orcid": true,
+              "given": "Annika",
+              "family": "Lang",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Department of Mathematical Sciences, Chalmers University of Technology and University of Gothenburg, 412 96 Gothenburg, Sweden."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Per",
+              "family": "Ljung",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Department of Mathematical Sciences, Chalmers University of Technology and University of Gothenburg, 412 96 Gothenburg, Sweden."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Axel",
+              "family": "Målqvist",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Department of Mathematical Sciences, Chalmers University of Technology and University of Gothenburg, 412 96 Gothenburg, Sweden."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                18
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "ref1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492912000025"
+            },
+            {
+              "key": "ref2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4208/jcm.1902-m2018-0186"
+            },
+            {
+              "key": "ref3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492921000015"
+            },
+            {
+              "key": "ref4",
+              "first-page": "113",
+              "volume": "4",
+              "author": "Andersson A.",
+              "year": "2016",
+              "journal-title": "Stoch. Partial Differ. Equ. Anal. Comput."
+            },
+            {
+              "key": "ref5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100791051"
+            },
+            {
+              "key": "ref6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0720034"
+            },
+            {
+              "key": "ref7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1080/00207160.2012.701735"
+            },
+            {
+              "key": "ref8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1080/17442508.2010.523466"
+            },
+            {
+              "key": "ref9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10543-012-0401-5"
+            },
+            {
+              "key": "ref10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1088/0951-7715/20/7/009"
+            },
+            {
+              "key": "ref11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.spa.2012.04.007"
+            },
+            {
+              "key": "ref12",
+              "doi-asserted-by": "crossref",
+              "unstructured": "C.E. Bréhier  , Analysis of an HMM time-discretization scheme for a system of stochastic PDEs, SIAM J. Numer. Anal., 51 (2013), pp. 1185–1210, https://doi.org/10.1137/110853078.",
+              "DOI": "10.1137/110853078"
+            },
+            {
+              "key": "ref13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.spa.2019.09.015"
+            },
+            {
+              "key": "ref14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/conm/180/01951"
+            },
+            {
+              "key": "ref15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/CBO9781107295513"
+            },
+            {
+              "key": "ref16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2003.v1.n1.a8"
+            },
+            {
+              "key": "ref17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2023.116593"
+            },
+            {
+              "key": "ref18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2013.04.045"
+            },
+            {
+              "key": "ref19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2019.02.040"
+            },
+            {
+              "key": "ref20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2016066"
+            },
+            {
+              "key": "ref21",
+              "unstructured": "P. Freese , \nM. Hauck , and \nD. Peterseim  , Super-Localized Orthogonal Decomposition for High-Frequency Helmholtz Problems, preprint, arXiv:2112.11368, 2021."
+            },
+            {
+              "key": "ref22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1287/opre.1070.0496"
+            },
+            {
+              "key": "ref23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1214/EJP.v17-1807"
+            },
+            {
+              "key": "ref24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3798"
+            },
+            {
+              "key": "ref25",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/120900332"
+            },
+            {
+              "key": "ref26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0377-0427(96)00025-8"
+            },
+            {
+              "key": "ref27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0045-7825(95)00844-9"
+            },
+            {
+              "key": "ref28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(98)00079-6"
+            },
+            {
+              "key": "ref29",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s11075-009-9281-4"
+            },
+            {
+              "key": "ref30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10543-011-0344-2"
+            },
+            {
+              "key": "ref31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-02231-4"
+            },
+            {
+              "key": "ref32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1214/EJP.v17-2240"
+            },
+            {
+              "key": "ref33",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.matcom.2017.05.002"
+            },
+            {
+              "key": "ref34",
+              "series-title": "Texts in Appl. Math. 45",
+              "volume-title": "Partial Differential Equations with Numerical Methods",
+              "author": "Larsson S.",
+              "year": "2003"
+            },
+            {
+              "key": "ref35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-22354-4"
+            },
+            {
+              "key": "ref36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/21M1446605"
+            },
+            {
+              "key": "ref37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/CBO9781139017329"
+            },
+            {
+              "key": "ref38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-58647-2"
+            },
+            {
+              "key": "ref39",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2016054"
+            },
+            {
+              "key": "ref40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-017-0905-7"
+            },
+            {
+              "key": "ref41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02868-8"
+            },
+            {
+              "key": "ref42",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/1.9781611976458"
+            },
+            {
+              "key": "ref43",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-014-0665-6"
+            },
+            {
+              "key": "ref44",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF02243847"
+            },
+            {
+              "key": "ref45",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1013894"
+            },
+            {
+              "key": "ref46",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/9781108594967"
+            },
+            {
+              "key": "ref47",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-1-4612-5561-1"
+            },
+            {
+              "key": "ref48",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-662-03359-3"
+            },
+            {
+              "key": "ref49",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10543-004-3755-5"
+            },
+            {
+              "key": "ref50",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/040605278"
+            }
+          ],
+          "container-title": [
+            "Multiscale Modeling &amp; Simulation"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/23M1569216",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T12:57:10Z",
+            "timestamp": 1787230630000
+          },
+          "score": 34.38827,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/23M1569216"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                18
+              ]
+            ]
+          },
+          "references-count": 50,
+          "journal-issue": {
+            "issue": "1",
+            "published-print": {
+              "date-parts": [
+                [
+                  2024,
+                  3,
+                  31
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/23M1569216"
+          ],
+          "URL": "https://doi.org/10.1137/23m1569216",
+          "ISSN": [
+            "1540-3459",
+            "1540-3467"
+          ],
+          "issn-type": [
+            {
+              "value": "1540-3459",
+              "type": "print"
+            },
+            {
+              "value": "1540-3467",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                18
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 5,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

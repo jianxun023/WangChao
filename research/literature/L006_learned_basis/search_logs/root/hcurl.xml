@@ -1,0 +1,2695 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/yaJrhCHxGSc5duccAYne0VZ/nbU</id>
+  <title>arXiv Query: search_query=au:Henning AND (all:Maxwell OR all:"H(curl)")&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T06:31:40Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Henning+AND+(all:Maxwell+OR+all:%22H(curl)%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>23</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1509.03172v2</id>
+    <title>A new Heterogeneous Multiscale Method for time-harmonic Maxwell's equations based on divergence-regularization</title>
+    <updated>2015-09-14T07:14:57Z</updated>
+    <link href="https://arxiv.org/abs/1509.03172v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.03172v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we suggest a new heterogeneous multiscale method (HMM) for the time-harmonic Maxwell equations in locally periodic media. The method is constructed by using a divergence-regularization in one of the cell problems. This allows us to introduce fine-scale correctors that are not subject to a cumbersome divergence-free constraint and which can hence easily be implemented. To analyze the method, we first revisit classical homogenization theory for time-harmonic Maxwell equations and derive a new homogenization result that makes use of the divergence-regularization in the two-scale homogenized equation. We then show that the HMM is equivalent to a discretization of this equation. In particular, writing both problems in a fully coupled two-scale formulation is the crucial starting point for a corresponding numerical analysis of the method. With this approach we are able to prove rigorous a priori error estimates in the $\mathbf{H}(\mbox{curl})$- and the $H^{-1}$-norm and we derive reliable and efficient localized residual-based a posteriori error estimates.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-10T14:28:54Z</published>
+    <arxiv:comment>31 pages, fixed typos in this version</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Patrick Henning</name>
+    </author>
+    <author>
+      <name>Mario Ohlberger</name>
+    </author>
+    <author>
+      <name>Barbara Verfürth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.07390v2</id>
+    <title>Computational homogenization of time-harmonic Maxwell's equations</title>
+    <updated>2020-03-03T10:09:40Z</updated>
+    <link href="https://arxiv.org/abs/1910.07390v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.07390v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we consider a numerical homogenization technique for curl-curl-problems that is based on the framework of the Localized Orthogonal Decomposition and which was proposed in [D. Gallistl, P. Henning, B. Verfürth. SIAM J. Numer. Anal. 56-3:1570-1596, 2018] for problems with essential boundary conditions. The findings of the aforementioned work establish quantitative homogenization results for the time-harmonic Maxwell's equations that hold beyond assumptions of periodicity, however, a practical realization of the approach was left open. In this paper, we transfer the findings from essential boundary conditions to natural boundary conditions and we demonstrate that the approach yields a computable numerical method. We also investigate how boundary values of the source term can effect the computational complexity and accuracy. Our findings will be supported by various numerical experiments, both in $2D$ and $3D$.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-16T14:58:11Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Patrick Henning</name>
+    </author>
+    <author>
+      <name>Anna Persson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.02966v1</id>
+    <title>Numerical homogenization of H(curl)-problems</title>
+    <updated>2017-06-09T14:14:41Z</updated>
+    <link href="https://arxiv.org/abs/1706.02966v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.02966v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>If an elliptic differential operator associated with an $\mathbf{H}(\mathrm{curl})$-problem involves rough (rapidly varying) coefficients, then solutions to the corresponding $\mathbf{H}(\mathrm{curl})$-problem admit typically very low regularity, which leads to arbitrarily bad convergence rates for conventional numerical schemes. The goal of this paper is to show that the missing regularity can be compensated through a corrector operator. More precisely, we consider the lowest order Nédélec finite element space and show the existence of a linear corrector operator with four central properties: it is computable, $\mathbf{H}(\mathrm{curl})$-stable, quasi-local and allows for a correction of coarse finite element functions so that first-order estimates (in terms of the coarse mesh-size) in the $\mathbf{H}(\mathrm{curl})$ norm are obtained provided the right-hand side belongs to $\mathbf{H}(\mathrm{div})$. With these four properties, a practical application is to construct generalized finite element spaces which can be straightforwardly used in a Galerkin method. In particular, this characterizes a homogenized solution and a first order corrector, including corresponding quantitative error estimates without the requirement of scale separation.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-09T14:14:41Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Dietmar Gallistl</name>
+    </author>
+    <author>
+      <name>Patrick Henning</name>
+    </author>
+    <author>
+      <name>Barbara Verfürth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.12972v3</id>
+    <title>The JWST Early Release Science Program for the Direct Imaging &amp; Spectroscopy of Exoplanetary Systems</title>
+    <updated>2022-09-12T13:57:46Z</updated>
+    <link href="https://arxiv.org/abs/2205.12972v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.12972v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The direct characterization of exoplanetary systems with high contrast imaging is among the highest priorities for the broader exoplanet community. As large space missions will be necessary for detecting and characterizing exo-Earth twins, developing the techniques and technology for direct imaging of exoplanets is a driving focus for the community. For the first time, JWST will directly observe extrasolar planets at mid-infrared wavelengths beyond 5$μ$m, deliver detailed spectroscopy revealing much more precise chemical abundances and atmospheric conditions, and provide sensitivity to analogs of our solar system ice-giant planets at wide orbital separations, an entirely new class of exoplanet. However, in order to maximise the scientific output over the lifetime of the mission, an exquisite understanding of the instrumental performance of JWST is needed as early in the mission as possible. In this paper, we describe our 55-hour Early Release Science Program that will utilize all four JWST instruments to extend the characterisation of planetary mass companions to $\sim$15$μ$m as well as image a circumstellar disk in the mid-infrared with unprecedented sensitivity. Our program will also assess the performance of the observatory in the key modes expected to be commonly used for exoplanet direct imaging and spectroscopy, optimize data calibration and processing, and generate representative datasets that will enable a broad user base to effectively plan for general observing programs in future cycles.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-25T18:00:02Z</published>
+    <arxiv:comment>21 pages, 7 figures. Accepted for Publication in PASP</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Sasha Hinkley</name>
+      <arxiv:affiliation>Exeter</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Aarynn L. Carter</name>
+      <arxiv:affiliation>UCSC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shrishmoy Ray</name>
+      <arxiv:affiliation>Exeter</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+      <arxiv:affiliation>UCSC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Beth Biller</name>
+      <arxiv:affiliation>Edinburgh</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+      <arxiv:affiliation>Marseille</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+      <arxiv:affiliation>UCSB</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Stephanie Sallum</name>
+      <arxiv:affiliation>UC Irvine</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Brittany Miles</name>
+      <arxiv:affiliation>UCSC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Niall Whiteford</name>
+      <arxiv:affiliation>AMNH</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+      <arxiv:affiliation>ETH</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Glenn Schneider</name>
+      <arxiv:affiliation>Steward Observatory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Karl Stapelfeldt</name>
+      <arxiv:affiliation>JPL</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jason Wang</name>
+      <arxiv:affiliation>Caltech</arxiv:affiliation>
+      <arxiv:affiliation>CIERA Northwestern</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+      <arxiv:affiliation>Smith College</arxiv:affiliation>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+      <arxiv:affiliation>UT Austin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+      <arxiv:affiliation>LESIA, Observatoire de Paris</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dean Hines</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+      <arxiv:affiliation>UC Berkeley</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+      <arxiv:affiliation>LESIA, Observatoire de Paris</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jarron Leisenring</name>
+      <arxiv:affiliation>Steward Observatory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+      <arxiv:affiliation>DAp, CE Saclay</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+      <arxiv:affiliation>UT Austin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Michael Meyer</name>
+      <arxiv:affiliation>Michigan</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+      <arxiv:affiliation>Hawaii</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mickael Bonnefoy</name>
+      <arxiv:affiliation>Grenoble</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+      <arxiv:affiliation>NASA Ames</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Michael McElwain</name>
+      <arxiv:affiliation>NASA GSFC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+      <arxiv:affiliation>Univ. of Western Ontario</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mark Wyatt</name>
+      <arxiv:affiliation>IoA Cambridge</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+      <arxiv:affiliation>Univ. of Liege</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jea Adams</name>
+      <arxiv:affiliation>CfA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Travis Barman</name>
+      <arxiv:affiliation>LPL</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Isabelle Baraffe</name>
+      <arxiv:affiliation>Exeter</arxiv:affiliation>
+      <arxiv:affiliation>Université de Lyon</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+      <arxiv:affiliation>The Open University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+      <arxiv:affiliation>Jena</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marta Bryan</name>
+      <arxiv:affiliation>UC Berkeley</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Gael Chauvin</name>
+      <arxiv:affiliation>Grenoble</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christine Chen</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+      <arxiv:affiliation>Instituto de Astrofisica de Andalucia, Granada, Spain</arxiv:affiliation>
+      <arxiv:affiliation>Universitè Paris-Saclay</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthew De Furio</name>
+      <arxiv:affiliation>Michigan</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Samuel M. Factor</name>
+      <arxiv:affiliation>UT Austin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+      <arxiv:affiliation>UCSC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Carol Grady</name>
+      <arxiv:affiliation>Eureka Scientific</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexandra Greenbaum</name>
+      <arxiv:affiliation>IPAC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+      <arxiv:affiliation>MPIA Heidelberg</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+      <arxiv:affiliation>Stockholm University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Grant Kennedy</name>
+      <arxiv:affiliation>Warwick</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthew Kenworthy</name>
+      <arxiv:affiliation>Leiden Observatory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Adam Kraus</name>
+      <arxiv:affiliation>UT Austin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+      <arxiv:affiliation>Astrobiology Center, Osawa, Mitaka, Tokyo</arxiv:affiliation>
+      <arxiv:affiliation>NAOJ</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+      <arxiv:affiliation>Universitè Paris-Saclay</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anne-Marie Lagrange</name>
+      <arxiv:affiliation>Grenoble</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ralf Launhardt</name>
+      <arxiv:affiliation>MPIA Heidelberg</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+      <arxiv:affiliation>Exeter</arxiv:affiliation>
+      <arxiv:affiliation>INAF, Osservatorio Astronomico di Padova</arxiv:affiliation>
+    </author>
+    <author>
+      <name>James Lloyd</name>
+      <arxiv:affiliation>Cornell</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sebastian Marino</name>
+      <arxiv:affiliation>Jesus College, University of Cambridge</arxiv:affiliation>
+      <arxiv:affiliation>IoA Cambridge</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mark Marley</name>
+      <arxiv:affiliation>LPL</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Raquel Martinez</name>
+      <arxiv:affiliation>UC Irvine</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+      <arxiv:affiliation>Herzberg Astronomy &amp; Astrophysics Research Centre, NRC</arxiv:affiliation>
+      <arxiv:affiliation>Univ. of Victoria</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Brenda Matthews</name>
+      <arxiv:affiliation>Herzberg Astronomy &amp; Astrophysics Research Centre, NRC</arxiv:affiliation>
+      <arxiv:affiliation>Univ. of Victoria</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+      <arxiv:affiliation>Geneva</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+      <arxiv:affiliation>Caltech</arxiv:affiliation>
+      <arxiv:affiliation>JPL</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mark Phillips</name>
+      <arxiv:affiliation>Hawaii</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Simon Petrus</name>
+      <arxiv:affiliation>Grenoble</arxiv:affiliation>
+      <arxiv:affiliation>Universidad de Valparaiso</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+      <arxiv:affiliation>ETH</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Andreas Quirrenbach</name>
+      <arxiv:affiliation>Landessternwarte, Heidelberg</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Julien Rameau</name>
+      <arxiv:affiliation>Grenoble</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Isabel Rebollido</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+      <arxiv:affiliation>ESA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+      <arxiv:affiliation>MPIA Heidelberg</arxiv:affiliation>
+    </author>
+    <author>
+      <name>B. Sargent</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+      <arxiv:affiliation>JHU</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+      <arxiv:affiliation>NASA GSFC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anand Sivaramakrishnan</name>
+      <arxiv:affiliation>STScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+      <arxiv:affiliation>US Naval Research Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+      <arxiv:affiliation>The University of Tokyo</arxiv:affiliation>
+      <arxiv:affiliation>Astrobiology Center, Osawa, Mitaka, Tokyo</arxiv:affiliation>
+      <arxiv:affiliation>NAOJ</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pascal Tremblin</name>
+      <arxiv:affiliation>Universitè Paris-Saclay</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+      <arxiv:affiliation>IPAC-Caltech</arxiv:affiliation>
+      <arxiv:affiliation>NExScI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+      <arxiv:affiliation>Univ. of Liege</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+      <arxiv:affiliation>Marseille</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+      <arxiv:affiliation>Steward Observatory</arxiv:affiliation>
+      <arxiv:affiliation>NASA Sagan Fellow</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+      <arxiv:affiliation>JPL</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1088/1538-3873/ac77bd</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1538-3873/ac77bd" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0901.2855v1</id>
+    <title>The ground state magnetic phase diagram of the ferromagnetic Kondo-lattice model</title>
+    <updated>2009-01-19T13:42:37Z</updated>
+    <link href="https://arxiv.org/abs/0901.2855v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0901.2855v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The magnetic ground state phase diagram of the ferromagnetic Kondo-lattice model is constructed by calculating internal energies of all possible bipartite magnetic configurations of the simple cubic lattice explicitly. This is done in one dimension (1D), 2D and 3D for a local moment of S = 3/2. By assuming saturation in the local moment system we are able to treat all appearing higher local correlation functions within an equation of motion approach exactly. A simple explanation for the obtained phase diagram in terms of bandwidth reduction is given. Regions of phase separation are determined from the internal energy curves by an explicit Maxwell construction.</summary>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-01-19T13:42:37Z</published>
+    <arxiv:comment>8 pages, 6 figures, accepted for publication in PRB (2009)</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.str-el"/>
+    <author>
+      <name>S. Henning</name>
+    </author>
+    <author>
+      <name>W. Nolting</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevB.79.064411</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevB.79.064411" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.00620v3</id>
+    <title>The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems II: A 1 to 20 Micron Spectrum of the Planetary-Mass Companion VHS 1256-1257 b</title>
+    <updated>2024-07-04T04:23:33Z</updated>
+    <link href="https://arxiv.org/abs/2209.00620v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.00620v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present the highest fidelity spectrum to date of a planetary-mass object. VHS 1256 b is a $&lt;$20 M$_\mathrm{Jup}$ widely separated ($\sim$8\arcsec, a = 150 au), young, planetary-mass companion that shares photometric colors and spectroscopic features with the directly imaged exoplanets HR 8799 c, d, and e. As an L-to-T transition object, VHS 1256 b exists along the region of the color-magnitude diagram where substellar atmospheres transition from cloudy to clear. We observed VHS 1256~b with \textit{JWST}'s NIRSpec IFU and MIRI MRS modes for coverage from 1 $μ$m to 20 $μ$m at resolutions of $\sim$1,000 - 3,700. Water, methane, carbon monoxide, carbon dioxide, sodium, and potassium are observed in several portions of the \textit{JWST} spectrum based on comparisons from template brown dwarf spectra, molecular opacities, and atmospheric models. The spectral shape of VHS 1256 b is influenced by disequilibrium chemistry and clouds. We directly detect silicate clouds, the first such detection reported for a planetary-mass companion.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-01T17:33:18Z</published>
+    <arxiv:comment>Accepted ApJL. Iterations of spectra reduced by the ERS team are hosted at this link: https://github.com/bemiles/JWST_VHS1256b_Reduction/tree/main/reduced_spectra</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Brittany E. Miles</name>
+    </author>
+    <author>
+      <name>Beth A. Biller</name>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+    </author>
+    <author>
+      <name>Kadin Worthen</name>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+    </author>
+    <author>
+      <name>Kielan K. W. Hoch</name>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+    </author>
+    <author>
+      <name>Niall Whiteford</name>
+    </author>
+    <author>
+      <name>Christine H. Chen</name>
+    </author>
+    <author>
+      <name>B. Sargent</name>
+    </author>
+    <author>
+      <name>Sagnick Mukherjee</name>
+    </author>
+    <author>
+      <name>Caroline V. Morley</name>
+    </author>
+    <author>
+      <name>Sarah E. Moran</name>
+    </author>
+    <author>
+      <name>Mickael Bonnefoy</name>
+    </author>
+    <author>
+      <name>Simon Petrus</name>
+    </author>
+    <author>
+      <name>Aarynn L. Carter</name>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+    </author>
+    <author>
+      <name>Sasha Hinkley</name>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+    </author>
+    <author>
+      <name>Jarron M. Leisenring</name>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+    </author>
+    <author>
+      <name>Shrishmoy Ray</name>
+    </author>
+    <author>
+      <name>Karl R. Stapelfeldt</name>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+    </author>
+    <author>
+      <name>Jason J. Wang</name>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+    </author>
+    <author>
+      <name>William O. Balmer</name>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+    </author>
+    <author>
+      <name>Gael Chauvin</name>
+    </author>
+    <author>
+      <name>Valentin Christiaens</name>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+    </author>
+    <author>
+      <name>Alexandra Z. Greenbaum</name>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+    </author>
+    <author>
+      <name>Dean C. Hines</name>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+    </author>
+    <author>
+      <name>Matthew A. Kenworthy</name>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+    </author>
+    <author>
+      <name>Ben W. P. Lew</name>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+    </author>
+    <author>
+      <name>Bruce Macintosh</name>
+    </author>
+    <author>
+      <name>Sebastian Marino</name>
+    </author>
+    <author>
+      <name>Mark S. Marley</name>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+    </author>
+    <author>
+      <name>Brenda C. Matthews</name>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+    </author>
+    <author>
+      <name>Michael W. McElwain</name>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+    </author>
+    <author>
+      <name>Michael R. Meyer</name>
+    </author>
+    <author>
+      <name>Paul Molliere</name>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+    </author>
+    <author>
+      <name>Andreas Quirrenbachm Isabel Rebollido</name>
+    </author>
+    <author>
+      <name>Bin B. Ren</name>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+    </author>
+    <author>
+      <name>Mark C. Wyatt</name>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+    <author>
+      <name>Zackery W. Briesemeister</name>
+    </author>
+    <author>
+      <name>Marta L. Bryan</name>
+    </author>
+    <author>
+      <name>Per Calissendorff</name>
+    </author>
+    <author>
+      <name>Faustine Catalloube</name>
+    </author>
+    <author>
+      <name>Gabriele Cugno</name>
+    </author>
+    <author>
+      <name>Matthew De Furio</name>
+    </author>
+    <author>
+      <name>Trent J. Dupuy</name>
+    </author>
+    <author>
+      <name>Samuel M. Factor</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Michael P. Fitzgerald</name>
+    </author>
+    <author>
+      <name>Kyle Franson</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Callie E. Hood</name>
+    </author>
+    <author>
+      <name>Alex R. Howe</name>
+    </author>
+    <author>
+      <name>Adam L. Kraus</name>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+    </author>
+    <author>
+      <name>Kellen Lawson</name>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+    </author>
+    <author>
+      <name>Pengyu Liu</name>
+    </author>
+    <author>
+      <name>Jorge Llop-Sayson</name>
+    </author>
+    <author>
+      <name>James P. Lloyd</name>
+    </author>
+    <author>
+      <name>Raquel A. Martinez</name>
+    </author>
+    <author>
+      <name>Johan Mazoyer</name>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+    </author>
+    <author>
+      <name>Jea Adams Redai</name>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+    </author>
+    <author>
+      <name>Schuyler G. Wolff</name>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+    </author>
+    <author>
+      <name>Keming Zhang</name>
+    </author>
+    <author>
+      <name>Zhoujian Zhang</name>
+    </author>
+    <arxiv:doi>10.3847/2041-8213/acb04a</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/2041-8213/acb04a" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.14990v4</id>
+    <title>The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems I: High Contrast Imaging of the Exoplanet HIP 65426 b from 2-16 $μ$m</title>
+    <updated>2023-05-03T21:16:03Z</updated>
+    <link href="https://arxiv.org/abs/2208.14990v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.14990v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present JWST Early Release Science (ERS) coronagraphic observations of the super-Jupiter exoplanet, HIP 65426 b, with the Near-Infrared Camera (NIRCam) from 2-5 $μ$m, and with the Mid-Infrared Instrument (MIRI) from 11-16 $μ$m. At a separation of $\sim$0.82" (86$^{+116}_{-31}$ au), HIP 65426 b is clearly detected in all seven of our observational filters, representing the first images of an exoplanet to be obtained by JWST, and the first ever direct detection of an exoplanet beyond 5 $μ$m. These observations demonstrate that JWST is exceeding its nominal predicted performance by up to a factor of 10, depending on separation and subtraction method, with measured 5$σ$ contrast limits of $\sim$1$\times10^{-5}$ and $\sim$2$\times10^{-4}$ at 1" for NIRCam at 4.4 $μ$m and MIRI at 11.3 $μ$m, respectively. These contrast limits provide sensitivity to sub-Jupiter companions with masses as low as 0.3$M_\mathrm{Jup}$ beyond separations of $\sim$100 au. Together with existing ground-based near-infrared data, the JWST photometry are well fit by a BT-SETTL atmospheric model from 1-16 $μ$m, and span $\sim$97% of HIP 65426 b's luminous range. Independent of the choice of model atmosphere we measure an empirical bolometric luminosity that is tightly constrained between $\mathrm{log}\!\left(L_\mathrm{bol}/L_{\odot}\right)$=-4.31 to $-$4.14, which in turn provides a robust mass constraint of 7.1$\pm$1.2 $M_\mathrm{Jup}$. In totality, these observations confirm that JWST presents a powerful and exciting opportunity to characterise the population of exoplanets amenable to high-contrast imaging in greater detail.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-31T17:44:44Z</published>
+    <arxiv:comment>35 pages, 16 figures, 4 tables, 1 wonderful telescope; Submitted to AAS Journals</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Aarynn L. Carter</name>
+    </author>
+    <author>
+      <name>Sasha Hinkley</name>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+    </author>
+    <author>
+      <name>Beth A. Biller</name>
+    </author>
+    <author>
+      <name>Jarron M. Leisenring</name>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+    </author>
+    <author>
+      <name>Simon Petrus</name>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+    </author>
+    <author>
+      <name>Jason J. Wang</name>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+    </author>
+    <author>
+      <name>Dean C. Hines</name>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+    </author>
+    <author>
+      <name>William O. Balmer</name>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+    </author>
+    <author>
+      <name>Mickael Bonnefoy</name>
+    </author>
+    <author>
+      <name>Gael Chauvin</name>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+    </author>
+    <author>
+      <name>Valentin Christiaens</name>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+    </author>
+    <author>
+      <name>Grant M. Kennedy</name>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+    </author>
+    <author>
+      <name>Brittany E. Miles</name>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+    </author>
+    <author>
+      <name>Shrishmoy Ray</name>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+    </author>
+    <author>
+      <name>Steph Sallum</name>
+    </author>
+    <author>
+      <name>Karl R. Stapelfeldt</name>
+    </author>
+    <author>
+      <name>Niall Whiteford</name>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+    </author>
+    <author>
+      <name>Christine H. Chen</name>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+    </author>
+    <author>
+      <name>Carol A. Grady</name>
+    </author>
+    <author>
+      <name>Alexandra Z. Greenbaum</name>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+    </author>
+    <author>
+      <name>Kielan K. W. Hoch</name>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+    </author>
+    <author>
+      <name>Matthew A. Kenworthy</name>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+    </author>
+    <author>
+      <name>Adam L. Kraus</name>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+    </author>
+    <author>
+      <name>Bruce Macintosh</name>
+    </author>
+    <author>
+      <name>Sebastian Marino</name>
+    </author>
+    <author>
+      <name>Mark S. Marley</name>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+    </author>
+    <author>
+      <name>Brenda C. Matthews</name>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+    </author>
+    <author>
+      <name>Michael W. McElwain</name>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+    </author>
+    <author>
+      <name>Michael R. Meyer</name>
+    </author>
+    <author>
+      <name>Paul Molliere</name>
+    </author>
+    <author>
+      <name>Sarah E. Moran</name>
+    </author>
+    <author>
+      <name>Caroline V. Morley</name>
+    </author>
+    <author>
+      <name>Sagnick Mukherjee</name>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+    </author>
+    <author>
+      <name>Andreas Quirrenbach</name>
+    </author>
+    <author>
+      <name>Isabel Rebollido</name>
+    </author>
+    <author>
+      <name>Bin B. Ren</name>
+    </author>
+    <author>
+      <name>Glenn Schneider</name>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+    </author>
+    <author>
+      <name>Kadin Worthen</name>
+    </author>
+    <author>
+      <name>Mark C. Wyatt</name>
+    </author>
+    <author>
+      <name>Zackery W. Briesemeister</name>
+    </author>
+    <author>
+      <name>Marta L. Bryan</name>
+    </author>
+    <author>
+      <name>Per Calissendorff</name>
+    </author>
+    <author>
+      <name>Faustine Cantalloube</name>
+    </author>
+    <author>
+      <name>Gabriele Cugno</name>
+    </author>
+    <author>
+      <name>Matthew De Furio</name>
+    </author>
+    <author>
+      <name>Trent J. Dupuy</name>
+    </author>
+    <author>
+      <name>Samuel M. Factor</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Michael P. Fitzgerald</name>
+    </author>
+    <author>
+      <name>Kyle Franson</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Callie E. Hood</name>
+    </author>
+    <author>
+      <name>Alex R. Howe</name>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+    </author>
+    <author>
+      <name>Anne-Marie Lagrange</name>
+    </author>
+    <author>
+      <name>Kellen Lawson</name>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+    </author>
+    <author>
+      <name>Ben W. P. Lew</name>
+    </author>
+    <author>
+      <name>Pengyu Liu</name>
+    </author>
+    <author>
+      <name>Jorge Llop-Sayson</name>
+    </author>
+    <author>
+      <name>James P. Lloyd</name>
+    </author>
+    <author>
+      <name>Raquel A. Martinez</name>
+    </author>
+    <author>
+      <name>Johan Mazoyer</name>
+    </author>
+    <author>
+      <name>Paulina Palma-Bifani</name>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+    </author>
+    <author>
+      <name>Jea Adams Redai</name>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+    </author>
+    <author>
+      <name>Schuyler G. Wolff</name>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+    </author>
+    <author>
+      <name>Xi Zhang</name>
+    </author>
+    <author>
+      <name>Keming Zhang</name>
+    </author>
+    <author>
+      <name>Zhoujian Zhang</name>
+    </author>
+    <arxiv:doi>10.3847/2041-8213/acd93e</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/2041-8213/acd93e" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.06701v2</id>
+    <title>Increased Tidal Dissipation Using Advanced Rheological Models: Implications for Io and Tidally Active Exoplanets</title>
+    <updated>2018-04-24T22:51:36Z</updated>
+    <link href="https://arxiv.org/abs/1707.06701v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.06701v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The advanced rheological models of Andrade (1910) and Sundberg &amp; Cooper (2010) are compared to the traditional Maxwell model to understand how each affects the tidal dissipation of heat within rocky bodies. We find both the Andrade and Sundberg-Cooper rheologies can produce at least 10$\times$ the tidal heating compared to a traditional Maxwell model for a warm (1400-1600 K) Io-like satellite. Sundberg-Cooper can cause even larger dissipation around a critical temperature and frequency. These models allow cooler planets to stay tidally active in the face of orbital perturbations-a condition we term 'tidal resilience.' This has implications for the time evolution of tidally active worlds, and the long-term equilibria they fall into. For instance, if Io's interior is better modeled by the Andrade or Sundberg-Cooper rheologies, the number of possible resonance-forming scenarios that still produce a hot, modern Io is expanded, and these scenarios do not require an early formation of the Laplace resonance. The two primary empirical parameters that define the Andrade anelasticity are examined in several phase spaces to provide guidance on how their uncertainties impact tidal outcomes, as laboratory studies continue to constrain their real values. We provide detailed reference tables on the fully general equations required for others to insert the Andrade and Sundberg-Cooper models into standard tidal formulae. Lastly, we show that advanced rheologies greatly impact the heating of short-period exoplanets and exomoons, while the properties of tidal resilience can mean a greater number of tidally active worlds among all extrasolar systems.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.geo-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-20T20:38:13Z</published>
+    <arxiv:comment>38 pages - 14 figures - Accepted to ApJ</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <arxiv:journal_ref>The Astrophysical Journal, 857:98, 2018</arxiv:journal_ref>
+    <author>
+      <name>Joe P. Renaud</name>
+    </author>
+    <author>
+      <name>Wade G. Henning</name>
+    </author>
+    <arxiv:doi>10.3847/1538-4357/aab784</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/1538-4357/aab784" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.06583v1</id>
+    <title>The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems VIII: patchy forsterite and enstatite clouds in the atmosphere of VHS 1256 b, retrieval lessons learned and outlook to the future</title>
+    <updated>2026-08-06T20:53:19Z</updated>
+    <link href="https://arxiv.org/abs/2608.06583v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.06583v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>JWST defines a new era for the data-driven approach of retrieval modelling, which has become a cornerstone tool for the statistical inference of exoplanetary and brown dwarf properties. The Early Release Science program #1386 observations of VHS 1256 b represent a huge jump in data quality, data quantity and spectral coverage for such objects. VHS 1256 b is a young, planetary mass and extremely variable companion that populates the enigmatic L/T cohort of substellar atmospheres. In this first retrieval analysis of the full 1 - 18 micron dataset, we apply the Brewster retrieval framework to the NIRSpec and MIRI spectroscopic observations of VHS 1256 b, exploring a variety of cloud species and structures. Using Delta(BIC) we find that the data is best described by a forsterite (Mg$_{2}$SiO$_{4}$) and enstatite (MgSiO$_{3}$) cloud combination. Our analysis shows a strong preference for patchy silicate cloud coverage, which aligns with VHS 1256 b's extensive and well documented spectral variability. Our retrieval is able to place constraints on the abundances of H$_{2}$O, CO, CO$_{2}$, CH$_{4}$ as well as NH$_{3}$. We also show that the retrieved parameters are sensitive to the data used and the relative signal-to-noise ratios between data from different instruments. We conclude with the next steps for the wider retrieval community to better understand young and cloudy exoplanetary atmospheres.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-06T20:53:19Z</published>
+    <arxiv:comment>Accepted for publication in ApJL. 28 Pages. 12 Figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Niall Whiteford</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Ben Burningham</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Simon Petrus</name>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+    </author>
+    <author>
+      <name>Beth A. Biller</name>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+    </author>
+    <author>
+      <name>Sasha Hinkley</name>
+    </author>
+    <author>
+      <name>Emily Calamari</name>
+    </author>
+    <author>
+      <name>Genaro Suárez</name>
+    </author>
+    <author>
+      <name>Kelle L. Cruz</name>
+    </author>
+    <author>
+      <name>Brittany E. Miles</name>
+    </author>
+    <author>
+      <name>Aarynn L. Carter</name>
+    </author>
+    <author>
+      <name>Francisco A. Martinez</name>
+    </author>
+    <author>
+      <name>Melanie J. Rowland</name>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+    </author>
+    <author>
+      <name>Arthur D. Adams</name>
+    </author>
+    <author>
+      <name>William O. Balmer</name>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+    </author>
+    <author>
+      <name>Mickaël Bonnefoy</name>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+    </author>
+    <author>
+      <name>Zackery W. Briesemeister</name>
+    </author>
+    <author>
+      <name>Marta L. Bryan</name>
+    </author>
+    <author>
+      <name>Per Calissendorff</name>
+    </author>
+    <author>
+      <name>Faustine Cantalloube</name>
+    </author>
+    <author>
+      <name>Benjamin Charnay</name>
+    </author>
+    <author>
+      <name>Gaël Chauvin</name>
+    </author>
+    <author>
+      <name>Christine H. Chen</name>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+    </author>
+    <author>
+      <name>Valentin Christiaens</name>
+    </author>
+    <author>
+      <name>Gabriele Cugno</name>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+    </author>
+    <author>
+      <name>Matthew De Furio</name>
+    </author>
+    <author>
+      <name>Trent J. Dupuy</name>
+    </author>
+    <author>
+      <name>Samuel M. Factor</name>
+    </author>
+    <author>
+      <name>Michael P. Fitzgerald</name>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+    </author>
+    <author>
+      <name>Kyle Franson</name>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Carol A. Grady</name>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+    </author>
+    <author>
+      <name>Dean C. Hines</name>
+    </author>
+    <author>
+      <name>Callie E. Hood</name>
+    </author>
+    <author>
+      <name>Kielan K. W. Hoch</name>
+    </author>
+    <author>
+      <name>Alex R. Howe</name>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+    </author>
+    <author>
+      <name>Grant M. Kennedy</name>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+    </author>
+    <author>
+      <name>Minjae Kim</name>
+    </author>
+    <author>
+      <name>Daniel Kitzmann</name>
+    </author>
+    <author>
+      <name>Adam L. Kraus</name>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+    </author>
+    <author>
+      <name>Anne-Marie Lagrange</name>
+    </author>
+    <author>
+      <name>Kellen Lawson</name>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+    </author>
+    <author>
+      <name>Jarron M. Leisenring</name>
+    </author>
+    <author>
+      <name>Ben W. P. Lew</name>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+    </author>
+    <author>
+      <name>Pengyu Liu</name>
+    </author>
+    <author>
+      <name>Jorge Llop-Sayson</name>
+    </author>
+    <author>
+      <name>James P. Lloyd</name>
+    </author>
+    <author>
+      <name>Anna Lueber</name>
+    </author>
+    <author>
+      <name>Bruce Macintosh</name>
+    </author>
+    <author>
+      <name>Mathilde Mâlin</name>
+    </author>
+    <author>
+      <name>Elena Manjavacas</name>
+    </author>
+    <author>
+      <name>Sebastián Marino</name>
+    </author>
+    <author>
+      <name>Mark S. Marley</name>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+    </author>
+    <author>
+      <name>Raquel A. Martinez</name>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+    </author>
+    <author>
+      <name>Brenda C. Matthews</name>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+    </author>
+    <author>
+      <name>Johan Mazoyer</name>
+    </author>
+    <author>
+      <name>Michael W. McElwain</name>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+    </author>
+    <author>
+      <name>Michael R. Meyer</name>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+    </author>
+    <author>
+      <name>Paul Mollière</name>
+    </author>
+    <author>
+      <name>Sarah E. Moran</name>
+    </author>
+    <author>
+      <name>Caroline V. Morley</name>
+    </author>
+    <author>
+      <name>Sagnick Mukherjee</name>
+    </author>
+    <author>
+      <name>Paulina Palma-Bifani</name>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+    </author>
+    <author>
+      <name>Andreas Quirrenbach</name>
+    </author>
+    <author>
+      <name>Shrishmoy Ray</name>
+    </author>
+    <author>
+      <name>Isabel Rebollido</name>
+    </author>
+    <author>
+      <name>Jea Adams Redai</name>
+    </author>
+    <author>
+      <name>Bin B. Ren</name>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+    </author>
+    <author>
+      <name>Steph Sallum</name>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+    </author>
+    <author>
+      <name>Benjamin Sargent</name>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+    </author>
+    <author>
+      <name>Karl R. Stapelfeldt</name>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+    </author>
+    <author>
+      <name>Ben J. Sutlieff</name>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+    <author>
+      <name>Christopher A. Theissen</name>
+    </author>
+    <author>
+      <name>Pascal Tremblin</name>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+    </author>
+    <author>
+      <name>Jason J. Wang</name>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+    </author>
+    <author>
+      <name>Schuyler G. Wolff</name>
+    </author>
+    <author>
+      <name>Kadin Worthen</name>
+    </author>
+    <author>
+      <name>Mark C. Wyatt</name>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+    </author>
+    <author>
+      <name>Alice Zurlo</name>
+    </author>
+    <author>
+      <name>Xi Zhang</name>
+    </author>
+    <author>
+      <name>Keming Zhang</name>
+    </author>
+    <author>
+      <name>Zhoujian Zhang</name>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11499v2</id>
+    <title>The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems IV: NIRISS Aperture Masking Interferometry Performance and Lessons Learned</title>
+    <updated>2024-03-11T20:19:56Z</updated>
+    <link href="https://arxiv.org/abs/2310.11499v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11499v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a performance analysis for the aperture masking interferometry (AMI) mode on board the James Webb Space Telescope Near Infrared Imager and Slitless Spectrograph (JWST/NIRISS). Thanks to self-calibrating observables, AMI accesses inner working angles down to and even within the classical diffraction limit. The scientific potential of this mode has recently been demonstrated by the Early Release Science (ERS) 1386 program with a deep search for close-in companions in the HIP 65426 exoplanetary system. As part of ERS 1386, we use the same data set to explore the random, static, and calibration errors of NIRISS AMI observables. We compare the observed noise properties and achievable contrast to theoretical predictions. We explore possible sources of calibration errors and show that differences in charge migration between the observations of HIP 65426 and point-spread function calibration stars can account for the achieved contrast curves. Lastly, we use self-calibration tests to demonstrate that with adequate calibration NIRISS F380M AMI can reach contrast levels of $\sim9-10$ mag at $\gtrsim λ/D$. These tests lead us to observation planning recommendations and strongly motivate future studies aimed at producing sophisticated calibration strategies taking these systematic effects into account. This will unlock the unprecedented capabilities of JWST/NIRISS AMI, with sensitivity to significantly colder, lower-mass exoplanets than lower-contrast ground-based AMI setups, at orbital separations inaccessible to JWST coronagraphy.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-17T18:00:07Z</published>
+    <arxiv:comment>20 pages, 12 figures, accepted to Astrophysical Journal Letters</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Steph Sallum</name>
+    </author>
+    <author>
+      <name>Shrishmoy Ray</name>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+    </author>
+    <author>
+      <name>Anand Sivaramakrishnan</name>
+    </author>
+    <author>
+      <name>Rachel Cooper</name>
+    </author>
+    <author>
+      <name>Alexandra Z. Greebaum</name>
+    </author>
+    <author>
+      <name>Deepashri Thatte</name>
+    </author>
+    <author>
+      <name>Matthew de Furio</name>
+    </author>
+    <author>
+      <name>Samuel Factor</name>
+    </author>
+    <author>
+      <name>Michael Meyer</name>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+    </author>
+    <author>
+      <name>Aarynn Carter</name>
+    </author>
+    <author>
+      <name>Beth Biller</name>
+    </author>
+    <author>
+      <name>Sasha Hinkley</name>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+    </author>
+    <author>
+      <name>Genaro Suarez</name>
+    </author>
+    <author>
+      <name>Jarron M. Leisenring</name>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+    </author>
+    <author>
+      <name>Adam L. Kraus</name>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+    </author>
+    <author>
+      <name>William O. Balmer</name>
+    </author>
+    <author>
+      <name>Mickael Bonnefoy</name>
+    </author>
+    <author>
+      <name>Marta L. Bryan</name>
+    </author>
+    <author>
+      <name>Sarah K. Betti</name>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+    </author>
+    <author>
+      <name>Zackery W. Briesemeister</name>
+    </author>
+    <author>
+      <name>Faustine Cantalloube</name>
+    </author>
+    <author>
+      <name>Gael Chauvin</name>
+    </author>
+    <author>
+      <name>Valentin Christiaens</name>
+    </author>
+    <author>
+      <name>Gabriele Cugno</name>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+    </author>
+    <author>
+      <name>Trent J. Dupuy</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Christine H. Chen</name>
+    </author>
+    <author>
+      <name>Per Calissendorff</name>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+    </author>
+    <author>
+      <name>Michael P. Fitzgerald</name>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+    </author>
+    <author>
+      <name>Kyle Franson</name>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+    </author>
+    <author>
+      <name>Carol A. Grady</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+    </author>
+    <author>
+      <name>Dean C. Hines</name>
+    </author>
+    <author>
+      <name>Kielan K. W. Hoch</name>
+    </author>
+    <author>
+      <name>Callie E. Hood</name>
+    </author>
+    <author>
+      <name>Alex R. Howe</name>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+    </author>
+    <author>
+      <name>Grant M. Kennedy</name>
+    </author>
+    <author>
+      <name>Matthew A. Kenworthy</name>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+    </author>
+    <author>
+      <name>Daniel Kitzmann</name>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+    </author>
+    <author>
+      <name>Anne-Marie Lagrange</name>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+    </author>
+    <author>
+      <name>Kellen Lawson</name>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+    </author>
+    <author>
+      <name>Ben W. P. Lew</name>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+    </author>
+    <author>
+      <name>Pengyu Liu</name>
+    </author>
+    <author>
+      <name>Jorge Llop-Sayson</name>
+    </author>
+    <author>
+      <name>James P. Lloyd</name>
+    </author>
+    <author>
+      <name>Anna Lueber</name>
+    </author>
+    <author>
+      <name>Bruce Macintosh</name>
+    </author>
+    <author>
+      <name>Elena Manjavacas</name>
+    </author>
+    <author>
+      <name>Sebastian Marino</name>
+    </author>
+    <author>
+      <name>Mark S. Marley</name>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+    </author>
+    <author>
+      <name>Raquel A. Martinez</name>
+    </author>
+    <author>
+      <name>Brenda C. Matthews</name>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+    </author>
+    <author>
+      <name>Johan Mazoyer</name>
+    </author>
+    <author>
+      <name>Michael W. McElwain</name>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+    </author>
+    <author>
+      <name>Brittany E. Miles</name>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+    </author>
+    <author>
+      <name>Paul Molliere</name>
+    </author>
+    <author>
+      <name>Sarah E. Moran</name>
+    </author>
+    <author>
+      <name>Caroline V. Morley</name>
+    </author>
+    <author>
+      <name>Sagnick Mukherjee</name>
+    </author>
+    <author>
+      <name>Paulina Palma-Bifani</name>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+    </author>
+    <author>
+      <name>Simon Petrus</name>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+    </author>
+    <author>
+      <name>Andreas Quirrenbach</name>
+    </author>
+    <author>
+      <name>Isabel Rebollido</name>
+    </author>
+    <author>
+      <name>Jea Adams Redai</name>
+    </author>
+    <author>
+      <name>Bin B. Ren</name>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+    </author>
+    <author>
+      <name>B. A. Sargent</name>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+    </author>
+    <author>
+      <name>Glenn Schneider</name>
+    </author>
+    <author>
+      <name>Karl R. Stapelfeldt</name>
+    </author>
+    <author>
+      <name>Ben J. Sutlieff</name>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+    <author>
+      <name>Christopher A. Theissen</name>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+    </author>
+    <author>
+      <name>Jason J. Wang</name>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+    </author>
+    <author>
+      <name>Niall Whiteford</name>
+    </author>
+    <author>
+      <name>Schuyler G. Wolff</name>
+    </author>
+    <author>
+      <name>Kadin Worthen</name>
+    </author>
+    <author>
+      <name>Mark C. Wyatt</name>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+    </author>
+    <author>
+      <name>Xi Zhang</name>
+    </author>
+    <author>
+      <name>Keming Zhang</name>
+    </author>
+    <author>
+      <name>Zhoujian Zhang</name>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+    <author>
+      <name>Alice Zurlo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.03852v2</id>
+    <title>The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems V: Do Self-Consistent Atmospheric Models Represent JWST Spectra? A Showcase With VHS 1256 b</title>
+    <updated>2024-01-31T13:59:59Z</updated>
+    <link href="https://arxiv.org/abs/2312.03852v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.03852v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The unprecedented medium-resolution (R~1500-3500) near- and mid-infrared (1-18um) spectrum provided by JWST for the young (140+/-20Myr) low-mass (12-20MJup) L-T transition (L7) companion VHS1256b gives access to a catalogue of molecular absorptions. In this study, we present a comprehensive analysis of this dataset utilizing a forward modelling approach, applying our Bayesian framework, ForMoSA. We explore five distinct atmospheric models to assess their performance in estimating key atmospheric parameters: Teff, log(g), [M/H], C/O, gamma, fsed, and R. Our findings reveal that each parameter's estimate is significantly influenced by factors such as the wavelength range considered and the model chosen for the fit. This is attributed to systematic errors in the models and their challenges in accurately replicating the complex atmospheric structure of VHS1256b, notably the complexity of its clouds and dust distribution. To propagate the impact of these systematic uncertainties on our atmospheric property estimates, we introduce innovative fitting methodologies based on independent fits performed on different spectral windows. We finally derived a Teff consistent with the spectral type of the target, considering its young age, which is confirmed by our estimate of log(g). Despite the exceptional data quality, attaining robust estimates for chemical abundances [M/H] and C/O, often employed as indicators of formation history, remains challenging. Nevertheless, the pioneering case of JWST's data for VHS1256b has paved the way for future acquisitions of substellar spectra that will be systematically analyzed to directly compare the properties of these objects and correct the systematics in the models.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-06T19:07:10Z</published>
+    <arxiv:comment>32 pages, 16 figures, 6 tables, 2 appendices</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Simon Petrus</name>
+    </author>
+    <author>
+      <name>Niall Whiteford</name>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+    </author>
+    <author>
+      <name>Beth A. Biller</name>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+    </author>
+    <author>
+      <name>Sasha Hinkley</name>
+    </author>
+    <author>
+      <name>Genaro Suárez</name>
+    </author>
+    <author>
+      <name>Anna Lueber</name>
+    </author>
+    <author>
+      <name>Paulina Palma-Bifani</name>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Caroline V. Morley</name>
+    </author>
+    <author>
+      <name>Pascal Tremblin</name>
+    </author>
+    <author>
+      <name>Benjamin Charnay</name>
+    </author>
+    <author>
+      <name>Christiane Helling</name>
+    </author>
+    <author>
+      <name>Brittany E. Miles</name>
+    </author>
+    <author>
+      <name>Aarynn L. Carter</name>
+    </author>
+    <author>
+      <name>Jason J. Wang</name>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Ben Sutlieff</name>
+    </author>
+    <author>
+      <name>Kielan K. W. Hoch</name>
+    </author>
+    <author>
+      <name>Mickaël Bonnefoy</name>
+    </author>
+    <author>
+      <name>Gaël Chauvin</name>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+    </author>
+    <author>
+      <name>William O. Balmer</name>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+    </author>
+    <author>
+      <name>Zackery W. Briesemeister</name>
+    </author>
+    <author>
+      <name>Marta L. Bryan</name>
+    </author>
+    <author>
+      <name>Per Calissendorff</name>
+    </author>
+    <author>
+      <name>Faustine Cantalloube</name>
+    </author>
+    <author>
+      <name>Christine H. Chen</name>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+    </author>
+    <author>
+      <name>Valentin Christiaens</name>
+    </author>
+    <author>
+      <name>Gabriele Cugno</name>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+    </author>
+    <author>
+      <name>Matthew De Furio</name>
+    </author>
+    <author>
+      <name>Trent J. Dupuy</name>
+    </author>
+    <author>
+      <name>Samuel M. Factor</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Michael P. Fitzgerald</name>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+    </author>
+    <author>
+      <name>Kyle Franson</name>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+    </author>
+    <author>
+      <name>Carol A. Grady</name>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+    </author>
+    <author>
+      <name>Dean C. Hines</name>
+    </author>
+    <author>
+      <name>Callie E. Hood</name>
+    </author>
+    <author>
+      <name>Alex R. Howe</name>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+    </author>
+    <author>
+      <name>Grant M. Kennedy</name>
+    </author>
+    <author>
+      <name>Matthew A. Kenworthy</name>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+    </author>
+    <author>
+      <name>Minjae Kim</name>
+    </author>
+    <author>
+      <name>Daniel Kitzmann</name>
+    </author>
+    <author>
+      <name>Adam L. Kraus</name>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+    </author>
+    <author>
+      <name>Anne-Marie Lagrange</name>
+    </author>
+    <author>
+      <name>Kellen Lawson</name>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+    </author>
+    <author>
+      <name>Jarron M. Leisenring</name>
+    </author>
+    <author>
+      <name>Ben W. P. Lew</name>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+    </author>
+    <author>
+      <name>Pengyu Liu</name>
+    </author>
+    <author>
+      <name>Jorge Llop-Sayson</name>
+    </author>
+    <author>
+      <name>James P. Lloyd</name>
+    </author>
+    <author>
+      <name>Bruce Macintosh</name>
+    </author>
+    <author>
+      <name>Mathilde Mâlin</name>
+    </author>
+    <author>
+      <name>Elena Manjavacas</name>
+    </author>
+    <author>
+      <name>Sebastián Marino</name>
+    </author>
+    <author>
+      <name>Mark S. Marley</name>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+    </author>
+    <author>
+      <name>Raquel A. Martinez</name>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+    </author>
+    <author>
+      <name>Brenda C. Matthews</name>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+    </author>
+    <author>
+      <name>Johan Mazoyer</name>
+    </author>
+    <author>
+      <name>Michael W. McElwain</name>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+    </author>
+    <author>
+      <name>Michael R. Meyer</name>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+    </author>
+    <author>
+      <name>Paul Mollière</name>
+    </author>
+    <author>
+      <name>Sarah E. Moran</name>
+    </author>
+    <author>
+      <name>Sagnick Mukherjee</name>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+    </author>
+    <author>
+      <name>Andreas Quirrenbach</name>
+    </author>
+    <author>
+      <name>Shrishmoy Ray</name>
+    </author>
+    <author>
+      <name>Isabel Rebollido</name>
+    </author>
+    <author>
+      <name>Jea Adams Redai</name>
+    </author>
+    <author>
+      <name>Bin B. Ren</name>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+    </author>
+    <author>
+      <name>Steph Sallum</name>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+    </author>
+    <author>
+      <name>Benjamin Sargent</name>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+    </author>
+    <author>
+      <name>Karl R. Stapelfeldt</name>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+    <author>
+      <name>Christopher A. Theissen</name>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+    </author>
+    <author>
+      <name>Schuyler G. Wolff</name>
+    </author>
+    <author>
+      <name>Kadin Worthen</name>
+    </author>
+    <author>
+      <name>Mark C. Wyatt</name>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+    </author>
+    <author>
+      <name>Alice Zurlo</name>
+    </author>
+    <author>
+      <name>Xi Zhang</name>
+    </author>
+    <author>
+      <name>Keming Zhang</name>
+    </author>
+    <author>
+      <name>Zhoujian Zhan</name>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11508v3</id>
+    <title>The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems III: Aperture Masking Interferometric Observations of the star HIP 65426 at 3.8 um</title>
+    <updated>2025-01-27T12:58:17Z</updated>
+    <link href="https://arxiv.org/abs/2310.11508v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11508v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present aperture masking interferometry (AMI) observations of the star HIP 65426 at $3.8\,\rm{μm}$ as a part of the JWST Direct Imaging Early Release Science (ERS) program obtained using the Near Infrared Imager and Slitless Spectrograph (NIRISS) instrument. This mode provides access to very small inner working angles (even separations slightly below the Michelson limit of $0.5λ/D$ for an interferometer), which are inaccessible with the classical inner working angles of the JWST coronagraphs. When combined with JWST's unprecedented infrared sensitivity, this mode has the potential to probe a new portion of parameter space across a wide array of astronomical observations. Using this mode, we are able to achieve a $5σ$ contrast of $Δm{\sim}7.62{\pm}0.13$ mag relative to the host star at separations ${\gtrsim}0.07{"}$, and the contrast deteriorates steeply at separations ${\lesssim}0.07{"}$. However, we detect no additional companions interior to the known companion HIP 65426 b (at separation ${\sim}0.82{"}$ or, $87^{+108}_{-31}\,\rm{au}$). Our observations thus rule out companions more massive than $10{-}12\,\rm{M_{Jup}}$ at separations ${\sim}10{-}20\,\rm{au}$ from HIP 65426, a region out of reach of ground or space-based coronagraphic imaging. These observations confirm that the AMI mode on JWST is sensitive to planetary mass companions at close-in separations (${\gtrsim}0.07{"}$), even for thousands of more distant stars at $\sim$100 pc, in addition to the stars in the nearby young moving groups as stated in previous works. This result will allow the planning and successful execution of future observations to probe the inner regions of nearby stellar systems, opening an essentially unexplored parameter space.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-17T18:09:40Z</published>
+    <arxiv:comment>23 pages, 14 figures, accepted for publication in ApJL</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Shrishmoy Ray</name>
+    </author>
+    <author>
+      <name>Steph Sallum</name>
+    </author>
+    <author>
+      <name>Sasha Hinkley</name>
+    </author>
+    <author>
+      <name>Anand Sivamarakrishnan</name>
+    </author>
+    <author>
+      <name>Rachel Cooper</name>
+    </author>
+    <author>
+      <name>Jens Kammerer</name>
+    </author>
+    <author>
+      <name>Alexandra Z. Greebaum</name>
+    </author>
+    <author>
+      <name>Deepashri Thatte</name>
+    </author>
+    <author>
+      <name>Tomas Stolker</name>
+    </author>
+    <author>
+      <name>Cecilia Lazzoni</name>
+    </author>
+    <author>
+      <name>Andrei Tokovinin</name>
+    </author>
+    <author>
+      <name>Matthew de Furio</name>
+    </author>
+    <author>
+      <name>Samuel Factor</name>
+    </author>
+    <author>
+      <name>Michael Meyer</name>
+    </author>
+    <author>
+      <name>Jordan M. Stone</name>
+    </author>
+    <author>
+      <name>Aarynn Carter</name>
+    </author>
+    <author>
+      <name>Beth Biller</name>
+    </author>
+    <author>
+      <name>Andrew Skemer</name>
+    </author>
+    <author>
+      <name>Genaro Suarez</name>
+    </author>
+    <author>
+      <name>Jarron M. Leisenring</name>
+    </author>
+    <author>
+      <name>Marshall D. Perrin</name>
+    </author>
+    <author>
+      <name>Adam L. Kraus</name>
+    </author>
+    <author>
+      <name>Olivier Absil</name>
+    </author>
+    <author>
+      <name>William O. Balmer</name>
+    </author>
+    <author>
+      <name>Mickael Bonnefoy</name>
+    </author>
+    <author>
+      <name>Marta L. Bryan</name>
+    </author>
+    <author>
+      <name>Sarah K. Betti</name>
+    </author>
+    <author>
+      <name>Anthony Boccaletti</name>
+    </author>
+    <author>
+      <name>Mariangela Bonavita</name>
+    </author>
+    <author>
+      <name>Mark Booth</name>
+    </author>
+    <author>
+      <name>Brendan P. Bowler</name>
+    </author>
+    <author>
+      <name>Zackery W. Briesemeister</name>
+    </author>
+    <author>
+      <name>Faustine Cantalloube</name>
+    </author>
+    <author>
+      <name>Gael Chauvin</name>
+    </author>
+    <author>
+      <name>Valentin Christiaens</name>
+    </author>
+    <author>
+      <name>Gabriele Cugno</name>
+    </author>
+    <author>
+      <name>Thayne Currie</name>
+    </author>
+    <author>
+      <name>Camilla Danielski</name>
+    </author>
+    <author>
+      <name>Trent J. Dupuy</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Christine H. Chen</name>
+    </author>
+    <author>
+      <name>Per Calissendorff</name>
+    </author>
+    <author>
+      <name>Elodie Choquet</name>
+    </author>
+    <author>
+      <name>Michael P. Fitzgerald</name>
+    </author>
+    <author>
+      <name>Jonathan J. Fortney</name>
+    </author>
+    <author>
+      <name>Kyle Franson</name>
+    </author>
+    <author>
+      <name>Julien H. Girard</name>
+    </author>
+    <author>
+      <name>Carol A. Grady</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Thomas Henning</name>
+    </author>
+    <author>
+      <name>Dean C. Hines</name>
+    </author>
+    <author>
+      <name>Kielan K. W. Hoch</name>
+    </author>
+    <author>
+      <name>Callie E. Hood</name>
+    </author>
+    <author>
+      <name>Alex R. Howe</name>
+    </author>
+    <author>
+      <name>Markus Janson</name>
+    </author>
+    <author>
+      <name>Paul Kalas</name>
+    </author>
+    <author>
+      <name>Grant M. Kennedy</name>
+    </author>
+    <author>
+      <name>Matthew A. Kenworthy</name>
+    </author>
+    <author>
+      <name>Pierre Kervella</name>
+    </author>
+    <author>
+      <name>Daniel Kitzmann</name>
+    </author>
+    <author>
+      <name>Masayuki Kuzuhara</name>
+    </author>
+    <author>
+      <name>Anne-Marie Lagrange</name>
+    </author>
+    <author>
+      <name>Pierre-Olivier Lagage</name>
+    </author>
+    <author>
+      <name>Kellen Lawson</name>
+    </author>
+    <author>
+      <name>Ben W. P. Lew</name>
+    </author>
+    <author>
+      <name>Michael C. Liu</name>
+    </author>
+    <author>
+      <name>Pengyu Liu</name>
+    </author>
+    <author>
+      <name>Jorge Llop-Sayson</name>
+    </author>
+    <author>
+      <name>James P. Lloyd</name>
+    </author>
+    <author>
+      <name>Anna Lueber</name>
+    </author>
+    <author>
+      <name>Bruce Macintosh</name>
+    </author>
+    <author>
+      <name>Elena Manjavacas</name>
+    </author>
+    <author>
+      <name>Sebastian Marino</name>
+    </author>
+    <author>
+      <name>Mark S. Marley</name>
+    </author>
+    <author>
+      <name>Christian Marois</name>
+    </author>
+    <author>
+      <name>Raquel A. Martinez</name>
+    </author>
+    <author>
+      <name>Brenda C. Matthews</name>
+    </author>
+    <author>
+      <name>Elisabeth C. Matthews</name>
+    </author>
+    <author>
+      <name>Dimitri Mawet</name>
+    </author>
+    <author>
+      <name>Johan Mazoyer</name>
+    </author>
+    <author>
+      <name>Michael W. McElwain</name>
+    </author>
+    <author>
+      <name>Stanimir Metchev</name>
+    </author>
+    <author>
+      <name>Brittany E. Miles</name>
+    </author>
+    <author>
+      <name>Maxwell A. Millar-Blanchaer</name>
+    </author>
+    <author>
+      <name>Paul Molliere</name>
+    </author>
+    <author>
+      <name>Sarah E. Moran</name>
+    </author>
+    <author>
+      <name>Caroline V. Morley</name>
+    </author>
+    <author>
+      <name>Sagnick Mukherjee</name>
+    </author>
+    <author>
+      <name>Paulina Palma-Bifani</name>
+    </author>
+    <author>
+      <name>Eric Pantin</name>
+    </author>
+    <author>
+      <name>Polychronis Patapis</name>
+    </author>
+    <author>
+      <name>Simon Petrus</name>
+    </author>
+    <author>
+      <name>Laurent Pueyo</name>
+    </author>
+    <author>
+      <name>Sascha P. Quanz</name>
+    </author>
+    <author>
+      <name>Andreas Quirrenbach</name>
+    </author>
+    <author>
+      <name>Isabel Rebollido</name>
+    </author>
+    <author>
+      <name>Jea Adams Redai</name>
+    </author>
+    <author>
+      <name>Bin B. Ren</name>
+    </author>
+    <author>
+      <name>Emily Rickman</name>
+    </author>
+    <author>
+      <name>Matthias Samland</name>
+    </author>
+    <author>
+      <name>B. A. Sargent</name>
+    </author>
+    <author>
+      <name>Joshua E. Schlieder</name>
+    </author>
+    <author>
+      <name>Glenn Schneider</name>
+    </author>
+    <author>
+      <name>Karl R. Stapelfeldt</name>
+    </author>
+    <author>
+      <name>Ben J. Sutlieff</name>
+    </author>
+    <author>
+      <name>Motohide Tamura</name>
+    </author>
+    <author>
+      <name>Xianyu Tan</name>
+    </author>
+    <author>
+      <name>Christopher A. Theissen</name>
+    </author>
+    <author>
+      <name>Taichi Uyama</name>
+    </author>
+    <author>
+      <name>Arthur Vigan</name>
+    </author>
+    <author>
+      <name>Malavika Vasist</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Kevin Wagner</name>
+    </author>
+    <author>
+      <name>Jason J. Wang</name>
+    </author>
+    <author>
+      <name>Kimberly Ward-Duong</name>
+    </author>
+    <author>
+      <name>Niall Whiteford</name>
+    </author>
+    <author>
+      <name>Schuyler G. Wolff</name>
+    </author>
+    <author>
+      <name>Kadin Worthen</name>
+    </author>
+    <author>
+      <name>Mark C. Wyatt</name>
+    </author>
+    <author>
+      <name>Marie Ygouf</name>
+    </author>
+    <author>
+      <name>Xi Zhang</name>
+    </author>
+    <author>
+      <name>Keming Zhang</name>
+    </author>
+    <author>
+      <name>Zhoujian Zhang</name>
+    </author>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+  </entry>
+</feed>

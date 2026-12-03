@@ -1,0 +1,629 @@
+{
+  "url": "https://api.crossref.org/works?query.bibliographic=Numerical+homogenization+of+H%28curl%29-problems&rows=2",
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 1543172,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                16
+              ]
+            ],
+            "date-time": "2026-10-16T20:58:29Z",
+            "timestamp": 1792184309779,
+            "version": "4.4.0"
+          },
+          "reference-count": 48,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "3",
+          "funder": [
+            {
+              "DOI": "10.13039/501100001659",
+              "name": "Deutsche Forschungsgemeinschaft",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "CRC 1173"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "CRC 1173"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001659",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/501100001659",
+              "name": "Deutsche Forschungsgemeinschaft",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "OH 98/6-1"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "OH 98/6-1"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001659",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "SIAM J. Numer. Anal."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2018,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:p>If an elliptic differential operator associated with an ${H}({curl})$-problem involves rough (rapidly varying) coefficients, then solutions to the corresponding ${H}({curl})$-problem admit typically very low regularity, which leads to arbitrarily bad convergence rates for conventional numerical schemes. The goal of this paper is to show that the missing regularity can be compensated through a corrector operator. More precisely, we consider the lowest-order Nédélec finite element space and show the existence of a linear corrector operator with four central properties: it is computable, ${H}({curl})$-stable, and quasi-local and allows for a correction of coarse finite element functions so that first-order estimates (in terms of the coarse mesh size) in the ${H}({curl})$ norm are obtained provided the right-hand side belongs to ${H}({div})$. With these four properties, a practical application is to construct generalized finite element spaces which can be straightforwardly used in a Galerkin method. In particular, this characterizes a homogenized solution and a first-order corrector, including corresponding quantitative error estimates without the requirement of scale separation. The constructed generalized finite element method falls into the class of localized orthogonal decomposition methods, which have not been studied for ${H}({curl})$-problems so far.</jats:p>",
+          "DOI": "10.1137/17m1133932",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                5
+              ]
+            ],
+            "date-time": "2018-06-05T12:09:11Z",
+            "timestamp": 1528200551000
+          },
+          "page": "1570-1596",
+          "source": "Crossref",
+          "is-referenced-by-count": 26,
+          "title": [
+            "Numerical Homogenization of H(curl)-Problems"
+          ],
+          "prefix": "10.1137",
+          "volume": "56",
+          "author": [
+            {
+              "given": "Dietmar",
+              "family": "Gallistl",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Patrick",
+              "family": "Henning",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Barbara",
+              "family": "Verfürth",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                5
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "atypb1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/mcom/3114"
+            },
+            {
+              "key": "atypb2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492906210018"
+            },
+            {
+              "key": "atypb3",
+              "first-page": "281",
+              "volume": "47",
+              "author": "Arnold D. N.",
+              "year": "2010",
+              "journal-title": "S.)"
+            },
+            {
+              "key": "atypb4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF02165003"
+            },
+            {
+              "key": "atypb5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jmaa.2013.06.018"
+            },
+            {
+              "key": "atypb6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(96)01221-2"
+            },
+            {
+              "key": "atypb7",
+              "volume-title": "Multiscale Sub-Grid Correction Method for Time-Harmonic High-Frequency Elastodynamics with Wavenumber Explicit Bounds, e-print, arXiv:1608.04243",
+              "author": "Brown D.",
+              "year": "2016"
+            },
+            {
+              "key": "atypb8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-51954-8_6"
+            },
+            {
+              "key": "atypb9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/080741276"
+            },
+            {
+              "key": "atypb10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-007-0081-2"
+            },
+            {
+              "key": "atypb11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-07-02081-9"
+            },
+            {
+              "key": "atypb12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.camwa.2017.02.043"
+            },
+            {
+              "key": "atypb13",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/mma.1670120406"
+            },
+            {
+              "key": "atypb14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an:1999155"
+            },
+            {
+              "key": "atypb15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2004.07.007"
+            },
+            {
+              "key": "atypb16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10208-014-9203-2"
+            },
+            {
+              "key": "atypb17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.ssc.2003.12.022"
+            },
+            {
+              "key": "atypb18",
+              "volume-title": "Efficient Implementation of the Localized Orthogonal Decomposition Method, arXiv:1602.01658",
+              "author": "Engwer C.",
+              "year": "2016"
+            },
+            {
+              "key": "atypb19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1515/cmam-2015-0034"
+            },
+            {
+              "key": "atypb20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2016066"
+            },
+            {
+              "key": "atypb21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02827-5"
+            },
+            {
+              "key": "atypb22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/num.21922"
+            },
+            {
+              "key": "atypb23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1108/03321640510615724"
+            },
+            {
+              "key": "atypb24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2015.06.017"
+            },
+            {
+              "key": "atypb25",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/dcdss.2016051"
+            },
+            {
+              "key": "atypb26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/130933198"
+            },
+            {
+              "key": "atypb27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1039225"
+            },
+            {
+              "key": "atypb28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/120900332"
+            },
+            {
+              "key": "atypb29",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0962492902000041"
+            },
+            {
+              "key": "atypb30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0045-7825(95)00844-9"
+            },
+            {
+              "key": "atypb31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/050645646"
+            },
+            {
+              "key": "atypb32",
+              "volume-title": "Phtonic Crystals: Molding the Flow of Light",
+              "author": "Joannopolous J.",
+              "year": "2008",
+              "edition": "2"
+            },
+            {
+              "key": "atypb34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1028510"
+            },
+            {
+              "key": "atypb35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/16M1064246"
+            },
+            {
+              "key": "atypb36",
+              "first-page": "65",
+              "author": "Luo C.",
+              "year": "2002",
+              "journal-title": "Phys. Rev. B"
+            },
+            {
+              "key": "atypb37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02868-8"
+            },
+            {
+              "key": "atypb38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1093/acprof:oso/9780198508885.001.0001"
+            },
+            {
+              "key": "atypb39",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/Math.2017.2.458"
+            },
+            {
+              "key": "atypb40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1013894"
+            },
+            {
+              "key": "atypb41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2017.06.037"
+            },
+            {
+              "key": "atypb42",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1515/JNMA.2002.221"
+            },
+            {
+              "key": "atypb43",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-41640-3_11"
+            },
+            {
+              "key": "atypb44",
+              "volume-title": "Math. Comp., 86",
+              "author": "Peterseim D.",
+              "year": "2017"
+            },
+            {
+              "key": "atypb45",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10915-017-0394-y"
+            },
+            {
+              "key": "atypb46",
+              "volume-title": "Proceedings of the 8th European Multigrid Conference, P. H. P. Wesseling and C. W. Oosterlee, eds.",
+              "author": "Schöberl J.",
+              "year": "2005"
+            },
+            {
+              "key": "atypb47",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-07-02030-3"
+            },
+            {
+              "key": "atypb48",
+              "volume-title": "Homogenization Error for Two Scale Maxwell Equations, arXiv:1512.02788",
+              "author": "Tiep Chu V.",
+              "year": "2015"
+            },
+            {
+              "key": "atypb49",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036139902403366"
+            }
+          ],
+          "container-title": [
+            "SIAM Journal on Numerical Analysis"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/17M1133932",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T15:31:09Z",
+            "timestamp": 1787326269000
+          },
+          "score": 32.902287,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/17M1133932"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2018,
+                1
+              ]
+            ]
+          },
+          "references-count": 48,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2018,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/17M1133932"
+          ],
+          "URL": "https://doi.org/10.1137/17m1133932",
+          "ISSN": [
+            "0036-1429",
+            "1095-7170"
+          ],
+          "issn-type": [
+            {
+              "value": "0036-1429",
+              "type": "print"
+            },
+            {
+              "value": "1095-7170",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2018,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2026-11-14T10:07:52Z",
+            "timestamp": 1794650872063,
+            "version": "4.9.1"
+          },
+          "publisher-location": "Philadelphia, PA",
+          "reference-count": 0,
+          "publisher": "Society for Industrial and Applied Mathematics",
+          "isbn-type": [
+            {
+              "value": "9781611976441",
+              "type": "print"
+            },
+            {
+              "value": "9781611976458",
+              "type": "electronic"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.1137/1.9781611976458.ch1",
+          "type": "book-chapter",
+          "created": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2020-11-23T11:47:28Z",
+            "timestamp": 1606132048000
+          },
+          "page": "1-4",
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Chapter 1: Multiscale Problems and Numerical Homogenization"
+          ],
+          "prefix": "10.1137",
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                23
+              ]
+            ]
+          },
+          "container-title": [
+            "Numerical Homogenization by Localized Orthogonal Decomposition"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/1.9781611976458.ch1",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T20:27:42Z",
+            "timestamp": 1787344062000
+          },
+          "score": 29.444454,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/1.9781611976458.ch1"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          },
+          "ISBN": [
+            "9781611976441",
+            "9781611976458"
+          ],
+          "references-count": 0,
+          "alternative-id": [
+            "10.1137/1.9781611976458.ch1",
+            "10.1137/1.9781611976458"
+          ],
+          "URL": "https://doi.org/10.1137/1.9781611976458.ch1",
+          "relation": {
+            "is-part-of": [
+              {
+                "id-type": "doi",
+                "id": "https://doi.org/10.1137/1.9781611976458",
+                "asserted-by": "object"
+              }
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                2020,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 2,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

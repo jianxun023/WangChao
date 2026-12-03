@@ -1,0 +1,6 @@
+{
+  "query": "all:\"learned basis\" AND all:eigenvalue",
+  "url": "https://export.arxiv.org/api/query?search_query=all%3A%22learned+basis%22+AND+all%3Aeigenvalue&start=0&max_results=12&sortBy=relevance",
+  "utc": "2026-12-03T06:30:53.134291+00:00",
+  "status": 200
+}
