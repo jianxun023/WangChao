@@ -1,0 +1,928 @@
+{
+  "url": "https://api.crossref.org/works/10.1137/090771806",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T13:51:16Z",
+        "timestamp": 1796392276228,
+        "version": "4.11.3"
+      },
+      "reference-count": 138,
+      "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+      "issue": "2",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "SIAM Rev."
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2011,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Low-rank matrix approximations, such as the truncated singular value decomposition and the rank-revealing QR decomposition, play a central role in data analysis and scientific computing. This work surveys and extends recent research which demonstrates that randomization offers a powerful tool for performing low-rank matrix approximation. These techniques exploit modern computational architectures more fully than classical methods and open the possibility of dealing with truly massive data sets. This paper presents a modular framework for constructing randomized algorithms that compute partial matrix decompositions. These methods use random sampling to identify a subspace that captures most of the action of a matrix. The input matrix is then compressed—either explicitly or implicitly—to this subspace, and the reduced matrix is manipulated deterministically to obtain the desired low-rank factorization. In many cases, this approach beats its classical competitors in terms of accuracy, robustness, and/or speed. These claims are supported by extensive numerical experiments and a detailed error analysis. The specific benefits of randomized techniques depend on the computational environment. Consider the model problem of finding the k dominant components of the singular value decomposition of an $m \\times n$ matrix. (i) For a dense input matrix, randomized algorithms require $\\bigO(mn \\log(k))$ floating-point operations (flops) in contrast to $ \\bigO(mnk)$ for classical algorithms. (ii) For a sparse input matrix, the flop count matches classical Krylov subspace methods, but the randomized approach is more robust and can easily be reorganized to exploit multiprocessor architectures. (iii) For a matrix that is too large to fit in fast memory, the randomized techniques require only a constant number of passes over the data, as opposed to $\\bigO(k)$ passes for classical algorithms. In fact, it is sometimes possible to perform matrix approximation with a single pass over the data.</jats:p>",
+      "DOI": "10.1137/090771806",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2011,
+            5,
+            5
+          ]
+        ],
+        "date-time": "2011-05-05T18:20:49Z",
+        "timestamp": 1304619649000
+      },
+      "page": "217-288",
+      "source": "Crossref",
+      "is-referenced-by-count": 3062,
+      "title": [
+        "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions"
+      ],
+      "prefix": "10.1137",
+      "volume": "53",
+      "author": [
+        {
+          "given": "N.",
+          "family": "Halko",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "P. G.",
+          "family": "Martinsson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "J. A.",
+          "family": "Tropp",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "351",
+      "published-online": {
+        "date-parts": [
+          [
+            2011,
+            5,
+            5
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0022-0000(03)00025-4"
+        },
+        {
+          "key": "R2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/1219092.1219097"
+        },
+        {
+          "key": "R3",
+          "doi-asserted-by": "crossref",
+          "unstructured": "N. Ailon and B. Chazelle,\n                      Approximate nearest neighbors and the fast Johnson–Lindenstrauss transform\n                      , in Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC '06), 2006, pp. 557–563.",
+          "DOI": "10.1145/1132516.1132597"
+        },
+        {
+          "key": "R4",
+          "doi-asserted-by": "crossref",
+          "unstructured": "N. Ailon and E. Liberty,\n                      Fast dimension reduction using Rademacher series on dual BCH codes\n                      , in Proceedings of the 40th Annual ACM Symposium on Theory of Computing (STOC '08), 2008, pp. 1–9.",
+          "DOI": "10.21236/ADA471857"
+        },
+        {
+          "key": "R5",
+          "doi-asserted-by": "crossref",
+          "unstructured": "N. Alon, P. Gibbons, Y. Matias, and M. Szegedy,\n                      Tracking join and self-join sizes in limited storage\n                      , in Proceedings of the 18th ACM Symposium on Principles of Database Systems (PODS), 1999, pp. 10–20.",
+          "DOI": "10.1145/303976.303978"
+        },
+        {
+          "key": "R6",
+          "doi-asserted-by": "crossref",
+          "unstructured": "N. Alon, Y. Matias, and M. Szegedy,\n                      The space complexity of approximating frequency moments\n                      , in Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC '96), 1996, pp. 20–29.",
+          "DOI": "10.1145/237814.237823"
+        },
+        {
+          "key": "R7",
+          "doi-asserted-by": "crossref",
+          "unstructured": "S. Arora, E. Hazan, and S. Kale,\n                      A fast random sampling algorithm for sparsifying matrices\n                      , in Approximation, Randomization and Combinatorial Optimization: Algorithms and Techniques, Springer, Berlin, 2006, pp. 272–279.",
+          "DOI": "10.1007/11830924_26"
+        },
+        {
+          "key": "R8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/18.256500"
+        },
+        {
+          "key": "R9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/5992.814660"
+        },
+        {
+          "key": "R10",
+          "doi-asserted-by": "crossref",
+          "unstructured": "M.A. Bellabas and P. J. Wolfe,\n                      On sparse representations of linear operators and the approximation of matrix products\n                      , in Proceedings of the 42nd Annual Conference on Information Sciences and Systems (CISS), 2008, pp. 258–263.",
+          "DOI": "10.1109/CISS.2008.4558532"
+        },
+        {
+          "key": "R11",
+          "doi-asserted-by": "crossref",
+          "unstructured": "R. Bhatia,\n                      Matrix Analysis\n                      , Grad. Texts in Math. 169, Springer, Berlin, 1997.",
+          "DOI": "10.1007/978-1-4612-0653-8"
+        },
+        {
+          "key": "R12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0024-3795(94)90493-6"
+        },
+        {
+          "key": "R13",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Å. Björck,\n                      Numerical Methods for Least Squares Problems\n                      , SIAM, Philadelphia, PA, 1996.",
+          "DOI": "10.1137/1.9781611971484"
+        },
+        {
+          "key": "R14",
+          "unstructured": "V. Bogdanov,\n                      Gaussian Measures\n                      , AMS, Providence, RI, 1998."
+        },
+        {
+          "key": "R15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02776078"
+        },
+        {
+          "key": "R16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.laa.2009.03.026"
+        },
+        {
+          "key": "R17",
+          "doi-asserted-by": "crossref",
+          "unstructured": "C. Boutsidis, M. W. Mahoney, and P. Drineas,\n                      An improved approximation algorithm for the column subset selection problem\n                      , in Proceedings of the 20th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), 2009, pp. 968–977.",
+          "DOI": "10.1137/1.9781611973068.105"
+        },
+        {
+          "key": "R18",
+          "doi-asserted-by": "crossref",
+          "unstructured": "C. Boutsidis, M. W. Mahoney, and P. Drineas,\n                      Unsupervised feature selection for principal components analysis\n                      , in Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2008, pp. 61–69.",
+          "DOI": "10.1145/1401890.1401903"
+        },
+        {
+          "key": "R19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/0266-5611/23/3/008"
+        },
+        {
+          "key": "R20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TIT.2005.862083"
+        },
+        {
+          "key": "R21",
+          "doi-asserted-by": "crossref",
+          "unstructured": "E. J. Candès,\n                      Compressive sampling\n                      , in Proceedings of the 2006 International Congress of Mathematicians, Madrid, 2006.",
+          "DOI": "10.4171/022-3/69"
+        },
+        {
+          "key": "R22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10208-009-9045-5"
+        },
+        {
+          "key": "R23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TIT.2010.2044061"
+        },
+        {
+          "key": "R24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5802/aif.1020"
+        },
+        {
+          "key": "R25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/040616413"
+        },
+        {
+          "key": "R26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/030602678"
+        },
+        {
+          "key": "R27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tcs.2009.06.018"
+        },
+        {
+          "key": "R28",
+          "unstructured": "K. L. Clarkson,\n                      Subgradient and sampling algorithms for $\\ell_1$ regression\n                      , in Proceedings of the 16th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), 2005, pp. 257–266."
+        },
+        {
+          "key": "R29",
+          "doi-asserted-by": "crossref",
+          "unstructured": "K. L. Clarkson and D. P. Woodruff,\n                      Numerical linear algebra in the streaming model\n                      , in Proceedings of the 41st Annual ACM Symposium on Theory of Computing (STOC '09), 2009, pp. 205–214.",
+          "DOI": "10.1145/1536414.1536445"
+        },
+        {
+          "key": "R30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0500334102"
+        },
+        {
+          "key": "R31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/070696507"
+        },
+        {
+          "key": "R32",
+          "unstructured": "S. Dasgupta and A. Gupta,\n                      An Elementary Proof of the Johnson–Lindenstrauss Lemma\n                      , Tech. Report 99-006, University of California at Berkeley, 1999."
+        },
+        {
+          "key": "R33",
+          "unstructured": "A. d'Aspremont,\n                      Subsampling Algorithms for Semidefinite Programming\n                      , preprint, 2009; available online from http://arxiv.org/abs/0803.1990."
+        },
+        {
+          "key": "R34",
+          "doi-asserted-by": "crossref",
+          "unstructured": "K. R. Davidson and S. J. Szarek,\n                      Local operator theory, random matrices, and Banach spaces\n                      , in Handbook of Banach Space Geometry, W. B. Johnson and J. Lindenstrauss, eds., Elsevier, 2002, pp. 317–366.",
+          "DOI": "10.1016/S1874-5849(01)80010-3"
+        },
+        {
+          "key": "R35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00211-007-0114-x"
+        },
+        {
+          "key": "R36",
+          "unstructured": "A. Deshpande and L. Rademacher,\n                      Efficient Volume Sampling for Row/Column Subset Selection\n                      , preprint, 2010; available online from http://arxiv.org/abs/1004.4057."
+        },
+        {
+          "key": "R37",
+          "doi-asserted-by": "crossref",
+          "unstructured": "A. Deshpande, L. Rademacher, S. Vempala, and G. Wang,\n                      Matrix approximation and projective clustering via volume sampling\n                      , in Proceedings of the 17th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), 2006, pp. 1117–1126.",
+          "DOI": "10.1145/1109557.1109681"
+        },
+        {
+          "key": "R38",
+          "doi-asserted-by": "crossref",
+          "unstructured": "A. Deshpande and S. Vempala,\n                      Adaptive sampling and fast low-rank matrix approximation\n                      , in Approximation, Randomization and Combinatorial Optimization, J. Díaz, K. Jansen, J. D. P. Rolim, and U. Zwick, eds., Lecture Notes in Comput. Sci. 4110, Springer, Berlin, 2006, pp. 292–303.",
+          "DOI": "10.1007/11830924_28"
+        },
+        {
+          "key": "R39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/0720053"
+        },
+        {
+          "key": "R40",
+          "doi-asserted-by": "crossref",
+          "unstructured": "J. Dongarra and F. Sullivan,\n                      The top $10$ algorithms\n                      , Comput. Sci. Eng., 2 (1) (2000), pp. 22–23.",
+          "DOI": "10.1109/MCISE.2000.814652"
+        },
+        {
+          "key": "R41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TIT.2006.871582"
+        },
+        {
+          "key": "R42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/18.720544"
+        },
+        {
+          "key": "R43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1023/B:MACH.0000033113.59016.96"
+        },
+        {
+          "key": "R44",
+          "unstructured": "P. Drineas, A. Frieze, R. Kannan, S. Vempala, and V. Vinay,\n                      Clustering in large graphs and matrices\n                      , in Proceedings of the 10th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), 1999, pp. 291–299."
+        },
+        {
+          "key": "R45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/S0097539704442684"
+        },
+        {
+          "key": "R46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/S0097539704442696"
+        },
+        {
+          "key": "R47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/S0097539704442702"
+        },
+        {
+          "key": "R48",
+          "first-page": "2153",
+          "volume": "6",
+          "author": "Drineas P.",
+          "year": "2005",
+          "journal-title": "J. Mach. Learn. Res.",
+          "ISSN": "https://id.crossref.org/issn/1532-4435",
+          "issn-type": "print"
+        },
+        {
+          "key": "R49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.laa.2006.08.023"
+        },
+        {
+          "key": "R50",
+          "doi-asserted-by": "crossref",
+          "unstructured": "P. Drineas, M. W. Mahoney, and S. Muthukrishnan,\n                      Subspace sampling and relative-error matrix approximation: Column-based methods\n                      , in Approximation, Randomization and Combinatorial Optimization, J. Díaz, K. Jansen, J. D. P. Rolim, and U. Zwick, eds., Lecture Notes in Comput. Sci. 4110, Springer, Berlin, 2006, pp. 321–326.",
+          "DOI": "10.1007/11830924_30"
+        },
+        {
+          "key": "R51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/07070471X"
+        },
+        {
+          "key": "R52",
+          "doi-asserted-by": "crossref",
+          "unstructured": "P. Drineas, M. W. Mahoney, S. Muthukrishnan, and T. Sarlós,\n                      Faster least squares approximation\n                      , Numer. Math., 117 (2011), pp 219–249.",
+          "DOI": "10.1007/s00211-010-0331-6"
+        },
+        {
+          "key": "R53",
+          "unstructured": "A. Dvoretzky,\n                      Some results on convex bodies and Banach spaces\n                      , in Proceedings of the International Symposium on Linear Spaces, Jerusalem Academic Press, Jerusalem, Pergamon, Oxford, 1961, pp. 123–160."
+        },
+        {
+          "key": "R54",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02288367"
+        },
+        {
+          "key": "R55",
+          "unstructured": "A. Edelman,\n                      Eigenvalues and Condition Numbers of Random Matrices\n                      , Ph.D. thesis, Massachusetts Institute of Technology, Boston, MA, 1989."
+        },
+        {
+          "key": "R56",
+          "doi-asserted-by": "crossref",
+          "unstructured": "B. Engquist and O. Runborg,\n                      Wavelet-based numerical homogenization with applications\n                      , in Multiscale and Multiresolution Methods: Theory and Applications, T. J. Barth, T. Chan, and R. Haimes, eds., Lect. Notes Comput. Sci. Eng. 20, Springer, Berlin, 2001, pp. 97–148.",
+          "DOI": "10.1007/978-3-642-56205-1_2"
+        },
+        {
+          "key": "R57",
+          "doi-asserted-by": "crossref",
+          "unstructured": "A. Frieze, R. Kannan, and S. Vempala,\n                      Fast Monte Carlo algorithms for finding low-rank approximations\n                      , in Proceedings of the 39th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 1998, pp. 370–378.",
+          "DOI": "10.1109/SFCS.1998.743487"
+        },
+        {
+          "key": "R58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/1039488.1039494"
+        },
+        {
+          "key": "R59",
+          "first-page": "1048",
+          "volume": "277",
+          "author": "Garnaev A. Y.",
+          "year": "1984",
+          "journal-title": "Dokl. Akad. Nauk. SSSR",
+          "ISSN": "https://id.crossref.org/issn/0002-3264",
+          "issn-type": "print"
+        },
+        {
+          "key": "R60",
+          "unstructured": "A. Gittens and J. A. Tropp,\n                      Error Bounds for Random Matrix Approximation Schemes\n                      , preprint, 2009; available online from http://arxiv.org/abs/0911.4108."
+        },
+        {
+          "key": "R61",
+          "unstructured": "G. H. Golub and C. F. Van Loan,\n                      Matrix Computations\n                      , 3rd ed., Johns Hopkins University Press, Baltimore, MD, 1996."
+        },
+        {
+          "key": "R62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02759761"
+        },
+        {
+          "key": "R63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aop/1176991893"
+        },
+        {
+          "key": "R64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0024-3795(97)80059-6"
+        },
+        {
+          "key": "R65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00607-003-0019-1"
+        },
+        {
+          "key": "R66",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/S0962492900002725"
+        },
+        {
+          "key": "R67",
+          "unstructured": "M. Gu,\n                      Personal communication\n                      , 2007."
+        },
+        {
+          "key": "R68",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/0917055"
+        },
+        {
+          "key": "R69",
+          "unstructured": "N. Halko, P.G. Martinsson, Y. Shkolnisky, and M. Tygert,\n                      An Algorithm for the Principal Component Analysis of Large Data Sets\n                      , preprint, 2010; available online from http://arxiv.org/abs/1007.5510."
+        },
+        {
+          "key": "R70",
+          "unstructured": "S. Har-Peled,\n                      Matrix Approximation in Linear Time\n                      , manuscript, 2006; available online from http://valis.cs.uiuc.edu/~sariel/research/papers/05/lrank/."
+        },
+        {
+          "key": "R71",
+          "unstructured": "T. Hastie, R. Tibshirani, and J. Friedman,\n                      The Elements of Statistical Learning: Data Mining, Inference, and Prediction\n                      , 2nd ed., Springer, Berlin, 2008."
+        },
+        {
+          "key": "R72",
+          "doi-asserted-by": "crossref",
+          "unstructured": "R. A. Horn and C. R. Johnson,\n                      Matrix Analysis\n                      , Cambridge University Press, Cambridge, UK, 1985.",
+          "DOI": "10.1017/CBO9780511810817"
+        },
+        {
+          "key": "R73",
+          "doi-asserted-by": "crossref",
+          "unstructured": "P. Indyk and R. Motwani,\n                      Approximate nearest neighbors: Toward removing the curse of dimensionality\n                      , in Proceedings of the 30th Annual ACM Symposium on Theory of Computing (STOC '98), 1998, pp. 604–613.",
+          "DOI": "10.1145/276698.276876"
+        },
+        {
+          "key": "R74",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1090/conm/026/737400"
+        },
+        {
+          "key": "R75",
+          "doi-asserted-by": "crossref",
+          "unstructured": "P. W. Jones, A. Osipov, and V. Rokhlin,\n                      A Randomized Approximate Nearest Neighbors Algorithm\n                      , Tech. Report YALEU/DCS/RR-1434, Yale University, New Haven, CT, 2010.",
+          "DOI": "10.21236/ADA555156"
+        },
+        {
+          "key": "R76",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/moor.24.2.383"
+        },
+        {
+          "key": "R77",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/331605.331608"
+        },
+        {
+          "key": "R78",
+          "first-page": "334",
+          "volume": "41",
+          "author": "Kašin B. S.",
+          "year": "1977",
+          "journal-title": "Izv. Akad. Nauk. SSSR Ser. Mat.",
+          "ISSN": "https://id.crossref.org/issn/0373-2436",
+          "issn-type": "print"
+        },
+        {
+          "key": "R79",
+          "doi-asserted-by": "crossref",
+          "unstructured": "J. Kleinberg,\n                      Two algorithms for nearest neighbor search in high dimensions\n                      , in Proceedings of the 29th ACM Symposium on Theory of Computing (STOC '97), 1997, pp. 599–608.",
+          "DOI": "10.1145/258533.258653"
+        },
+        {
+          "key": "R80",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/0613066"
+        },
+        {
+          "key": "R81",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/S0097539798347177"
+        },
+        {
+          "key": "R82",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/S0956796899003470"
+        },
+        {
+          "key": "R83",
+          "unstructured": "M. Ledoux,\n                      The Concentration of Measure Phenomenon\n                      , Math. Surveys Monogr. 89, AMS, Providence, RI, 2001."
+        },
+        {
+          "key": "R84",
+          "doi-asserted-by": "crossref",
+          "unstructured": "M. Ledoux and M. Talagrand,\n                      Probability in Banach Spaces: Isoperimetry and Processes\n                      , Springer, Berlin, 1991.",
+          "DOI": "10.1007/978-3-642-20212-4"
+        },
+        {
+          "key": "R85",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/18.556601"
+        },
+        {
+          "key": "R86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/(SICI)1099-1506(199805/06)5:3<147::AID-NLA128>3.0.CO;2-2"
+        },
+        {
+          "key": "R87",
+          "unstructured": "E. Liberty,\n                      Accelerated Dense Random Projections\n                      , Ph.D. thesis, Yale University, New Haven, CT, 2009."
+        },
+        {
+          "key": "R88",
+          "doi-asserted-by": "crossref",
+          "unstructured": "E. Liberty, N. Ailon, and A. Singer,\n                      Dense fast random projections and lean Walsh transforms\n                      , in Approximation, Randomization and Combinatorial Optimization, A. Goel, K. Jansen, J. Rolim, and R. Rubinfeld, eds., Lecture Notes in Comput. Sci. 5171, Springer, Berlin, 2008, pp. 512–522.",
+          "DOI": "10.1007/978-3-540-85363-3_40"
+        },
+        {
+          "key": "R89",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0709640104"
+        },
+        {
+          "key": "R90",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0803205106"
+        },
+        {
+          "key": "R91",
+          "unstructured": "P.G. Martinsson, V. Rokhlin, Y. Shkolnisky, and M. Tygert,\n                      ID: A Software Package for Low-Rank Approximation of Matrices via Interpolative Decompositions\n                      , Ver. 0.2, http://cims.nyu.edu/~tygert/software.html, 2008."
+        },
+        {
+          "key": "R92",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.acha.2010.02.003"
+        },
+        {
+          "key": "R93",
+          "unstructured": "P.G. Martinsson, A. Szlam, and M. Tygert,\n                      Normalized Power Iterations for the Computation of SVD\n                      , manuscript, 2010."
+        },
+        {
+          "key": "R94",
+          "doi-asserted-by": "crossref",
+          "unstructured": "J. Matoušek,\n                      Lectures on Discrete Geometry\n                      , Springer, Berlin, 2002.",
+          "DOI": "10.1007/978-1-4613-0039-7"
+        },
+        {
+          "key": "R95",
+          "unstructured": "F. McSherry,\n                      Spectral Methods in Data Analysis\n                      , Ph.D. thesis, University of Washington, Seattle, WA, 2004."
+        },
+        {
+          "key": "R96",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1949.10483310"
+        },
+        {
+          "key": "R97",
+          "first-page": "28",
+          "volume": "5",
+          "author": "Milman V. D.",
+          "year": "1971",
+          "journal-title": "Funkcional. Anal. i Priložen.",
+          "ISSN": "https://id.crossref.org/issn/0374-1990",
+          "issn-type": "print"
+        },
+        {
+          "key": "R98",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/qmath/11.1.50"
+        },
+        {
+          "key": "R99",
+          "doi-asserted-by": "crossref",
+          "unstructured": "R. Motwani and P. Raghavan,\n                      Randomized Algorithms\n                      , Cambridge University Press, Cambridge, UK, 1995.",
+          "DOI": "10.1017/CBO9780511814075"
+        },
+        {
+          "key": "R100",
+          "doi-asserted-by": "crossref",
+          "unstructured": "R. J. Muirhead,\n                      Aspects of Multivariate Statistical Theory\n                      , Wiley, New York, 1982.",
+          "DOI": "10.1002/9780470316559"
+        },
+        {
+          "key": "R101",
+          "doi-asserted-by": "crossref",
+          "unstructured": "S. Muthukrishnan,\n                      Data Streams: Algorithms and Applications\n                      , now Publishers, Boston, MA, 2005.",
+          "DOI": "10.1561/9781933019604"
+        },
+        {
+          "key": "R102",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10543-010-0265-5"
+        },
+        {
+          "key": "R103",
+          "doi-asserted-by": "crossref",
+          "unstructured": "N. H. Nguyen, T. T. Do, and T. D. Tran,\n                      A fast and efficient algorithm for low-rank approximation of a matrix\n                      , in Proceedings of the 41st Annual ACM Symposium on Theory of Computing (STOC '09), 2009, pp. 215–224.",
+          "DOI": "10.1145/1536414.1536446"
+        },
+        {
+          "key": "R104",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0024-3795(00)00120-8"
+        },
+        {
+          "key": "R105",
+          "doi-asserted-by": "crossref",
+          "unstructured": "C. H. Papadimitriou, P. Raghavan, H. Tamaki, and S. Vempala,\n                      Latent semantic indexing: A probabilistic analysis\n                      , in Proceedings of the 17th ACM Symposium on Principles of Database Systems (PODS), 1998, pp. 159–168.",
+          "DOI": "10.1145/275487.275505"
+        },
+        {
+          "key": "R106",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jcss.2000.1711"
+        },
+        {
+          "key": "R107",
+          "unstructured": "D. S. Parker and B. Pierce,\n                      The Randomizing FFT: An Alternative to Pivoting in Gaussian Elimination\n                      , Tech. Report CSD 950037, University of California at Los Angeles, 1995."
+        },
+        {
+          "key": "R108",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/34.879790"
+        },
+        {
+          "key": "R109",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0262-8856(97)00070-X"
+        },
+        {
+          "key": "R110",
+          "unstructured": "W. H. Press, S. A. Teukolsky, W. T. Vetterling, and B. P. Flannery,\n                      Numerical Recipes: The Art of Scientific Computing\n                      , 3rd ed., Cambridge University Press, Cambridge, UK, 2007."
+        },
+        {
+          "key": "R111",
+          "unstructured": "A. Rahimi and B. Recht,\n                      Random features for large-scale kernel machines\n                      , in Proceedings of the 21st Annual Conference on Advances in Neural Information Processing Systems (NIPS), 2007."
+        },
+        {
+          "key": "R112",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/070697835"
+        },
+        {
+          "key": "R113",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/080736417"
+        },
+        {
+          "key": "R114",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0804869105"
+        },
+        {
+          "key": "R115",
+          "unstructured": "S. Roweis,\n                      EM algorithms for PCA and SPCA\n                      , in Proceedings of the 10th Annual Conference on Advances in Neural Information Processing Systems (NIPS), MIT Press, Cambridge, MA, 1997, pp. 626–632."
+        },
+        {
+          "key": "R116",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jfan.1998.3384"
+        },
+        {
+          "key": "R117",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/1255443.1255449"
+        },
+        {
+          "key": "R118",
+          "first-page": "476",
+          "volume": "56",
+          "author": "Ruston A. F.",
+          "year": "1964",
+          "journal-title": "Math. Proc. Cambridge Philos. Soc."
+        },
+        {
+          "key": "R119",
+          "doi-asserted-by": "crossref",
+          "unstructured": "T. Sarlós,\n                      Improved approximation algorithms for large matrices via random projections\n                      , in Proceedings of the 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 2006, pp. 143–152.",
+          "DOI": "10.1109/FOCS.2006.37"
+        },
+        {
+          "key": "R120",
+          "unstructured": "S. Shalev-Shwartz and N. Srebro,\n                      Low $\\ell_1$-norm and guarantees on sparsifiability\n                      , in ICML/COLT/UAI Sparse Optimization and Variable Selection Workshop, 2008."
+        },
+        {
+          "key": "R121",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.neuroimage.2008.02.051"
+        },
+        {
+          "key": "R122",
+          "unstructured": "N. D. Shyamalkumar and K. Varadarajan,\n                      Efficient subspace approximation algorithms\n                      , in Proceedings of the 18th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), 2007, pp. 532–540."
+        },
+        {
+          "key": "R123",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/JOSAA.4.000519"
+        },
+        {
+          "key": "R124",
+          "doi-asserted-by": "crossref",
+          "unstructured": "D. Spielman and N. Srivastasa,\n                      Graph sparsification by effective resistances\n                      , in Proceedings of the 40th Annual ACM Symposium on Theory of Computing (STOC '08), 2008, pp. 563–568.",
+          "DOI": "10.1145/1374376.1374456"
+        },
+        {
+          "key": "R125",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02165413"
+        },
+        {
+          "key": "R126",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/1019104"
+        },
+        {
+          "key": "R127",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s002110050451"
+        },
+        {
+          "key": "R128",
+          "doi-asserted-by": "crossref",
+          "unstructured": "G. W. Stewart,\n                      The decompositional approach to matrix computation\n                      , Comput. Sci. Eng., 2 (1) (2000), pp. 50–59.",
+          "DOI": "10.1109/5992.814658"
+        },
+        {
+          "key": "R129",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00041-008-9030-4"
+        },
+        {
+          "key": "R130",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/sam.102"
+        },
+        {
+          "key": "R131",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2374731"
+        },
+        {
+          "key": "R132",
+          "first-page": "1711",
+          "volume": "9",
+          "author": "Szlam A.",
+          "year": "2008",
+          "journal-title": "J. Mach. Learn. Res.",
+          "ISSN": "https://id.crossref.org/issn/1532-4435",
+          "issn-type": "print"
+        },
+        {
+          "key": "R133",
+          "doi-asserted-by": "crossref",
+          "unstructured": "L. N. Trefethen and D. Bau III,\n                      Numerical Linear Algebra\n                      , SIAM, Philadelphia, PA, 1997.",
+          "DOI": "10.1137/1.9780898719574"
+        },
+        {
+          "key": "R134",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.acha.2007.09.001"
+        },
+        {
+          "key": "R135",
+          "doi-asserted-by": "crossref",
+          "unstructured": "J. A. Tropp,\n                      Improved analysis of the subsampled randomized Hadamard transform\n                      , Adv. Adaptive Data Anal., 3 (2011), to appear.",
+          "DOI": "10.1142/S1793536911000787"
+        },
+        {
+          "key": "R136",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1090/S0002-9904-1947-08909-6"
+        },
+        {
+          "key": "R137",
+          "first-page": "188",
+          "volume": "2",
+          "author": "von Neumann J.",
+          "year": "1952",
+          "journal-title": "Proc. Amer. Math. Soc.",
+          "ISSN": "https://id.crossref.org/issn/0002-9939",
+          "issn-type": "print"
+        },
+        {
+          "key": "R138",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.acha.2007.12.002"
+        }
+      ],
+      "container-title": [
+        "SIAM Review"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://epubs.siam.org/doi/pdf/10.1137/090771806",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            20
+          ]
+        ],
+        "date-time": "2026-08-20T12:05:33Z",
+        "timestamp": 1787227533000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://epubs.siam.org/doi/10.1137/090771806"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2011,
+            1
+          ]
+        ]
+      },
+      "references-count": 138,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2011,
+              1
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1137/090771806"
+      ],
+      "URL": "https://doi.org/10.1137/090771806",
+      "relation": {},
+      "ISSN": [
+        "0036-1445",
+        "1095-7200"
+      ],
+      "issn-type": [
+        {
+          "value": "0036-1445",
+          "type": "print"
+        },
+        {
+          "value": "1095-7200",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

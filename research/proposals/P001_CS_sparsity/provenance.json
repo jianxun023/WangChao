@@ -1,0 +1,66 @@
+{
+  "study": "P001-CS",
+  "date_beijing": "2026-12-04",
+  "baseline_commit": "d648e2646218799a13b3a833714f7acb69292679",
+  "branch": "research/literature-library-20261202",
+  "scope": "optional structured sparsity and random residual observation supplement; original P001 immutable",
+  "implementation": "not implemented",
+  "actual_runs": 109,
+  "e043": "planned/not_executed",
+  "new_pdfs": 0,
+  "new_fulltext_readings": 0,
+  "bibliographic_checks": {
+    "verified_metadata": 2,
+    "rate_limited": 1
+  },
+  "input_sources_at_baseline": [
+    {
+      "path": "AGENTS.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "79603d6288bf0cab07e7bf6923f605598a34a6f5c1a5aba5ce3eda88bb3767c3"
+    },
+    {
+      "path": "research/01_research_plan.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "8be2165df53a0372c0a3a37a1e2b37a7806f64fd3568ec306d93c258e09e9362"
+    },
+    {
+      "path": "research/03_experiment_protocol.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "2b20c4f04c3b8f8f95ec3d6d895c30f1bbad96d75f0453093fb64df985bd7d4d"
+    },
+    {
+      "path": "research/proposals/P001_joint_local_basis/README.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "a7b27ff70f6636fae6651acb484cf7cbd44b22b9f659e1944a6cc0d1ebe48227"
+    },
+    {
+      "path": "research/proposals/P001_joint_local_basis/theory.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "3eb736787fdc61eda9480f12526048b078e1e99a041053ab42751b523e8d6e4c"
+    },
+    {
+      "path": "research/proposals/P001_joint_local_basis/manifest.sha256",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "e579dece5d1b063c5189db32f348e0dc2c2cfa057ecb41c926df5955941b5af2"
+    },
+    {
+      "path": "research/10_probe_coverage_theory.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "ce9b4940819b555bbcb038f208ce4e0a88a98e9962de95cda5cb79aac2ff3dbc"
+    },
+    {
+      "path": "research/results/stage3_report.md",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "3461d9bb3b99551167f8c68ed4f8d99ec8c43b1870b667c4c7a1957a6af9e2fb"
+    },
+    {
+      "path": "research/experiment_register.csv",
+      "commit": "d648e2646218799a13b3a833714f7acb69292679",
+      "sha256": "088abf70e8c2838184a401409fecc6e3f11c3e33a01d710d0a2fa61b32d8d378"
+    }
+  ],
+  "proof_status": "CS-A through CS-D: standard conditional derivations, not original Maxwell spectral results",
+  "validation": "validation.json",
+  "hash_manifest": "manifest.sha256"
+}
