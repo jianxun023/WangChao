@@ -1,0 +1,17 @@
+{
+  "new_runs": 1,
+  "cumulative_runs": 115,
+  "candidate_count": 9,
+  "scored_cases": 6,
+  "rank_failure_cases": [
+    "local_o00",
+    "balanced_o00_c0",
+    "balanced_o00_c1"
+  ],
+  "local_accuracy_success_cases": [],
+  "cost_potential_cases": [],
+  "new_training": false,
+  "U2_started": false,
+  "U3_started": false,
+  "stage": "U1: missing test directions and economical coupling remain"
+}

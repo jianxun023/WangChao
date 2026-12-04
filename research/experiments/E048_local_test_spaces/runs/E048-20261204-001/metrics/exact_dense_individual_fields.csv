@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+exact_dense,0,E1,True,0.0022516687711816377,0.0022790002628106823
+exact_dense,0,E0,True,0.0023070222447413736,0.0022790002628106823
+exact_dense,1,E1,True,0.00836584148663361,
+exact_dense,1,E0,True,0.0018310433394175432,
+exact_dense,2,E1,True,0.01085030762786748,
+exact_dense,2,E0,True,0.0026510381184765624,

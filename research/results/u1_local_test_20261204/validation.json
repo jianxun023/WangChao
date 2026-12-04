@@ -1,0 +1,69 @@
+{
+  "scope": "fixed discrete archive and independent saved-data verification; no contour or continuous certification",
+  "checked_at_utc": "2026-12-04T16:07:16.440108+00:00",
+  "validator_sha256": "216c820982f3a0a3c9a50c5d96d206f76a0610be8207b77bbbcba260073dbc88",
+  "historical_runs_preserved": 114,
+  "completed_runs": 115,
+  "manifest_entries_verified": 239,
+  "input_artifacts_verified": 8,
+  "local_structure": {
+    "o00": {
+      "union_rank": 528,
+      "maximum_defect": 1.10717169628145e-13
+    },
+    "o25": {
+      "union_rank": 866,
+      "maximum_defect": 2.660047671219042e-13
+    }
+  },
+  "coarse_prolongation": {
+    "c0": {
+      "constant": 0.0,
+      "gradient_commuting": 0.0,
+      "mass_pullback": 2.311380514658812e-16,
+      "curl_pullback": 3.7241979399191863e-16,
+      "constraints": 4.209202359356871e-16,
+      "gram": 2.2533582505648066e-15,
+      "raw_in_span": 7.286156602529474e-16
+    },
+    "c1": {
+      "constant": 0.0,
+      "gradient_commuting": 0.0,
+      "mass_pullback": 1.3685678228205307e-16,
+      "curl_pullback": 1.3728456829231991e-16,
+      "constraints": 7.488432212151625e-16,
+      "gram": 6.156955260281163e-15,
+      "raw_in_span": 8.991943474449315e-16
+    }
+  },
+  "full_beta": 0.07583555970654553,
+  "passed": true,
+  "verified_scored_cases": [
+    "galerkin",
+    "exact_dense",
+    "exact_sparse",
+    "local_o25",
+    "balanced_o25_c0",
+    "balanced_o25_c1"
+  ],
+  "rank_failures_verified": [
+    "local_o00",
+    "balanced_o00_c0",
+    "balanced_o00_c1"
+  ],
+  "field_pairs_checked": 35,
+  "max_errors": {
+    "local_action": 2.6939965526957327e-14,
+    "projected": 1.4395429859098582e-16,
+    "reconstruction": 8.099480309435105e-16,
+    "joint_gap": 1.9331801784372438e-13,
+    "individual_gap": 1.6063257494980387e-13,
+    "dual_residual": 0.0,
+    "phase": 3.3615688357913065e-13,
+    "canonical_residual": 4.263256414560601e-14
+  },
+  "timing_repetitions_verified": 27,
+  "documents_checked": 10,
+  "links_checked": 169,
+  "visual_review": "Both PNGs manually inspected; units, labels and legends readable."
+}

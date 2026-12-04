@@ -117,3 +117,4 @@ E044,E044-20261204-001,局部参考空间与公共边界共同压缩试点,compl
 E045,E045-20261204-001,独立源与耦合源的边界模式数据诊断,completed,coupled_trace_targets_not_met,U1-C;U1-D;U1-A;U1-B;U0-D,experiments/E045_trace_data_diagnostic/runs/E045-20261204-001/report.md,13个冻结案例；相同局部内部空间；精确场辅助对照另列；仍在U1；耦合64迹最佳表示0.795%但实际7.493%且4个额外根；oracle单列；暂不进入U2
 E046,E046-20261204-001,固定576维空间的投影与补空间诊断,completed,reference_projection_accuracy_observed,U1-E;U1-F;U1-G,experiments/E046_projection_diagnostic/runs/E046-20261204-001/report.md,固定网格开发诊断；无新训练；昂贵全局测试参考与部署结果分开，U1继续
 E047,E047-20261204-001,相同频率与载荷的边界数据对照,completed,matched_source_targets_not_met,U1-H;U1-B,experiments/E047_matched_source_data/runs/E047-20261204-001/report.md,固定网格开发诊断；无新训练；昂贵全局测试参考与部署结果分开，U1继续
+E048,E048-20261204-001,一次局部测试构造及稀疏精确基线,completed,one_pass_local_targets_not_met,U1-I;U1-J;U1-K;U1-L;U1-M,experiments/E048_local_test_spaces/runs/E048-20261204-001/report.md,U1；9冻结候选，3秩失败保留；6局部候选均未达标；稀疏/稠密精确参考一致；局部阶段成本无收益；无新训练；115次累计

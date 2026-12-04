@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_local_test_report.py",
+  "script_sha256": "c7ad3ec0b1b6702a813b005a45a88f54b23f244fe8f4df4aa235e7d3069aead5",
+  "source_run_manifest_sha256": "1d6b3af2620cfd1a1b021c141bdfc4222e6ca70c35050412518667913e97b17b",
+  "type": "saved-output tables and figures; no new numerical candidate",
+  "figures": {
+    "accuracy": "metrics/cases.csv: 100 times gap and relative eta error; rank failures omitted from bars, retained in table",
+    "cost": "metrics/cases.csv and summary.json: frozen per-stage components including common setup"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "o00": {
+    "geometry_seconds": 0.11453817796427757,
+    "union_dimension": 528,
+    "raw_columns": 528,
+    "matrix_seconds": 0.061894404992926866,
+    "factor_seconds": 0.0008144549210555851,
+    "check_seconds": 0.005169800948351622
+  },
+  "o25": {
+    "geometry_seconds": 0.5907648160355166,
+    "union_dimension": 866,
+    "raw_columns": 2016,
+    "matrix_seconds": 0.29238315613474697,
+    "factor_seconds": 0.013414028042461723,
+    "check_seconds": 0.08524575107730925
+  },
+  "c0": {
+    "geometry_seconds": 0.1110345019842498,
+    "dimension": 20,
+    "matrix_seconds": 0.004308245028369129,
+    "factor_seconds": 4.529004218056798e-05,
+    "check_seconds": 0.00023010297445580363
+  },
+  "c1": {
+    "geometry_seconds": 0.15244270203402266,
+    "dimension": 122,
+    "matrix_seconds": 0.014495201990939677,
+    "factor_seconds": 0.0005213380209170282,
+    "check_seconds": 0.001972696976736188
+  }
+}

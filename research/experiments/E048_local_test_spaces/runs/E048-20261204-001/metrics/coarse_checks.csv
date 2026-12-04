@@ -1,0 +1,3 @@
+edge_interval_coverage_defect,constant_field_defect,gradient_commuting_defect,level,raw_dimension,dimension,shared_trace_defect,constraint_defect,conversion_defect
+0.0,0.0,0.0,0,20,20,0.0,4.2159711484688507e-16,1.8440224382431767e-14
+0.0,0.0,0.0,1,124,122,0.0,7.488432212151625e-16,2.1221548205369346e-14
