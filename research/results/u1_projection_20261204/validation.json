@@ -1,0 +1,35 @@
+{
+  "scope": "archive and independent saved-field validation; no continuous or contour certification",
+  "checked_at_utc": "2026-12-04T15:47:14.732658+00:00",
+  "validator_sha256": "8d0676add8956c4e84d0eb3b8ac9eaf201a8fc93db9205f82b5fce73ce090896",
+  "historical_runs_preserved": 112,
+  "completed_runs": 114,
+  "new_runs": {
+    "E046": {
+      "manifest_entries_verified": 211,
+      "inputs_verified": 7
+    },
+    "E047": {
+      "manifest_entries_verified": 222,
+      "inputs_verified": 7
+    }
+  },
+  "same_trial_space_defect": 9.244056346346765e-16,
+  "field_pairs_checked": 96,
+  "max_errors": {
+    "projected": 1.1745065493974555e-15,
+    "reconstruction": 8.076457808576431e-16,
+    "joint_gap": 3.8768202809555974e-13,
+    "individual_gap": 2.9801934946266308e-08,
+    "dual_residual": 6.661338147750939e-16,
+    "phase": 3.876489397652411e-13
+  },
+  "refinement_gram_objective_error": 1.6988580681109866e-14,
+  "matched_source_max_residual": 2.576329881502251e-14,
+  "completed_cases": 14,
+  "complement_nodes": 15,
+  "documents_checked": 12,
+  "links_checked": 176,
+  "visual_check": "Both PNG figures inspected manually: labels, units, legends and annotations readable",
+  "passed": true
+}

@@ -1,0 +1,57 @@
+{
+  "phase": "U1_matched_source_data",
+  "probe_seed": 8045,
+  "probe_count": 32,
+  "source_etas": [
+    [
+      1.25,
+      0.08
+    ],
+    [
+      1.55,
+      0.08
+    ],
+    [
+      1.85,
+      0.08
+    ],
+    [
+      2.15,
+      0.08
+    ],
+    [
+      2.35,
+      0.08
+    ]
+  ],
+  "trace_capacities": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "independent_field_weight": 0.7071067811865476,
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "eta_target": 0.001,
+  "field_subspace_target": 0.01,
+  "structural_tolerance": 1e-09,
+  "compression_reference_dimension": 866,
+  "maximum_cases": 9,
+  "relative_inverse_floor": 1e-12,
+  "new_training": false,
+  "dtype": "float64/complex128",
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E042_inverse_evaluation/runs/E042-20261201-001/artifacts/full_reference_fields.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/local_p32_full_trace.npz",
+    "research/experiments/E045_trace_data_diagnostic/runs/E045-20261204-001/artifacts/coupled_sources.npz",
+    "research/experiments/E045_trace_data_diagnostic/runs/E045-20261204-001/metrics/summary.json",
+    "research/results/u1_projection_20261204/baseline_runs.json"
+  ]
+}

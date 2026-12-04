@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_projection_report.py",
+  "script_sha256": "132171a3f5cc3aea3316e052a27b8fb8de739cc8b5fb076cc04408459934da96",
+  "source_run_manifests": {
+    "E046": "454da2801b1e164519227d6dfdb922382b8f65a93ba4f1811d0415498bec697d",
+    "E047": "a717ac7c87cc9351053e8648f62aae8b661186faa6e88838920b5f330dc92ad7"
+  },
+  "type": "saved-output postprocessing only; no new PDE or training",
+  "overlap_formula": "singular values of Q_reference^* P_predicted in physical orthonormal coordinates"
+}

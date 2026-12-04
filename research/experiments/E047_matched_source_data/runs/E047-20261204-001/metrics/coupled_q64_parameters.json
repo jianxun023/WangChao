@@ -1,0 +1,14 @@
+{
+  "case_id": "coupled_q64",
+  "arm": "coupled",
+  "p": null,
+  "q": 64,
+  "actual_p1": 256,
+  "actual_p0": 256,
+  "actual_q": 64,
+  "raw_counts": {
+    "raw_p1": 256,
+    "raw_p0": 256,
+    "raw_q": 64
+  }
+}

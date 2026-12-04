@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+galerkin,0,E1,True,0.07482165135409374,0.07497887299927855
+galerkin,0,E0,True,0.07503784615176443,0.07497887299927855
+galerkin,1,E1,True,0.06546388662855629,
+galerkin,1,E0,True,0.06547809894565156,
+galerkin,2,E1,True,0.027718715358522883,
+galerkin,2,E0,True,0.025586233278280135,

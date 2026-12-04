@@ -1,0 +1,14 @@
+{
+  "case_id": "independent_q32",
+  "arm": "independent",
+  "p": null,
+  "q": 32,
+  "actual_p1": 256,
+  "actual_p0": 256,
+  "actual_q": 32,
+  "raw_counts": {
+    "raw_p1": 256,
+    "raw_p0": 256,
+    "raw_q": 32
+  }
+}

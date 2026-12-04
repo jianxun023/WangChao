@@ -1,0 +1,16 @@
+{
+  "new_runs": 2,
+  "cumulative_runs": 114,
+  "new_training": false,
+  "case_count": 14,
+  "E046_outcome": "reference_projection_accuracy_observed",
+  "E047_outcome": "matched_source_targets_not_met",
+  "accurate_global_reference_test_cases": [
+    "inverse_test_0",
+    "inverse_test_1",
+    "inverse_test_2"
+  ],
+  "stage": "U1: inexpensive test-space approximation remains",
+  "U2_started": false,
+  "U3_started": false
+}

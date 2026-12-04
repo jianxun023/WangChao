@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+inverse_test_0,0,E1,True,0.0022511284743923442,0.002278454697491609
+inverse_test_0,0,E0,True,0.0023064717261881357,0.002278454697491609
+inverse_test_0,1,E1,True,0.008365776446395419,
+inverse_test_0,1,E0,True,0.0018307505509999346,
+inverse_test_0,2,E1,True,0.010850281538734009,
+inverse_test_0,2,E0,True,0.0026509554063881783,

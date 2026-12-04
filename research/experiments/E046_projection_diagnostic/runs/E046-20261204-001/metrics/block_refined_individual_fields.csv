@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+block_refined,0,E1,True,0.01979943071616624,0.019822892692166375
+block_refined,0,E0,True,0.019845021589062945,0.019822892692166375
+block_refined,1,E1,True,0.999963489618428,
+block_refined,1,E0,True,0.9999634736130285,
+block_refined,2,E1,True,0.01195358930861483,
+block_refined,2,E0,True,0.005672565371442818,
