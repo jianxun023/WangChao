@@ -1,0 +1,8 @@
+{
+  "basis_rank": 576,
+  "relative_basis_sigma": 0.005478548424242138,
+  "anchor_beta": 0.07583764733913465,
+  "anchor_relative_sigma": 0.00547854842424213,
+  "anchor_identity_defect": 2.7597467212980468e-14,
+  "adjoint_relative_residual": 5.509327219630366e-14
+}

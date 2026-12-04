@@ -1,0 +1,67 @@
+{
+  "phase": "U1_self_residual",
+  "sources": [
+    "local_o25",
+    "balanced_o25_c0",
+    "balanced_o25_c1"
+  ],
+  "arms": [
+    "field",
+    "adjoint"
+  ],
+  "budgets": [
+    2,
+    4,
+    "all"
+  ],
+  "planned_cases": 22,
+  "shift": [
+    1.8,
+    0.08
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "eta_target": 0.001,
+  "field_subspace_target": 0.01,
+  "matching_cutoff": 0.1,
+  "cluster_tolerance": 0.001,
+  "cluster_rank_floor": 1e-10,
+  "zero_residual_floor": 1e-12,
+  "direction_rank_floor": 1e-10,
+  "direction_absolute_floor": 1e-12,
+  "inverse_rank_floor": 1e-12,
+  "basis_rank_floor": 1e-12,
+  "structural_tolerance": 1e-09,
+  "representation_rank_floor": 1e-10,
+  "timing_repeats": 3,
+  "correction_sweeps": 1,
+  "new_training": false,
+  "dtype": "float64/complex128",
+  "deterministic": true,
+  "exact_target_spectrum_used_for_generation": false,
+  "exact_inverse_teacher_used_for_generation": false,
+  "generation_inputs": [
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/local_o25_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/balanced_o25_c0_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/balanced_o25_c1_test.npz"
+  ],
+  "input_artifacts": [
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/local_o25_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/balanced_o25_c0_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/balanced_o25_c1_test.npz",
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E042_inverse_evaluation/runs/E042-20261201-001/artifacts/full_reference_fields.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/control_global.npz",
+    "research/experiments/E045_trace_data_diagnostic/runs/E045-20261204-001/artifacts/coupled_q64.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/metrics/summary.json",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/output_manifest.json",
+    "research/results/u1_self_residual_20261205/baseline_runs.json"
+  ]
+}

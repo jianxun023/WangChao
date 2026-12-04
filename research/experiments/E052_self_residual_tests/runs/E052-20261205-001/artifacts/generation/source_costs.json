@@ -1,0 +1,95 @@
+{
+  "local_o25": {
+    "load_local_qr_seconds": 0.1517994119785726,
+    "initial_assembly_seconds": 0.08500540698878467,
+    "initial_eigensolve_seconds": 3.8056787090026774,
+    "normalization_seconds": 0.5412176490062848,
+    "initial_diagnostic_seconds": 0.5731858779909089,
+    "field_residual_seconds": 0.025886921968776733,
+    "field_direction_svd_seconds": 0.0686679309583269,
+    "adjoint_direction_svd_seconds": 0.4962791600264609,
+    "field": {
+      "input_columns": 5,
+      "numerical_rank": 5,
+      "retained_columns": 5,
+      "projected_input_norm": 38.487540377927104,
+      "input_norm": 1.0,
+      "projection_amplification": 38.487540377927104,
+      "kernel_relative_defect": 2.647807857178293e-17
+    },
+    "adjoint": {
+      "input_columns": 576,
+      "numerical_rank": 290,
+      "retained_columns": 5,
+      "projected_input_norm": 791.2815287348405,
+      "input_norm": 108.28906451435078,
+      "projection_amplification": 7.307123136426926,
+      "kernel_relative_defect": 3.0375673821329576e-17
+    },
+    "budget_cap": 5,
+    "initial_adjoint_residual": 108.28906451435078,
+    "initial_adjoint_relative_residual": 4.5120443547646145
+  },
+  "balanced_o25_c0": {
+    "load_local_qr_seconds": 0.12469562696060166,
+    "initial_assembly_seconds": 0.07072337198769674,
+    "initial_eigensolve_seconds": 3.6270227580098435,
+    "normalization_seconds": 0.4356717910268344,
+    "initial_diagnostic_seconds": 0.5756891449564137,
+    "field_residual_seconds": 0.030734503001440316,
+    "field_direction_svd_seconds": 0.06158937403233722,
+    "adjoint_direction_svd_seconds": 0.5286768750520423,
+    "field": {
+      "input_columns": 6,
+      "numerical_rank": 6,
+      "retained_columns": 6,
+      "projected_input_norm": 169.14548849274462,
+      "input_norm": 1.0,
+      "projection_amplification": 169.14548849274462,
+      "kernel_relative_defect": 1.50685004962351e-16
+    },
+    "adjoint": {
+      "input_columns": 576,
+      "numerical_rank": 290,
+      "retained_columns": 6,
+      "projected_input_norm": 2127.682587633587,
+      "input_norm": 157.22052121972064,
+      "projection_amplification": 13.533109870944159,
+      "kernel_relative_defect": 9.365793551861719e-17
+    },
+    "budget_cap": 6,
+    "initial_adjoint_residual": 157.22052121972064,
+    "initial_adjoint_relative_residual": 6.550855050821691
+  },
+  "balanced_o25_c1": {
+    "load_local_qr_seconds": 0.14028151298407465,
+    "initial_assembly_seconds": 0.07043793803313747,
+    "initial_eigensolve_seconds": 4.2921384609653614,
+    "normalization_seconds": 0.5358282270026393,
+    "initial_diagnostic_seconds": 0.607732338947244,
+    "field_residual_seconds": 0.02591537800617516,
+    "field_direction_svd_seconds": 0.06458974705310538,
+    "adjoint_direction_svd_seconds": 0.5479233720107004,
+    "field": {
+      "input_columns": 5,
+      "numerical_rank": 5,
+      "retained_columns": 5,
+      "projected_input_norm": 76.62390881676913,
+      "input_norm": 1.0,
+      "projection_amplification": 76.62390881676913,
+      "kernel_relative_defect": 2.3844200359924695e-17
+    },
+    "adjoint": {
+      "input_columns": 576,
+      "numerical_rank": 290,
+      "retained_columns": 5,
+      "projected_input_norm": 528.2910517791313,
+      "input_norm": 81.24530202083784,
+      "projection_amplification": 6.502419692447385,
+      "kernel_relative_defect": 2.3205100420362464e-17
+    },
+    "budget_cap": 5,
+    "initial_adjoint_residual": 81.24530202083784,
+    "initial_adjoint_relative_residual": 3.385220917534909
+  }
+}

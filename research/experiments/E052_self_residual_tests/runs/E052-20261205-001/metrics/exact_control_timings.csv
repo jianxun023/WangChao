@@ -1,0 +1,4 @@
+case_id,repeat,construction_seconds,repeat_relative_difference
+exact_sparse_control,0,0.3993918490014039,0.0
+exact_sparse_control,1,0.35159408301115036,0.0
+exact_sparse_control,2,0.3757994420011528,0.0

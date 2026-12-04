@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_self_residual_report.py",
+  "script_sha256": "b6d2767266f1ef3a813e153fdd187349e47eec51dc2973f8235fc5a180675cc9",
+  "source_run_manifest_sha256": "9839817cd68deb4e6c9f5dd264831ca4b361468ba07272bd18ab4cd6be8a52ef",
+  "type": "reporting frozen outputs; no new candidates",
+  "figures": {
+    "field_accuracy": "all sources and budgets; 100 times joint H(curl) gap, missing matches blank",
+    "adjoint_residual": "all corrections: normalized adjoint residual after / before; initial=1"
+  }
+}

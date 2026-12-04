@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+balanced_o25_c0_field_mall,0,E1,True,0.0681515413118235,0.06801256706137655
+balanced_o25_c0_field_mall,0,E0,True,0.06777614474719669,0.06801256706137655
+balanced_o25_c0_field_mall,1,E1,True,0.033993510264303764,
+balanced_o25_c0_field_mall,1,E0,True,0.033431066490053035,
+balanced_o25_c0_field_mall,2,E1,True,0.014964888167827031,
+balanced_o25_c0_field_mall,2,E0,True,0.009829756639991086,

@@ -1,0 +1,19 @@
+{
+  "new_runs": 1,
+  "cumulative_runs": 118,
+  "candidate_count": 22,
+  "correction_success_cases": {
+    "field": [],
+    "adjoint": []
+  },
+  "individual_best_gap_maximum": {
+    "E1": 0.010849895777946003,
+    "E0": 0.0026497293899921514
+  },
+  "outcome": "self_residual_targets_not_met",
+  "new_training": false,
+  "U2_started": false,
+  "U3_started": false,
+  "exact_target_spectrum_used_for_generation": false,
+  "exact_inverse_teacher_used_for_generation": false
+}

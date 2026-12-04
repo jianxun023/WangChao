@@ -1,0 +1,10 @@
+{
+  "native_assembly_seconds": 0.2143664690083824,
+  "rhs_seconds": 0.04602937598247081,
+  "factor_seconds": 0.015631446964107454,
+  "test_build_seconds": 0.3757994420011528,
+  "test_diagnostic_seconds": 1.0808335290057585,
+  "full_beta": 0.07583555970654553,
+  "assembly_seconds": 0.08564683195436373,
+  "eigensolve_seconds": 4.007378679001704
+}

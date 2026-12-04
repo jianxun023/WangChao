@@ -1,0 +1,33 @@
+{
+  "scope": "fixed-grid independent archive and algebra audit; no new experiment or certification",
+  "checked_at_utc": "2026-12-04T16:58:10.987835+00:00",
+  "validator_sha256": "81a2e6fc706d637823e4d44b7825222bfd439a396a2df74851789fd73f7a11f9",
+  "field_audit_sha256": "68a080429e31607947d07a20424be39e0450503bba79ba3dc095055e3e5676dd",
+  "passed": true,
+  "historical_runs_preserved": 117,
+  "completed_runs": 118,
+  "manifest_entries_verified": 415,
+  "inputs_verified": 12,
+  "sealed_candidate_files_verified": 77,
+  "generation_before_reference_verified": true,
+  "scored_cases": 22,
+  "field_pairs_checked": 111,
+  "field_errors": {
+    "projected": 1.327536818341892e-16,
+    "reconstruction": 8.05871458654097e-16,
+    "joint_gap": 9.709334031215988e-14,
+    "individual_gap": 2.141021734902715e-13,
+    "phase": 7.411779523458506e-14,
+    "dual": 0.0
+  },
+  "maximum_direction_identity_error": 8.926084181524506e-15,
+  "maximum_independent_lstsq_error": 1.211527685122987e-15,
+  "maximum_anchor_identity_error": 3.586541829466863e-14,
+  "maximum_independent_representation_error": 1.1102230246251565e-16,
+  "nonincreasing_residual_checks": 18,
+  "timing_repetitions_verified": 57,
+  "individual_field_summary_rows_verified": 22,
+  "documents_checked": 10,
+  "links_checked": 195,
+  "visual_review": "Both PNGs inspected: three sources, both methods, actual direction counts and distinct field/residual units."
+}
