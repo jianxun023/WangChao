@@ -1,0 +1,52 @@
+{
+  "scope": "independent saved-data verification; no continuous or contour certification",
+  "checked_at_utc": "2026-12-04T16:20:20.857483+00:00",
+  "validator_sha256": "aeabc418173dd6dce596349df6e2f7bc1f72ac5b3bba51fd25644820250b46c9",
+  "historical_runs_preserved": 115,
+  "completed_runs": 116,
+  "manifest_entries_verified": 357,
+  "inputs_verified": 13,
+  "passed": true,
+  "decomposition_errors": {
+    "local_o25": {
+      "local_span": 1.0124795005497849e-15,
+      "P_gram": 2.3411423787822626e-14,
+      "U_gram": 4.3051713841541785e-14,
+      "cross": 1.5024818317083943e-14,
+      "svd_reconstruction": 5.127136988109754e-15,
+      "direct_singular_values": 8.845006231764806e-16
+    },
+    "balanced_o25_c0": {
+      "local_span": 9.508300534240633e-16,
+      "P_gram": 2.3134110599585087e-14,
+      "U_gram": 4.3087514549896505e-14,
+      "cross": 1.5214126013153805e-14,
+      "svd_reconstruction": 5.039310516156373e-15,
+      "direct_singular_values": 9.36129991494043e-16
+    },
+    "balanced_o25_c1": {
+      "local_span": 9.74203884099082e-16,
+      "P_gram": 2.2387141691631656e-14,
+      "U_gram": 4.379772639218417e-14,
+      "cross": 1.531259268501703e-14,
+      "svd_reconstruction": 4.687616755107905e-15,
+      "direct_singular_values": 6.488842214206229e-16
+    }
+  },
+  "scored_cases": 25,
+  "failed_candidates": [],
+  "field_pairs_checked": 126,
+  "max_errors": {
+    "projected": 1.2983859302270492e-16,
+    "reconstruction": 8.207392725568358e-16,
+    "joint_gap": 2.429289408523161e-13,
+    "individual_gap": 2.033017851288399e-13,
+    "phase": 3.3615688357913065e-13,
+    "dual": 3.469446951953614e-17,
+    "projection_tail": 4.21432693775585e-15
+  },
+  "timing_repetitions_verified": 75,
+  "documents_checked": 10,
+  "links_checked": 177,
+  "visual_review": "Two PNGs inspected: all three starting spaces, thresholds, units and labels readable."
+}

@@ -1,0 +1,58 @@
+{
+  "phase": "U1_missing_test_directions",
+  "sources": [
+    "local_o25",
+    "balanced_o25_c0",
+    "balanced_o25_c1"
+  ],
+  "added_budgets": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    290
+  ],
+  "small_budget_limit": 32,
+  "planned_cases": 25,
+  "shift": [
+    1.8,
+    0.08
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "eta_target": 0.001,
+  "field_subspace_target": 0.01,
+  "matching_cutoff": 0.1,
+  "timing_repeats": 3,
+  "missing_rank_floor": 1e-10,
+  "basis_rank_floor": 1e-12,
+  "structural_tolerance": 1e-09,
+  "cutoff_gap_flag": 1e-08,
+  "dtype": "float64/complex128",
+  "svd_driver": "gesdd",
+  "new_training": false,
+  "uses_exact_global_test_teacher": true,
+  "intended_scope": "offline potential only, known development instance",
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E042_inverse_evaluation/runs/E042-20261201-001/artifacts/full_reference_fields.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/control_global.npz",
+    "research/experiments/E045_trace_data_diagnostic/runs/E045-20261204-001/artifacts/coupled_q64.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/output_manifest.json",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/metrics/summary.json",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/exact_sparse_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/local_o25_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/balanced_o25_c0_test.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/balanced_o25_c1_test.npz",
+    "research/results/u1_missing_directions_20261205/baseline_runs.json"
+  ]
+}

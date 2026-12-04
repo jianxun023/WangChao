@@ -1,0 +1,26 @@
+{
+  "local_o25": {
+    "decomposition_seconds": 0.5049743620329536,
+    "archive_seconds": 0.681863097997848,
+    "orthogonality": 1.5024818317083943e-14,
+    "added_gram": 4.3051713841541785e-14,
+    "reconstruction": 3.4496278135690626e-14,
+    "numerical_rank": 290
+  },
+  "balanced_o25_c0": {
+    "decomposition_seconds": 0.4883019379922189,
+    "archive_seconds": 0.6360718999640085,
+    "orthogonality": 1.5214126013153805e-14,
+    "added_gram": 4.3087514549896505e-14,
+    "reconstruction": 3.5305247389636324e-14,
+    "numerical_rank": 290
+  },
+  "balanced_o25_c1": {
+    "decomposition_seconds": 0.4852794749895111,
+    "archive_seconds": 0.6682898250292055,
+    "orthogonality": 1.531259268501703e-14,
+    "added_gram": 4.379772639218417e-14,
+    "reconstruction": 3.614985439447452e-14,
+    "numerical_rank": 290
+  }
+}

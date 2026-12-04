@@ -1,0 +1,16 @@
+{
+  "new_runs": 1,
+  "cumulative_runs": 116,
+  "candidate_count": 25,
+  "new_training": false,
+  "small_budget_success_cases": [],
+  "first_tested_success_budget": {
+    "local_o25": 290,
+    "balanced_o25_c0": 64,
+    "balanced_o25_c1": 128
+  },
+  "uses_exact_global_test_teacher": true,
+  "U2_started": false,
+  "U3_started": false,
+  "outcome": "small_budget_offline_targets_not_met"
+}

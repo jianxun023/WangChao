@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_missing_directions_report.py",
+  "script_sha256": "f7b5a81a2cddd17ccd7aca1e299dcc0acf9be8eb63ed618a0c712855d976f72e",
+  "source_run_manifest_sha256": "6616acdbcb97b6f5247aa72f79f3f2959828f8373f320378fc0836aa347331bb",
+  "type": "frozen-output reporting only; no additional candidate or training",
+  "figures": {
+    "accuracy": "metrics/cases.csv; field and eta errors times 100; x positions are listed categorical budgets",
+    "singular_values": "metrics/singular_curves.csv; all 290 potentially nonzero singular values per starting space"
+  }
+}
