@@ -1,0 +1,3319 @@
+{
+  "query": "Port reduced static condensation for parametrized partial differential equations approximation a posteriori error estimation",
+  "url": "https://api.crossref.org/works?query.title=Port+reduced+static+condensation+for+parametrized+partial+differential+equations+approximation+a+posteriori+error+estimation&rows=3",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 2232115,
+      "items": [
+        {
+          "institution": [
+            {
+              "name": "US Dept of the Air Force",
+              "acronym": [
+                "TR20120192"
+              ],
+              "department": [
+                "Funding"
+              ]
+            },
+            {
+              "name": "BROWN UNIV PROVIDENCE RI DIV OF APPLIED MATHEMATICS",
+              "department": [
+                "Performing"
+              ]
+            }
+          ],
+          "indexed": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                29
+              ]
+            ],
+            "date-time": "2024-08-29T00:04:42Z",
+            "timestamp": 1724889882829
+          },
+          "publisher-location": "Fort Belvoir, VA",
+          "reference-count": 0,
+          "publisher": "Defense Technical Information Center",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2010,
+                9,
+                1
+              ]
+            ]
+          },
+          "DOI": "10.21236/ada563403",
+          "type": "report",
+          "created": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                10
+              ]
+            ],
+            "date-time": "2017-07-10T22:00:04Z",
+            "timestamp": 1499724004000
+          },
+          "source": "Crossref",
+          "is-referenced-by-count": 0,
+          "title": [
+            "Reduced Basis Approximation and A Posteriori Error Estimation for Parametrized Partial Differential Equations"
+          ],
+          "prefix": "10.21236",
+          "author": [
+            {
+              "given": "Jan S.",
+              "family": "Hesthaven",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            },
+            {
+              "given": "Anthony T.",
+              "family": "Patera",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "role": "author",
+                  "vocabulary": "crossref"
+                }
+              ]
+            }
+          ],
+          "member": "9879",
+          "original-title": [
+            ""
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                28
+              ]
+            ],
+            "date-time": "2024-08-28T18:54:14Z",
+            "timestamp": 1724871254000
+          },
+          "score": 62.96074,
+          "resource": {
+            "primary": {
+              "URL": "http://www.dtic.mil/docs/citations/ADA563403"
+            }
+          },
+          "subtitle": [
+            ""
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2010,
+                9,
+                1
+              ]
+            ]
+          },
+          "references-count": 0,
+          "alternative-id": [
+            "AFRL-OSR-VA-TR-2012-0192"
+          ],
+          "URL": "https://doi.org/10.21236/ada563403",
+          "published": {
+            "date-parts": [
+              [
+                2010,
+                9,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2026-12-01T20:58:23Z",
+            "timestamp": 1796158703474,
+            "version": "4.11.3"
+          },
+          "reference-count": 158,
+          "publisher": "Springer Science and Business Media LLC",
+          "issue": "3",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2008,
+                    5,
+                    21
+                  ]
+                ],
+                "date-time": "2008-05-21T00:00:00Z",
+                "timestamp": 1211328000000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "http://www.springer.com/tdm"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Arch Computat Methods Eng"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2008,
+                9
+              ]
+            ]
+          },
+          "DOI": "10.1007/s11831-008-9019-9",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2008,
+                5,
+                20
+              ]
+            ],
+            "date-time": "2008-05-20T07:12:21Z",
+            "timestamp": 1211267541000
+          },
+          "page": "229-275",
+          "source": "Crossref",
+          "is-referenced-by-count": 888,
+          "title": [
+            "Reduced Basis Approximation and a Posteriori Error Estimation for Affinely Parametrized Elliptic Coercive Partial Differential Equations"
+          ],
+          "prefix": "10.1007",
+          "volume": "15",
+          "author": [
+            {
+              "given": "G.",
+              "family": "Rozza",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "D. B. P.",
+              "family": "Huynh",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "A. T.",
+              "family": "Patera",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                2008,
+                5,
+                21
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "9019_CR1",
+              "unstructured": "rbMIT Software (2007) http://augustine.mit.edu/methodology/methodology_rbMIT_System.htm . MIT, Cambridge"
+            },
+            {
+              "key": "9019_CR2",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/S0045-7825(96)01107-3",
+              "volume": "142",
+              "author": "M Ainsworth",
+              "year": "1997",
+              "unstructured": "Ainsworth M, Oden JT (1997) A posteriori error estimation in finite element analysis. Comput Methods Appl Mech Eng 142:1–88",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR3",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1002/9781118032824",
+              "volume-title": "A posteriori error estimation in finite element analysis",
+              "author": "M Ainsworth",
+              "year": "2000",
+              "unstructured": "Ainsworth M, Oden JT (2000) A posteriori error estimation in finite element analysis. Wiley-Interscience, New York"
+            },
+            {
+              "key": "9019_CR4",
+              "doi-asserted-by": "crossref",
+              "first-page": "525",
+              "DOI": "10.2514/3.7539",
+              "volume": "16",
+              "author": "BO Almroth",
+              "year": "1978",
+              "unstructured": "Almroth BO, Stern P, Brogan FA (1978) Automatic choice of global shape functions in structural analysis. AIAA J 16:525–528",
+              "journal-title": "AIAA J"
+            },
+            {
+              "key": "9019_CR5",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1201/9781420058215",
+              "volume-title": "Fracture mechanics: fundamentals and application",
+              "author": "TL Anderson",
+              "year": "2005",
+              "unstructured": "Anderson TL (2005) Fracture mechanics: fundamentals and application, 3rd edn. CRC Press, Boca Raton",
+              "edition": "3"
+            },
+            {
+              "key": "9019_CR6",
+              "volume-title": "Conduction heat transfer",
+              "author": "VS Arpaci",
+              "year": "1966",
+              "unstructured": "Arpaci VS (1966) Conduction heat transfer. Addison-Wesley, Reading"
+            },
+            {
+              "key": "9019_CR7",
+              "volume-title": "Convection heat transfer",
+              "author": "VS Arpaci",
+              "year": "1984",
+              "unstructured": "Arpaci VS, Larsen PS (1984) Convection heat transfer. Prentice Hall, Englewood Cliffs"
+            },
+            {
+              "issue": "1–3",
+              "key": "9019_CR8",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/S0895-7177(00)00225-9",
+              "volume": "33",
+              "author": "JA Atwell",
+              "year": "2001",
+              "unstructured": "Atwell JA, King BB (2001) Proper orthogonal decomposition for reduced basis feedback controllers for parabolic equations. Math Comput Model 33(1–3):1–19",
+              "journal-title": "Math Comput Model"
+            },
+            {
+              "key": "9019_CR9",
+              "doi-asserted-by": "crossref",
+              "first-page": "322",
+              "DOI": "10.1007/BF02165003",
+              "volume": "16",
+              "author": "I Babuška",
+              "year": "1971",
+              "unstructured": "Babuška I (1971) Error-bounds for finite element method. Numer Math 16:322–333",
+              "journal-title": "Numer Math"
+            },
+            {
+              "key": "9019_CR10",
+              "first-page": "641",
+              "volume-title": "Handbook of numerical analysis",
+              "author": "I Babuška",
+              "year": "1991",
+              "unstructured": "Babuška I, Osborn J (1991) Eigenvalue problems. In: Handbook of numerical analysis, vol II. Elsevier, Amsterdam, pp 641–787"
+            },
+            {
+              "key": "9019_CR11",
+              "doi-asserted-by": "crossref",
+              "first-page": "1597",
+              "DOI": "10.1002/nme.1620121010",
+              "volume": "12",
+              "author": "I Babuška",
+              "year": "1978",
+              "unstructured": "Babuška I, Rheinboldt W (1978) A posteriori error estimates for the finite element method. Int J Numer Methods Eng 12:1597–1615",
+              "journal-title": "Int J Numer Methods Eng"
+            },
+            {
+              "key": "9019_CR12",
+              "doi-asserted-by": "crossref",
+              "first-page": "736",
+              "DOI": "10.1137/0715049",
+              "volume": "15",
+              "author": "I Babuška",
+              "year": "1978",
+              "unstructured": "Babuška I, Rheinboldt W (1978) Error estimates for adaptive finite element computations. SIAM J Numer Anal 15:736–754",
+              "journal-title": "SIAM J Numer Anal"
+            },
+            {
+              "key": "9019_CR13",
+              "series-title": "Numerical mathematics and scientific computation",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1093/oso/9780198502760.001.0001",
+              "volume-title": "The finite element method and its reliability",
+              "author": "I Babuška",
+              "year": "2001",
+              "unstructured": "Babuška I, Strouboulis T (2001) The finite element method and its reliability. Numerical mathematics and scientific computation. Clarendon, Oxford"
+            },
+            {
+              "issue": "1–2",
+              "key": "9019_CR14",
+              "first-page": "9",
+              "volume": "43",
+              "author": "ZJ Bai",
+              "year": "2002",
+              "unstructured": "Bai ZJ (2002) Krylov subspace techniques for reduced-order modeling of large-scale dynamical systems. Appl Numer Math 43(1–2):9–44",
+              "journal-title": "Appl Numer Math"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR15",
+              "doi-asserted-by": "crossref",
+              "first-page": "381",
+              "DOI": "10.1006/mssp.1996.0027",
+              "volume": "10",
+              "author": "E Balmes",
+              "year": "1996",
+              "unstructured": "Balmes E (1996) Parametric families of reduced finite element models: Theory and applications. Mech Syst Signal Process 10(4):381–394",
+              "journal-title": "Mech Syst Signal Process"
+            },
+            {
+              "issue": "13",
+              "key": "9019_CR16",
+              "doi-asserted-by": "crossref",
+              "first-page": "3353",
+              "DOI": "10.1021/ie049946y",
+              "volume": "43",
+              "author": "E Balsa-Canto",
+              "year": "2004",
+              "unstructured": "Balsa-Canto E, Alonso A, Banga J (2004) Reduced-order models for nonlinear distributed process systems and their application in dynamic optimization. Ind Eng Chem Res 43(13):3353–3363",
+              "journal-title": "Ind Eng Chem Res"
+            },
+            {
+              "key": "9019_CR17",
+              "series-title": "Systems & control: foundations & applications",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1007/978-1-4612-3700-6",
+              "volume-title": "Estimation techniques for distributed parameter systems",
+              "author": "HT Banks",
+              "year": "1989",
+              "unstructured": "Banks HT, Kunisch K (1989) Estimation techniques for distributed parameter systems. Systems & control: foundations & applications. Birkhäuser, Boston"
+            },
+            {
+              "key": "9019_CR18",
+              "doi-asserted-by": "crossref",
+              "first-page": "667",
+              "DOI": "10.1016/j.crma.2004.08.006",
+              "volume": "339",
+              "author": "M Barrault",
+              "year": "2004",
+              "unstructured": "Barrault M, Nguyen NC, Maday Y, Patera AT (2004) An “empirical interpolation” method: Application to efficient reduced-basis discretization of partial differential equations. C R Acad Sci Paris, Sér I 339:667–672",
+              "journal-title": "C R Acad Sci Paris, Sér I"
+            },
+            {
+              "issue": "7",
+              "key": "9019_CR19",
+              "doi-asserted-by": "crossref",
+              "first-page": "543",
+              "DOI": "10.1002/zamm.19950750709",
+              "volume": "75",
+              "author": "A Barrett",
+              "year": "1995",
+              "unstructured": "Barrett A, Reddien G (1995) On the reduced basis method. Z Angew Math Mech 75(7):543–549",
+              "journal-title": "Z Angew Math Mech"
+            },
+            {
+              "key": "9019_CR20",
+              "series-title": "American society for testing and metals",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1520/MNL41_3RD-EB",
+              "volume-title": "Fracture and fatigue control in structures",
+              "author": "JM Barsom",
+              "year": "1999",
+              "unstructured": "Barsom JM, Rolfe ST (1999) Fracture and fatigue control in structures. American society for testing and metals. Butterworth, Stoneham"
+            },
+            {
+              "issue": "6",
+              "key": "9019_CR21",
+              "doi-asserted-by": "crossref",
+              "first-page": "844",
+              "DOI": "10.1002/nme.2100",
+              "volume": "73",
+              "author": "O Bashir",
+              "year": "2008",
+              "unstructured": "Bashir O, Willcox K, Ghattas O, var Bloemen Waanders B, Hill J (2008) Hessian-based model reduction for large-scale systems with initial condition inputs. Int J Numer Methods Eng 73(6):844–868",
+              "journal-title": "Int J Numer Methods Eng"
+            },
+            {
+              "key": "9019_CR22",
+              "volume-title": "Finite element procedures",
+              "author": "KJ Bathe",
+              "year": "1996",
+              "unstructured": "Bathe KJ (1996) Finite element procedures. Prentice Hall, Englewood Cliffs"
+            },
+            {
+              "key": "9019_CR23",
+              "first-page": "237",
+              "volume": "4",
+              "author": "R Becker",
+              "year": "1996",
+              "unstructured": "Becker R, Rannacher R (1996) A feedback approach to error control in finite element method: Basic analysis and examples. East-West J Numer Math 4:237–264",
+              "journal-title": "East-West J Numer Math"
+            },
+            {
+              "key": "9019_CR24",
+              "series-title": "Lecture notes in computational science and engineering",
+              "volume-title": "Dimension reduction of large-scale systems",
+              "year": "2003",
+              "unstructured": "Benner P, Mehrmann V, Sorensen D (eds) (2003) Dimension reduction of large-scale systems. Lecture notes in computational science and engineering. Springer, Heidelberg"
+            },
+            {
+              "key": "9019_CR25",
+              "volume-title": "Asymptotic analysis of periodic structures",
+              "author": "A Bensoussan",
+              "year": "1978",
+              "unstructured": "Bensoussan A, Lions JL, Papanicolaou G (1978) Asymptotic analysis of periodic structures. North-Holland, Amsterdam"
+            },
+            {
+              "key": "9019_CR26",
+              "unstructured": "Boyaval S (2007) Application of reduced basis approximation and a posteriori error estimation to homogenization theory. Multiscale Model Simul (to appear)"
+            },
+            {
+              "key": "9019_CR27",
+              "series-title": "Theory, fast solvers, and applications in solid mechanics",
+              "volume-title": "Finite elements",
+              "author": "D Braess",
+              "year": "2001",
+              "unstructured": "Braess D (2001) Finite elements. Theory, fast solvers, and applications in solid mechanics. Cambridge University Press, Cambridge"
+            },
+            {
+              "key": "9019_CR28",
+              "first-page": "129",
+              "volume": "2",
+              "author": "F Brezzi",
+              "year": "1974",
+              "unstructured": "Brezzi F (1974) On the existence, uniqueness, and approximation of saddle point problems arising from Lagrangian multipliers. RAIRO Anal Numer 2:129–151",
+              "journal-title": "RAIRO Anal Numer"
+            },
+            {
+              "key": "9019_CR29",
+              "series-title": "Springer series in computational mathematics",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1007/978-1-4612-3172-1",
+              "volume-title": "Mixed and hybrid finite element methods",
+              "author": "F Brezzi",
+              "year": "1991",
+              "unstructured": "Brezzi F, Fortin M (1991) Mixed and hybrid finite element methods. Springer series in computational mathematics, vol 15. Springer, Berlin"
+            },
+            {
+              "key": "9019_CR30",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1007/BF01395985",
+              "volume": "36",
+              "author": "F Brezzi",
+              "year": "1980",
+              "unstructured": "Brezzi F, Rappaz J, Raviart P (1980) Finite dimensional approximation of nonlinear problems. Part I: Branches of nonsingular solutions. Numer Math 36:1–25",
+              "journal-title": "Numer Math"
+            },
+            {
+              "key": "9019_CR31",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bui-Thanh T, Damodaran M, Willcox K (2003) Proper orthogonal decomposition extensions for parametric applications in transonic aerodynamics (AIAA Paper 2003-4213). In: Proceedings of the 15th AIAA computational fluid dynamics conference",
+              "DOI": "10.2514/6.2003-4213"
+            },
+            {
+              "key": "9019_CR32",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bui-Thanh T, Willcox K, Ghattas O (2008) Model reduction for large-scale systems with high-dimensional parametric input space. SIAM J Sci Comput (to appear)",
+              "DOI": "10.1137/070694855"
+            },
+            {
+              "key": "9019_CR33",
+              "unstructured": "Bui-Thanh T, Willcox K, Ghattas O (2007) Model reduction for large-scale systems with high-dimensional parametric input space (AIAA Paper 2007-2049). In: Proceedings of the 48th AIAA/ASME/ASCE/AHS/ASC structures, structural dynamics and material conference"
+            },
+            {
+              "key": "9019_CR34",
+              "series-title": "Techniques of scientific computing (Part 2)",
+              "first-page": "487",
+              "volume-title": "Handbook of numerical analysis",
+              "author": "G Caloz",
+              "year": "1997",
+              "unstructured": "Caloz G, Rappaz J (1997) Numerical analysis for nonlinear and bifurcation problems. In: Ciarlet P, Lions J (eds) Handbook of numerical analysis. Techniques of scientific computing (Part 2), vol V. Elsevier, Amsterdam, pp 487–637"
+            },
+            {
+              "issue": "1–4",
+              "key": "9019_CR35",
+              "doi-asserted-by": "crossref",
+              "first-page": "461",
+              "DOI": "10.1023/A:1015150025426",
+              "volume": "17",
+              "author": "E Cancès",
+              "year": "2002",
+              "unstructured": "Cancès E, Le Bris C, Maday Y, Turinici G (2002) Towards reduced basis approaches in ab initio electronic structure computations. J Sci Comput 17(1–4):461–469",
+              "journal-title": "J Sci Comput"
+            },
+            {
+              "key": "9019_CR36",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cancès E, Le Bris C, Nguyen NC, Maday Y, Patera AT, Pau GSH (2007) Feasibility and competitiveness of a reduced basis approach for rapid electronic structure calculations in quantum chemistry. In: Proceedings of the workshop for high-dimensional partial differential equations in science and engineering (Montreal)",
+              "DOI": "10.1090/crmp/041/02"
+            },
+            {
+              "key": "9019_CR37",
+              "volume-title": "Proper orthogonal decomposition and low dimensional models for turbolent flows",
+              "author": "W Cazemier",
+              "year": "1997",
+              "unstructured": "Cazemier W (1997) Proper orthogonal decomposition and low dimensional models for turbolent flows. University of Groningen, Groningen"
+            },
+            {
+              "key": "9019_CR38",
+              "unstructured": "Chen J, Kang SM (2001) Model-order reduction of nonlinear mems devices through arclength-based Karhunen-Loéve decomposition. In: Proceeding of the IEEE international symposium on circuits and systems, vol 2, pp 457–460"
+            },
+            {
+              "key": "9019_CR39",
+              "unstructured": "Chen Y, White J (2000) A quadratic method for nonlinear model order reduction. In: Proceedings of the international conference on modeling and simulation of microsystems, pp 477–480"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR40",
+              "doi-asserted-by": "crossref",
+              "first-page": "1419",
+              "DOI": "10.1137/S1064827598333181",
+              "volume": "21",
+              "author": "E Christensen",
+              "year": "2000",
+              "unstructured": "Christensen E, Brøns M, Sørensen J (2000) Evaluation of proper orthogonal decomposition-based decomposition techniques applied to parameter-dependent nonturbulent flows. SIAM J Sci Comput 21(4):1419–1434",
+              "journal-title": "SIAM J Sci Comput"
+            },
+            {
+              "key": "9019_CR41",
+              "series-title": "Classics in applied mathematics",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1137/1.9780898719208",
+              "volume-title": "The finite element method for elliptic problems",
+              "author": "PG Ciarlet",
+              "year": "2002",
+              "unstructured": "Ciarlet PG (2002) The finite element method for elliptic problems. Classics in applied mathematics, vol 40. SIAM, Philadelphia"
+            },
+            {
+              "key": "9019_CR42",
+              "doi-asserted-by": "crossref",
+              "first-page": "202",
+              "DOI": "10.1145/505388.505436",
+              "volume-title": "Proceedings of the 2002 international symposium on physical design",
+              "author": "L Daniel",
+              "year": "2002",
+              "unstructured": "Daniel L, Ong C, White J (2002) Geometrically parametrized interconnect performance models for interconnect synthesis. In: Proceedings of the 2002 international symposium on physical design. Assoc Comput Mach, New York, pp 202–207"
+            },
+            {
+              "key": "9019_CR43",
+              "unstructured": "Dedè L (2008) Advanced numerical methods for the solution of optimal control problems described by pdes with environmental applications. PhD thesis, Politecnico di Milano"
+            },
+            {
+              "key": "9019_CR44",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1137/1.9781611971446",
+              "volume-title": "Applied numerical linear algebra",
+              "author": "JW Demmel",
+              "year": "1997",
+              "unstructured": "Demmel JW (1997) Applied numerical linear algebra. SIAM, Philadelphia"
+            },
+            {
+              "key": "9019_CR45",
+              "doi-asserted-by": "crossref",
+              "first-page": "2039",
+              "DOI": "10.1137/060674181",
+              "volume": "46",
+              "author": "S Deparis",
+              "year": "2008",
+              "unstructured": "Deparis S (2008) Reduced basis error bound computation of parameter-dependent Navier-Stokes equations by the natural norm approach. SIAM J Numer Anal 46:2039",
+              "journal-title": "SIAM J Numer Anal"
+            },
+            {
+              "key": "9019_CR46",
+              "doi-asserted-by": "crossref",
+              "first-page": "623",
+              "DOI": "10.1109/TMAG.2006.872492",
+              "volume": "42",
+              "author": "O Farle",
+              "year": "2006",
+              "unstructured": "Farle O, Hill V, Nickel P, Dyczij-Edlinger R (2006) Multivariate finite element model order reduction for permittivity or permeability estimation. IEEE Trans Megn 42:623–626",
+              "journal-title": "IEEE Trans Megn"
+            },
+            {
+              "issue": "1",
+              "key": "9019_CR47",
+              "doi-asserted-by": "crossref",
+              "first-page": "21",
+              "DOI": "10.1002/zamm.19830630105",
+              "volume": "63",
+              "author": "JP Fink",
+              "year": "1983",
+              "unstructured": "Fink JP, Rheinboldt WC (1983) On the error behavior of the reduced basis technique for nonlinear finite element approximations. Z Angew Math Mech 63(1):21–28",
+              "journal-title": "Z Angew Math Mech"
+            },
+            {
+              "issue": "1",
+              "key": "9019_CR48",
+              "doi-asserted-by": "crossref",
+              "first-page": "177",
+              "DOI": "10.2514/3.6141",
+              "volume": "9",
+              "author": "RL Fox",
+              "year": "1971",
+              "unstructured": "Fox RL, Miura H (1971) An approximate analysis technique for design calculations. AIAA J 9(1):177–179",
+              "journal-title": "AIAA J"
+            },
+            {
+              "key": "9019_CR49",
+              "doi-asserted-by": "crossref",
+              "first-page": "5017",
+              "DOI": "10.1016/j.cma.2004.04.004",
+              "volume": "193",
+              "author": "S Ganapathysubramanian",
+              "year": "2004",
+              "unstructured": "Ganapathysubramanian S, Zabaras N (2004) Design across length scales: a reduced-order model of polycrystal plasticity for the control of microstructure-sensitive material properties. Comput Methods Appl Mech Eng 193:5017–5034",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR50",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1007/978-3-642-61623-5",
+              "volume-title": "Finite element approximation of the Navier-Stokes equations",
+              "author": "V Girault",
+              "year": "1986",
+              "unstructured": "Girault V, Raviart P (1986) Finite element approximation of the Navier-Stokes equations. Springer, Berlin"
+            },
+            {
+              "key": "9019_CR51",
+              "volume-title": "Linear semi-infinite optimization",
+              "author": "MA Goberna",
+              "year": "1998",
+              "unstructured": "Goberna MA, Lopez MA (1998) Linear semi-infinite optimization. Wiley, New York"
+            },
+            {
+              "key": "9019_CR52",
+              "unstructured": "Grepl M (2005) Reduced-basis approximations and a posteriori error estimation for parabolic partial differential equations. PhD thesis, Massachusetts Institute of Technology"
+            },
+            {
+              "key": "9019_CR53",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Grepl MA, Maday Y, Nguyen NC, Patera AT (2007) Efficient reduced-basis treatment of nonaffine and nonlinear partial differential equations. Model Math Anal Numer",
+              "DOI": "10.1051/m2an:2007031"
+            },
+            {
+              "key": "9019_CR54",
+              "series-title": "SIAM computational science and engineering book series",
+              "first-page": "197",
+              "volume-title": "Proceedings of the 2nd Sandia workshop of PDE-constrained optimization: Real-time PDE-constrained optimization",
+              "author": "MA Grepl",
+              "year": "2007",
+              "unstructured": "Grepl MA, Nguyen NC, Veroy K, Patera AT, Liu GR (2007) Certified rapid solution of partial differential equations for real-time parameter estimation and optimization. In: Biegler LT, Ghattas O, Heinkenschloss M, Keyes D, van Wandeers B (eds) Proceedings of the 2nd Sandia workshop of PDE-constrained optimization: Real-time PDE-constrained optimization. SIAM computational science and engineering book series. SIAM, Philadelphia, pp 197–216"
+            },
+            {
+              "issue": "1",
+              "key": "9019_CR55",
+              "doi-asserted-by": "crossref",
+              "first-page": "157",
+              "DOI": "10.1051/m2an:2005006",
+              "volume": "39",
+              "author": "MA Grepl",
+              "year": "2005",
+              "unstructured": "Grepl MA, Patera AT (2005) A Posteriori error bounds for reduced-basis approximations of parametrized parabolic partial differential equations. Model Math Anal Numer 39(1):157–181",
+              "journal-title": "Model Math Anal Numer"
+            },
+            {
+              "key": "9019_CR56",
+              "volume-title": "Incompressible flow and the finite element method: advection-diffusion and isothermal laminar flow",
+              "author": "P Gresho",
+              "year": "1998",
+              "unstructured": "Gresho P, Sani R (1998) Incompressible flow and the finite element method: advection-diffusion and isothermal laminar flow. Wiley, New York"
+            },
+            {
+              "key": "9019_CR57",
+              "volume-title": "Finite element methods for viscous incompressible flows",
+              "author": "MD Gunzburger",
+              "year": "1989",
+              "unstructured": "Gunzburger MD (1989) Finite element methods for viscous incompressible flows. Academic Press, San Diego"
+            },
+            {
+              "key": "9019_CR58",
+              "series-title": "Advances in design and control",
+              "volume-title": "Perspectives in flow control and optimization",
+              "author": "MD Gunzburger",
+              "year": "2003",
+              "unstructured": "Gunzburger MD (2003) Perspectives in flow control and optimization. Advances in design and control. SIAM, Philadelphia"
+            },
+            {
+              "key": "9019_CR59",
+              "doi-asserted-by": "crossref",
+              "first-page": "1030",
+              "DOI": "10.1016/j.cma.2006.08.004",
+              "volume": "196",
+              "author": "MD Gunzburger",
+              "year": "2007",
+              "unstructured": "Gunzburger MD, Peterson J, Shadid JN (2007) Reduced-order modeling of time-dependent PDEs with multiple parameters in the boundary data. Comput Methods Appl Mech 196:1030–1047",
+              "journal-title": "Comput Methods Appl Mech"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR60",
+              "doi-asserted-by": "crossref",
+              "first-page": "277",
+              "DOI": "10.1051/m2an:2008001",
+              "volume": "42",
+              "author": "B Haasdonk",
+              "year": "2008",
+              "unstructured": "Haasdonk B, Ohlberger M (2008) Reduced basis method for finite volume approximations of parametrized evolution equations. Math Model Numer Anal 42(2):277–302",
+              "journal-title": "Math Model Numer Anal"
+            },
+            {
+              "key": "9019_CR61",
+              "unstructured": "Huynh DBP (2007) Reduced-basis approximation and application to fracture and inverse problems. PhD thesis, Singapore-MIT Alliance, National University of Singapore"
+            },
+            {
+              "issue": "10",
+              "key": "9019_CR62",
+              "doi-asserted-by": "crossref",
+              "first-page": "1219",
+              "DOI": "10.1002/nme.2090",
+              "volume": "72",
+              "author": "DBP Huynh",
+              "year": "2007",
+              "unstructured": "Huynh DBP, Patera AT (2007) Reduced-basis approximation and a posteriori error estimation for stress intensity factors. Int J Numer Methods Eng 72(10):1219–1259",
+              "journal-title": "Int J Numer Methods Eng"
+            },
+            {
+              "key": "9019_CR63",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huynh DBP, Peraire J, Patera AT, Liu GR (2007) Reduced basis approximation and a posteriori error estimation for stress intensity factors: Application to failure analysis. In: Singapore-MIT alliance symposium",
+              "DOI": "10.1002/nme.2090"
+            },
+            {
+              "key": "9019_CR64",
+              "doi-asserted-by": "crossref",
+              "first-page": "473",
+              "DOI": "10.1016/j.crma.2007.09.019",
+              "volume": "345",
+              "author": "DBP Huynh",
+              "year": "2007",
+              "unstructured": "Huynh DBP, Rozza G, Sen S, Patera AT (2007) A successive constraint linear optimization method for lower bounds of parametric coercivity and inf-sup stability constants. C R Acad Sci Paris Ser I 345:473–478",
+              "journal-title": "C R Acad Sci Paris Ser I"
+            },
+            {
+              "key": "9019_CR65",
+              "volume-title": "Computation of eigenvalues and eigenvectors, analysis of numerical methods",
+              "author": "E Isaacson",
+              "year": "1994",
+              "unstructured": "Isaacson E, Keller HB (1994) Computation of eigenvalues and eigenvectors, analysis of numerical methods. Dover, New York"
+            },
+            {
+              "key": "9019_CR66",
+              "doi-asserted-by": "crossref",
+              "first-page": "153",
+              "DOI": "10.1007/978-3-0348-8849-3_12",
+              "volume-title": "Control and estimation of distributed parameter systems",
+              "author": "K Ito",
+              "year": "1998",
+              "unstructured": "Ito K, Ravindran SS (1998) A reduced basis method for control problems governed by PDEs. In: Desch W, Kappel F, Kunisch K (eds) Control and estimation of distributed parameter systems. Birkhäuser, Boston, pp 153–168"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR67",
+              "doi-asserted-by": "crossref",
+              "first-page": "403",
+              "DOI": "10.1006/jcph.1998.5943",
+              "volume": "143",
+              "author": "K Ito",
+              "year": "1998",
+              "unstructured": "Ito K, Ravindran SS (1998) A reduced-order method for simulation and control of fluid flows. J Comput Phys 143(2):403–425",
+              "journal-title": "J Comput Phys"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR68",
+              "doi-asserted-by": "crossref",
+              "first-page": "97",
+              "DOI": "10.1080/10618560108970021",
+              "volume": "15",
+              "author": "K Ito",
+              "year": "2001",
+              "unstructured": "Ito K, Ravindran SS (2001) Reduced basis method for optimal control of unsteady viscous flows. Int J Comput Fluid Dyn 15(2):97–113",
+              "journal-title": "Int J Comput Fluid Dyn"
+            },
+            {
+              "issue": "1–3",
+              "key": "9019_CR69",
+              "doi-asserted-by": "crossref",
+              "first-page": "173",
+              "DOI": "10.1016/S0895-7177(00)00237-5",
+              "volume": "33",
+              "author": "K Ito",
+              "year": "2001",
+              "unstructured": "Ito K, Schroeter JD (2001) Reduced order feedback synthesis for viscous incompressible flows. Math Comput Model 33(1–3):173–192",
+              "journal-title": "Math Comput Model"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR70",
+              "doi-asserted-by": "crossref",
+              "first-page": "2161",
+              "DOI": "10.1109/TMAG.2004.829184",
+              "volume": "40",
+              "author": "M Jabbar",
+              "year": "2004",
+              "unstructured": "Jabbar M, Azeman A (2004) Fast optimization of electromagnetic-problems: the reduced-basis finite element approach. IEEE Trans Magn 40(4):2161–2163",
+              "journal-title": "IEEE Trans Magn"
+            },
+            {
+              "key": "9019_CR71",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/0024-3795(89)90583-1",
+              "volume": "112",
+              "author": "CR Johnson",
+              "year": "1989",
+              "unstructured": "Johnson CR (1989) A Gershgorin-type lower bound for the smallest singular value. Linear Algebra Appl 112:1–7",
+              "journal-title": "Linear Algebra Appl"
+            },
+            {
+              "key": "9019_CR72",
+              "unstructured": "Karhunen K (1946) Zur spektraltheorie stochastischer prozesse. Ann Acad Sci Fenn 37"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR73",
+              "doi-asserted-by": "crossref",
+              "first-page": "492",
+              "DOI": "10.1137/S0036142900382612",
+              "volume": "40",
+              "author": "K Kunisch",
+              "year": "2002",
+              "unstructured": "Kunisch K, Volkwein S (2002) Galerkin proper orthogonal decomposition methods for a general equation in fluid dynamics. SIAM J Numer Anal 40(2):492–515",
+              "journal-title": "SIAM J Numer Anal"
+            },
+            {
+              "key": "9019_CR74",
+              "unstructured": "Kwang ATY (2006) Reduced basis methods for 2nd order wave equation: Application to one dimensional seismic problem. Master’s thesis, Singapore-MIT Alliance, Computation for Design and Optimization"
+            },
+            {
+              "key": "9019_CR75",
+              "unstructured": "Le Bris C (2006) Private communication. MIT"
+            },
+            {
+              "key": "9019_CR76",
+              "doi-asserted-by": "crossref",
+              "first-page": "512",
+              "DOI": "10.1137/0728028",
+              "volume": "28",
+              "author": "MYL Lee",
+              "year": "1991",
+              "unstructured": "Lee MYL (1991) Estimation of the error in the reduced-basis method solution of differential algebraic equations. SIAM J Numer Anal 28:512–528",
+              "journal-title": "SIAM J Numer Anal"
+            },
+            {
+              "key": "9019_CR77",
+              "unstructured": "LeGresley PA, Alonso JJ (2000) Airfoil design optimization using reduced order models based on proper orthogonal decomposition. In: Fluids 2000 conference and exhibit. Denver, CO (2000). Paper 2000-2545"
+            },
+            {
+              "key": "9019_CR78",
+              "volume-title": "Probability theory",
+              "author": "MM Loeve",
+              "year": "1955",
+              "unstructured": "Loeve MM (1955) Probability theory. Van Nostrand, Princeton"
+            },
+            {
+              "key": "9019_CR79",
+              "volume-title": "ECCOMAS CFD 2006 proceedings",
+              "author": "AE Løvgren",
+              "year": "2006",
+              "unstructured": "Løvgren AE, Maday Y, Rønquist EM (2006) A reduced basis element method for complex flow systems. In: Wesseling P, Oñate E, Periaux J (eds) ECCOMAS CFD 2006 proceedings. TU Delft, Delft"
+            },
+            {
+              "issue": "3",
+              "key": "9019_CR80",
+              "doi-asserted-by": "crossref",
+              "first-page": "529",
+              "DOI": "10.1051/m2an:2006021",
+              "volume": "40",
+              "author": "AE Løvgren",
+              "year": "2006",
+              "unstructured": "Løvgren AE, Maday Y, Rønquist EM (2006) A reduced basis element method for the steady Stokes problem. Math Model Numer Anal 40(3):529–552",
+              "journal-title": "Math Model Numer Anal"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR81",
+              "doi-asserted-by": "crossref",
+              "first-page": "79",
+              "DOI": "10.4173/mic.2006.2.1",
+              "volume": "27",
+              "author": "AE Løvgren",
+              "year": "2006",
+              "unstructured": "Løvgren AE, Maday Y, Rønquist EM (2006) A reduced basis element method for the steady Stokes problem: Application to hierarchical flow systems. Model Identif Control 27(2):79–94",
+              "journal-title": "Model Identif Control"
+            },
+            {
+              "key": "9019_CR82",
+              "series-title": "Advances in mathematical fluid mechanics",
+              "doi-asserted-by": "crossref",
+              "first-page": "129",
+              "DOI": "10.1007/978-3-7643-7742-7_8",
+              "volume-title": "Analysis and simulation of fluid dynamics",
+              "author": "AE Løvgren",
+              "year": "2007",
+              "unstructured": "Løvgren AE, Maday Y, Rønquist EM (2007) The reduced basis element method for fluid flows. In: Analysis and simulation of fluid dynamics. Advances in mathematical fluid mechanics. Birkauser, Boston, pp 129–154"
+            },
+            {
+              "key": "9019_CR83",
+              "doi-asserted-by": "crossref",
+              "first-page": "223",
+              "DOI": "10.1016/S0895-7177(00)00240-5",
+              "volume": "33",
+              "author": "H Ly",
+              "year": "2001",
+              "unstructured": "Ly H, Tran H (2001) Modeling and control of physical processes using proper orthogonal decomposition. Math Comput Model 33:223–236",
+              "journal-title": "Math Comput Model"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR84",
+              "doi-asserted-by": "crossref",
+              "first-page": "153",
+              "DOI": "10.1016/S0764-4442(00)00270-6",
+              "volume": "331",
+              "author": "L Machiels",
+              "year": "2000",
+              "unstructured": "Machiels L, Maday Y, Oliveira IB, Patera A, Rovas D (2000) Output bounds for reduced-basis approximations of symmetric positive definite eigenvalue problems. C R Acad Sci Paris, Sér I 331(2):153–158",
+              "journal-title": "C R Acad Sci Paris, Sér I"
+            },
+            {
+              "issue": "1–4",
+              "key": "9019_CR85",
+              "doi-asserted-by": "crossref",
+              "first-page": "437",
+              "DOI": "10.1023/A:1015145924517",
+              "volume": "17",
+              "author": "Y Maday",
+              "year": "2002",
+              "unstructured": "Maday Y, Patera A, Turinici G (2002) A Priori convergence theory for reduced-basis approximations of single-parameter elliptic partial differential equations. J Sci Comput 17(1–4):437–446",
+              "journal-title": "J Sci Comput"
+            },
+            {
+              "key": "9019_CR86",
+              "series-title": "Collége de France Seminar",
+              "first-page": "533",
+              "volume-title": "Nonlinear partial differential equations and their applications",
+              "author": "Y Maday",
+              "year": "2002",
+              "unstructured": "Maday Y, Patera AT, Rovas DV (2002) A blackbox reduced-basis output bound method for noncoercive linear problems. In: Cioranescu D, Lions JL (eds) Nonlinear partial differential equations and their applications, Collége de France Seminar, vol XIV. Elsevier, Amsterdam, pp 533–569",
+              "edition": "XIV"
+            },
+            {
+              "issue": "3",
+              "key": "9019_CR87",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1016/S1631-073X(02)02466-4",
+              "volume": "335",
+              "author": "Y Maday",
+              "year": "2002",
+              "unstructured": "Maday Y, Patera AT, Turinici G (2002) Global a priori convergence theory for reduced-basis approximation of single-parameter symmetric coercive elliptic partial differential equations. C R Acad Sci Paris, Sér I 335(3):289–294",
+              "journal-title": "C R Acad Sci Paris, Sér I"
+            },
+            {
+              "key": "9019_CR88",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1137/1.9780898719512",
+              "volume-title": "Matrix analysis and applied linear algebra",
+              "author": "CD Meyer",
+              "year": "2000",
+              "unstructured": "Meyer CD (2000) Matrix analysis and applied linear algebra. SIAM, Philadelphia"
+            },
+            {
+              "issue": "1–2",
+              "key": "9019_CR89",
+              "doi-asserted-by": "crossref",
+              "first-page": "179",
+              "DOI": "10.1007/s00466-002-0404-1",
+              "volume": "31",
+              "author": "M Meyer",
+              "year": "2003",
+              "unstructured": "Meyer M, Matthies HG (2003) Efficient model reduction in non-linear dynamics using the Karhunen-Loève expansion and dual-weighted-residual methods. Comput Mech 31(1–2):179–191",
+              "journal-title": "Comput Mech"
+            },
+            {
+              "key": "9019_CR90",
+              "volume-title": "Computer graphics handbook",
+              "author": "ME Mortenson",
+              "year": "1990",
+              "unstructured": "Mortenson ME (1990) Computer graphics handbook. Industrial Press, New York"
+            },
+            {
+              "key": "9019_CR91",
+              "volume-title": "Stress intensity factors handbook",
+              "author": "Y Murakami",
+              "year": "2001",
+              "unstructured": "Murakami Y (2001) Stress intensity factors handbook. Elsevier, Amsterdam"
+            },
+            {
+              "key": "9019_CR92",
+              "doi-asserted-by": "crossref",
+              "first-page": "683",
+              "DOI": "10.1016/0045-7949(79)90012-9",
+              "volume": "10",
+              "author": "DA Nagy",
+              "year": "1979",
+              "unstructured": "Nagy DA (1979) Modal representation of geometrically nonlinear behaviour by the finite element method. Comput Struct 10:683–688",
+              "journal-title": "Comput Struct"
+            },
+            {
+              "key": "9019_CR93",
+              "unstructured": "Newman AJ (1996) Model reduction via the Karhunen-Loeve expansion part i: an exposition. Technical report, Institute for System Research University of Maryland, pp 96–322"
+            },
+            {
+              "key": "9019_CR94",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.7551/mitpress/4443.001.0001",
+              "volume-title": "Marine hydrodynamics",
+              "author": "JN Newman",
+              "year": "1977",
+              "unstructured": "Newman JN (1977) Marine hydrodynamics. MIT Press, Cambridge"
+            },
+            {
+              "key": "9019_CR95",
+              "unstructured": "Nguyen NC (2005) Reduced-basis approximation and a posteriori error bounds for nonaffine and nonlinear partial differential equations: Application to inverse analysis. PhD thesis, Singapore-MIT Alliance, National University of Singapore"
+            },
+            {
+              "key": "9019_CR96",
+              "unstructured": "Nguyen NC, Patera AT (2007) Efficient and reliable parameter estimation in heat conduction using Bayesian inference and a reduced basis method (in preparation)"
+            },
+            {
+              "key": "9019_CR97",
+              "first-page": "1523",
+              "volume-title": "Handbook of materials modeling",
+              "author": "NC Nguyen",
+              "year": "2005",
+              "unstructured": "Nguyen NC, Veroy K, Patera AT (2005) Certified real-time solution of parametrized partial differential equations. In: Yip S (ed) Handbook of materials modeling. Springer, Berlin, pp 1523–1558"
+            },
+            {
+              "key": "9019_CR98",
+              "doi-asserted-by": "crossref",
+              "first-page": "31",
+              "DOI": "10.1016/0045-7949(81)90106-1",
+              "volume": "13",
+              "author": "AK Noor",
+              "year": "1981",
+              "unstructured": "Noor AK (1981) Recent advances in reduction methods for nonlinear problems. Comput Struct 13:31–44",
+              "journal-title": "Comput Struct"
+            },
+            {
+              "key": "9019_CR99",
+              "doi-asserted-by": "crossref",
+              "first-page": "955",
+              "DOI": "10.1016/0045-7825(82)90096-2",
+              "volume": "34",
+              "author": "AK Noor",
+              "year": "1982",
+              "unstructured": "Noor AK (1982) On making large nonlinear problems small. Comput Methods Appl Mech Eng 34:955–985",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR100",
+              "doi-asserted-by": "crossref",
+              "first-page": "1323",
+              "DOI": "10.1002/nme.1620200711",
+              "volume": "20",
+              "author": "AK Noor",
+              "year": "1984",
+              "unstructured": "Noor AK, Balch CD, Shibut MA (1984) Reduction methods for non-linear steady-state thermal analysis. Int J Numer Methods Eng 20:1323–1348",
+              "journal-title": "Int J Numer Methods Eng"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR101",
+              "doi-asserted-by": "crossref",
+              "first-page": "455",
+              "DOI": "10.2514/3.50778",
+              "volume": "18",
+              "author": "AK Noor",
+              "year": "1980",
+              "unstructured": "Noor AK, Peters JM (1980) Reduced basis technique for nonlinear analysis of structures. AIAA J 18(4):455–462",
+              "journal-title": "AIAA J"
+            },
+            {
+              "key": "9019_CR102",
+              "doi-asserted-by": "crossref",
+              "first-page": "271",
+              "DOI": "10.1016/0045-7825(81)90046-3",
+              "volume": "29",
+              "author": "AK Noor",
+              "year": "1981",
+              "unstructured": "Noor AK, Peters JM (1981) Bifurcation and post-buckling analysis of laminated composite plates via reduced basis techniques. Comput Methods Appl Mech Eng 29:271–295",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR103",
+              "doi-asserted-by": "crossref",
+              "first-page": "217",
+              "DOI": "10.1016/0045-7825(81)90106-7",
+              "volume": "28",
+              "author": "AK Noor",
+              "year": "1981",
+              "unstructured": "Noor AK, Peters JM (1981) Tracing post-limit-point paths with reduced basis technique. Comput Methods Appl Mech Eng 28:217–240",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR104",
+              "doi-asserted-by": "crossref",
+              "first-page": "1783",
+              "DOI": "10.1002/nme.1620191206",
+              "volume": "19",
+              "author": "AK Noor",
+              "year": "1983",
+              "unstructured": "Noor AK, Peters JM (1983) Multiple-parameter reduced basis technique for bifurcation and post-buckling analysis of composite plates. Int J Numer Methods Eng 19:1783–1803",
+              "journal-title": "Int J Numer Methods Eng"
+            },
+            {
+              "key": "9019_CR105",
+              "doi-asserted-by": "crossref",
+              "first-page": "67",
+              "DOI": "10.1016/0045-7949(83)90148-7",
+              "volume": "16",
+              "author": "AK Noor",
+              "year": "1983",
+              "unstructured": "Noor AK, Peters JM (1983) Recent advances in reduction methods for instability analysis of structures. Comput Struct 16:67–80",
+              "journal-title": "Comput Struct"
+            },
+            {
+              "key": "9019_CR106",
+              "doi-asserted-by": "crossref",
+              "first-page": "67",
+              "DOI": "10.1016/0045-7825(84)90120-8",
+              "volume": "44",
+              "author": "AK Noor",
+              "year": "1984",
+              "unstructured": "Noor AK, Peters JM, Andersen CM (1984) Mixed models and reduction techniques for large-rotation nonlinear problems. Comput Methods Appl Mech Eng 44:67–89",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR107",
+              "doi-asserted-by": "crossref",
+              "first-page": "43",
+              "DOI": "10.1007/s11081-007-9002-6",
+              "volume": "8",
+              "author": "I Oliveira",
+              "year": "2007",
+              "unstructured": "Oliveira I, Patera AT (2007) Reduced-basis techniques for rapid reliable optimization of systems described by affinely parametrized coercive elliptic partial differential equations. Optim Eng 8:43–65",
+              "journal-title": "Optim Eng"
+            },
+            {
+              "key": "9019_CR108",
+              "doi-asserted-by": "crossref",
+              "first-page": "323",
+              "DOI": "10.1007/978-1-4612-1780-0_18",
+              "volume-title": "Computational methods for optimal design and control",
+              "author": "M Paraschivoiu",
+              "year": "1998",
+              "unstructured": "Paraschivoiu M, Peraire J, Maday Y, Patera AT (1998) Fast bounds for outputs of partial differential equations. In: Borgaard J, Burns J, Cliff E, Schreck S (eds) Computational methods for optimal design and control. Birkhäuser, Boston, pp 323–360"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR109",
+              "doi-asserted-by": "crossref",
+              "first-page": "487",
+              "DOI": "10.1007/BF00155252",
+              "volume": "10",
+              "author": "DM Parks",
+              "year": "1974",
+              "unstructured": "Parks DM (1974) A stiffness derivative finite element technique for determination of crack tip stress intensity factors. Int J Fract 10(4):487–502",
+              "journal-title": "Int J Fract"
+            },
+            {
+              "key": "9019_CR110",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1137/1.9781611971163",
+              "volume-title": "The symmetric eigenvalue problem",
+              "author": "BN Parlett",
+              "year": "1998",
+              "unstructured": "Parlett BN (1998) The symmetric eigenvalue problem. SIAM, Philadelphia"
+            },
+            {
+              "key": "9019_CR111",
+              "doi-asserted-by": "crossref",
+              "first-page": "2925",
+              "DOI": "10.1016/j.cma.2007.02.008",
+              "volume": "196",
+              "author": "AT Patera",
+              "year": "2007",
+              "unstructured": "Patera AT, Rønquist EM (2007) Reduced basis approximations and a posteriori error estimation for a Boltzmann model. Comput Methods Appl Mech Eng 196:2925–2942",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR112",
+              "unstructured": "Patera AT, Rozza G (2008) Reduced basis approximation and a posteriori error estimation for parametrized partial differential equations. Copyright MIT (2006–2007). MIT Pappalardo monographs in mechanical engineering (to appear)"
+            },
+            {
+              "key": "9019_CR113",
+              "unstructured": "Pau GSH (2007) Reduced-basis method for quantum models of periodic solids. PhD thesis, Massachusetts Institute of Technology"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR114",
+              "doi-asserted-by": "crossref",
+              "first-page": "777",
+              "DOI": "10.1137/0910047",
+              "volume": "10",
+              "author": "JS Peterson",
+              "year": "1989",
+              "unstructured": "Peterson JS (1989) The reduced basis method for incompressible viscous flow calculations. SIAM J Sci Stat Comput 10(4):777–786",
+              "journal-title": "SIAM J Sci Stat Comput"
+            },
+            {
+              "key": "9019_CR115",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Phillips JR (2000) Projection frameworks for model reduction of weakly nonlinear systems. In: Proceeding of the 37th ACM/IEEE Design Automation Conference, pp 184–189",
+              "DOI": "10.1145/337292.337380"
+            },
+            {
+              "key": "9019_CR116",
+              "doi-asserted-by": "crossref",
+              "first-page": "171",
+              "DOI": "10.1109/TCAD.2002.806605",
+              "volume": "22",
+              "author": "JR Phillips",
+              "year": "2003",
+              "unstructured": "Phillips JR (2003) Projection-based approaches for model reduction of weakly nonlinear systems, time-varying systems. IEEE Trans Comput Aided Des Integr Circuits Syst 22:171–187",
+              "journal-title": "IEEE Trans Comput Aided Des Integr Circuits Syst"
+            },
+            {
+              "issue": "2",
+              "key": "9019_CR117",
+              "doi-asserted-by": "crossref",
+              "first-page": "247",
+              "DOI": "10.1137/S0036144598349423",
+              "volume": "42",
+              "author": "N Pierce",
+              "year": "2000",
+              "unstructured": "Pierce N, Giles MB (2000) Adjoint recovery of superconvergent functionals from PDE approximations. SIAM Rev 42(2):247–264",
+              "journal-title": "SIAM Rev"
+            },
+            {
+              "key": "9019_CR118",
+              "first-page": "183",
+              "volume-title": "Advances in numerical mathematics",
+              "author": "O Pironneau",
+              "year": "2006",
+              "unstructured": "Pironneau O (2006) Calibration of barrier options. In: Fitzgibbon W, Hoppe R, Periaux J, Pironneau O, Vassilevski Y (eds) Advances in numerical mathematics. Moscow/Houston, Russian Academy of Sciences/University of Houston, pp 183–192"
+            },
+            {
+              "issue": "172",
+              "key": "9019_CR119",
+              "doi-asserted-by": "crossref",
+              "first-page": "487",
+              "DOI": "10.1090/S0025-5718-1985-0804937-0",
+              "volume": "45",
+              "author": "TA Porsching",
+              "year": "1985",
+              "unstructured": "Porsching TA (1985) Estimation of the error in the reduced basis method solution of nonlinear equations. Math Comput 45(172):487–496",
+              "journal-title": "Math Comput"
+            },
+            {
+              "key": "9019_CR120",
+              "doi-asserted-by": "crossref",
+              "first-page": "1277",
+              "DOI": "10.1137/0724083",
+              "volume": "24",
+              "author": "TA Porsching",
+              "year": "1987",
+              "unstructured": "Porsching TA, Lee MYL (1987) The reduced-basis method for initial value problems. SIAM J Numer Anal 24:1277–1287",
+              "journal-title": "SIAM J Numer Anal"
+            },
+            {
+              "issue": "1",
+              "key": "9019_CR121",
+              "doi-asserted-by": "crossref",
+              "first-page": "70",
+              "DOI": "10.1115/1.1448332",
+              "volume": "124",
+              "author": "C Prud’homme",
+              "year": "2002",
+              "unstructured": "Prud’homme C, Rovas D, Veroy K, Maday Y, Patera A, Turinici G (2002) Reliable real-time solution of parametrized partial differential equations: Reduced-basis output bounds methods. J Fluids Eng 124(1):70–80",
+              "journal-title": "J Fluids Eng"
+            },
+            {
+              "issue": "5",
+              "key": "9019_CR122",
+              "doi-asserted-by": "crossref",
+              "first-page": "747",
+              "DOI": "10.1051/m2an:2002035",
+              "volume": "36",
+              "author": "C Prud’homme",
+              "year": "2002",
+              "unstructured": "Prud’homme C, Rovas D, Veroy K, Patera AT (2002) A mathematical and computational framework for reliable real-time solution of parametrized partial differential equations. Model Math Anal Numer 36(5):747–771",
+              "journal-title": "Model Math Anal Numer"
+            },
+            {
+              "key": "9019_CR123",
+              "doi-asserted-by": "crossref",
+              "first-page": "923",
+              "DOI": "10.1002/num.20249",
+              "volume": "23",
+              "author": "A Quarteroni",
+              "year": "2007",
+              "unstructured": "Quarteroni A, Rozza G (2007) Numerical solution of parametrized Navier-Stokes equations by reduced basis method. Numer Methods Partial Differ Equ 23:923–948",
+              "journal-title": "Numer Methods Partial Differ Equ"
+            },
+            {
+              "key": "9019_CR124",
+              "first-page": "193",
+              "volume-title": "Advances in numerical mathematics",
+              "author": "A Quarteroni",
+              "year": "2006",
+              "unstructured": "Quarteroni A, Rozza G, Quaini A (2006) Reduced basis method for optimal control af advection-diffusion processes. In: Fitzgibbon W, Hoppe R, Periaux J, Pironneau O, Vassilevski Y (eds) Advances in numerical mathematics. Russian Academy of Sciences/University of Houston, Moscow/Houston, pp 193–216"
+            },
+            {
+              "key": "9019_CR125",
+              "series-title": "Texts in applied mathematics",
+              "volume-title": "Numerical mathematics",
+              "author": "A Quarteroni",
+              "year": "2000",
+              "unstructured": "Quarteroni A, Sacco R, Saleri F (2000) Numerical mathematics. Texts in applied mathematics, vol 37. Springer, New York"
+            },
+            {
+              "key": "9019_CR126",
+              "volume-title": "Numerical approximation of partial differential equations",
+              "author": "A Quarteroni",
+              "year": "1997",
+              "unstructured": "Quarteroni A, Valli A (1997) Numerical approximation of partial differential equations, 2nd edn. Springer, Berlin",
+              "edition": "2"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR127",
+              "doi-asserted-by": "crossref",
+              "first-page": "457",
+              "DOI": "10.1023/A:1011184714898",
+              "volume": "15",
+              "author": "SS Ravindran",
+              "year": "2000",
+              "unstructured": "Ravindran SS (2000) Reduced-order adaptive controllers for fluid flows using pod. J Sci Comput 15(4):457–478",
+              "journal-title": "J Sci Comput"
+            },
+            {
+              "issue": "5",
+              "key": "9019_CR128",
+              "doi-asserted-by": "crossref",
+              "first-page": "425",
+              "DOI": "10.1002/1097-0363(20001115)34:5<425::AID-FLD67>3.0.CO;2-W",
+              "volume": "34",
+              "author": "SS Ravindran",
+              "year": "2000",
+              "unstructured": "Ravindran SS (2000) A reduced order approach to optimal control of fluids flow using proper orthogonal decomposition. Int J Numer Methods Fluids 34(5):425–448",
+              "journal-title": "Int J Numer Methods Fluids"
+            },
+            {
+              "issue": "6",
+              "key": "9019_CR129",
+              "doi-asserted-by": "crossref",
+              "first-page": "1924",
+              "DOI": "10.1137/S1064827500374716",
+              "volume": "23",
+              "author": "SS Ravindran",
+              "year": "2002",
+              "unstructured": "Ravindran SS (2002) Adaptive reduced-order controllers for a thermal flow system using proper orthogonal decomposition. SIAM J Sci Comput 23(6):1924–1942",
+              "journal-title": "SIAM J Sci Comput"
+            },
+            {
+              "key": "9019_CR130",
+              "doi-asserted-by": "crossref",
+              "first-page": "155",
+              "DOI": "10.1109/TCAD.2002.806601",
+              "volume": "22",
+              "author": "M Rewienski",
+              "year": "2003",
+              "unstructured": "Rewienski M, White J (2003) A trajectory piecewise-linear approach to model order reduction and fast simulation of nonlinear circuits and micromachined devices. IEEE Trans Comput-Aided Des Integr Circuits Syst 22:155–170",
+              "journal-title": "IEEE Trans Comput-Aided Des Integr Circuits Syst"
+            },
+            {
+              "issue": "1–3",
+              "key": "9019_CR131",
+              "doi-asserted-by": "crossref",
+              "first-page": "103",
+              "DOI": "10.1016/0045-7949(81)90114-0",
+              "volume": "13",
+              "author": "WC Rheinboldt",
+              "year": "1981",
+              "unstructured": "Rheinboldt WC (1981) Numerical analysis of continuation methods for nonlinear structural problems. Comput Struct 13(1–3):103–113",
+              "journal-title": "Comput Struct"
+            },
+            {
+              "issue": "11",
+              "key": "9019_CR132",
+              "doi-asserted-by": "crossref",
+              "first-page": "849",
+              "DOI": "10.1016/0362-546X(93)90050-3",
+              "volume": "21",
+              "author": "WC Rheinboldt",
+              "year": "1993",
+              "unstructured": "Rheinboldt WC (1993) On the theory and error estimation of the reduced basis method for multi-parameter problems. Nonlinear Anal Theory, Methods Appl 21(11):849–858",
+              "journal-title": "Nonlinear Anal Theory, Methods Appl"
+            },
+            {
+              "key": "9019_CR133",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rovas D, Machiels L, Maday Y (2005) Reduced basis output bounds methods for parabolic problems. IMA J Appl Math",
+              "DOI": "10.1093/imanum/dri044"
+            },
+            {
+              "key": "9019_CR134",
+              "unstructured": "Rovas DV (2002) Reduced-basis output bound methods for parametrized partial differential equations. PhD thesis, Massachusetts Institute of Technology, Cambridge, MA"
+            },
+            {
+              "key": "9019_CR135",
+              "series-title": "Computational fluid and solid mechanics",
+              "first-page": "1283",
+              "volume-title": "Proceedings of the third MIT conference on computational fluid and solid mechanics, June 14–17, 2005",
+              "author": "G Rozza",
+              "year": "2005",
+              "unstructured": "Rozza G (2005) Real-time reduced basis techniques for arterial bypass geometries. In: Bathe K (ed) Proceedings of the third MIT conference on computational fluid and solid mechanics, June 14–17, 2005. Computational fluid and solid mechanics. Elsevier, Amsterdam, pp 1283–1287"
+            },
+            {
+              "issue": "4",
+              "key": "9019_CR136",
+              "doi-asserted-by": "crossref",
+              "first-page": "403",
+              "DOI": "10.1016/j.apnum.2004.11.004",
+              "volume": "55",
+              "author": "G Rozza",
+              "year": "2005",
+              "unstructured": "Rozza G (2005) Reduced-basis methods for elliptic equations in sub-domains with a posteriori error bounds and adaptivity. Appl Numer Math 55(4):403–424",
+              "journal-title": "Appl Numer Math"
+            },
+            {
+              "key": "9019_CR137",
+              "unstructured": "Rozza G (2005) Shape design by optimal flow control and reduced basis techniques: Applications to bypass configurations in haemodynamics. PhD thesis, EPFL, Ecole Polytechnique Federale de Lausanne"
+            },
+            {
+              "key": "9019_CR138",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rozza G (2008) Reduced basis method for Stokes equations in domains with non-affine parametric dependence. Comput Vis Sci 11(4). doi: 10.1007/s00791-006-0044-7",
+              "DOI": "10.1007/s00791-006-0044-7"
+            },
+            {
+              "key": "9019_CR139",
+              "doi-asserted-by": "crossref",
+              "first-page": "1244",
+              "DOI": "10.1016/j.cma.2006.09.005",
+              "volume": "196",
+              "author": "G Rozza",
+              "year": "2007",
+              "unstructured": "Rozza G, Veroy K (2007) On the stability of reduced basis method for Stokes equations in parametrized domains. Comput Methods Appl Mech Eng 196:1244–1260",
+              "journal-title": "Comput Methods Appl Mech Eng"
+            },
+            {
+              "key": "9019_CR140",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1017/9780511804144",
+              "volume-title": "Computational transport phenomena: numerical methods for the solution of transport problems",
+              "author": "WE Schiesser",
+              "year": "1997",
+              "unstructured": "Schiesser WE, Silebi CA (1997) Computational transport phenomena: numerical methods for the solution of transport problems. Cambridge University Press, Cambridge"
+            },
+            {
+              "key": "9019_CR141",
+              "unstructured": "Sen S (2007) Reduced-basis approximation and a posteriori error estimation for non-coercive elliptic problems: Application to acoustics. PhD thesis, Massachusetts Institute of Technology"
+            },
+            {
+              "key": "9019_CR142",
+              "doi-asserted-by": "crossref",
+              "first-page": "37",
+              "DOI": "10.1016/j.jcp.2006.02.012",
+              "volume": "217",
+              "author": "S Sen",
+              "year": "2006",
+              "unstructured": "Sen S, Veroy K, Huynh DBP, Deparis S, Nguyen NC, Patera AT (2006) “Natural norm” a posteriori error estimators for reduced basis approximations. J Comput Phys 217:37–62",
+              "journal-title": "J Comput Phys"
+            },
+            {
+              "key": "9019_CR143",
+              "first-page": "774",
+              "volume-title": "Proceedings of the 2004 conference on Asia South Pacific design automation: electronic design and solution fair",
+              "author": "G Shi",
+              "year": "2004",
+              "unstructured": "Shi G, Shi CJR (2004) Parametric model order reduction for interconnect analysis. In: Proceedings of the 2004 conference on Asia South Pacific design automation: electronic design and solution fair. IEEE Press, New York, pp 774–779"
+            },
+            {
+              "key": "9019_CR144",
+              "doi-asserted-by": "crossref",
+              "first-page": "617",
+              "DOI": "10.1016/j.jcp.2005.01.024",
+              "volume": "207",
+              "author": "S Sirisup",
+              "year": "2005",
+              "unstructured": "Sirisup S, Xiu D, Karniadakis G (2005) Equation-free/Galerkin-free POD-assisted computation of incompressible flows. J Comput Phys 207:617–642",
+              "journal-title": "J Comput Phys"
+            },
+            {
+              "issue": "3",
+              "key": "9019_CR145",
+              "first-page": "561",
+              "volume": "45",
+              "author": "L Sirovich",
+              "year": "1987",
+              "unstructured": "Sirovich L (1987) Turbulence and the dynamics of coherent structures, part 1: Coherent structures. Q Appl Math 45(3):561–571",
+              "journal-title": "Q Appl Math"
+            },
+            {
+              "key": "9019_CR146",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1007/978-3-642-55631-9",
+              "volume-title": "Introduction to linear algebra",
+              "author": "G Strang",
+              "year": "2003",
+              "unstructured": "Strang G (2003) Introduction to linear algebra. Wellesley-Cambridge, Wellesley"
+            },
+            {
+              "key": "9019_CR147",
+              "volume-title": "An analysis of the finite element method",
+              "author": "G Strang",
+              "year": "1973",
+              "unstructured": "Strang G, Fix GJ (1973) An analysis of the finite element method. Prentice-Hall, New York"
+            },
+            {
+              "key": "9019_CR148",
+              "volume-title": "ECCOMAS CFD 2006 proceedings",
+              "author": "T Tonn",
+              "year": "2006",
+              "unstructured": "Tonn T, Urban K (2006) A reduced-basis method for solving parameter-dependent convection-diffusion problems around rigid bodies. In: Wesseling P, Oñate E, Periaux J (eds) ECCOMAS CFD 2006 proceedings. TU Delft, Delft"
+            },
+            {
+              "key": "9019_CR149",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1137/1.9780898719574",
+              "volume-title": "Numerical linear algebra",
+              "author": "L Trefethen",
+              "year": "1997",
+              "unstructured": "Trefethen L, III DB (1997) Numerical linear algebra. SIAM, Philadelphia"
+            },
+            {
+              "key": "9019_CR150",
+              "unstructured": "Veroy K (2003) Reduced-basis methods applied to problems in elasticity: Analysis and applications. PhD thesis, Massachusetts Institute of Technology"
+            },
+            {
+              "key": "9019_CR151",
+              "doi-asserted-by": "crossref",
+              "first-page": "773",
+              "DOI": "10.1002/fld.867",
+              "volume": "47",
+              "author": "K Veroy",
+              "year": "2005",
+              "unstructured": "Veroy K, Patera AT (2005) Certified real-time solution of the parametrized steady incompressible Navier-Stokes equations; Rigorous reduced-basis a posteriori error bounds. Int J Numer Methods Fluids 47:773–788",
+              "journal-title": "Int J Numer Methods Fluids"
+            },
+            {
+              "issue": "9",
+              "key": "9019_CR152",
+              "doi-asserted-by": "crossref",
+              "first-page": "619",
+              "DOI": "10.1016/j.crma.2003.09.023",
+              "volume": "337",
+              "author": "K Veroy",
+              "year": "2003",
+              "unstructured": "Veroy K, Prud’homme C, Patera AT (2003) Reduced-basis approximation of the viscous Burgers equation: Rigorous a posteriori error bounds. C R Acad Sci Paris, Sér I 337(9):619–624",
+              "journal-title": "C R Acad Sci Paris, Sér I"
+            },
+            {
+              "key": "9019_CR153",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Veroy K, Prud’homme C, Rovas DV, Patera AT (2003) A posteriori error bounds for reduced-basis approximation of parametrized noncoercive and nonlinear elliptic partial differential equations. In: Proceedings of the 16th AIAA computational fluid dynamics conference. Paper 2003-3847",
+              "DOI": "10.2514/6.2003-3847"
+            },
+            {
+              "key": "9019_CR154",
+              "doi-asserted-by": "crossref",
+              "first-page": "15",
+              "DOI": "10.1016/j.ijheatmasstransfer.2004.08.009",
+              "volume": "48",
+              "author": "J Wang",
+              "year": "2005",
+              "unstructured": "Wang J, Zabaras N (2005) Using Bayesian statistics in the estimation of heat source in radiation. Int J Heat Mass Transfer 48:15–29",
+              "journal-title": "Int J Heat Mass Transfer"
+            },
+            {
+              "issue": "11",
+              "key": "9019_CR155",
+              "doi-asserted-by": "crossref",
+              "first-page": "1539",
+              "DOI": "10.1109/8.964089",
+              "volume": "49",
+              "author": "DS Weile",
+              "year": "2001",
+              "unstructured": "Weile DS, Michielssen E (2001) Analysis of frequency selective surfaces using two-parameter generalized rational Krylov model-order reduction. IEEE Trans Antennas Propag 49(11):1539–1549",
+              "journal-title": "IEEE Trans Antennas Propag"
+            },
+            {
+              "issue": "5",
+              "key": "9019_CR156",
+              "doi-asserted-by": "crossref",
+              "first-page": "801",
+              "DOI": "10.1109/8.929635",
+              "volume": "49",
+              "author": "DS Weile",
+              "year": "2001",
+              "unstructured": "Weile DS, Michielssen E, Gallivan K (2001) Reduced-order modeling of multiscreen frequency-selective surfaces using Krylov-based rational interpolation. IEEE Trans Antennas Propag 49(5):801–813",
+              "journal-title": "IEEE Trans Antennas Propag"
+            },
+            {
+              "issue": "11",
+              "key": "9019_CR157",
+              "doi-asserted-by": "crossref",
+              "first-page": "2323",
+              "DOI": "10.2514/2.1570",
+              "volume": "40",
+              "author": "K Willcox",
+              "year": "2002",
+              "unstructured": "Willcox K, Peraire J (2002) Balanced model reduction via the proper orthogonal decomposition. AIAA J 40(11):2323–2330",
+              "journal-title": "AIAA J"
+            },
+            {
+              "key": "9019_CR158",
+              "series-title": "The basis",
+              "volume-title": "Finite element method",
+              "author": "O Zienkiewicz",
+              "year": "2000",
+              "unstructured": "Zienkiewicz O, Taylor R (2000) Finite element method. The basis, vol 1. Butterworth-Heinemann, London"
+            }
+          ],
+          "container-title": [
+            "Archives of Computational Methods in Engineering"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/s11831-008-9019-9.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/article/10.1007/s11831-008-9019-9/fulltext.html",
+              "content-type": "text/html",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/s11831-008-9019-9",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                26
+              ]
+            ],
+            "date-time": "2024-02-26T09:43:31Z",
+            "timestamp": 1708940611000
+          },
+          "score": 56.953957,
+          "resource": {
+            "primary": {
+              "URL": "http://link.springer.com/10.1007/s11831-008-9019-9"
+            }
+          },
+          "subtitle": [
+            "Application to Transport and Continuum Mechanics"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2008,
+                5,
+                21
+              ]
+            ]
+          },
+          "references-count": 158,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2008,
+                  9
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "9019"
+          ],
+          "URL": "https://doi.org/10.1007/s11831-008-9019-9",
+          "ISSN": [
+            "1134-3060",
+            "1886-1784"
+          ],
+          "issn-type": [
+            {
+              "value": "1134-3060",
+              "type": "print"
+            },
+            {
+              "value": "1886-1784",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2008,
+                5,
+                21
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                28
+              ]
+            ],
+            "date-time": "2026-11-28T18:31:43Z",
+            "timestamp": 1795890703933,
+            "version": "4.11.3"
+          },
+          "reference-count": 157,
+          "publisher": "Springer Science and Business Media LLC",
+          "issue": "3",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    2007,
+                    9,
+                    1
+                  ]
+                ],
+                "date-time": "2007-09-01T00:00:00Z",
+                "timestamp": 1188604800000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "http://www.springer.com/tdm"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "ARCO"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2007,
+                9
+              ]
+            ]
+          },
+          "DOI": "10.1007/bf03024948",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2009,
+                1,
+                9
+              ]
+            ],
+            "date-time": "2009-01-09T23:00:39Z",
+            "timestamp": 1231542039000
+          },
+          "page": "1-47",
+          "source": "Crossref",
+          "is-referenced-by-count": 187,
+          "title": [
+            "Reduced basis approximation and a posteriori error estimation for affinely parametrized elliptic coercive partial differential equations"
+          ],
+          "prefix": "10.1007",
+          "volume": "15",
+          "author": [
+            {
+              "given": "G.",
+              "family": "Rozza",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "D. B. P.",
+              "family": "Huynh",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "A. T.",
+              "family": "Patera",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "reference": [
+            {
+              "key": "BF03024948_CR1",
+              "unstructured": "rbMIT Software: http://augustine.mit.edu/methodology/ methodology rbMIT System.htm. © MIT, Cambridge, MA (2007)"
+            },
+            {
+              "key": "BF03024948_CR2",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/S0045-7825(96)01107-3",
+              "volume": "142",
+              "author": "M. Ainsworth",
+              "year": "1997",
+              "unstructured": "Ainsworth, M., Oden, J.T.:A posteriori error estimation in finite element analysis. Comp. Meth. Appl. Mech. Engrg.142, 1–88 (1997)",
+              "journal-title": "Comp. Meth. Appl. Mech. Engrg."
+            },
+            {
+              "key": "BF03024948_CR3",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ainsworth, M., Oden, J.T.: A Posteriori Error Estimation in Finite Element Analysis. Wiley-Interscience (2000)",
+              "DOI": "10.1002/9781118032824"
+            },
+            {
+              "key": "BF03024948_CR4",
+              "doi-asserted-by": "crossref",
+              "first-page": "525",
+              "DOI": "10.2514/3.7539",
+              "volume": "16",
+              "author": "B.O. Almroth",
+              "year": "1978",
+              "unstructured": "Almroth, B.O., Stern, P., Brogan, F.A.: Automatic choice of global shape functions in structural analysis. AIAA Journal16, 525–528 (1978)",
+              "journal-title": "AIAA Journal"
+            },
+            {
+              "key": "BF03024948_CR5",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Anderson, T.L.: Fracture Mechanics: Fundamentals and Application, third edn. CRC (2005)",
+              "DOI": "10.1201/9781420058215"
+            },
+            {
+              "key": "BF03024948_CR6",
+              "unstructured": "Arpaci, V.S.: Conduction heat transfer. Addison-Wesley (1966)"
+            },
+            {
+              "key": "BF03024948_CR7",
+              "unstructured": "Arpaci, V.S., Larsen, P.S.: Convection heat transfer. Prentice Hall (1984)"
+            },
+            {
+              "issue": "1-3",
+              "key": "BF03024948_CR8",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/S0895-7177(00)00225-9",
+              "volume": "33",
+              "author": "J.A. Atwell",
+              "year": "2001",
+              "unstructured": "Atwell, J.A., King, B.B.: Proper orthogonal decomposition for reduced basis feedback controllers for parabolic equations. Mathematical and Computer Modelling33(1-3), 1–19 (2001)",
+              "journal-title": "Mathematical and Computer Modelling"
+            },
+            {
+              "key": "BF03024948_CR9",
+              "doi-asserted-by": "crossref",
+              "first-page": "322",
+              "DOI": "10.1007/BF02165003",
+              "volume": "16",
+              "author": "I. Babuška",
+              "year": "1971",
+              "unstructured": "Babuška, I.: Error-bounds for finite element method. Numerische Mathematik16, 322–333 (1971)",
+              "journal-title": "Numerische Mathematik"
+            },
+            {
+              "key": "BF03024948_CR10",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Babuška, I., Osborn, J.: Eigenvalue problems. In: Handbook of Numerical Analysis, vol. II, pp. 641-787. Elsevier (1991)",
+              "DOI": "10.1016/S1570-8659(05)80042-0"
+            },
+            {
+              "key": "BF03024948_CR11",
+              "doi-asserted-by": "crossref",
+              "first-page": "1597",
+              "DOI": "10.1002/nme.1620121010",
+              "volume": "12",
+              "author": "I. Babuška",
+              "year": "1978",
+              "unstructured": "Babuška, I., Rheinboldt, W.:A posteriori error estimates for the finite element method. Int. J. Numer. Meth. Eng.12, 1597–1615 (1978)",
+              "journal-title": "Int. J. Numer. Meth. Eng."
+            },
+            {
+              "key": "BF03024948_CR12",
+              "doi-asserted-by": "crossref",
+              "first-page": "736",
+              "DOI": "10.1137/0715049",
+              "volume": "15",
+              "author": "I. Babuška",
+              "year": "1978",
+              "unstructured": "Babuška, I., Rheinboldt, W.: Error estimates for adaptive finite element computations. SIAM J. Numer. Anal.15, 736–754 (1978)",
+              "journal-title": "SIAM J. Numer. Anal."
+            },
+            {
+              "key": "BF03024948_CR13",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1093/oso/9780198502760.001.0001",
+              "volume-title": "The Finite Element Method and its Reliability. Numerical Mathematics and Scientific Computation",
+              "author": "I. Babuška",
+              "year": "2001",
+              "unstructured": "Babuška, I., Strouboulis, T.: The Finite Element Method and its Reliability. Numerical Mathematics and Scientific Computation. Clarendon Press, Oxford,UK (2001)"
+            },
+            {
+              "issue": "1-2",
+              "key": "BF03024948_CR14",
+              "doi-asserted-by": "crossref",
+              "first-page": "9",
+              "DOI": "10.1016/S0168-9274(02)00116-2",
+              "volume": "43",
+              "author": "Z.J. Bai",
+              "year": "2002",
+              "unstructured": "Bai, Z.J.: Krylov subspace techniques for reduced-order modeling of large-scale dynamical systems. Applied Numerical Mathematics43(1-2), 9–44 (2002)",
+              "journal-title": "Applied Numerical Mathematics"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR15",
+              "doi-asserted-by": "crossref",
+              "first-page": "381",
+              "DOI": "10.1006/mssp.1996.0027",
+              "volume": "10",
+              "author": "E. Balmes",
+              "year": "1996",
+              "unstructured": "Balmes, E.: Parametric families of reduced finite element models: Theory and applications. Mechanical Systems and Signal Processing10(4), 381–394 (1996)",
+              "journal-title": "Mechanical Systems and Signal Processing"
+            },
+            {
+              "issue": "13",
+              "key": "BF03024948_CR16",
+              "doi-asserted-by": "crossref",
+              "first-page": "3353",
+              "DOI": "10.1021/ie049946y",
+              "volume": "43",
+              "author": "E. Balsa-Canto",
+              "year": "2004",
+              "unstructured": "Balsa-Canto, E., Alonso, A., Banga, J.: Reduced-order models for nonlinear distributed process systems and their application in dynamic optimization. Industrial & Engineering Chemistry Research43(13), 3353–3363 (2004)",
+              "journal-title": "Industrial & Engineering Chemistry Research"
+            },
+            {
+              "key": "BF03024948_CR17",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1007/978-1-4612-3700-6",
+              "volume-title": "Estimation Techniques for Distributed Parameter Systems",
+              "author": "H.T. Banks",
+              "year": "1989",
+              "unstructured": "Banks, H.T., Kunisch, K.: Estimation Techniques for Distributed Parameter Systems. Systems & Control: Foundations & Applications. Birkhäuser (1989)"
+            },
+            {
+              "key": "BF03024948_CR18",
+              "doi-asserted-by": "crossref",
+              "first-page": "667",
+              "DOI": "10.1016/j.crma.2004.08.006",
+              "volume": "339",
+              "author": "M. Barrault",
+              "year": "2004",
+              "unstructured": "Barrault, M., Nguyen, N.C., Maday, Y., Patera, A.T.: An “empirical interpolation” method: Application to efficient reduced-basis discretization of partial differential equations. C. R. Acad. Sci. Paris, Série I.339, 667–672 (2004)",
+              "journal-title": "C. R. Acad. Sci. Paris, Série I"
+            },
+            {
+              "issue": "7",
+              "key": "BF03024948_CR19",
+              "doi-asserted-by": "crossref",
+              "first-page": "543",
+              "DOI": "10.1002/zamm.19950750709",
+              "volume": "75",
+              "author": "A. Barrett",
+              "year": "1995",
+              "unstructured": "Barrett, A., Reddien, G.: On the reduced basis method. Z. Angew. Math. Mech.75(7), 543–549 (1995)",
+              "journal-title": "Z. Angew. Math. Mech."
+            },
+            {
+              "key": "BF03024948_CR20",
+              "unstructured": "Barsom, J.M., Rolfe, S.T.: Fracture and Fatigue Control in Structures. American Society for Testing and Metals (1999)"
+            },
+            {
+              "key": "BF03024948_CR21",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bashir, O., Willcox, K., Ghattas, O.: Hessian-based model reduction for large-scale systems with initial condition inputs. Int. J. for Num. Meth. in Engineering (2007). Submitted",
+              "DOI": "10.1002/nme.2100"
+            },
+            {
+              "key": "BF03024948_CR22",
+              "unstructured": "Bathe, K.J.: Finite Element Procedures. Prentice Hall (1996)"
+            },
+            {
+              "key": "BF03024948_CR23",
+              "first-page": "237",
+              "volume": "4",
+              "author": "R. Becker",
+              "year": "1996",
+              "unstructured": "Becker, R., Rannacher, R.: A feedback approach to error control in finite element method: Basic analysis and examples. East - West J. Numer. Math.4, 237–264 (1996)",
+              "journal-title": "East - West J. Numer. Math."
+            },
+            {
+              "key": "BF03024948_CR24",
+              "series-title": "Lecture Notes in Computational Science and Engineering",
+              "volume-title": "Dimension Reduction of Large-Scale Systems",
+              "author": "P. Benner",
+              "year": "2003",
+              "unstructured": "Benner, P., Mehrmann, V., (Eds.), D.S.: Dimension Reduction of Large-Scale Systems. Lecture Notes in Computational Science and Engineering. Springer, Heildeberg (2003)"
+            },
+            {
+              "key": "BF03024948_CR25",
+              "volume-title": "Asymptotic Analysis of Periodic Structures",
+              "author": "A. Bensoussan",
+              "year": "1978",
+              "unstructured": "Bensoussan, A., Lions, J.L., Papanicolaou, G.: Asymptotic Analysis of Periodic Structures. North-Holland, Amsterdam (1978)"
+            },
+            {
+              "key": "BF03024948_CR26",
+              "unstructured": "Boyaval, S.: Application of reduced basis approximation and a posteriori error estimation to homogenization theory. SIAM Multiscale Modeling and Simulation (2007). Submitted"
+            },
+            {
+              "key": "BF03024948_CR27",
+              "volume-title": "Finite Elements. Theory, Fast Solvers, and Applications in Solid Mechanics",
+              "author": "D. Braess",
+              "year": "2001",
+              "unstructured": "Braess, D.: Finite Elements. Theory, Fast Solvers, and Applications in Solid Mechanics. Cambridge University Press, UK (2001)"
+            },
+            {
+              "key": "BF03024948_CR28",
+              "first-page": "129",
+              "volume": "2",
+              "author": "F. Brezzi",
+              "year": "1974",
+              "unstructured": "Brezzi, F.: On the existence, uniqueness, and approximation of saddle point problems arising from Lagrangian multipliers. R.A.I.R.O., Anal. Numér.2, 129–151 (1974)",
+              "journal-title": "Anal. Numér."
+            },
+            {
+              "key": "BF03024948_CR29",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Brezzi, F., Fortin, M.: Mixed and Hybrid Finite Element Methods,Springer Series in Computational Mathematics, vol. 15. Springer Verlag (1991)",
+              "DOI": "10.1007/978-1-4612-3172-1"
+            },
+            {
+              "key": "BF03024948_CR30",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1007/BF01395985",
+              "volume": "36",
+              "author": "F. Brezzi",
+              "year": "1980",
+              "unstructured": "Brezzi, F., Rappaz, J., Raviart, P.: Finite dimensional approximation of nonlinear problems. Part I: Branches of nonsingular solutions. Numerische Mathematik36, 1–25 (1980)",
+              "journal-title": "Numerische Mathematik"
+            },
+            {
+              "key": "BF03024948_CR31",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Bui-Thanh, T., Damodaran, M., Willcox, K.: Proper orthogonal decomposition extensions for parametric applications in transonic aerodynamics (AIAA Paper 2003-4213). In: Proceedings of the 15th AIAA Computational Fluid Dynamics Conference (2003)",
+              "DOI": "10.2514/6.2003-4213"
+            },
+            {
+              "key": "BF03024948_CR32",
+              "unstructured": "Bui-Thanh, T., Willcox, K., Ghattas, O.: Model reduction for large-scale systems with high-dimensional parametric input space (AIAA Paper 2007-2049). In: Proceedings of the 48th AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics and Material Conference (2007)"
+            },
+            {
+              "key": "BF03024948_CR33",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Caloz, G., Rappaz, J.: Numerical analysis for nonlinear and bifurcation problems. In: P. Ciarlet, J. Lions (eds.) Handbook of Numerical Analysis, Vol. V, Techniques of Scientific Computing (Part 2), pp. 487-637. Elsevier Science B.V. (1997)",
+              "DOI": "10.1016/S1570-8659(97)80004-X"
+            },
+            {
+              "issue": "1-4",
+              "key": "BF03024948_CR34",
+              "doi-asserted-by": "crossref",
+              "first-page": "461",
+              "DOI": "10.1023/A:1015150025426",
+              "volume": "17",
+              "author": "E. Cancès",
+              "year": "2002",
+              "unstructured": "Cancès, E., Le Bris, C., Maday, Y., Turinici, G.: Towards reduced basis approaches inab initio electronic structure computations. J. Sci. Comput.17(1-4), 461–469 (2002)",
+              "journal-title": "J. Sci. Comput."
+            },
+            {
+              "key": "BF03024948_CR35",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Cancès, E., Le Bris, C., Nguyen, N.C., Maday, Y., Patera, A.T., Pau, G.S.H.: Feasibility and competitiveness of a reduced basis approach for rapid electronic structure calculations in quantum chemistry. In: Proceedings of the Workshop for High-dimensional Partial Differential Equations in Science and Engineering (Montreal) (2007)",
+              "DOI": "10.1090/crmp/041/02"
+            },
+            {
+              "key": "BF03024948_CR36",
+              "unstructured": "Cazemier, W.: Proper Orthogonal Decomposition and Low Dimensional Models for Turbolent Flows. University of Groningen (1997)"
+            },
+            {
+              "key": "BF03024948_CR37",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Chen, J., Kang, S.M.: Model-order reduction of nonlinear mems devices through arclength-based Karhunen-Loéve decomposition. In: Proceeding of the IEEE international Symposium on Circuits and Systems, vol. 2, pp. 457-460 (2001)",
+              "DOI": "10.1109/ISCAS.2001.921346"
+            },
+            {
+              "key": "BF03024948_CR38",
+              "unstructured": "Chen, Y., White, J.: A quadratic method for nonlinear model order reduction. In: Proceedings of the international Conference on Modeling and Simulation of Microsystems, pp. 477-480 (2000)"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR39",
+              "doi-asserted-by": "crossref",
+              "first-page": "1419",
+              "DOI": "10.1137/S1064827598333181",
+              "volume": "21",
+              "author": "E. Christensen",
+              "year": "2000",
+              "unstructured": "Christensen, E., Brøns, M., Sørensen, J.: Evaluation of proper orthogonal decomposition-based decomposition techniques applied to parameter-dependent nonturbulent flows. SIAM J. Scientific Computing21(4), 1419–1434 (2000)",
+              "journal-title": "SIAM J. Scientific Computing"
+            },
+            {
+              "key": "BF03024948_CR40",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ciarlet, P.G.: The Finite Element Method for Elliptic Problems. Classics in Applied Mathematics, 40. SIAM (2002)",
+              "DOI": "10.1137/1.9780898719208"
+            },
+            {
+              "key": "BF03024948_CR41",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Daniel, L., Ong, C., White, J.: Geometrically parametrized interconnect performance models for interconnect synthesis. In: Proceedings of the 2002 International Symposium on Physical Design, ACM press, pp. 202-207 (2002)",
+              "DOI": "10.1145/505388.505436"
+            },
+            {
+              "key": "BF03024948_CR42",
+              "unstructured": "Dedè, L.: Advanced numerical methods for the solution of optimal control problems described by pdes with environmental applications. Ph.D. thesis, Politecnico di Milano (In progress)"
+            },
+            {
+              "key": "BF03024948_CR43",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Demmel, J.W.: Applied Numerical Linear Algebra. SIAM (1997)",
+              "DOI": "10.1137/1.9781611971446"
+            },
+            {
+              "key": "BF03024948_CR44",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Deparis, S.: Reduced basis error bound computation of parameter-dependent Navier-Stokes equations by the natural norm approach. SIAM Journal of Numerical Analysis (2007). Submitted",
+              "DOI": "10.1137/060674181"
+            },
+            {
+              "key": "BF03024948_CR45",
+              "doi-asserted-by": "crossref",
+              "first-page": "623",
+              "DOI": "10.1109/TMAG.2006.872492",
+              "volume": "42",
+              "author": "O. Farle",
+              "year": "2006",
+              "unstructured": "Farle, O., Hill, V., Nickel, P., Dyczij-Edlinger, R.: Multivariate finite element model order reduction for permittivity or permeability estimation. IEEE Transactions on Megnetics42, 623–626 (2006)",
+              "journal-title": "IEEE Transactions on Megnetics"
+            },
+            {
+              "issue": "1",
+              "key": "BF03024948_CR46",
+              "doi-asserted-by": "crossref",
+              "first-page": "21",
+              "DOI": "10.1002/zamm.19830630105",
+              "volume": "63",
+              "author": "J.P. Fink",
+              "year": "1983",
+              "unstructured": "Fink, J.P., Rheinboldt, W.C.: On the error behavior of the reduced basis technique for nonlinear finite element approximations. Z. Angew. Math. Mech.63(1), 21–28 (1983)",
+              "journal-title": "Z. Angew. Math. Mech."
+            },
+            {
+              "issue": "1",
+              "key": "BF03024948_CR47",
+              "doi-asserted-by": "crossref",
+              "first-page": "177",
+              "DOI": "10.2514/3.6141",
+              "volume": "9",
+              "author": "R.L. Fox",
+              "year": "1971",
+              "unstructured": "Fox, R.L., Miura, H.: An approximate analysis technique for design calculations. AIAA Journal9(1), 177–179 (1971)",
+              "journal-title": "AIAA Journal"
+            },
+            {
+              "key": "BF03024948_CR48",
+              "doi-asserted-by": "crossref",
+              "first-page": "5017",
+              "DOI": "10.1016/j.cma.2004.04.004",
+              "volume": "193",
+              "author": "S. Ganapathysubramanian",
+              "year": "2004",
+              "unstructured": "Ganapathysubramanian, S., Zabaras, N.: Design across length scales: a reduced-order model of polycrystal plasticity for the control of microstructure-sensitive material properties. Computer Methods in Applied Mechanics and Engineering193, 5017–5034 (2004)",
+              "journal-title": "Computer Methods in Applied Mechanics and Engineering"
+            },
+            {
+              "key": "BF03024948_CR49",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Girault, V., Raviart, P.: Finite Element Approximation of the Navier-Stokes Equations. Springer-Verlag (1986)",
+              "DOI": "10.1007/978-3-642-61623-5_4"
+            },
+            {
+              "key": "BF03024948_CR50",
+              "volume-title": "Linear Semi-Infinite Optimization",
+              "author": "M.A. Goberna",
+              "year": "1998",
+              "unstructured": "Goberna, M.A., Lopez, M.A.: Linear Semi-Infinite Optimization. J.Wiley, New York (1998)"
+            },
+            {
+              "key": "BF03024948_CR51",
+              "unstructured": "Grepl, M.: Reduced-basis approximations and aposteriori error estimation for parabolic partial differential equations. Ph.D. thesis, Massachusetts Institute of Technology (2005)"
+            },
+            {
+              "key": "BF03024948_CR52",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Grepl, M.A., Maday, Y., Nguyen, N.C., Patera, A.T.: Efficient reduced-basis treatment of nonaffine and nonlinear partial differential equations. M2AN (Math. Model. Numer. Anal.) (2007)",
+              "DOI": "10.1051/m2an:2007031"
+            },
+            {
+              "key": "BF03024948_CR53",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Grepl, M.A., Nguyen, N.C., Veroy, K., Patera, A.T., Liu, G.R.: Certified rapid solution of partial differential equations for real-time parameter estimation and optimization. In: L.T. Biegler, O. Ghattas, M. Heinkenschloss, D. Keyes, B. van B. Wandeers (eds.) Proceedings of the 2nd Sandia Workshop of PDE-Constrained Optimization: Real-Time PDE-Constrained Optimization, SIAM Computational Science and Engineering Book Series, pp. 197-216 (2007)",
+              "DOI": "10.1137/1.9780898718935.ch10"
+            },
+            {
+              "issue": "1",
+              "key": "BF03024948_CR54",
+              "doi-asserted-by": "crossref",
+              "first-page": "157",
+              "DOI": "10.1051/m2an:2005006",
+              "volume": "39",
+              "author": "M.A. Grepl",
+              "year": "2005",
+              "unstructured": "Grepl, M.A., Patera, A.T.:A Posteriori error bounds for reduced-basis approximations of parametrized parabolic partial differential equations. M2AN (Math. Model. Numer. Anal.)39(1), 157–181 (2005)",
+              "journal-title": "M2AN (Math. Model. Numer. Anal.)"
+            },
+            {
+              "key": "BF03024948_CR55",
+              "unstructured": "Gresho, P., Sani, R.: Incompressible Flow and the Finite Element Method: Advection-Diffusion and Isothermal Laminar Flow. John Wiley & Sons (1998)"
+            },
+            {
+              "key": "BF03024948_CR56",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gunzburger, M.D.: Finite Element Methods for Viscous Incompressible Flows. Academic Press (1989)",
+              "DOI": "10.1016/B978-0-12-307350-1.50009-0"
+            },
+            {
+              "key": "BF03024948_CR57",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Gunzburger, M.D.: Perspectives in Flow Control and Optimization. Advances in Design and Control. SIAM (2003)",
+              "DOI": "10.1137/1.9780898718720"
+            },
+            {
+              "key": "BF03024948_CR58",
+              "doi-asserted-by": "crossref",
+              "first-page": "1030",
+              "DOI": "10.1016/j.cma.2006.08.004",
+              "volume": "196",
+              "author": "M.D. Gunzburger",
+              "year": "2007",
+              "unstructured": "Gunzburger, M.D., Peterson, J., Shadid, J.N.: Reduced-order modeling of time-dependent PDEs with multiple parameters in the boundary data. Comp. Meth. Applied Mech.196, 1030–1047 (2007)",
+              "journal-title": "Comp. Meth. Applied Mech."
+            },
+            {
+              "key": "BF03024948_CR59",
+              "unstructured": "Haasdonk, B., Ohlberger, M.: Reduced basis method for finite volume approximations of parametrized evolution equations. Mathematical Modelling and Numerical Analysis (M2AN) (2006). Submitted"
+            },
+            {
+              "key": "BF03024948_CR60",
+              "volume-title": "Reduced-basis approximation and application to fracture and inverse problems",
+              "author": "D.B.P. Huynh",
+              "year": "2007",
+              "unstructured": "Huynh, D.B.P.: Reduced-basis approximation and application to fracture and inverse problems. Ph.D. thesis, Singapore-MIT Alliance, National University of Singapore (2007)"
+            },
+            {
+              "key": "BF03024948_CR61",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huynh, D.B.P., Patera, A.T.: Reduced-basis approximation anda posteriori error estimation for stress intensity factors. Int. J. Num. Meth. Eng. (2007). In press (DOI: 10.1002/nme.2090)",
+              "DOI": "10.1002/nme.2090"
+            },
+            {
+              "key": "BF03024948_CR62",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huynh, D.B.P., Peraire, J., Patera, A.T., Liu, G.R.: Reduced basis approximation and a posteriori error estimation for stress intensity factors: Application to failure analysis. In: Singapore-MIT Alliance Symposium (2007)",
+              "DOI": "10.1002/nme.2090"
+            },
+            {
+              "key": "BF03024948_CR63",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Huynh, D.B.P., Rozza, G., Sen, S., Patera, A.T.: A successive constraint linear optimization method for lower bounds of parametric coercivity and inf-sup stability constants. C. R. Acad. Sci. Paris, Analyse Numérique (2007). Submitted",
+              "DOI": "10.1016/j.crma.2007.09.019"
+            },
+            {
+              "key": "BF03024948_CR64",
+              "volume-title": "Computation of Eigenvalues and Eigenvectors, Analysis of Numerical Methods",
+              "author": "E. Isaacson",
+              "year": "1994",
+              "unstructured": "Isaacson, E., Keller, H.B.: Computation of Eigenvalues and Eigenvectors, Analysis of Numerical Methods. Dover Publications, New York (1994)"
+            },
+            {
+              "key": "BF03024948_CR65",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Ito, K., Ravindran, S.S.: A reduced basis method for control problems governed by PDEs. In: W. Desch, F. Kappel, K. Kunisch (eds.) Control and Estimation of Distributed Parameter Systems, pp. 153-168. Birkhäuser (1998)",
+              "DOI": "10.1007/978-3-0348-8849-3_12"
+            },
+            {
+              "issue": "2",
+              "key": "BF03024948_CR66",
+              "doi-asserted-by": "crossref",
+              "first-page": "403",
+              "DOI": "10.1006/jcph.1998.5943",
+              "volume": "143",
+              "author": "K. Ito",
+              "year": "1998",
+              "unstructured": "Ito, K., Ravindran, S.S.: A reduced-order method for simulation and control of fluid flows. Journal of Computational Physics143(2), 403–425 (1998)",
+              "journal-title": "Journal of Computational Physics"
+            },
+            {
+              "issue": "2",
+              "key": "BF03024948_CR67",
+              "doi-asserted-by": "crossref",
+              "first-page": "97",
+              "DOI": "10.1080/10618560108970021",
+              "volume": "15",
+              "author": "K. Ito",
+              "year": "2001",
+              "unstructured": "Ito, K., Ravindran, S.S.: Reduced basis method for optimal control of unsteady viscous flows. International Journal of Computational Fluid Dynamics15(2), 97–113 (2001)",
+              "journal-title": "International Journal of Computational Fluid Dynamics"
+            },
+            {
+              "issue": "1-3",
+              "key": "BF03024948_CR68",
+              "doi-asserted-by": "crossref",
+              "first-page": "173",
+              "DOI": "10.1016/S0895-7177(00)00237-5",
+              "volume": "33",
+              "author": "K. Ito",
+              "year": "2001",
+              "unstructured": "Ito, K., Schroeter, J.D.: Reduced order feedback synthesis for viscous incompressible flows. Mathematical And Computer Modelling33(1-3), 173–192 (2001)",
+              "journal-title": "Mathematical And Computer Modelling"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR69",
+              "doi-asserted-by": "crossref",
+              "first-page": "2161",
+              "DOI": "10.1109/TMAG.2004.829184",
+              "volume": "40",
+              "author": "M. Jabbar",
+              "year": "2004",
+              "unstructured": "Jabbar, M., Azeman, A.: Fast optimization of electromagnetic-problems:the reduced-basis finite element approach. IEEE Transactions on Magnetics40(4), 2161–2163 (2004)",
+              "journal-title": "IEEE Transactions on Magnetics"
+            },
+            {
+              "key": "BF03024948_CR70",
+              "doi-asserted-by": "crossref",
+              "first-page": "1",
+              "DOI": "10.1016/0024-3795(89)90583-1",
+              "volume": "112",
+              "author": "C.R. Johnson",
+              "year": "1989",
+              "unstructured": "Johnson, C.R.: A Gershgorin-type lower bound for the smallest singular value. Linear Algebra and Appl112, 1–7 (1989)",
+              "journal-title": "Linear Algebra and Appl"
+            },
+            {
+              "key": "BF03024948_CR71",
+              "unstructured": "Karhunen, K.: Zur spektraltheorie stochastischer prozesse. Annales Academiae Scientiarum Fennicae 37 (1946)"
+            },
+            {
+              "issue": "2",
+              "key": "BF03024948_CR72",
+              "doi-asserted-by": "crossref",
+              "first-page": "492",
+              "DOI": "10.1137/S0036142900382612",
+              "volume": "40",
+              "author": "K. Kunisch",
+              "year": "2002",
+              "unstructured": "Kunisch, K., Volkwein, S.: Galerkin proper orthogonal decomposition methods for a general equation in fluid dynamics. SIAM J. Num. Analysis40(2), 492–515 (2002)",
+              "journal-title": "SIAM J. Num. Analysis"
+            },
+            {
+              "key": "BF03024948_CR73",
+              "unstructured": "Kwang, A.T.Y.: Reduced basis methods for 2nd order wave equation: Application to one dimensional seismic problem. Master’s thesis, Singapore-MIT Alliance, Computation for Design and Optimization (2006)"
+            },
+            {
+              "key": "BF03024948_CR74",
+              "unstructured": "Le Bris, C.: Private Communication. MIT (2006)"
+            },
+            {
+              "key": "BF03024948_CR75",
+              "doi-asserted-by": "crossref",
+              "first-page": "512",
+              "DOI": "10.1137/0728028",
+              "volume": "28",
+              "author": "M.Y.L. Lee",
+              "year": "1991",
+              "unstructured": "Lee, M.Y.L.: Estimation of the error in the reducedbasis method solution of differential algebraic equations. SIAM Journal of Numerical Analysis28, 512–528 (1991)",
+              "journal-title": "SIAM Journal of Numerical Analysis"
+            },
+            {
+              "key": "BF03024948_CR76",
+              "doi-asserted-by": "crossref",
+              "unstructured": "LeGresley, P.A., Alonso, J.J.: Airfoil design optimization using reduced order models based on proper orthogonal decomposition. In: Fluids 2000 Conference and Exhibit, Denver, CO (2000). Paper 2000-2545",
+              "DOI": "10.2514/6.2000-2545"
+            },
+            {
+              "key": "BF03024948_CR77",
+              "unstructured": "Loeve, M.M.: Probability Theory. Van Nostrand (1955)"
+            },
+            {
+              "key": "BF03024948_CR78",
+              "volume-title": "ECCOMAS CFD 2006 Proceedings",
+              "author": "A.E. Løvgren",
+              "year": "2006",
+              "unstructured": "Løvgren, A.E., Maday, Y., Rønquist, E.M.: A reduced basis element method for complex flow systems. In: ECCOMAS CFD 2006 Proceedings, P. Wesseling, E. Oñate, J. Periaux (Eds.) TU Delft, The Netherlands (2006)"
+            },
+            {
+              "issue": "3",
+              "key": "BF03024948_CR79",
+              "doi-asserted-by": "crossref",
+              "first-page": "529",
+              "DOI": "10.1051/m2an:2006021",
+              "volume": "40",
+              "author": "A.E. Løvgren",
+              "year": "2006",
+              "unstructured": "Løvgren, A.E., Maday, Y., Rønquist, E.M.: A reduced basis element method for the steady Stokes problem. Mathematical Modelling and Numerical Analysis (M2AN)40(3), 529–552 (2006)",
+              "journal-title": "Mathematical Modelling and Numerical Analysis (M2AN)"
+            },
+            {
+              "issue": "2",
+              "key": "BF03024948_CR80",
+              "doi-asserted-by": "crossref",
+              "first-page": "79",
+              "DOI": "10.4173/mic.2006.2.1",
+              "volume": "27",
+              "author": "A.E. Løvgren",
+              "year": "2006",
+              "unstructured": "Løvgren, A.E., Maday, Y., Rønquist, E.M.: A reduced basis element method for the steady Stokes problem: Application to hierarchical flow systems. Modeling, Identification and Control27(2), 79–94 (2006)",
+              "journal-title": "Modeling, Identification and Control"
+            },
+            {
+              "key": "BF03024948_CR81",
+              "doi-asserted-by": "crossref",
+              "unstructured": "82. Løvgren, A.E., Maday, Y., Rønquist, E.M.: The reduced basis element method for fluid flows. Journal of Mathematical Fluid Mechanics (2007). In press",
+              "DOI": "10.1007/978-3-7643-7742-7_8"
+            },
+            {
+              "key": "BF03024948_CR82",
+              "doi-asserted-by": "crossref",
+              "first-page": "223",
+              "DOI": "10.1016/S0895-7177(00)00240-5",
+              "volume": "33",
+              "author": "H. Ly",
+              "year": "2001",
+              "unstructured": "Ly, H., Tran, H.: Modeling and control of physical processes using proper orthogonal decomposition. Mathematical and Computer Modelling33,223–2366 (2001)",
+              "journal-title": "Mathematical and Computer Modelling"
+            },
+            {
+              "issue": "2",
+              "key": "BF03024948_CR83",
+              "doi-asserted-by": "crossref",
+              "first-page": "153",
+              "DOI": "10.1016/S0764-4442(00)00270-6",
+              "volume": "331",
+              "author": "L. Machiels",
+              "year": "2000",
+              "unstructured": "Machiels, L., Maday, Y., Oliveira, I.B., Patera, A., Rovas, D.: Output bounds for reduced-basis approximations of symmetric positive definite eigenvalue problems. C. R. Acad. Sci. Paris, Série I331(2), 153–158 (2000)",
+              "journal-title": "C. R. Acad. Sci. Paris, Série I"
+            },
+            {
+              "issue": "1-4",
+              "key": "BF03024948_CR84",
+              "doi-asserted-by": "crossref",
+              "first-page": "437",
+              "DOI": "10.1023/A:1015145924517",
+              "volume": "17",
+              "author": "Y. Maday",
+              "year": "2002",
+              "unstructured": "Maday, Y., Patera, A., Turinici, G.: A Priori convergence theory for reduced-basis approximations of singleparameter elliptic partial differential equations. Journal of Scientific Computing17(1-4), 437–446 (2002)",
+              "journal-title": "Journal of Scientific Computing"
+            },
+            {
+              "key": "BF03024948_CR85",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Maday, Y., Patera, A.T., Rovas, D.V.: A blackbox reduced-basis output bound method for noncoercive linear problems. In: D. Cioranescu, J.L. Lions (eds.) Nonlinear Partial Differential Equations and Their Applications, Collége de France Seminar Volume XIV, pp. 533-569. Elsevier Science B.V. (2002)",
+              "DOI": "10.1016/S0168-2024(02)80025-X"
+            },
+            {
+              "issue": "3",
+              "key": "BF03024948_CR86",
+              "doi-asserted-by": "crossref",
+              "first-page": "289",
+              "DOI": "10.1016/S1631-073X(02)02466-4",
+              "volume": "335",
+              "author": "Y. Maday",
+              "year": "2002",
+              "unstructured": "Maday, Y., Patera, A.T., Turinici, G.: Global a priori convergence theory for reduced-basis approximation of single-parameter symmetric coercive elliptic partial differential equations. C. R. Acad. Sci. Paris, Série I335(3), 289–294 (2002)",
+              "journal-title": "C. R. Acad. Sci. Paris, Série I"
+            },
+            {
+              "key": "BF03024948_CR87",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Meyer, C.D.: Matrix Analysis and Applied Linear Algebra. SIAM (2000)",
+              "DOI": "10.1137/1.9780898719512"
+            },
+            {
+              "issue": "1-2",
+              "key": "BF03024948_CR88",
+              "doi-asserted-by": "crossref",
+              "first-page": "179",
+              "DOI": "10.1007/s00466-002-0404-1",
+              "volume": "31",
+              "author": "M. Meyer",
+              "year": "2003",
+              "unstructured": "Meyer, M., Matthies, H.G.: Efficient model reduction in non-linear dynamics using the Karhunen-Léve expansion and dual-weighted-residual methods. Computational Mechanics31(1-2), 179–191 (2003)",
+              "journal-title": "Computational Mechanics"
+            },
+            {
+              "key": "BF03024948_CR89",
+              "unstructured": "Mortenson, M.E.: Computer graphics handbook. Industrial Press (1990)"
+            },
+            {
+              "key": "BF03024948_CR90",
+              "unstructured": "Murakami, Y.: Stress Intensity Factors Handbook. Elsevier (2001)"
+            },
+            {
+              "key": "BF03024948_CR91",
+              "doi-asserted-by": "crossref",
+              "first-page": "683",
+              "DOI": "10.1016/0045-7949(79)90012-9",
+              "volume": "10",
+              "author": "D.A. Nagy",
+              "year": "1979",
+              "unstructured": "Nagy, D.A.: Modal representation of geometrically nonlinear behaviour by the finite element method. Computers and Structures10, 683–688 (1979)",
+              "journal-title": "Computers and Structures"
+            },
+            {
+              "key": "BF03024948_CR92",
+              "unstructured": "Newman, A.J.: Model reduction via the Karhunen-Loeve expansion part i: an exposition. Technical Report Institute for System Research University of Maryland (96-322) (1996)"
+            },
+            {
+              "key": "BF03024948_CR93",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.7551/mitpress/4443.001.0001",
+              "volume-title": "Marine Hydrodynamics",
+              "author": "J.N. Newman",
+              "year": "1977",
+              "unstructured": "Newman, J.N.: Marine Hydrodynamics. MIT Press, Cambridge, MA (1977)"
+            },
+            {
+              "key": "BF03024948_CR94",
+              "unstructured": "Nguyen, N.C.: Reduced-basis approximation and a posteriori error bounds for nonaffine and nonlinear partial differential equations: Application to inverse analysis. Ph.D. thesis, Singapore-MIT Alliance, National University of Singapore (2005)"
+            },
+            {
+              "key": "BF03024948_CR95",
+              "unstructured": "Nguyen, N.C., Patera, A.T.: Efficient and reliable parameter estimation in heat conduction using Bayesian inference and a reduced basis method (2007). In preparation"
+            },
+            {
+              "key": "BF03024948_CR96",
+              "unstructured": "Nguyen, N.C., Veroy, K., Patera, A.T.: Certified realtime solution of parametrized partial differential equations. In: S. Yip (ed.) Handbook of Materials Modeling, pp. 1523-1558. Springer (2005)"
+            },
+            {
+              "key": "BF03024948_CR97",
+              "doi-asserted-by": "crossref",
+              "first-page": "31",
+              "DOI": "10.1016/0045-7949(81)90106-1",
+              "volume": "13",
+              "author": "A.K. Noor",
+              "year": "1981",
+              "unstructured": "Noor, A.K.: Recent advances in reduction methods for nonlinear problems. Comput. Struct.13, 31–44 (1981)",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "key": "BF03024948_CR98",
+              "doi-asserted-by": "crossref",
+              "first-page": "955",
+              "DOI": "10.1016/0045-7825(82)90096-2",
+              "volume": "34",
+              "author": "A.K. Noor",
+              "year": "1982",
+              "unstructured": "Noor, A.K.: On making large nonlinear problems small. Comp. Meth. Appl. Mech. Engrg.34, 955–985 (1982)",
+              "journal-title": "Comp. Meth. Appl. Mech. Engrg."
+            },
+            {
+              "key": "BF03024948_CR99",
+              "doi-asserted-by": "crossref",
+              "first-page": "1323",
+              "DOI": "10.1002/nme.1620200711",
+              "volume": "20",
+              "author": "A.K. Noor",
+              "year": "1984",
+              "unstructured": "Noor, A.K., Balch, C.D., Shibut, M.A.: Reduction methods for non-linear steady-state thermal analysis. Int. J. Num. Meth. Engrg.20, 1323–1348 (1984)",
+              "journal-title": "Int. J. Num. Meth. Engrg."
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR100",
+              "doi-asserted-by": "crossref",
+              "first-page": "455",
+              "DOI": "10.2514/3.50778",
+              "volume": "18",
+              "author": "A.K. Noor",
+              "year": "1980",
+              "unstructured": "Noor, A.K., Peters, J.M.: Reduced basis technique for nonlinear analysis of structures. AIAA Journal18(4), 455–462 (1980)",
+              "journal-title": "AIAA Journal"
+            },
+            {
+              "key": "BF03024948_CR101",
+              "doi-asserted-by": "crossref",
+              "first-page": "271",
+              "DOI": "10.1016/0045-7825(81)90046-3",
+              "volume": "29",
+              "author": "A.K. Noor",
+              "year": "1981",
+              "unstructured": "Noor, A.K., Peters, J.M.: Bifurcation and post-buckling analysis of laminated composite plates via reduced basis techniques. Comp. Meth. Appl. Mech. Engrg.29, 271–295 (1981)",
+              "journal-title": "Comp. Meth. Appl. Mech. Engrg."
+            },
+            {
+              "key": "BF03024948_CR102",
+              "doi-asserted-by": "crossref",
+              "first-page": "217",
+              "DOI": "10.1016/0045-7825(81)90106-7",
+              "volume": "28",
+              "author": "A.K. Noor",
+              "year": "1981",
+              "unstructured": "Noor, A.K., Peters, J.M.: Tracing post-limit-point paths with reduced basis technique. Comp. Meth. Appl. Mech. Engrg.28, 217–240 (1981)",
+              "journal-title": "Comp. Meth. Appl. Mech. Engrg."
+            },
+            {
+              "key": "BF03024948_CR103",
+              "doi-asserted-by": "crossref",
+              "first-page": "1783",
+              "DOI": "10.1002/nme.1620191206",
+              "volume": "19",
+              "author": "A.K. Noor",
+              "year": "1983",
+              "unstructured": "Noor, A.K., Peters, J.M.: Multiple-parameter reduced basis technique for bifurcation and post-buckling analysis of composite plates. Int. J. Num. Meth. Engrg.19, 1783–1803 (1983)",
+              "journal-title": "Int. J. Num. Meth. Engrg."
+            },
+            {
+              "key": "BF03024948_CR104",
+              "doi-asserted-by": "crossref",
+              "first-page": "67",
+              "DOI": "10.1016/0045-7949(83)90148-7",
+              "volume": "16",
+              "author": "A.K. Noor",
+              "year": "1983",
+              "unstructured": "Noor, A.K., Peters, J.M.: Recent advances in reduction methods for instability analysis of structures. Comput. Struct.16, 67–80 (1983)",
+              "journal-title": "Comput. Struct."
+            },
+            {
+              "key": "BF03024948_CR105",
+              "doi-asserted-by": "crossref",
+              "first-page": "67",
+              "DOI": "10.1016/0045-7825(84)90120-8",
+              "volume": "44",
+              "author": "A.K. Noor",
+              "year": "1984",
+              "unstructured": "Noor, A.K., Peters, J.M., Andersen, C.M.: Mixed models and reduction techniques for large-rotation nonlinear problems. Comp. Meth. Appl. Mech. Engrg.44, 67–89 (1984)",
+              "journal-title": "Comp. Meth. Appl. Mech. Engrg."
+            },
+            {
+              "key": "BF03024948_CR106",
+              "doi-asserted-by": "crossref",
+              "first-page": "43",
+              "DOI": "10.1007/s11081-007-9002-6",
+              "volume": "8",
+              "author": "I. Oliveira",
+              "year": "2007",
+              "unstructured": "Oliveira, I., Patera, A.T.: Reduced-basis techniques for rapid reliable optimization of systems described by affinely parametrized coercive elliptic partial differential equations. Optim. Eng.8, 43–65 (2007)",
+              "journal-title": "Optim. Eng."
+            },
+            {
+              "key": "BF03024948_CR107",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Paraschivoiu, M., Peraire, J., Maday, Y., Patera, A.T.: Fast bounds for outputs of partial differential equations. In: J. Borgaard, J. Burns, E. Cliff, S. Schreck (eds.) Computational methods for optimal design and control, pp. 323-360. Birkhäuser (1998)",
+              "DOI": "10.1007/978-1-4612-1780-0_18"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR108",
+              "doi-asserted-by": "crossref",
+              "first-page": "487",
+              "DOI": "10.1007/BF00155252",
+              "volume": "10",
+              "author": "D.M. Parks",
+              "year": "1974",
+              "unstructured": "Parks, D.M.: A stiffness derivative finite element technique for determination of crack tip stress intensity factors. International Journal of Fracture10(4), 487–502 (1974)",
+              "journal-title": "International Journal of Fracture"
+            },
+            {
+              "key": "BF03024948_CR109",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Parlett, B.N.: The Symmetric Eigenvalue Problem. Society for Industrial and Applied Mathematics, Philadelphia (1998)",
+              "DOI": "10.1137/1.9781611971163"
+            },
+            {
+              "key": "BF03024948_CR110",
+              "doi-asserted-by": "crossref",
+              "first-page": "2925",
+              "DOI": "10.1016/j.cma.2007.02.008",
+              "volume": "196",
+              "author": "A.T. Patera",
+              "year": "2007",
+              "unstructured": "Patera, A.T., Rønquist, E.M.: Reduced basis approximations and a posteriori error estimation for a Boltzmann model. Computer Methods in Applied Mechanics and Engineering196, 2925–2942 (2007)",
+              "journal-title": "Computer Methods in Applied Mechanics and Engineering"
+            },
+            {
+              "key": "BF03024948_CR111",
+              "unstructured": "Patera, A.T., Rozza, G.: Reduced Basis Approximation and A Posteriori Error Estimation for Parametrized Partial Differential Equations. Copyright MIT (2006-2007). To appear in MIT Pappalardo Monographs in Mechanical Engineering"
+            },
+            {
+              "key": "BF03024948_CR112",
+              "unstructured": "Pau, G.S.H.: Reduced-basis method for quantum models of periodic solids. Ph.D. thesis, Massachusetts Institute of Technology. (2007)"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR113",
+              "doi-asserted-by": "crossref",
+              "first-page": "777",
+              "DOI": "10.1137/0910047",
+              "volume": "10",
+              "author": "J.S. Peterson",
+              "year": "1989",
+              "unstructured": "Peterson, J.S.: The reduced basis method for incompressible viscous flow calculations. SIAM J. Sci. Stat. Comput.10(4), 777–786 (1989)",
+              "journal-title": "SIAM J. Sci. Stat. Comput."
+            },
+            {
+              "key": "BF03024948_CR114",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Phillips, J.R.: Projection frameworks for model reduction of weakly nonlinear systems. In: Proceeding of the 37th ACM/IEEE Design Automation Conference, pp. 184-189 (2000)",
+              "DOI": "10.1145/337292.337380"
+            },
+            {
+              "key": "BF03024948_CR115",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Phillips, J.R.: Projection-based approaches for model reduction of weakly nonlinear systems, time-varying systems. In: IEEE Transactions On Computer-Aided Design of Integrated Circuit and Systems, vol. 22, pp. 171-187 (2003)",
+              "DOI": "10.1109/TCAD.2002.806605"
+            },
+            {
+              "issue": "2",
+              "key": "BF03024948_CR116",
+              "doi-asserted-by": "crossref",
+              "first-page": "247",
+              "DOI": "10.1137/S0036144598349423",
+              "volume": "42",
+              "author": "N. Pierce",
+              "year": "2000",
+              "unstructured": "Pierce, N., Giles, M.B.: Adjoint recovery of superconvergent functionals from PDE approximations. SIAM Review42(2),247–2644 (2000)",
+              "journal-title": "SIAM Review"
+            },
+            {
+              "key": "BF03024948_CR117",
+              "first-page": "183",
+              "volume-title": "Advances in Numerical Mathematics",
+              "author": "O. Pironneau",
+              "year": "2006",
+              "unstructured": "Pironneau, O.: Calibration of barrier options. In: W. Fitzgibbon, R. Hoppe, J. Periaux, O. Pironneau, Y. Vassilevski (eds.) Advances in Numerical Mathematics, pp. 183–192. Moscow, Institute of Numerical Mathematics, Russian Academy of Sciences and Houston, Department of Mathematics, University of Houston (2006)"
+            },
+            {
+              "issue": "172",
+              "key": "BF03024948_CR118",
+              "doi-asserted-by": "crossref",
+              "first-page": "487",
+              "DOI": "10.1090/S0025-5718-1985-0804937-0",
+              "volume": "45",
+              "author": "T.A. Porsching",
+              "year": "1985",
+              "unstructured": "Porsching, T.A.: Estimation of the error in the reduced basis method solution of nonlinear equations. Mathematics of Computation45(172), 487–496 (1985)",
+              "journal-title": "Mathematics of Computation"
+            },
+            {
+              "key": "BF03024948_CR119",
+              "doi-asserted-by": "crossref",
+              "first-page": "1277",
+              "DOI": "10.1137/0724083",
+              "volume": "24",
+              "author": "T.A. Porsching",
+              "year": "1987",
+              "unstructured": "Porsching, T.A., Lee, M.Y.L.: The reduced-basis method for initial value problems. SIAM Journal of Numerical Analysis24, 1277–1287 (1987)",
+              "journal-title": "SIAM Journal of Numerical Analysis"
+            },
+            {
+              "issue": "1",
+              "key": "BF03024948_CR120",
+              "doi-asserted-by": "crossref",
+              "first-page": "70",
+              "DOI": "10.1115/1.1448332",
+              "volume": "124",
+              "author": "C. Prud’homme",
+              "year": "2002",
+              "unstructured": "Prud’homme, C., Rovas, D., Veroy, K., Maday, Y., Patera, A., Turinici, G.: Reliable real-time solution of parametrized partial differential equations: Reduced-basis output bounds methods. Journal of Fluids Engineering124(1), 70–80 (2002)",
+              "journal-title": "Journal of Fluids Engineering"
+            },
+            {
+              "issue": "5",
+              "key": "BF03024948_CR121",
+              "doi-asserted-by": "crossref",
+              "first-page": "747",
+              "DOI": "10.1051/m2an:2002035",
+              "volume": "36",
+              "author": "C. Prud’homme",
+              "year": "2002",
+              "unstructured": "Prud’homme, C., Rovas, D., Veroy, K., Patera, A.T.: A mathematical and computational framework for reliable real-time solution of parametrized partial differential equations. M2AN Math. Model. Numer. Anal.36(5), 747–771 (2002)",
+              "journal-title": "M2AN Math. Model. Numer. Anal."
+            },
+            {
+              "key": "BF03024948_CR122",
+              "doi-asserted-by": "crossref",
+              "first-page": "923",
+              "DOI": "10.1002/num.20249",
+              "volume": "23",
+              "author": "A. Quarteroni",
+              "year": "2007",
+              "unstructured": "Quarteroni, A., Rozza, G.: Numerical solution of parametrized Navier-Stokes equations by reduced basis method. Num. Meth. PDEs23, 923–948 (2007)",
+              "journal-title": "Num. Meth. PDEs"
+            },
+            {
+              "key": "BF03024948_CR123",
+              "unstructured": "Quarteroni, A., Rozza, G., Quaini, A.: Reduced basis method for optimal control af advection-diffusion processes. In: W. Fitzgibbon, R. Hoppe, J. Periaux, O. Pironneau, Y. Vassilevski (eds.) Advances in Numerical Mathematics, pp. 193-216. Moscow, Institute of Numerical Mathematics, Russian Academy of Sciences and Houston, Department of Mathematics, University of Houston (2006)"
+            },
+            {
+              "key": "BF03024948_CR124",
+              "volume-title": "Numerical Mathematics, Texts in Applied Mathematics, vol. 37",
+              "author": "A. Quarteroni",
+              "year": "2000",
+              "unstructured": "Quarteroni, A., Sacco, R., Saleri, F.: Numerical Mathematics, Texts in Applied Mathematics, vol. 37. Springer, New York (2000)"
+            },
+            {
+              "key": "BF03024948_CR125",
+              "unstructured": "Quarteroni, A., Valli, A.: Numerical Approximation of Partial Differential Equations, 2nd edn. Springer (1997)"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR126",
+              "doi-asserted-by": "crossref",
+              "first-page": "457",
+              "DOI": "10.1023/A:1011184714898",
+              "volume": "15",
+              "author": "S.S. Ravindran",
+              "year": "2000",
+              "unstructured": "Ravindran, S.S.: Reduced-order adaptive controllers for fluid flows using pod. J. of Scientific Computing15(4), 457–478 (2000)",
+              "journal-title": "J. of Scientific Computing"
+            },
+            {
+              "issue": "5",
+              "key": "BF03024948_CR127",
+              "doi-asserted-by": "crossref",
+              "first-page": "425",
+              "DOI": "10.1002/1097-0363(20001115)34:5<425::AID-FLD67>3.0.CO;2-W",
+              "volume": "34",
+              "author": "S.S. Ravindran",
+              "year": "2000",
+              "unstructured": "Ravindran, S.S.: A reduced order approach to optimal control of fluids flow using proper orthogonal decomposition. Int. J. of Numerical Methods in Fluids34(5), 425–448 (2000)",
+              "journal-title": "Int. J. of Numerical Methods in Fluids"
+            },
+            {
+              "issue": "6",
+              "key": "BF03024948_CR128",
+              "doi-asserted-by": "crossref",
+              "first-page": "1924",
+              "DOI": "10.1137/S1064827500374716",
+              "volume": "23",
+              "author": "S.S. Ravindran",
+              "year": "2002",
+              "unstructured": "Ravindran, S.S.: Adaptive reduced-order controllers for a thermal flow system using proper orthogonal decomposition. SIAM J. Sci. Comput.23(6), 1924–1942 (2002)",
+              "journal-title": "SIAM J. Sci. Comput."
+            },
+            {
+              "key": "BF03024948_CR129",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rewienski, M., White, J.: A trajectory piecewise-linear approach to model order reduction and fast simulation of nonlinear circuits and micromachined devices. In: IEEE Transactions On Computer-Aided Design of Integrated Circuit and Systems, vol. 22, pp. 155-170 (2003)",
+              "DOI": "10.1109/TCAD.2002.806601"
+            },
+            {
+              "issue": "1-3",
+              "key": "BF03024948_CR130",
+              "doi-asserted-by": "crossref",
+              "first-page": "103",
+              "DOI": "10.1016/0045-7949(81)90114-0",
+              "volume": "13",
+              "author": "W.C. Rheinboldt",
+              "year": "1981",
+              "unstructured": "Rheinboldt, W.C.: Numerical analysis of continuation methods for nonlinear structural problems. Computers and Structures13(1-3), 103–113 (1981)",
+              "journal-title": "Computers and Structures"
+            },
+            {
+              "issue": "11",
+              "key": "BF03024948_CR131",
+              "doi-asserted-by": "crossref",
+              "first-page": "849",
+              "DOI": "10.1016/0362-546X(93)90050-3",
+              "volume": "21",
+              "author": "W.C. Rheinboldt",
+              "year": "1993",
+              "unstructured": "Rheinboldt, W.C.: On the theory and error estimation of the reduced basis method for multi-parameter problems. Nonlinear Analysis, Theory, Methods and Applications21(11), 849–858 (1993)",
+              "journal-title": "Nonlinear Analysis, Theory, Methods and Applications"
+            },
+            {
+              "key": "BF03024948_CR132",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rovas, D., Machiels, L., Maday, Y.: Reduced basis output bounds methods for parabolic problems. IMA J. Appl. Math. (2005)",
+              "DOI": "10.1093/imanum/dri044"
+            },
+            {
+              "key": "BF03024948_CR133",
+              "volume-title": "Reduced-basis output bound methods for parametrized partial differential equations",
+              "author": "D.V. Rovas",
+              "year": "2002",
+              "unstructured": "Rovas, D.V.: Reduced-basis output bound methods for parametrized partial differential equations. Ph.D. thesis, Massachusetts Institute of Technology, Cambridge, MA (2002)"
+            },
+            {
+              "key": "BF03024948_CR134",
+              "unstructured": "Rozza, G.: Real-time reduced basis techniques for arterial bypass geometries. In: K. Bathe (ed.) Computational Fluid and Solid Mechanics, pp. 1283-1287. Elsevier (2005). Proceedings of the Third M.I.T. Conference on Computational Fluid and Solid Mechanics, June 14-17, 2005"
+            },
+            {
+              "key": "BF03024948_CR135",
+              "unstructured": "Rozza, G.: Shape design by optimal flow control and reduced basis techniques: Applications to bypass configurations in haemodynamics. Ph.D. thesis, EPFL, Ecole Polytechnique Federale de Lausanne (2005)"
+            },
+            {
+              "key": "BF03024948_CR136",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Rozza, G.: Reduced basis method for Stokes equations in domains with non-affine parametric dependence. Comp. Vis. Science (2007). In press (DOI: 10.1007/s00791-006-0044-7)",
+              "DOI": "10.1007/s00791-006-0044-7"
+            },
+            {
+              "issue": "4",
+              "key": "BF03024948_CR137",
+              "doi-asserted-by": "crossref",
+              "first-page": "403",
+              "DOI": "10.1016/j.apnum.2004.11.004",
+              "volume": "55",
+              "author": "G. Rozza",
+              "year": "2007",
+              "unstructured": "Rozza, G.: Reduced-basis methods for elliptic equations in sub-domains with a posteriori error bounds and adaptivity. Appl. Numer. Math.55(4), 403–424 (2007)",
+              "journal-title": "Appl. Numer. Math."
+            },
+            {
+              "key": "BF03024948_CR138",
+              "doi-asserted-by": "crossref",
+              "first-page": "1244",
+              "DOI": "10.1016/j.cma.2006.09.005",
+              "volume": "196",
+              "author": "G. Rozza",
+              "year": "2007",
+              "unstructured": "Rozza, G., Veroy, K.: On the stability of reduced basis method for Stokes equations in parametrized domains. Comp. Meth. Appl. Mech. and Eng.196, 1244–1260 (2007)",
+              "journal-title": "Comp. Meth. Appl. Mech. and Eng."
+            },
+            {
+              "key": "BF03024948_CR139",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Schiesser, W.E., Silebi, C.A.: Computational Transport Phenomena: Numerical Methods for the Solution of Transport Problems. Cambridge Univeristy Press (1997)",
+              "DOI": "10.1017/9780511804144"
+            },
+            {
+              "key": "BF03024948_CR140",
+              "unstructured": "Sen, S.: Reduced-basis approximation and a posteriori error estimation for non-coercive eliptic problems: Application to acoustics. Ph.D. thesis, Massachusetts Institute of Technology. (2007)"
+            },
+            {
+              "key": "BF03024948_CR141",
+              "doi-asserted-by": "crossref",
+              "first-page": "37",
+              "DOI": "10.1016/j.jcp.2006.02.012",
+              "volume": "217",
+              "author": "S. Sen",
+              "year": "2006",
+              "unstructured": "Sen, S., Veroy, K., Huynh, D.B.P., Deparis, S., Nguyen, N.C., Patera, A.T.: ‘Natural norm’ a posteriori error estimators for reduced basis approximations. Journal of Computational Physics217, 37–62 (2006)",
+              "journal-title": "Journal of Computational Physics"
+            },
+            {
+              "key": "BF03024948_CR142",
+              "unstructured": "Shi, G., Shi, C.J.R.: Parametric model order reduction for interconnect analysis. In: Proceedings of the 2004 Conference on Asia South Pacific design automation: electronic design and solution fair, IEEE press, pp. 774-779 (2004)"
+            },
+            {
+              "key": "BF03024948_CR143",
+              "doi-asserted-by": "crossref",
+              "first-page": "617",
+              "DOI": "10.1016/j.jcp.2005.01.024",
+              "volume": "207",
+              "author": "S. Sirisup",
+              "year": "2005",
+              "unstructured": "Sirisup, S., Xiu, D., Karniadakis, G.: Equationfree/ Galerkin-free POD-assisted computation of incompressible flows. Journal of Computational Physics207, 617–642 (2005)",
+              "journal-title": "Journal of Computational Physics"
+            },
+            {
+              "issue": "3",
+              "key": "BF03024948_CR144",
+              "doi-asserted-by": "crossref",
+              "first-page": "561",
+              "DOI": "10.1090/qam/910462",
+              "volume": "45",
+              "author": "L. Sirovich",
+              "year": "1987",
+              "unstructured": "Sirovich, L.: Turbulence and the dynamics of coherent structures, part 1: Coherent structures. Quarterly of Applied Mathematics45(3), 561–571 (1987)",
+              "journal-title": "Quarterly of Applied Mathematics"
+            },
+            {
+              "key": "BF03024948_CR145",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Strang, G.: Introduction to linear algebra. Wellesley-Cambridge Press (2003)",
+              "DOI": "10.1007/978-3-642-55631-9"
+            },
+            {
+              "key": "BF03024948_CR146",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Strang, G., Fix, G.J.: An Analysis of the Finite Element Method. Prentice-Hall (1973)",
+              "DOI": "10.1016/B978-0-12-068650-6.50030-7"
+            },
+            {
+              "key": "BF03024948_CR147",
+              "volume-title": "ECCOMAS CFD 2006 Proceedings",
+              "author": "T. Tonn",
+              "year": "2006",
+              "unstructured": "Tonn, T., Urban, K.: A reduced-basis method for solving parameter-dependent convection-diffusion problems around rigid bodies. In: ECCOMAS CFD 2006 Proceedings, P. Wesseling, E. Oñate, J. Periaux (Eds.) TU Delft, The Netherlands (2006)"
+            },
+            {
+              "key": "BF03024948_CR148",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Trefethen, L., III, D.B.: Numerical Linear Algebra. SIAM (1997)",
+              "DOI": "10.1137/1.9780898719574"
+            },
+            {
+              "key": "BF03024948_CR149",
+              "unstructured": "Veroy, K.: Reduced-basis methods applied to problems in elasticity: Analysis and applications. Ph.D. thesis, Massachusetts Institute of Technology (2003)"
+            },
+            {
+              "key": "BF03024948_CR150",
+              "doi-asserted-by": "crossref",
+              "first-page": "773",
+              "DOI": "10.1002/fld.867",
+              "volume": "47",
+              "author": "K. Veroy",
+              "year": "2005",
+              "unstructured": "Veroy, K., Patera, A.T.: Certified real-time solution of the parametrized steady incompressible Navier-Stokes equations; Rigorous reduced-basisa posteriori error bounds. International Journal for Numerical Methods in Fluids47, 773–788 (2005)",
+              "journal-title": "International Journal for Numerical Methods in Fluids"
+            },
+            {
+              "issue": "9",
+              "key": "BF03024948_CR151",
+              "doi-asserted-by": "crossref",
+              "first-page": "619",
+              "DOI": "10.1016/j.crma.2003.09.023",
+              "volume": "337",
+              "author": "K. Veroy",
+              "year": "2003",
+              "unstructured": "Veroy, K., Prud’homme, C., Patera, A.T.: Reducedbasis approximation of the viscous Burgers equation: Rigorous a posteriori error bounds. C. R. Acad. Sci. Paris, Série I337(9), 619–624 (2003)",
+              "journal-title": "C. R. Acad. Sci. Paris, Série I"
+            },
+            {
+              "key": "BF03024948_CR152",
+              "doi-asserted-by": "crossref",
+              "unstructured": "Veroy, K., Prud’homme, C., Rovas, D.V., Patera, A.T.: A Posteriori error bounds for reduced-basis approximation of parametrized noncoercive and nonlinear elliptic partial differential equations. In: Proceedings of the 16th AIAA Computational Fluid Dynamics Conference (2003). Paper 2003-3847",
+              "DOI": "10.2514/6.2003-3847"
+            },
+            {
+              "key": "BF03024948_CR153",
+              "doi-asserted-by": "crossref",
+              "first-page": "15",
+              "DOI": "10.1016/j.ijheatmasstransfer.2004.08.009",
+              "volume": "48",
+              "author": "J. Wang",
+              "year": "2005",
+              "unstructured": "Wang, J., Zabaras, N.: Using Bayesian statistics in the estimation of heat source in radiation. International Journal of Heat and Mass Transfer48, 15–29 (2005)",
+              "journal-title": "International Journal of Heat and Mass Transfer"
+            },
+            {
+              "issue": "11",
+              "key": "BF03024948_CR154",
+              "doi-asserted-by": "crossref",
+              "first-page": "1539",
+              "DOI": "10.1109/8.964089",
+              "volume": "49",
+              "author": "D.S. Weile",
+              "year": "2001",
+              "unstructured": "Weile, D.S., Michielssen, E.: Analysis of frequency selective surfaces using two-parameter generalized rational Krylov model-order reduction. IEEE Transactions on Antennas and Propagation49(11), 1539–1549 (2001)",
+              "journal-title": "IEEE Transactions on Antennas and Propagation"
+            },
+            {
+              "issue": "5",
+              "key": "BF03024948_CR155",
+              "doi-asserted-by": "crossref",
+              "first-page": "801",
+              "DOI": "10.1109/8.929635",
+              "volume": "49",
+              "author": "D.S. Weile",
+              "year": "2001",
+              "unstructured": "Weile, D.S., Michielssen, E., Gallivan, K.: Reducedorder modeling of multiscreen frequency-selective surfaces using Krylov-based rational interpolation. IEEE Transactions on Antennas and Propagation49(5), 801–813 (2001)",
+              "journal-title": "IEEE Transactions on Antennas and Propagation"
+            },
+            {
+              "issue": "11",
+              "key": "BF03024948_CR156",
+              "doi-asserted-by": "crossref",
+              "first-page": "2323",
+              "DOI": "10.2514/2.1570",
+              "volume": "40",
+              "author": "K. Willcox",
+              "year": "2002",
+              "unstructured": "Willcox, K., Peraire, J.: Balanced model reduction via the proper orthogonal decomposition. AIAA Journal40(11), 2323–2330 (2002)",
+              "journal-title": "AIAA Journal"
+            },
+            {
+              "key": "BF03024948_CR157",
+              "volume-title": "Finite Element Method: Volume 1. The Basis",
+              "author": "O. Zienkiewicz",
+              "year": "2000",
+              "unstructured": "Zienkiewicz, O., Taylor, R.: Finite Element Method: Volume 1. The Basis. Butterworth-Heinemann, London (2000)"
+            }
+          ],
+          "container-title": [
+            "Archives of Computational Methods in Engineering"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/BF03024948.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/article/10.1007/BF03024948/fulltext.html",
+              "content-type": "text/html",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "http://link.springer.com/content/pdf/10.1007/BF03024948",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                6
+              ]
+            ],
+            "date-time": "2025-02-06T17:22:23Z",
+            "timestamp": 1738862543000
+          },
+          "score": 56.945312,
+          "resource": {
+            "primary": {
+              "URL": "http://link.springer.com/10.1007/BF03024948"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2007,
+                9
+              ]
+            ]
+          },
+          "references-count": 157,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2007,
+                  9
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "BF03024948"
+          ],
+          "URL": "https://doi.org/10.1007/bf03024948",
+          "ISSN": [
+            "1134-3060",
+            "1886-1784"
+          ],
+          "issn-type": [
+            {
+              "value": "1134-3060",
+              "type": "print"
+            },
+            {
+              "value": "1886-1784",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2007,
+                9
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 3,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

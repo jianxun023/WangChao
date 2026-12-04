@@ -1,5 +1,7 @@
 # 三维 Maxwell 传输特征值研究
 
+2026-12-04：[少量局部基的具体研究方案P001](research/proposals/P001_joint_local_basis/README.md)固定采用“减少最终未知系数”的路线：公共边界模式与两套内部模式共同压缩，直接求小型耦合传输矩阵。[通俗说明](research/proposals/P001_joint_local_basis/plain_summary.md)解释分工，[理论附件](research/proposals/P001_joint_local_basis/theory.md)给出七项标准条件式推导和仍需证明的Maxwell结果。没有新训练或数值实验。
+
 2026-12-03新增[学习基函数专题L006](research/literature/L006_learned_basis/README.md)：按用户“细网格解析细节、少量基减少全局求解系数、适配不同区域”的目标，推荐研究局部多尺度H(curl)神经基。新增11份PDF及重点阅读记录单独保存，不并入此前31篇全文阅读数量；有直接先例，不作全领域首创判断。L005的完整系统校正保留为基线与备选；新空间的相容性、稳定性和双场谱误差仍需验证。累计109次实际运行，E043仍未执行。
 
 2026-12-03：[可研创新主线L005](research/literature/L005_feasible_direction/README.md)将方向收窄到根簇与双电场误差驱动的局部神经校正，先建立无网络稀疏基线并检验局部校正潜力，再训练；[理论附件](research/literature/L005_feasible_direction/theory.md)给出标准原/对偶残差恒等式及待证边界。这是方案建议，未新增实验。

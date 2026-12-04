@@ -1,0 +1,87 @@
+{
+  "proposal": "P001",
+  "date_beijing": "2026-12-04",
+  "baseline_commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+  "branch": "research/literature-library-20261202",
+  "status": "proposal and conditional standard theory only; not implemented",
+  "actual_runs_unchanged": 109,
+  "e043_status": "planned/not_executed",
+  "new_pdfs": 0,
+  "new_fulltext_readings": 0,
+  "bibliographic_check": "Crossref: one accurate title match; one adjacent-title response not cited as match; one429",
+  "input_sources_at_baseline": [
+    {
+      "path": "AGENTS.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "b0317beb14f9e2e4f2d4a5a414e108fdd0964881737594077e47faf5b38c22e6"
+    },
+    {
+      "path": "research/01_research_plan.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "54d619412755f5dd513aee8e540a6fad4380d0b2e881f01ce7b1e17a188861eb"
+    },
+    {
+      "path": "research/03_experiment_protocol.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "2b20c4f04c3b8f8f95ec3d6d895c30f1bbad96d75f0453093fb64df985bd7d4d"
+    },
+    {
+      "path": "research/04_discrete_reference_theory.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "221c2aa8e5786d0be7660d4b0f8e53c30f3963a89b5aca33c9986e255e3c2056"
+    },
+    {
+      "path": "research/02_theory_ledger.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "29f8749207bacee8269140923f2e9b38d3a262c140234ce64c39a87e2f9a33ec"
+    },
+    {
+      "path": "research/literature/L005_feasible_direction/theory.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "0d4c246d53779a54f154211f2905a2f0c0986a91df97e365dd4197528cde5bc9"
+    },
+    {
+      "path": "research/literature/L006_learned_basis/README.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "f5a54dd9109363894fe4b8c382569be766566c0a23d0db677182df5747d0b67f"
+    },
+    {
+      "path": "research/literature/L006_learned_basis/theory.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "7f529426c97f2d80bfbcd941cd696b6214e7c1da5c057d825945283754b67069"
+    },
+    {
+      "path": "research/literature/L006_learned_basis/evidence.md",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "c3ab2d4ccbfe39b06de2bb401dd050de6143d86d76f5fef57db0e0972c0e0ee2"
+    },
+    {
+      "path": "src/maxwell_research/nedelec.py",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "56f356e6bdbbc057938f79f54c164562cb39173c01d9b88ec6c33e41d0f7bbca"
+    },
+    {
+      "path": "src/maxwell_research/neural_basis.py",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "ad1df4b5b0a67d87e08c2bf85a461cc88974130ce3984b29987f6fcb0c689a17"
+    },
+    {
+      "path": "research/library/catalog.json",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "83da38f5b25cde42710572d56750efcb2b0c50336f32705051f8c14518127df4"
+    },
+    {
+      "path": "research/experiment_register.csv",
+      "commit": "155d36d5552eaced48f3e0b53409dc1688c87333",
+      "sha256": "ead366f9113be2a928fca760736997486558d090b1550882d3eeef387939b2ab"
+    }
+  ],
+  "document_validation": "validation.json",
+  "hash_manifest": "manifest.sha256",
+  "limitations": [
+    "No new algorithm implementation, training, or numerical experiment.",
+    "P001-A throughG are standard conditional proofs, not originality claims.",
+    "Maxwell uniform decomposition, inexpensive complement bounds, root-cluster and continuous spectral theorems remain open.",
+    "New bibliographic match is metadata only, not a fulltext proof source."
+  ]
+}

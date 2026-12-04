@@ -1,5 +1,7 @@
 # 三维色散 Maxwell 神经降阶方法研究档案
 
+2026-12-04新增[P001具体方案](proposals/P001_joint_local_basis/README.md)：共同压缩边界与两个场的局部内部方向，最终只求小空间系数；直接耦合形式避免把低秩响应塞回完整边界行列式。谱计数需另满足补空间稳定与全轮廓反馈条件，廉价可靠界仍待研究。见[通俗说明](proposals/P001_joint_local_basis/plain_summary.md)、[完整条件式证明](proposals/P001_joint_local_basis/theory.md)和[验证计划](proposals/P001_joint_local_basis/validation_plan.md)。数值版本仍v0.8、109次运行，E043未执行。
+
 版本 v0.8，更新日期 2026-12-02，时区 Asia/Shanghai。
 
 2026-12-03新增[L006学习基函数专题](literature/L006_learned_basis/README.md)：补充11份PDF及重点阅读记录，与L004的31篇全文总结分开统计。主候选是学习局部多尺度H(curl)基，在细网格上表达局部细节、以较少全局系数求传输谱和双电场；L005保留完整方程的校正作为对照与备选。检索限定了已有先例和几何适用范围，未宣称全领域首创、任意区域通用或已证明加速。数值版本仍v0.8、109次运行，E043未执行。

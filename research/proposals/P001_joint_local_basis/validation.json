@@ -1,0 +1,31 @@
+{
+  "date_beijing": "2026-12-04",
+  "type": "document_integrity_validation; not a numerical experiment",
+  "actual_runs_unchanged": 109,
+  "e043": "planned/not_executed",
+  "old_code_library_results_unchanged": true,
+  "only_e043_notes_changed_in_register": true,
+  "input_baseline_hashes_verified": true,
+  "local_links_checked": 30,
+  "broken_links": [],
+  "markdown_code_and_display_math_delimiters": "balanced",
+  "theory_statements": [
+    "P001-A",
+    "P001-B",
+    "P001-C",
+    "P001-D",
+    "P001-E",
+    "P001-F",
+    "P001-G"
+  ],
+  "manual_math_review": [
+    "Shared trace is strong; magnetic trace only projected weak equality.",
+    "Fixed reference lifting used in subspace propagation; variable lifting needs an extra error term.",
+    "Schur comparison is between equal-sized matrices; complement invertibility required inside domain.",
+    "Simple kernel field bound does not imply a general nonlinear eigencluster theorem.",
+    "Real basis teacher construction and complexification dimensions are explicit."
+  ],
+  "new_pdfs": 0,
+  "new_numerical_runs": 0,
+  "git_diff_check": "passed"
+}

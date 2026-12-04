@@ -1,0 +1,1596 @@
+{
+  "query": "Optimal local approximation spaces for component-based static condensation procedures",
+  "url": "https://api.crossref.org/works?query.title=Optimal+local+approximation+spaces+for+component-based+static+condensation+procedures&rows=3",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 8206717,
+      "items": [
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                25
+              ]
+            ],
+            "date-time": "2026-10-25T01:19:59Z",
+            "timestamp": 1792891199634,
+            "version": "4.5.0"
+          },
+          "reference-count": 44,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "5",
+          "funder": [
+            {
+              "DOI": "10.13039/100000181",
+              "name": "Air Force Office of Scientific Research",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "FA9550-09-1-0613"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "FA9550-09-1-0613"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/100000181",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            },
+            {
+              "DOI": "10.13039/100000006",
+              "name": "Office of Naval Research",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "N00014-11-1-0713"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "N00014-11-1-0713"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/100000006",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "SIAM J. Sci. Comput."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2016,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:p>In this paper we introduce local approximation spaces for component-based static condensation (sc) procedures that are optimal in the sense of Kolmogorov. To facilitate simulations for large structures such as aircraft or ships, it is crucial to decrease the number of degrees of freedom on the interfaces, or “ports,” in order to reduce the size of the statically condensed system. To derive optimal port spaces we consider a (compact) transfer operator that acts on the space of harmonic extensions on a two-component system and maps the traces on the ports that lie on the boundary of these components to the trace of the shared port. Solving the eigenproblem for the composition of the transfer operator and its adjoint yields the optimal space. For a related work in the context of the generalized finite element method, we refer the reader to [I. Babuška and R. Lipton, Multiscale Model. Simul., 9 (2011), pp. 373--406]. We further introduce a spectral greedy algorithm to generalize the procedure to the parameter-dependent setting and to construct a quasi-optimal parameter-independent port space. Moreover, it is shown that, given a certain tolerance and an upper bound for the ports in the system, the spectral greedy constructs a port space that yields an sc approximation error on a system of arbitrary configuration which is smaller than this tolerance for all parameters in a rich train set. We present our approach for isotropic linear elasticity, although the idea may be readily applied to any linear coercive problem. Numerical experiments demonstrate the very rapid and exponential convergence both of the eigenvalues and of the sc approximation based on spectral modes for nonseparable and irregular geometries such as an I-beam with an internal crack.</jats:p>",
+          "DOI": "10.1137/15m1009603",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                19
+              ]
+            ],
+            "date-time": "2016-10-19T11:54:28Z",
+            "timestamp": 1476878068000
+          },
+          "page": "A3318-A3356",
+          "source": "Crossref",
+          "is-referenced-by-count": 61,
+          "title": [
+            "Optimal Local Approximation Spaces for Component-Based Static Condensation Procedures"
+          ],
+          "prefix": "10.1137",
+          "volume": "38",
+          "author": [
+            {
+              "given": "Kathrin",
+              "family": "Smetana",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Anthony T.",
+              "family": "Patera",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                19
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "atypb1",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2015.04.016"
+            },
+            {
+              "key": "atypb2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2013117"
+            },
+            {
+              "key": "atypb3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100791051"
+            },
+            {
+              "key": "atypb4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/3.4741"
+            },
+            {
+              "key": "atypb5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100795772"
+            },
+            {
+              "key": "atypb6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/1992260303851"
+            },
+            {
+              "key": "atypb7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2011056"
+            },
+            {
+              "key": "atypb8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/0470091355.ecm015"
+            },
+            {
+              "key": "atypb9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00365-013-9186-2"
+            },
+            {
+              "key": "atypb10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2013.04.045"
+            },
+            {
+              "key": "atypb11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.4543"
+            },
+            {
+              "key": "atypb12",
+              "first-page": "1",
+              "volume": "1",
+              "author": "Eftang J. L.",
+              "year": "2014",
+              "journal-title": "Adv. Modeling Simul. Engrg. Sci."
+            },
+            {
+              "key": "atypb14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2012045"
+            },
+            {
+              "key": "atypb15",
+              "volume-title": "Model Reduction and Approximation: Theory and Algorithms",
+              "author": "Haasdonk B."
+            },
+            {
+              "key": "atypb16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an:2008001"
+            },
+            {
+              "key": "atypb17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-22470-1"
+            },
+            {
+              "key": "atypb18",
+              "first-page": "109",
+              "volume": "41",
+              "author": "Hetmaniuk U.",
+              "year": "2014",
+              "journal-title": "Electron. Trans. Numer. Anal."
+            },
+            {
+              "key": "atypb19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2010007"
+            },
+            {
+              "key": "atypb20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.ifacol.2015.05.005"
+            },
+            {
+              "key": "atypb21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/3.2947"
+            },
+            {
+              "key": "atypb22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2012022"
+            },
+            {
+              "key": "atypb23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2013.02.013"
+            },
+            {
+              "key": "atypb24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2012.02.005"
+            },
+            {
+              "key": "atypb25",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.camwa.2015.12.001"
+            },
+            {
+              "key": "atypb26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.3078"
+            },
+            {
+              "key": "atypb27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00366-006-0049-3"
+            },
+            {
+              "key": "atypb28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2010.12.026"
+            },
+            {
+              "key": "atypb29",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2307/1968691"
+            },
+            {
+              "key": "atypb30",
+              "volume-title": "Non-homogeneous Boundary Value Problems and Applications \\textup1",
+              "author": "Lions J.-L.",
+              "year": "1972"
+            },
+            {
+              "key": "atypb31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1015197908587"
+            },
+            {
+              "key": "atypb32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S1064827502419932"
+            },
+            {
+              "key": "atypb33",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.apnum.2013.12.001"
+            },
+            {
+              "key": "atypb34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10444-014-9396-6"
+            },
+            {
+              "key": "atypb35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2008.07.025"
+            },
+            {
+              "key": "atypb36",
+              "volume-title": "Matrix Methods in Elastomechanics",
+              "author": "Pestel E. C.",
+              "year": "1963"
+            },
+            {
+              "key": "atypb37",
+              "doi-asserted-by": "crossref",
+              "unstructured": "A. Pinkus,\n                      $n$-Widths in Approximation Theory\n                      , Ergeb. Math. Grenzgeb. (3) 7, Springer-Verlag, Berlin, 1985.",
+              "DOI": "10.1007/978-3-642-69894-1"
+            },
+            {
+              "key": "atypb38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-319-15431-2"
+            },
+            {
+              "key": "atypb39",
+              "volume-title": "Domain Decomposition Methods for Partial Differential Equations, reprint, Numerical Mathematics and Scientific Computation",
+              "author": "Quarteroni A.",
+              "year": "2005"
+            },
+            {
+              "key": "atypb40",
+              "first-page": "393",
+              "volume-title": "Proceedings of Algoritmy 2012, Conference on Scientific Computing, Vysoke Tatry, Podbanske, 2012",
+              "author": "Schindler F.",
+              "year": "2012"
+            },
+            {
+              "key": "atypb41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2014.09.020"
+            },
+            {
+              "key": "atypb42",
+              "volume-title": "Fully localized a posteriori error estimation for the port reduced static condensation reduced basis element method, in preparation",
+              "author": "Smetana K.",
+              "year": "2016"
+            },
+            {
+              "key": "atypb43",
+              "volume-title": "Stiffened Plates: Bending, Stability, and Vibrations",
+              "author": "Troitsky M. S.",
+              "year": "1976"
+            },
+            {
+              "key": "atypb44",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2514/6.2003-3847"
+            },
+            {
+              "key": "atypb45",
+              "volume-title": "Vibration Problems in Engineering",
+              "author": "Weaver W.",
+              "year": "1990"
+            }
+          ],
+          "container-title": [
+            "SIAM Journal on Scientific Computing"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/15M1009603",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T15:26:48Z",
+            "timestamp": 1787326008000
+          },
+          "score": 61.10905,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/15M1009603"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2016,
+                1
+              ]
+            ]
+          },
+          "references-count": 44,
+          "journal-issue": {
+            "issue": "5",
+            "published-print": {
+              "date-parts": [
+                [
+                  2016,
+                  1
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/15M1009603"
+          ],
+          "URL": "https://doi.org/10.1137/15m1009603",
+          "ISSN": [
+            "1064-8275",
+            "1095-7197"
+          ],
+          "issn-type": [
+            {
+              "value": "1064-8275",
+              "type": "print"
+            },
+            {
+              "value": "1095-7197",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2016,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                20
+              ]
+            ],
+            "date-time": "2026-11-20T12:49:52Z",
+            "timestamp": 1795178992806,
+            "version": "4.10.3"
+          },
+          "reference-count": 72,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "1",
+          "funder": [
+            {
+              "DOI": "10.13039/501100001659",
+              "name": "Deutsche Forschungsgemeinschaft",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "EXC 2044-390685587"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "EXC 2044-390685587"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001659",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Multiscale Model. Simul."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2022,
+                3
+              ]
+            ]
+          },
+          "abstract": "<jats:p>We propose local space-time approximation spaces for parabolic problems that are optimal in the sense of Kolmogorov and may be employed in multiscale and domain decomposition methods. The diffusion coefficient can be arbitrarily rough in space and time. To construct local approximation spaces we consider a compact transfer operator that acts on the space of local solutions and covers the full time dimension. The optimal local spaces are then given by the left singular vectors of the transfer operator. To prove compactness of the latter we combine a suitable parabolic Caccioppoli inequality with the compactness theorem of Aubin--Lions. In contrast to the elliptic setting [I. Babuška and R. Lipton, Multiscale Model. Simul., 9 (2011), pp. 373--406] we need an additional regularity result to combine the two results. Furthermore, we employ the generalized finite element method to couple local spaces and construct an approximation of the global solution. Since our approach yields reduced space-time bases, the computation of the global approximation does not require a time stepping method and is thus computationally efficient. Moreover, we derive rigorous local and global a priori error bounds. In detail, we bound the global approximation error in a graph norm by the local errors in the $L^2(H^1)$-norm, noting that the space the transfer operator maps to is equipped with this norm. Numerical experiments demonstrate an exponential decay of the singular values of the transfer operator and the local and global approximation errors for problems with high contrast or multiscale structure regarding space and time.</jats:p>",
+          "DOI": "10.1137/20m1384294",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                31
+              ]
+            ],
+            "date-time": "2022-03-31T10:24:59Z",
+            "timestamp": 1648722299000
+          },
+          "page": "551-582",
+          "source": "Crossref",
+          "is-referenced-by-count": 18,
+          "title": [
+            "Optimal Local Approximation Spaces for Parabolic Problems"
+          ],
+          "prefix": "10.1137",
+          "volume": "20",
+          "author": [
+            {
+              "given": "Julia",
+              "family": "Schleuß",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Kathrin",
+              "family": "Smetana",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                31
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "atypb1",
+              "first-page": "393",
+              "author": "Albrecht F.",
+              "year": "2012",
+              "journal-title": "Publishing House of STU"
+            },
+            {
+              "key": "atypb2",
+              "doi-asserted-by": "crossref",
+              "unstructured": "R. Andreev,\n                      Stability of Space-Time Petrov-Galerkin Discretizations for Parabolic Evolution Equations\n                      , PhD thesis, ETH Zürich, Zürich, 2012.",
+              "DOI": "10.1093/imanum/drs014"
+            },
+            {
+              "key": "atypb3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1093/imanum/drs014"
+            },
+            {
+              "key": "atypb4",
+              "first-page": "1",
+              "volume": "2016",
+              "author": "Aramaki J.",
+              "year": "2016",
+              "journal-title": "Electron. J. Differential Equations"
+            },
+            {
+              "key": "atypb5",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-99-01085-6"
+            },
+            {
+              "key": "atypb6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/0731051"
+            },
+            {
+              "key": "atypb7",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2013117"
+            },
+            {
+              "key": "atypb8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100791051"
+            },
+            {
+              "key": "atypb9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2020.112960"
+            },
+            {
+              "key": "atypb10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(96)01087-0"
+            },
+            {
+              "key": "atypb11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00028-013-0174-6"
+            },
+            {
+              "key": "atypb12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/18M1176269"
+            },
+            {
+              "key": "atypb13",
+              "unstructured": "A. Buhr,\n                      Towards Automatic and Reliable Localized Model Order Reduction\n                      , PhD thesis, University of Münster, Münster, Germany, 2019."
+            },
+            {
+              "key": "atypb14",
+              "unstructured": "A. Buhr, L. Iapichino, M. Ohlberger, S. Rave, F. Schindler, and K. Smetana,\n                      Localized model reduction for parameterized problems; in P. Benner, S. Grivet-Talocia, A. Quarteroni, G. Rozza, W.H.A. Schilders, L.M. Sileira (eds.). Model Order Reduction, Volume 2, Snapshot-Based Methods and Algorithms\n                      , Walter De Gruyter, Berlin, 2021."
+            },
+            {
+              "key": "atypb15",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1138480"
+            },
+            {
+              "key": "atypb16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/18M1166432"
+            },
+            {
+              "key": "atypb17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/20M1352922"
+            },
+            {
+              "key": "atypb18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/eect.2015.4.61"
+            },
+            {
+              "key": "atypb19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.camwa.2018.04.028"
+            },
+            {
+              "key": "atypb20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/110823158"
+            },
+            {
+              "key": "atypb21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2010.01.003"
+            },
+            {
+              "key": "atypb22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/num.20640"
+            },
+            {
+              "key": "atypb23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.camwa.2021.11.013"
+            },
+            {
+              "key": "atypb24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4310/CMS.2003.v1.n1.a8"
+            },
+            {
+              "key": "atypb25",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2013.04.045"
+            },
+            {
+              "key": "atypb26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.4543"
+            },
+            {
+              "key": "atypb27",
+              "unstructured": "L. C. Evans,\n                      Partial differential equations\n                      , 2nd ed., Grad. Stud. Math. 19, American Mathematical Society, Providence, RI, 2010."
+            },
+            {
+              "key": "atypb28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0045-7825(98)00079-6"
+            },
+            {
+              "key": "atypb29",
+              "doi-asserted-by": "crossref",
+              "first-page": "332",
+              "DOI": "10.1002/nme.5927",
+              "volume": "116",
+              "author": "Ferrero A.",
+              "year": "2018",
+              "journal-title": "Internat. J. Numer. Methods Engrg."
+            },
+            {
+              "key": "atypb30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142903425409"
+            },
+            {
+              "key": "atypb31",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.petrol.2016.06.030"
+            },
+            {
+              "key": "atypb32",
+              "unstructured": "G. H. Golub and C. F. Van Loan,\n                      Matrix Computations\n                      , 4th ed. Johns Hopkins Stud. Math. Sci., Johns Hopkins University Press, Baltimore, MD, 2013."
+            },
+            {
+              "key": "atypb33",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/11082138X"
+            },
+            {
+              "key": "atypb34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/gamm.201310004"
+            },
+            {
+              "key": "atypb35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S1064827599355840"
+            },
+            {
+              "key": "atypb36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/090771806"
+            },
+            {
+              "key": "atypb37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1553/etna_vol48s156"
+            },
+            {
+              "key": "atypb38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1006/jcph.1997.5682"
+            },
+            {
+              "key": "atypb39",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/0377-0427(96)00025-8"
+            },
+            {
+              "key": "atypb40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2012022"
+            },
+            {
+              "key": "atypb41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2012.02.005"
+            },
+            {
+              "key": "atypb42",
+              "doi-asserted-by": "crossref",
+              "unstructured": "M. Kapteyn, D. Knezevic, D. Huynh, M. Tran, and K. Willcox,\n                      Data-driven physics-based digital twins via a library of component-based reduced-order models\n                      , Internat. J. Numer. Methods Engrg. (2020),https://doi.org/10.1002/nme.6423.",
+              "DOI": "10.1002/nme.6423"
+            },
+            {
+              "key": "atypb43",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.4773"
+            },
+            {
+              "key": "atypb44",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0002-9947-08-04485-1"
+            },
+            {
+              "key": "atypb45",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S0036142901388081"
+            },
+            {
+              "key": "atypb46",
+              "unstructured": "D. J. Knezevic, H. Kang, P. Sharma, G. Malinowski, T. T. Nguyen,\n                      Structural integrity management of offshore structures via RB-FEA and fast full load mapping based digital twins\n                      , in The 28th International Ocean and Polar Engineering Conference, International Society of Offshore and Polar Engineers, Cupertino, CA, 2018."
+            },
+            {
+              "key": "atypb47",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2307/1968691"
+            },
+            {
+              "key": "atypb48",
+              "doi-asserted-by": "crossref",
+              "unstructured": "R. B. Lehoucq, D. C. Sorensen, and C. Yang,\n                      ARPACK Users' Guide: Solution of Large-Scale Eigenvalue Problems with Implicitly Restarted Arnoldi Methods\n                      , SIAM, Philadelphia, 1998.",
+              "DOI": "10.1137/1.9780898719628"
+            },
+            {
+              "key": "atypb49",
+              "doi-asserted-by": "crossref",
+              "unstructured": "J.L. Lions and E. Magenes,\n                      Non-homogeneous Boundary Value Problems and Applications.Vol. II\n                      , Springer, New York, 1972.",
+              "DOI": "10.1007/978-3-642-65217-2"
+            },
+            {
+              "key": "atypb50",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1015197908587"
+            },
+            {
+              "key": "atypb51",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/S1064827502419932"
+            },
+            {
+              "key": "atypb52",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-017-0905-7"
+            },
+            {
+              "key": "atypb53",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02868-8"
+            },
+            {
+              "key": "atypb54",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10444-014-9396-6"
+            },
+            {
+              "key": "atypb55",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-06-01909-0"
+            },
+            {
+              "key": "atypb56",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jde.2015.04.028"
+            },
+            {
+              "key": "atypb57",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1013894"
+            },
+            {
+              "key": "atypb58",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100813968"
+            },
+            {
+              "key": "atypb59",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2017.06.037"
+            },
+            {
+              "key": "atypb60",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2013118"
+            },
+            {
+              "key": "atypb61",
+              "doi-asserted-by": "crossref",
+              "unstructured": "A. Pinkus,\n                      n-Widths in Approximation Theory\n                      , Ergeb. Math. Grenzgeb. (3) 7, Springer, Berlin, 1985.",
+              "DOI": "10.1007/978-3-642-69894-1"
+            },
+            {
+              "key": "atypb62",
+              "unstructured": "M. Renardy and R. C. Rogers,\n                      An Introduction to Partial Differential Equations\n                      , Texts Appl. Math. 13, Springer, New York, 2004."
+            },
+            {
+              "key": "atypb63",
+              "unstructured": "J. Schleuß,\n                      Source Code to “Optimal Local Approximation Spaces for Parabolic Problems”\n                      ,https://doi.org/10.5281/zenodo.4275561, (2020)."
+            },
+            {
+              "key": "atypb64",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-08-02205-9"
+            },
+            {
+              "key": "atypb65",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF01762360"
+            },
+            {
+              "key": "atypb66",
+              "first-page": "1",
+              "author": "Smetana K.",
+              "year": "2020",
+              "journal-title": "Switzerland"
+            },
+            {
+              "key": "atypb67",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1009603"
+            },
+            {
+              "key": "atypb68",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-013-0576-y"
+            },
+            {
+              "key": "atypb69",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1093/imanum/drz069"
+            },
+            {
+              "key": "atypb70",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF01168452"
+            },
+            {
+              "key": "atypb71",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1116830"
+            },
+            {
+              "key": "atypb72",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2013-02782-2"
+            }
+          ],
+          "container-title": [
+            "Multiscale Modeling &amp; Simulation"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/20M1384294",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                20
+              ]
+            ],
+            "date-time": "2026-08-20T13:53:02Z",
+            "timestamp": 1787233982000
+          },
+          "score": 30.408724,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/20M1384294"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2022,
+                3
+              ]
+            ]
+          },
+          "references-count": 72,
+          "journal-issue": {
+            "issue": "1",
+            "published-print": {
+              "date-parts": [
+                [
+                  2022,
+                  3
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/20M1384294"
+          ],
+          "URL": "https://doi.org/10.1137/20m1384294",
+          "ISSN": [
+            "1540-3459",
+            "1540-3467"
+          ],
+          "issn-type": [
+            {
+              "value": "1540-3459",
+              "type": "print"
+            },
+            {
+              "value": "1540-3467",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2022,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                20
+              ]
+            ],
+            "date-time": "2026-11-20T12:49:52Z",
+            "timestamp": 1795178992837,
+            "version": "4.10.3"
+          },
+          "reference-count": 64,
+          "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+          "issue": "3",
+          "funder": [
+            {
+              "DOI": "10.13039/501100001659",
+              "name": "Deutsche Forschungsgemeinschaft",
+              "doi-asserted-by": "publisher",
+              "award": [
+                "EXC 2044-39065587"
+              ],
+              "award-info": [
+                {
+                  "award-number": [
+                    "EXC 2044-39065587"
+                  ]
+                }
+              ],
+              "id": [
+                {
+                  "id": "10.13039/501100001659",
+                  "id-type": "DOI",
+                  "asserted-by": "publisher"
+                }
+              ]
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "SIAM J. Sci. Comput."
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                30
+              ]
+            ]
+          },
+          "abstract": "<jats:p>Abstract.</jats:p>\n                  <jats:p>We target time-dependent partial differential equations (PDEs) with heterogeneous coefficients in space and time. To tackle these problems, we construct reduced basis/multiscale ansatz functions defined in space that can be combined with time stepping schemes within model order reduction or multiscale methods. To that end, we propose to perform several simulations of the PDE for a few time steps in parallel starting at different, randomly drawn start points, prescribing random initial conditions; applying a singular value decomposition to a subset of the so obtained snapshots yields the reduced basis/multiscale ansatz functions. This facilitates constructing the reduced basis/multiscale ansatz functions in an embarrassingly parallel manner. In detail, we suggest using a data-dependent probability distribution based on the data functions of the PDE to select the start points. Each local in time simulation of the PDE with random initial conditions approximates a local approximation space in one time point that is optimal in the sense of Kolmogorov. The derivation of these optimal local approximation spaces which are spanned by the left singular vectors of a compact transfer operator that maps arbitrary initial conditions to the solution of the PDE in a later point of time is one other main contribution of this paper. By solving the PDE locally in time with random initial conditions, we construct local ansatz spaces in time that converge provably at a quasi-optimal rate and allow for local error control. Numerical experiments demonstrate that the proposed method can outperform existing methods like the proper orthogonal decomposition even in a sequential setting and is well capable of approximating advection-dominated problems.</jats:p>",
+          "DOI": "10.1137/22m1481002",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                17
+              ]
+            ],
+            "date-time": "2023-05-17T10:20:36Z",
+            "timestamp": 1684318836000
+          },
+          "page": "A1066-A1096",
+          "source": "Crossref",
+          "is-referenced-by-count": 6,
+          "title": [
+            "Randomized Quasi-Optimal Local Approximation Spaces in Time"
+          ],
+          "prefix": "10.1137",
+          "volume": "45",
+          "author": [
+            {
+              "given": "Julia",
+              "family": "Schleuß",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Faculty of Mathematics and Computer Science, University of Münster, Einsteinstraße 62, 48149 Münster, Germany."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "ORCID": "https://orcid.org/0000-0003-4245-6586",
+              "authenticated-orcid": true,
+              "given": "Kathrin",
+              "family": "Smetana",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Department of Mathematical Sciences, Stevens Institute of Technology, Hoboken, NJ 07030 USA."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Lukas",
+              "family": "ter Maat",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "University of Twente, 7522 NB Enschede, The Netherlands."
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "351",
+          "published-online": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                15
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "ref1",
+              "volume": "28",
+              "author": "Alaoui A.",
+              "year": "2015",
+              "journal-title": "Adv. Neural Inf. Process. Syst."
+            },
+            {
+              "key": "ref2",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100791051"
+            },
+            {
+              "key": "ref3",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1146/annurev.fl.25.010193.002543"
+            },
+            {
+              "key": "ref4",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/16M1094476"
+            },
+            {
+              "key": "ref5",
+              "first-page": "235",
+              "volume-title": "Model Order Reduction: Volume 2: Snapshot-Based Methods and Algorithms",
+              "author": "Buhr A.",
+              "year": "2020"
+            },
+            {
+              "key": "ref6",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1138480"
+            },
+            {
+              "key": "ref7",
+              "doi-asserted-by": "crossref",
+              "first-page": "131",
+              "DOI": "10.1007/3-540-27909-1_5",
+              "volume-title": "Dimension Reduction of Large-Scale Systems",
+              "author": "Chahlaoui Y.",
+              "year": "2005"
+            },
+            {
+              "key": "ref8",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/18M1166432"
+            },
+            {
+              "key": "ref9",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2118/72469-PA"
+            },
+            {
+              "key": "ref10",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.camwa.2018.04.028"
+            },
+            {
+              "key": "ref11",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s11222-016-9671-0"
+            },
+            {
+              "key": "ref12",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/noti2202"
+            },
+            {
+              "key": "ref13",
+              "doi-asserted-by": "crossref",
+              "unstructured": "A. Deshpande  and \nL. Rademacher , Efficient volume sampling for row/column subset selection, in Proceedings of the 51st Annual Symposium on Foundations of Computer Science, IEEE, 2010, pp. 329–338.",
+              "DOI": "10.1109/FOCS.2010.38"
+            },
+            {
+              "key": "ref14",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.4086/toc.2006.v002a012"
+            },
+            {
+              "key": "ref15",
+              "first-page": "3475",
+              "volume": "13",
+              "author": "Drineas P.",
+              "year": "2012",
+              "journal-title": "J. Mach. Learn. Res."
+            },
+            {
+              "key": "ref16",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1145/2842602"
+            },
+            {
+              "key": "ref17",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/07070471X"
+            },
+            {
+              "key": "ref18",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1002/nme.4543"
+            },
+            {
+              "key": "ref19",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-1-4757-4355-5"
+            },
+            {
+              "key": "ref20",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1145/1039488.1039494"
+            },
+            {
+              "key": "ref21",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.56021/9781421407944"
+            },
+            {
+              "key": "ref22",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/11082138X"
+            },
+            {
+              "key": "ref23",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/090771806"
+            },
+            {
+              "key": "ref24",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2012022"
+            },
+            {
+              "key": "ref25",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.cma.2012.02.005"
+            },
+            {
+              "key": "ref26",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.2307/1968691"
+            },
+            {
+              "key": "ref27",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s002110100282"
+            },
+            {
+              "key": "ref28",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/TAC.2003.812779"
+            },
+            {
+              "key": "ref29",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/1.9780898719628"
+            },
+            {
+              "key": "ref30",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/S0764-4442(00)01793-6"
+            },
+            {
+              "key": "ref31",
+              "series-title": "Multiscale Model. Simul., 20",
+              "volume-title": "A space-time multiscale method for parabolic problems",
+              "author": "Ljung P.",
+              "year": "2022"
+            },
+            {
+              "key": "ref32",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/21M1406179"
+            },
+            {
+              "key": "ref33",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1023/A:1015197908587"
+            },
+            {
+              "key": "ref34",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1073/pnas.0803205106"
+            },
+            {
+              "key": "ref35",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s00211-017-0905-7"
+            },
+            {
+              "key": "ref36",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-2014-02868-8"
+            },
+            {
+              "key": "ref37",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.acha.2010.02.003"
+            },
+            {
+              "key": "ref38",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/TAC.1981.1102568"
+            },
+            {
+              "key": "ref39",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/140974596"
+            },
+            {
+              "key": "ref40",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/100813968"
+            },
+            {
+              "key": "ref41",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1016/j.jcp.2017.06.037"
+            },
+            {
+              "key": "ref42",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1051/m2an/2013118"
+            },
+            {
+              "key": "ref43",
+              "series-title": "Ergeb. Math. Grenzgeb. (3)",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1007/978-3-642-69894-1",
+              "volume-title": "-Widths in Approximation Theory",
+              "volume": "7",
+              "author": "Pinkus A.",
+              "year": "1985"
+            },
+            {
+              "key": "ref44",
+              "series-title": "Texts Appl. Math. 13",
+              "volume-title": "An Introduction to Partial Differential Equations",
+              "author": "Renardy M.",
+              "year": "2004"
+            },
+            {
+              "key": "ref45",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1142/S0218127405012429"
+            },
+            {
+              "key": "ref46",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/19M1243270"
+            },
+            {
+              "key": "ref47",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/TAC.2003.822862"
+            },
+            {
+              "key": "ref48",
+              "unstructured": "J. Schleuß , Source Code to “Randomized Quasi-Optimal Local Approximation Spaces in Time,” 2022, https://doi.org/10.5281/zenodo.6287484."
+            },
+            {
+              "key": "ref49",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/20M1384294"
+            },
+            {
+              "key": "ref50",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1017/S0022112010001217"
+            },
+            {
+              "key": "ref51",
+              "volume": "27",
+              "author": "Schober M.",
+              "year": "2014",
+              "journal-title": "Adv. Neural Inf. Process. Syst."
+            },
+            {
+              "key": "ref52",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s11222-017-9798-7"
+            },
+            {
+              "key": "ref53",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/S0025-5718-08-02205-9"
+            },
+            {
+              "key": "ref54",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/TAC.1983.1103331"
+            },
+            {
+              "key": "ref55",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/BF01762360"
+            },
+            {
+              "key": "ref56",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1090/qam/910462"
+            },
+            {
+              "key": "ref57",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/15M1009603"
+            },
+            {
+              "key": "ref58",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1137/17M1116830"
+            },
+            {
+              "key": "ref59",
+              "unstructured": "L. Ter Maat , Random Initial Conditions in Model Order Reduction, Bachelor‘s thesis, University of Twente, 2019."
+            },
+            {
+              "key": "ref60",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.3934/jcd.2014.1.391"
+            },
+            {
+              "key": "ref61",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/s10444-019-09701-0"
+            },
+            {
+              "key": "ref62",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1109/TAC.1983.1103333"
+            },
+            {
+              "key": "ref63",
+              "doi-asserted-by": "publisher",
+              "DOI": "10.1007/978-3-322-96662-9"
+            },
+            {
+              "key": "ref64",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1561/0400000060",
+              "volume": "10",
+              "author": "Woodruff D. P.",
+              "year": "2014",
+              "journal-title": "Found. Trends Theor. Comput. Sci."
+            }
+          ],
+          "container-title": [
+            "SIAM Journal on Scientific Computing"
+          ],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://epubs.siam.org/doi/pdf/10.1137/22M1481002",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                21
+              ]
+            ],
+            "date-time": "2026-08-21T17:51:49Z",
+            "timestamp": 1787334709000
+          },
+          "score": 29.11366,
+          "resource": {
+            "primary": {
+              "URL": "https://epubs.siam.org/doi/10.1137/22M1481002"
+            }
+          },
+          "issued": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                15
+              ]
+            ]
+          },
+          "references-count": 64,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  2023,
+                  6,
+                  30
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "10.1137/22M1481002"
+          ],
+          "URL": "https://doi.org/10.1137/22m1481002",
+          "ISSN": [
+            "1064-8275",
+            "1095-7197"
+          ],
+          "issn-type": [
+            {
+              "value": "1064-8275",
+              "type": "print"
+            },
+            {
+              "value": "1095-7197",
+              "type": "electronic"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                15
+              ]
+            ]
+          }
+        }
+      ],
+      "items-per-page": 3,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}
