@@ -1,0 +1,14 @@
+{
+  "sparse_factor_seconds": 0.01202297699637711,
+  "full_beta_check_seconds": 0.4248881040257402,
+  "full_beta": 0.07583555970654553,
+  "native_residuals": [
+    2.769597630208574e-15,
+    2.769597630208574e-15,
+    2.769597630208574e-15,
+    2.6840850151025013e-15,
+    2.6840850151025013e-15,
+    2.6840850151025013e-15
+  ],
+  "action_cost_includes_native_residual_check": true
+}

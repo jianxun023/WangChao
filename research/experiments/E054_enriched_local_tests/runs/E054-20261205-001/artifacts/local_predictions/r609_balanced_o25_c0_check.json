@@ -1,0 +1,12 @@
+{
+  "case_id": "r609_balanced_o25_c0",
+  "basis_rank": 609,
+  "raw_relative_sigma": 0.0012685332429595141,
+  "raw_adjoint_relative_residual": 8.481024055272767,
+  "anchor_beta": 0.004320134245800729,
+  "anchor_relative_sigma": 0.00031004307019934615,
+  "normalized_adjoint_residual_norm": 295.59297345368765,
+  "normalized_projected_residual_defect": 4.8468766220193755e-17,
+  "gram_defect": 2.549284559140437e-14,
+  "coarse_balance_relative_defect": 8.296933653586783e-18
+}

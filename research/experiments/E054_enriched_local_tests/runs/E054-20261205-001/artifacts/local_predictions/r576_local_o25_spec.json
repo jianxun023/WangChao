@@ -1,0 +1,20 @@
+{
+  "case_id": "r576_local_o25",
+  "method": "local_o25",
+  "final_dofs": 576,
+  "p1": 256,
+  "p0": 256,
+  "q": 64,
+  "preparation_seconds": 0.8743919138796628,
+  "status": "completed",
+  "meets_accuracy": false,
+  "meets_two_field_accuracy": false,
+  "basis_rank": 576,
+  "test_build_seconds": 0.33009812101954594,
+  "test_diagnostic_seconds": 0.9053727880236693,
+  "assembly_seconds": 0.17861250397982076,
+  "eigensolve_seconds": 3.9515712789725512,
+  "refinement_seconds": 0.0,
+  "predicted_root_count": 5,
+  "prediction_archive_seconds": 0.3567443679785356
+}

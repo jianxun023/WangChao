@@ -1,0 +1,20 @@
+{
+  "case_id": "r576_exact_sparse",
+  "method": "exact_sparse",
+  "final_dofs": 576,
+  "p1": 256,
+  "p0": 256,
+  "q": 64,
+  "preparation_seconds": 0.01202297699637711,
+  "status": "completed",
+  "meets_accuracy": false,
+  "meets_two_field_accuracy": false,
+  "basis_rank": 576,
+  "test_build_seconds": 0.31508074299199507,
+  "test_diagnostic_seconds": 0.9578658749815077,
+  "assembly_seconds": 0.18431560200406238,
+  "eigensolve_seconds": 3.645291852997616,
+  "refinement_seconds": 0.0,
+  "predicted_root_count": 5,
+  "prediction_archive_seconds": 0.37723544402979314
+}

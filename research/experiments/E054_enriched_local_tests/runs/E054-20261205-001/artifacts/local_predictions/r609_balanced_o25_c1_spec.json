@@ -1,0 +1,20 @@
+{
+  "case_id": "r609_balanced_o25_c1",
+  "method": "balanced_o25_c1",
+  "final_dofs": 609,
+  "p1": 289,
+  "p0": 256,
+  "q": 64,
+  "preparation_seconds": 1.0459344889386557,
+  "status": "completed",
+  "meets_accuracy": false,
+  "meets_two_field_accuracy": false,
+  "basis_rank": 609,
+  "test_build_seconds": 0.5770838349708356,
+  "test_diagnostic_seconds": 1.0760532210115343,
+  "assembly_seconds": 0.1925282499869354,
+  "eigensolve_seconds": 4.281349135038909,
+  "refinement_seconds": 0.0,
+  "predicted_root_count": 5,
+  "prediction_archive_seconds": 0.3738471000106074
+}

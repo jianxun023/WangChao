@@ -1,0 +1,14 @@
+{
+  "completed_runs": 120,
+  "experiment": "E054",
+  "cases": 10,
+  "local_passes_by_dimension": {
+    "576": 0,
+    "609": 0
+  },
+  "two_field_success_cases": [
+    "r609_exact_sparse"
+  ],
+  "cost_potential_cases": [],
+  "new_training": false
+}

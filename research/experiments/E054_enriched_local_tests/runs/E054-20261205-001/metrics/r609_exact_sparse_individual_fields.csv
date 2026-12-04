@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+r609_exact_sparse,0,E1,True,0.0022516699006148917,0.0022790007425870402
+r609_exact_sparse,0,E0,True,0.0023070220596350913,0.0022790007425870402
+r609_exact_sparse,1,E1,True,0.001310741239392645,
+r609_exact_sparse,1,E0,True,0.001829810426126776,
+r609_exact_sparse,2,E1,True,0.0010113031424867427,
+r609_exact_sparse,2,E0,True,0.0026504739375739564,

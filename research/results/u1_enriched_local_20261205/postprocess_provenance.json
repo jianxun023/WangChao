@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_enriched_local_report.py",
+  "script_sha256": "140fd7601684c0ec556fe12d1fa9ce9173d22440da0bc4aff8322c8c94ed8cdc",
+  "source_run_manifest_sha256": "83b9042b59061501af3fd13a1c11d5ff679299bff42a1b0c7ae8714d81613a70",
+  "type": "postprocessing frozen outputs; not a new experiment",
+  "figure_sources": {
+    "field_comparison": "all 10 cases; maximum E1 and E0 cluster gap in percent; log y axis",
+    "stage_costs": "all 10 validated_stage_seconds; reused historical spaces"
+  }
+}

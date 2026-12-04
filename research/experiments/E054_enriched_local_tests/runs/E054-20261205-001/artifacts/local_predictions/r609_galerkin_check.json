@@ -1,0 +1,12 @@
+{
+  "case_id": "r609_galerkin",
+  "basis_rank": 609,
+  "raw_relative_sigma": 0.9999999999999982,
+  "raw_adjoint_relative_residual": 3.13136917568706,
+  "anchor_beta": 0.02521272402838756,
+  "anchor_relative_sigma": 0.0017961239119528131,
+  "normalized_adjoint_residual_norm": 96.99284563821722,
+  "normalized_projected_residual_defect": 2.409179466318725e-17,
+  "gram_defect": 2.2444480695561614e-14,
+  "coarse_balance_relative_defect": null
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "r609_galerkin",
+  "method": "galerkin",
+  "final_dofs": 609,
+  "p1": 289,
+  "p0": 256,
+  "q": 64,
+  "preparation_seconds": 0,
+  "status": "completed",
+  "meets_accuracy": false,
+  "meets_two_field_accuracy": false,
+  "basis_rank": 609,
+  "test_build_seconds": 0.09089535305975005,
+  "test_diagnostic_seconds": 0.9803328190464526,
+  "assembly_seconds": 0.19218316400656477,
+  "eigensolve_seconds": 4.210545504000038,
+  "refinement_seconds": 0.0,
+  "predicted_root_count": 9,
+  "prediction_archive_seconds": 0.241924514004495
+}

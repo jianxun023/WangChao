@@ -1,0 +1,12 @@
+{
+  "case_id": "r609_exact_sparse",
+  "basis_rank": 609,
+  "raw_relative_sigma": 0.005409194358862993,
+  "raw_adjoint_relative_residual": 5.3637751375937704e-14,
+  "anchor_beta": 0.07583585792810556,
+  "anchor_relative_sigma": 0.005409194358862995,
+  "normalized_adjoint_residual_norm": 5.733311098204879e-13,
+  "normalized_projected_residual_defect": 9.717445551236843e-18,
+  "gram_defect": 2.906070841058745e-14,
+  "coarse_balance_relative_defect": null
+}

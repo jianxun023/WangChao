@@ -1,0 +1,20 @@
+{
+  "case_id": "r609_local_o25",
+  "method": "local_o25",
+  "final_dofs": 609,
+  "p1": 289,
+  "p0": 256,
+  "q": 64,
+  "preparation_seconds": 0.8743919138796628,
+  "status": "completed",
+  "meets_accuracy": false,
+  "meets_two_field_accuracy": false,
+  "basis_rank": 609,
+  "test_build_seconds": 0.3702536170021631,
+  "test_diagnostic_seconds": 0.9926226499956101,
+  "assembly_seconds": 0.19894099095836282,
+  "eigensolve_seconds": 4.571231124980841,
+  "refinement_seconds": 0.0,
+  "predicted_root_count": 5,
+  "prediction_archive_seconds": 0.4283615570166148
+}

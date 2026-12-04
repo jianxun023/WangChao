@@ -1,0 +1,12 @@
+{
+  "case_id": "r576_local_o25",
+  "basis_rank": 576,
+  "raw_relative_sigma": 0.0019820792123821382,
+  "raw_adjoint_relative_residual": 10.080645798695574,
+  "anchor_beta": 0.016768795465699052,
+  "anchor_relative_sigma": 0.0025598563318650703,
+  "normalized_adjoint_residual_norm": 75.03424944661532,
+  "normalized_projected_residual_defect": 2.3622927561516377e-17,
+  "gram_defect": 2.3411423787822626e-14,
+  "coarse_balance_relative_defect": null
+}

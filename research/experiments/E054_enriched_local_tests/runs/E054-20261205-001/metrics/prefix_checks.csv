@@ -1,0 +1,6 @@
+method,prefix_relative_difference
+galerkin,0.0
+local_o25,0.0
+balanced_o25_c0,0.0
+balanced_o25_c1,0.0
+exact_sparse,0.0

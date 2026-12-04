@@ -1,0 +1,58 @@
+{
+  "scope": "independent saved operator, physical field, cost and archive checks; no new experiment",
+  "checked_at_utc": "2026-12-04T17:55:06.552776+00:00",
+  "validator_sha256": "3dcf41f88a6d5b9e91b18a7e728e4f54daeccac11f2d40463a88c18357d57abb",
+  "field_audit_sha256": "a96053283d71b1fe3b646368c9ec803f6f09ec7f025cf2fe446f33a12afa480c",
+  "physics_loader_sha256": "68a080429e31607947d07a20424be39e0450503bba79ba3dc095055e3e5676dd",
+  "passed": true,
+  "historical_runs_preserved": 119,
+  "completed_runs": 120,
+  "manifest_entries_verified": 358,
+  "local_seal_files_verified": 49,
+  "all_prediction_seal_files_verified": 52,
+  "local_before_global_and_reference_verified": true,
+  "scored_cases": 10,
+  "field_pairs_checked": 60,
+  "field_errors": {
+    "projected": 1.840136798307179e-16,
+    "reconstruction": 8.099480309435105e-16,
+    "joint_gap": 1.9331801784372438e-13,
+    "individual_gap": 3.011247935030825e-13,
+    "phase": 3.8496072649052415e-13,
+    "dual": 0.0
+  },
+  "operator_errors": {
+    "action": 2.0949408754325983e-14,
+    "normalized_residual": 1.7053025658242404e-13,
+    "test_space_gap": 0.0
+  },
+  "maximum_patch_structure_error": 2.660047671219042e-13,
+  "coarse_prolongation_checks": {
+    "c0": {
+      "constant": 0.0,
+      "gradient": 0.0,
+      "mass": 2.311380514658812e-16,
+      "curl": 3.7241979399191863e-16,
+      "constraints": 4.209202359356871e-16,
+      "gram": 2.2533582505648066e-15,
+      "image": 7.286156602529474e-16
+    },
+    "c1": {
+      "constant": 0.0,
+      "gradient": 0.0,
+      "mass": 1.3685678228205307e-16,
+      "curl": 1.3728456829231991e-16,
+      "constraints": 7.488432212151625e-16,
+      "gram": 6.156955260281163e-15,
+      "image": 8.991943474449315e-16
+    }
+  },
+  "maximum_best_gap_error": 1.1102230246251565e-16,
+  "best_gap_rows_verified": 18,
+  "same_operator_prefix_checks": 5,
+  "timing_repetitions_verified": 30,
+  "paired_metric_changes_verified": 45,
+  "documents_checked": 10,
+  "links_checked": 212,
+  "visual_review": "Both PNGs inspected: ten cases, separate two-field metrics, log-axis label and complete cost comparison."
+}

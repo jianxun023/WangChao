@@ -1,0 +1,29 @@
+{
+  "common": {
+    "input_space_seconds": 0.5572808660217561,
+    "native_assembly_seconds": 0.3588885709759779
+  },
+  "setup": {
+    "local": {
+      "geometry_seconds": 0.5336358959903009,
+      "union_dimension": 866,
+      "matrix_seconds": 0.24977941991528496,
+      "factor_seconds": 0.012694220058619976,
+      "check_seconds": 0.07828237791545689
+    },
+    "c0": {
+      "geometry_seconds": 0.12093678303062916,
+      "dimension": 20,
+      "matrix_seconds": 0.003292405977845192,
+      "factor_seconds": 4.078703932464123e-05,
+      "check_seconds": 0.00018016796093434095
+    },
+    "c1": {
+      "geometry_seconds": 0.15483580500585958,
+      "dimension": 122,
+      "matrix_seconds": 0.0146615449921228,
+      "factor_seconds": 0.0003201220533810556,
+      "check_seconds": 0.0017251030076295137
+    }
+  }
+}
