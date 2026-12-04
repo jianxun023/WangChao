@@ -1,5 +1,7 @@
 # 三维色散 Maxwell 神经降阶方法研究档案
 
+2026-12-04新增[P001完整方案](proposals/P001_complete_v1/README.md)，含可阅读PDF、网络/损失/选组定义、在线失败规则、阶段U0—U6和原理论证明快照。强调冻结生成器后重做选择标签，新问题不使用精确场在线选基，二次线性化按2r计数。原P001与CS补充保持不变；仍109次运行，E043未执行。
+
 2026-12-04新增[P001-CS补充](proposals/P001_CS_sparsity/README.md)：先在冻结候选字典中按公共迹/双场结构选少量组，再研究减少残差观测。CS-A至D明确RIP不能直接套在具有稀疏特征核的矩阵上，并推导固定字典、有限候选族和有限仿射频率展开下的高斯残差范数嵌入及准最优关系。P001原文和哈希不变；谱完整性仍需原条件，没有新的全文阅读、训练或数值运行。
 
 2026-12-04新增[P001具体方案](proposals/P001_joint_local_basis/README.md)：共同压缩边界与两个场的局部内部方向，最终只求小空间系数；直接耦合形式避免把低秩响应塞回完整边界行列式。谱计数需另满足补空间稳定与全轮廓反馈条件，廉价可靠界仍待研究。见[通俗说明](proposals/P001_joint_local_basis/plain_summary.md)、[完整条件式证明](proposals/P001_joint_local_basis/theory.md)和[验证计划](proposals/P001_joint_local_basis/validation_plan.md)。数值版本仍v0.8、109次运行，E043未执行。

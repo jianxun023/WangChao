@@ -1,0 +1,20 @@
+documentclass: article
+classoption: [oneside]
+papersize: a4
+fontsize: 11pt
+geometry: [top=22mm, bottom=22mm, left=22mm, right=22mm, headsep=6mm]
+mainfont: Noto Serif CJK SC
+mainfontoptions: [AutoFakeSlant=0.15]
+sansfont: Noto Sans CJK SC
+monofont: Noto Sans Mono CJK SC
+mathfont: Latin Modern Math
+colorlinks: true
+linkcolor: blue!40!black
+urlcolor: blue!45!black
+toc: true
+toc-depth: 1
+numbersections: true
+title: 三维 Maxwell 传输特征值与双电场计算
+subtitle: 局部神经基、公共迹压缩与结构化稀疏选择 · 完整研究方案
+author: WangChao 研究档案
+date: 2026 年 12 月 4 日

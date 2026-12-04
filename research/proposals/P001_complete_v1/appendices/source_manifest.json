@@ -1,0 +1,14 @@
+[
+  {
+    "source": "research/proposals/P001_joint_local_basis/theory.md",
+    "copy": "appendices/P001_theory.md",
+    "sha256": "3eb736787fdc61eda9480f12526048b078e1e99a041053ab42751b523e8d6e4c",
+    "byte_identical": true
+  },
+  {
+    "source": "research/proposals/P001_CS_sparsity/theory.md",
+    "copy": "appendices/CS_theory.md",
+    "sha256": "b90f1b9ce9d7717d5b14292b18d48e2fea982dce8c2cde2cee3524d41298bbe6",
+    "byte_identical": true
+  }
+]

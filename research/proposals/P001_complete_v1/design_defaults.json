@@ -1,0 +1,158 @@
+{
+  "version": "P001_complete_v1.0",
+  "status": "proposed_not_frozen_not_executed",
+  "date_beijing": "2026-12-04",
+  "purpose": "Research design defaults, not an executable experiment configuration",
+  "target": {
+    "dimension": 3,
+    "problem": "Maxwell transmission eigenvalues and paired electric fields",
+    "spectral_variable": "eta=k^2",
+    "initial_search_region_eta": {
+      "re": [
+        1.2,
+        2.4
+      ],
+      "im": [
+        -0.6,
+        0.6
+      ],
+      "open_rectangle": true
+    },
+    "k_branch": "principal square root",
+    "fixed_known_root_count": false
+  },
+  "materials": {
+    "B0": {
+      "a": 2,
+      "n": 16,
+      "delta": 0
+    },
+    "controlled_family": {
+      "A": "a I",
+      "N": "n(1+delta eta) I",
+      "a": [
+        1.8,
+        2.2
+      ],
+      "n": [
+        14,
+        18
+      ],
+      "delta": [
+        0,
+        0.1
+      ]
+    },
+    "ranges_require_preflight": true
+  },
+  "geometry": {
+    "start": "unit cube and bounded affine transforms",
+    "later": "bounded curved deformations on fixed reference topology",
+    "ell_range": [
+      0.8,
+      1.2
+    ],
+    "abs_s_max": 0.15,
+    "abs_epsilon_max": 0.1,
+    "arbitrary_topology_claim": false
+  },
+  "basis": {
+    "heads": [
+      "interior_E1",
+      "interior_E0",
+      "common_trace"
+    ],
+    "lifting": "fixed, eta-independent physical reference lifts",
+    "final_unknown_count": "rank(S); p1+p0+q if full rank",
+    "quadratic_linearized_size": "2r",
+    "freeze_during_spectral_solve": true,
+    "preserve_previous_groups_on_enrichment": true
+  },
+  "network_start": {
+    "type": "shared local MLP with weighted pooling and three heads",
+    "hidden_layers": 4,
+    "width": 128,
+    "activation": "tanh",
+    "basis_dtype": "float64",
+    "coefficients_dtype": "complex128",
+    "p_max_candidates": [
+      4,
+      8,
+      16
+    ],
+    "q_max_candidates": [
+      2,
+      4,
+      8
+    ],
+    "task_specific_neuron_search": "not part of first implementation"
+  },
+  "training_start": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 1e-06,
+    "gradient_clip": 1,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "pilot_geometry_material_instances": {
+      "train": 24,
+      "validation": 8,
+      "test": 12
+    },
+    "pilot_counts_not_a_generalization_guarantee": true,
+    "steps_and_loss_weights": "freeze after preflight",
+    "loss_formulas": "plan.md: 损失和选组标签的具体定义"
+  },
+  "selection": {
+    "offline": "group sparsity on actual frozen generated dictionary",
+    "labels": "group contribution norm divided by nonzero teacher norm",
+    "online": "importance head, mandatory coarse groups, rank-aware budget, physics validation and enlargement",
+    "new_problem_teacher_available_online": false,
+    "inside_current_frozen_dictionary": true
+  },
+  "engineering_targets": {
+    "eta_scaled_error_max": 0.001,
+    "paired_Hcurl_relative_error_max": 0.01,
+    "unmatched_reference_roots": 0,
+    "extra_roots": 0,
+    "reference_uncertainty_target_fraction": 0.2,
+    "status": "targets only; not achieved results"
+  },
+  "random_observation": {
+    "stage": "U6_optional_after_full_residual_baseline",
+    "type": "independent Gaussian residual sketch for fixed dictionary/operator/metric family",
+    "root_count_guarantee_by_itself": false
+  },
+  "stages": {
+    "U0": "planned_not_executed",
+    "U1": "planned_not_executed",
+    "U2": "planned_not_executed",
+    "U3": "planned_not_executed",
+    "U4": "planned_not_executed",
+    "U5": "planned_not_executed",
+    "U6": "planned_not_executed"
+  },
+  "failure_states": [
+    "rank_or_constraint_failure",
+    "unstable_system_or_contour_root",
+    "dimension_or_cost_budget_exceeded",
+    "outside_validated_range"
+  ],
+  "not_specified_until_preflight": [
+    "h and H sequence",
+    "overlap and mandatory coarse directions",
+    "loss weights",
+    "reference/source sampling and solver tolerances",
+    "lambda path",
+    "rank/Gram thresholds",
+    "epoch budget",
+    "root/cluster matching thresholds",
+    "maximum online dimension/cost",
+    "verification level requested"
+  ]
+}

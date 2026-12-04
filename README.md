@@ -1,5 +1,7 @@
 # 三维 Maxwell 传输特征值研究
 
+2026-12-04：[完整研究方案与PDF](research/proposals/P001_complete_v1/README.md)已将局部神经基、公共迹共同压缩、结构化选组和物理求谱整合为一条离线/在线流程。正文补全损失、双场指标、部署选组、成本和实验顺序，附11项标准条件式证明全文；未新增训练或数值结果。
+
 2026-12-04：[P001的压缩感知补充](research/proposals/P001_CS_sparsity/README.md)讨论结构化组稀疏选基与随机残差观测。P001的小空间求解主线不变；不假设网格电场天然稀疏，也不把特征值齐次方程直接当作普通稀疏恢复。[理论附件](research/proposals/P001_CS_sparsity/theory.md)给出适用边界和固定字典下的标准概率推导，未新增实验。
 
 2026-12-04：[少量局部基的具体研究方案P001](research/proposals/P001_joint_local_basis/README.md)固定采用“减少最终未知系数”的路线：公共边界模式与两套内部模式共同压缩，直接求小型耦合传输矩阵。[通俗说明](research/proposals/P001_joint_local_basis/plain_summary.md)解释分工，[理论附件](research/proposals/P001_joint_local_basis/theory.md)给出七项标准条件式推导和仍需证明的Maxwell结果。没有新训练或数值实验。

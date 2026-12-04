@@ -1,0 +1,97 @@
+{
+  "study": "P001 complete research design v1.0",
+  "date_beijing": "2026-12-04",
+  "baseline_commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+  "branch": "research/literature-library-20261202",
+  "scope": "consolidated standalone research design and PDF; no new model or numerical run",
+  "implementation": "not implemented",
+  "actual_runs": 109,
+  "e043": "planned/not_executed",
+  "new_numerical_runs": 0,
+  "new_fulltext_readings": 0,
+  "new_literature_pdfs": 0,
+  "new_generated_report_pdfs": 1,
+  "input_sources_at_baseline": [
+    {
+      "path": "AGENTS.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "452364371105905efe205687bb899789fe86eee5e06c5c3915bba4a4a3a7fc46"
+    },
+    {
+      "path": "research/01_research_plan.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "af3e5c14c543af4492f2f45c8a776946599d3d607100b23696e717ffa1f71b92"
+    },
+    {
+      "path": "research/03_experiment_protocol.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "2b20c4f04c3b8f8f95ec3d6d895c30f1bbad96d75f0453093fb64df985bd7d4d"
+    },
+    {
+      "path": "research/experiment_register.csv",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "46d96cfa57e80ff0091f0de931cb1fcbb28b3612e5abd99395ffddd3db717e0b"
+    },
+    {
+      "path": "research/proposals/P001_joint_local_basis/README.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "a7b27ff70f6636fae6651acb484cf7cbd44b22b9f659e1944a6cc0d1ebe48227"
+    },
+    {
+      "path": "research/proposals/P001_joint_local_basis/theory.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "3eb736787fdc61eda9480f12526048b078e1e99a041053ab42751b523e8d6e4c"
+    },
+    {
+      "path": "research/proposals/P001_joint_local_basis/manifest.sha256",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "e579dece5d1b063c5189db32f348e0dc2c2cfa057ecb41c926df5955941b5af2"
+    },
+    {
+      "path": "research/proposals/P001_CS_sparsity/README.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "542a65f3de2d831f9fe1666d9686a4088515eff66d5aafeed052dffcb4cfaba3"
+    },
+    {
+      "path": "research/proposals/P001_CS_sparsity/theory.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "b90f1b9ce9d7717d5b14292b18d48e2fea982dce8c2cde2cee3524d41298bbe6"
+    },
+    {
+      "path": "research/proposals/P001_CS_sparsity/manifest.sha256",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "c2646fa7063680fcc1891b5fae548a86a07162f6be96f1be9b55cee41f757456"
+    },
+    {
+      "path": "research/literature/L006_learned_basis/README.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "f5a54dd9109363894fe4b8c382569be766566c0a23d0db677182df5747d0b67f"
+    },
+    {
+      "path": "research/results/stage7_report.md",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "b0d7191913c04383e40c44decab962bf1f5a80925b042e4b2b36139ea6570ba6"
+    },
+    {
+      "path": "scripts/run_reference_audit.py",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "306f3cc0d5211d6639b6daa68a19d1b35c072e727075659e3f66aa9cc384e61d"
+    },
+    {
+      "path": "scripts/run_neural_evaluation.py",
+      "commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+      "sha256": "84a4431311f53bf0dde1007dabd96ca5af18da44bfcec9070eb85e853d71ebf7"
+    }
+  ],
+  "proof_snapshots": "appendices/source_manifest.json",
+  "proof_status": "P001-A to G and CS-A to D are eleven standard conditional statements, not novel Maxwell theorems",
+  "pdf_only_typesetting_normalizations": [
+    "brace the subscript in Pi_mathcal N",
+    "repair the broken roman text token in the finite-net maximum",
+    "display a long inverse-matrix expression on its own line",
+    "rename appendix headings and remove inherited numeric heading prefixes",
+    "start the open-problem section on a fresh page to avoid an orphan paragraph"
+  ],
+  "validation": "validation.json",
+  "hash_manifest": "manifest.sha256"
+}

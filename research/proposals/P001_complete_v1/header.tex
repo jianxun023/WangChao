@@ -1,0 +1,54 @@
+\usepackage{fvextra}
+\usepackage{xurl}
+\usepackage{newunicodechar}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{bookmark}
+\usepackage{needspace}
+\usepackage{adjustbox}
+\microtypesetup{protrusion=false}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\setlength{\emergencystretch}{3em}
+\newfontfamily\fallbackfont{DejaVu Sans}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\linespread{1.16}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\setlength{\headheight}{16pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Maxwell 双场神经降阶 · 完整研究方案}
+\fancyhead[R]{\small 2026-12-04}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\Large\bfseries\color{blue!35!black}}{\thesection}{.7em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{.7em}{}
+\setcounter{secnumdepth}{2}
+\renewcommand{\contentsname}{目录}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\allowdisplaybreaks
+\hypersetup{bookmarksnumbered=true,bookmarksdepth=2,linktoc=all,pdfauthor={WangChao 研究档案},pdftitle={三维 Maxwell 传输特征值与双电场计算：完整研究方案}}
+\renewcommand{\maketitle}{%
+\begin{titlepage}
+\vspace*{15mm}
+{\sffamily\large\color{blue!45!black} WANGCHAO RESEARCH ARCHIVE\par}
+\vspace{15mm}
+{\Huge\bfseries 三维 Maxwell\par 传输特征值与双电场计算\par}
+\vspace{12mm}
+{\Large 局部神经基、公共迹压缩\par 与结构化稀疏选择\par}
+\vspace{9mm}
+{\large 完整研究方案 v1.0\par}
+\vspace{12mm}
+\noindent\rule{\textwidth}{0.6pt}\par
+\vspace{5mm}
+{\normalsize 研究目标与数学问题\quad 离线训练与在线流程\par}
+{\normalsize 网络与物理模块\quad 误差理论与实验安排\par}
+{\normalsize 附11项标准条件式证明全文及明确待证问题\par}
+\vfill
+{\normalsize 日期：2026年12月4日（北京时间）\par}
+{\normalsize 整合基线：\texttt{bb63472}\quad 历史数值运行仍为109次\par}
+\vspace{7mm}
+{\small 本文是待实施研究设计，没有新增训练或数值结果。条件式证明不构成原创性或已实现加速声明。\par}
+\end{titlepage}}

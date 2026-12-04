@@ -1,0 +1,97 @@
+{
+  "date_beijing": "2026-12-04",
+  "validation_type": "document/PDF integrity and targeted mathematical consistency review; not a numerical experiment",
+  "baseline_commit": "bb63472f0f15e1e208235bb430ff9e0a26dd1296",
+  "historical_runs": 109,
+  "new_runs": 0,
+  "e043": "planned/not_executed",
+  "register_change": "E043 notes only; CRLF preserved",
+  "original_proposal_files_hash_verified": {
+    "P001_joint_local_basis": 10,
+    "P001_CS_sparsity": 7
+  },
+  "proof_snapshots_byte_identical": true,
+  "baseline_source_hashes": "verified",
+  "code_library_literature_results_and_run_archives_unchanged": true,
+  "local_markdown_links_checked": 11,
+  "broken_links": [],
+  "math_and_code_fences": {
+    "plan.md": {
+      "display_math_delimiters": 52,
+      "fenced_blocks_delimiters": 2
+    },
+    "report.md": {
+      "display_math_delimiters": 144,
+      "fenced_blocks_delimiters": 2
+    },
+    "README.md": {
+      "display_math_delimiters": 0,
+      "fenced_blocks_delimiters": 0
+    },
+    "appendices/P001_theory.md": {
+      "display_math_delimiters": 62,
+      "fenced_blocks_delimiters": 0
+    },
+    "appendices/CS_theory.md": {
+      "display_math_delimiters": 28,
+      "fenced_blocks_delimiters": 0
+    }
+  },
+  "json_files_parse": true,
+  "pdf": {
+    "file": "Maxwell_Unified_Research_Plan_v1.pdf",
+    "pages": 26,
+    "bytes": 462197,
+    "sha256": "92e43010a01b2789a5e44b6a2a58d1063bdb20ad2442ebb4d82b7cd7ecf2c726",
+    "text_chars_per_page": [
+      229,
+      325,
+      1105,
+      1091,
+      981,
+      1303,
+      1157,
+      1132,
+      1088,
+      1010,
+      1110,
+      1070,
+      1013,
+      788,
+      1328,
+      1271,
+      979,
+      1078,
+      1057,
+      1164,
+      782,
+      723,
+      1248,
+      1031,
+      1111,
+      1006
+    ],
+    "blank_pages": [],
+    "text_spans_outside_page": [],
+    "missing_glyph_warnings": 0,
+    "compilation_errors": 0,
+    "minor_overfull_warnings": [
+      "1.59888pt too wide) in paragraph at lines 804--807"
+    ],
+    "visual_inspection": "cover, contents, losses, coupled solver, metrics, Schur/field proof, open-problem list and random-net proof inspected; legible without clipping",
+    "visual_inspection_pngs": "temporary /tmp screenshots, not archival research data"
+  },
+  "reviewed_design_points": [
+    "shared trace and independent coefficient count; quadratic linearization has size 2r",
+    "fixed eta-independent dictionaries and lifts during each complete spectral solve",
+    "score labels rebuilt on the actual frozen generated dictionary; no new-instance exact field in deployment selection",
+    "nonzero source training excludes the homogeneous zero-solution pitfall",
+    "pair metrics use one common phase; equal-dimensional root clusters compared as subspaces",
+    "Schur root-count conditions include complement invertibility throughout the target domain",
+    "Gaussian sketch preserves only covered residual norms, not spectral completeness",
+    "full teacher, per-geometry physical preparation, verification and reconstruction costs accounted separately"
+  ],
+  "proof_status": "eleven archived standard conditional statements; Maxwell uniform local decomposition, cheap complement estimates, root-cluster and continuous-spectrum results remain open",
+  "git_diff_check": "passed",
+  "hash_manifest": "manifest.sha256; covers all tracked package artifacts except itself; generated TeX auxiliary files ignored"
+}
