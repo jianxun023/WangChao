@@ -1,0 +1,31 @@
+{
+  "new_runs": 1,
+  "cumulative_runs": 119,
+  "candidate_count": 8,
+  "new_training": false,
+  "two_field_success_cases": [
+    "space_100",
+    "space_110",
+    "space_101",
+    "space_111"
+  ],
+  "compressed_success_cases": [
+    "space_100",
+    "space_110",
+    "space_101"
+  ],
+  "smallest_tested_passing_dimension": 609,
+  "smallest_tested_passing_cases": [
+    "space_100"
+  ],
+  "representation_margin_cases": [
+    "space_100",
+    "space_110",
+    "space_101",
+    "space_111"
+  ],
+  "uses_exact_global_test": true,
+  "outcome": "structured_space_accuracy_observed",
+  "U2_started": false,
+  "U3_started": false
+}

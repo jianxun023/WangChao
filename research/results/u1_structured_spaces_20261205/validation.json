@@ -1,0 +1,33 @@
+{
+  "scope": "independent fixed-grid variable-space archive audit; no new experiment",
+  "checked_at_utc": "2026-12-04T17:23:36.711427+00:00",
+  "validator_sha256": "a96053283d71b1fe3b646368c9ec803f6f09ec7f025cf2fe446f33a12afa480c",
+  "physics_loader_sha256": "68a080429e31607947d07a20424be39e0450503bba79ba3dc095055e3e5676dd",
+  "passed": true,
+  "historical_runs_preserved": 118,
+  "completed_runs": 119,
+  "manifest_entries_verified": 318,
+  "sealed_space_files_verified": 13,
+  "sealed_prediction_files_verified": 22,
+  "generation_before_reference_verified": true,
+  "scored_cases": 8,
+  "field_pairs_checked": 40,
+  "field_errors": {
+    "projected": 1.8718177702715267e-16,
+    "reconstruction": 8.100225627472645e-16,
+    "joint_gap": 2.580930880989091e-08,
+    "individual_gap": 2.980203890909452e-08,
+    "phase": 3.062296991365026e-08,
+    "dual": 0.0
+  },
+  "maximum_space_gram_error": 2.6838617378316118e-14,
+  "maximum_independent_best_gap_error": 1.9729893323492134e-15,
+  "lower_bound_violations": [],
+  "space_inclusions_verified": 19,
+  "best_gap_monotonicity_checks": 171,
+  "timing_repetitions_verified": 24,
+  "paired_effect_rows_verified": 84,
+  "documents_checked": 10,
+  "links_checked": 204,
+  "visual_review": "Both PNGs inspected: all eight spaces, actual dimensions, separate E1/E0/joint metrics and threshold labels."
+}

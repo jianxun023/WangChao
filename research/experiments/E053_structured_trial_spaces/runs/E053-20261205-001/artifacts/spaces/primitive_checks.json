@@ -1,0 +1,13 @@
+{
+  "interior_dimension": 289,
+  "trace_dimension": 288,
+  "lift_trace_defect": 0.0,
+  "lift_gradient_defect": 4.6939672518865443e-14,
+  "interior_gradient_defect": 3.221634657137363e-16,
+  "interior_gram_defect": 2.5561173894607306e-14,
+  "first_map_defect": 7.767369537960783e-14,
+  "second_map_defect": 7.771331542894358e-14,
+  "first_other_field_defect": 7.69375522124615e-14,
+  "second_other_field_defect": 7.69375522124615e-14,
+  "trace_conversion_defect": 3.5109653272605797e-13
+}

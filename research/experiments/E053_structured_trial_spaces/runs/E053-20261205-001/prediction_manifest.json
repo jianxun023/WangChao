@@ -1,0 +1,31 @@
+{
+  "sealed_at_utc": "2026-12-04T17:16:53.738960+00:00",
+  "candidate_count": 8,
+  "reference_fields_decoded": false,
+  "uses_global_exact_test": true,
+  "total_seconds": 86.30389297800139,
+  "files": {
+    "artifacts/predictions/case_specs.csv": "1ebe46c47a63d8b1dd9868cdca5eca1bc751d153af0d1f50b1b9d4a2dde60c28",
+    "artifacts/predictions/case_specs.json": "aecc20e00ab5a0e723fe7f141b74fac3a16c61dff635929d663ab7127a410082",
+    "artifacts/predictions/common_costs.json": "3f886f3b39e1ec5978c082451b4c3546c5e110a00fc302ac5744aae966d2222e",
+    "artifacts/predictions/construction_timings.csv": "f845a2bf86c7ac933f0763c442e846835d7802405cc9d5e132ae3f9b1514741c",
+    "artifacts/predictions/full_shift_singular_values.npz": "2735bc097d81a771cb05ef4ccfa24afccac0971d0b418321ecd0d1bedd7e1395",
+    "artifacts/predictions/space_000_spectrum.npz": "09ac5e4a90e7d48824b49c5669c2d5de2bd9e3f36f02f4b6a1ceae77d8cd1e8f",
+    "artifacts/predictions/space_000_test.npz": "1d8bfce5af91adf8fe55fe2a69c639581eca6b0ad218bcca34b0daaaa06b59f7",
+    "artifacts/predictions/space_001_spectrum.npz": "80aa03d142b06923116441908169be0adf0df96da3a743e6e0f3e3314975e4eb",
+    "artifacts/predictions/space_001_test.npz": "67893c04648b7dc7eb1a5c20be2605fd52d7a1505443cc07849b1c9c42a02b98",
+    "artifacts/predictions/space_010_spectrum.npz": "04ff3c07838f8254aed9db3adf5256180d10d7386f4d3b2a980fe47b2e10000c",
+    "artifacts/predictions/space_010_test.npz": "03bd5c336428daa827f68b4dd4863fa67e615dde969123287c3f7991d3787f25",
+    "artifacts/predictions/space_011_spectrum.npz": "ee544f9e4862ddec7fe52f47ac720418988226e2a05421452dc848f585042b5c",
+    "artifacts/predictions/space_011_test.npz": "ee34a08257f50f171928a1dbf56d3fcf79b35bab82db7b85f06a13f14979a92a",
+    "artifacts/predictions/space_100_spectrum.npz": "0a2876418cec731cac559e1b34cdb30096e0102e368668f103f55248eab261e3",
+    "artifacts/predictions/space_100_test.npz": "07677b19bf3366487399611a955c6fae2ac067dd454cf32d9cf5483af982586b",
+    "artifacts/predictions/space_101_spectrum.npz": "6a7fcb5f28974574be8348cdc29d7ceef9feb5548b035ab53cb2b593b5fa7dce",
+    "artifacts/predictions/space_101_test.npz": "ad80aec57878f37d188c8cda68c70064d701b98de8435497d2c9bcd4d8771020",
+    "artifacts/predictions/space_110_spectrum.npz": "53290dab6887c38b1e9015908a0d3f4778c184b371508de801e1905b3ed20cc7",
+    "artifacts/predictions/space_110_test.npz": "641814e867a161e4dcb4096692d2a2238866d75ba8633e9599f75b62354998d4",
+    "artifacts/predictions/space_111_spectrum.npz": "30da21837742b3af1e1e24e302f49770b633491aa481c6b807bafd46fe019a13",
+    "artifacts/predictions/space_111_test.npz": "6c20ec3f350d5575ac17e7ba59fc015f52cbd7b28531158ce8e43470c6a8f8c7",
+    "artifacts/predictions/test_checks.csv": "2def6ec59b1ab4305844ed5333c3ba0a37918fd3ca87e5bdfe25f87bacda0096"
+  }
+}

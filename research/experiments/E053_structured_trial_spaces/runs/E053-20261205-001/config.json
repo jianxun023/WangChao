@@ -1,0 +1,95 @@
+{
+  "phase": "U1_structured_spaces",
+  "switches": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "planned_cases": 8,
+  "mesh_level": 2,
+  "axis_spacing_h": 0.25,
+  "shift": [
+    1.8,
+    0.08
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "constraint_rank_floor": 1e-11,
+  "space_rank_floor": 1e-10,
+  "space_absolute_floor": 1e-12,
+  "inverse_rank_floor": 1e-12,
+  "test_rank_floor": 1e-12,
+  "representation_rank_floor": 1e-10,
+  "structural_tolerance": 1e-09,
+  "eta_target": 0.001,
+  "field_subspace_target": 0.01,
+  "individual_field_target": 0.01,
+  "representation_margin": 0.005,
+  "matching_cutoff": 0.1,
+  "control_eta_tolerance": 1e-08,
+  "control_field_tolerance": 1e-06,
+  "timing_repeats": 3,
+  "new_training": false,
+  "deterministic": true,
+  "dtype": "float64/complex128",
+  "primary_gate": "eta + joint field + both individual fields + five roots without extras",
+  "generation_inputs": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz"
+  ],
+  "uses_exact_global_test": true,
+  "uses_reference_fields_to_choose_space": false,
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz",
+    "research/experiments/E042_inverse_evaluation/runs/E042-20261201-001/artifacts/full_reference_fields.npz",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/control_global.npz",
+    "research/experiments/E045_trace_data_diagnostic/runs/E045-20261204-001/artifacts/coupled_q64.npz",
+    "research/experiments/E052_self_residual_tests/runs/E052-20261205-001/metrics/summary.json",
+    "research/experiments/E052_self_residual_tests/runs/E052-20261205-001/output_manifest.json",
+    "research/results/u1_structured_spaces_20261205/baseline_runs.json"
+  ]
+}

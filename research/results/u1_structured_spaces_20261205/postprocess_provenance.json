@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_structured_space_report.py",
+  "script_sha256": "0d17271b921573f3f098d11c603ea544ee6014d6c5be345e5e7fba09981a979f",
+  "source_run_manifest_sha256": "1aab2c77caf299672e3ecbe671d0f71fdbba6baefa47a2a20d5f5c322ac17b47",
+  "type": "postprocessing frozen outputs, not a new run",
+  "figures": {
+    "representation_limits": "all 8 spaces, maximum over 3 reference clusters, percent",
+    "actual_fields": "all 8 computed fields with global exact tests, maximum cluster gaps, percent"
+  }
+}

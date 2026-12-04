@@ -1,0 +1,47 @@
+{
+  "sealed_at_utc": "2026-12-04T17:15:27.394743+00:00",
+  "candidate_count": 8,
+  "generation_inputs": {
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz": "5b3919c1651c6d3ec3c37784a55bd08e1c1da3207ccf364e9480e7c0137711e0",
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz": "d32a71fe303e744c28067325f0e4123737dce986ddeb09fd138af98130642d8a",
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz": "db9bba2d8a2b3fa17aee3f44683842d7ae3639d67139558d8488180c92cc0b23"
+  },
+  "generation_input_arrays": {
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz": [
+      "K",
+      "M",
+      "D",
+      "interior",
+      "boundary"
+    ],
+    "research/experiments/E044_local_space_pilot/runs/E044-20261204-001/artifacts/dictionary.npz": [
+      "W"
+    ],
+    "research/experiments/E048_local_test_spaces/runs/E048-20261204-001/artifacts/coordinate_system.npz": [
+      "A",
+      "B",
+      "Q",
+      "C1",
+      "C0"
+    ]
+  },
+  "reference_fields_decoded": false,
+  "common_seconds": 0.3931472440017387,
+  "inclusion_check_seconds": 0.6971823089988902,
+  "complete_space_defect": 2.6751964579354642e-14,
+  "files": {
+    "artifacts/spaces/inclusions.csv": "859b77511188d1cb5612f4b3c814ada7fc49d4ced0a09a8f0e3066d928ccf14c",
+    "artifacts/spaces/primitive_bases.npz": "6dc53984d27aad0bd78e6aeac1ac5b781e2edca1d185de05bebdb95096142dad",
+    "artifacts/spaces/primitive_checks.json": "319d919c2ee82216c470300607db8870dc5f964c6d9c79d53324b7fe0efe8bee",
+    "artifacts/spaces/space_000.npz": "f1efe743e25de5af3561e3ab3dbfc1d28e36952b828bd9b51a5924d5e26bd47b",
+    "artifacts/spaces/space_001.npz": "b36054b17672aa0af52a97e29844e28b1c5cf50272ed45ae63f22df3ef4bd923",
+    "artifacts/spaces/space_010.npz": "1775aefaab46421d77eb03d64be04039e5d672305cd059adab2618dadded60eb",
+    "artifacts/spaces/space_011.npz": "5dc898f5c5a89ddb0dfad7344fa3c4b3f86dc5742e86ebd9bc27255cc25df776",
+    "artifacts/spaces/space_100.npz": "7a6895164aed8ce50127d29afd48e0756f8c91a0284347993a285d2792ab3ac1",
+    "artifacts/spaces/space_101.npz": "5ae0de77e6094db4bdb30e1c2786ceb5ec023c50f08f8fc8709aeaa8561dc25d",
+    "artifacts/spaces/space_110.npz": "8b80de2fd5893850f5c0932148fd32afc2204336cee8b7d42e8bec39e8c76974",
+    "artifacts/spaces/space_111.npz": "4bddd0c339ca07a063347ac352b90f95f043f969129fc3cd8121c6a29cb6e337",
+    "artifacts/spaces/space_checks.csv": "e300605b1108c852a4c322d3ac918d783b3af1cbb80f99f19e0f4a9764ba58dc",
+    "artifacts/spaces/specifications.json": "defc53fdb6b146d31d79c07045de70a79f643947fa423846c723ab17d8aa267d"
+  }
+}
