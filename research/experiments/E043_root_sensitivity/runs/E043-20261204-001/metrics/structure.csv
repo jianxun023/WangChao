@@ -1,0 +1,4 @@
+level,vertices,tetrahedra,single_field_dofs,boundary_dofs,full_coupled_dofs,interior_scalar_dofs,gradient_constrained_coupled_dimension,A_nnz,B_nnz,mapped_A_relative_difference,mapped_B_relative_difference,curl_gradient_defect,boundary_gradient_defect,volume_error,area_error,mass_quadrature_error,boundary_quadrature_error,edge_dof_error,elapsed_seconds
+0,8,6,19,18,20,0,20,152,176,0.0,0.0,8.682228855394198e-18,0.0,1.1102230246251565e-16,0.0,1.7018670640666737e-16,1.6420419976791487e-16,0.0,0.02184368297457695
+1,27,48,98,72,124,1,122,1276,1408,0.0,0.0,5.735139215523557e-18,0.0,6.661338147750939e-16,0.0,2.5310668522583963e-16,1.6420419976791487e-16,0.0,0.030823630979284644
+2,125,384,604,288,920,27,866,10352,11912,0.0,0.0,2.279888115565952e-18,0.0,5.773159728050814e-15,0.0,2.5310668522583963e-16,1.6420419976791487e-16,0.0,0.18265478900866583

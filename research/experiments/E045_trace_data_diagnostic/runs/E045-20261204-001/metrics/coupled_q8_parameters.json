@@ -1,0 +1,14 @@
+{
+  "case_id": "coupled_q8",
+  "arm": "coupled_source_trace",
+  "p": null,
+  "q": 8,
+  "actual_p1": 256,
+  "actual_p0": 256,
+  "actual_q": 8,
+  "raw_counts": {
+    "raw_p1": 256,
+    "raw_p0": 256,
+    "raw_q": 8
+  }
+}

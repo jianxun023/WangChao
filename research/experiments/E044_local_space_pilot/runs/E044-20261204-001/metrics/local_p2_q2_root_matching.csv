@@ -1,0 +1,2 @@
+reference_index,predicted_index,reference_eta_real,reference_eta_imag,predicted_eta_real,predicted_eta_imag,relative_eta_error,relative_k_error,meets_1e_minus_3
+3,3,2.106727288425602,0.0,1.9820025951421143,0.0,0.0592030558339123,0.030053123018539907,False

@@ -1,0 +1,14 @@
+{
+  "case_id": "local_p24_q24",
+  "arm": "local",
+  "p": 24,
+  "q": 24,
+  "actual_p1": 192,
+  "actual_p0": 192,
+  "actual_q": 195,
+  "raw_counts": {
+    "raw_p1": 192,
+    "raw_p0": 192,
+    "raw_q": 195
+  }
+}

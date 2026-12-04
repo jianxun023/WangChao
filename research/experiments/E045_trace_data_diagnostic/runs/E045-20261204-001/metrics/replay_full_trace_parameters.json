@@ -1,0 +1,14 @@
+{
+  "case_id": "replay_full_trace",
+  "arm": "replay_control",
+  "p": null,
+  "q": 288,
+  "actual_p1": 256,
+  "actual_p0": 256,
+  "actual_q": 288,
+  "raw_counts": {
+    "raw_p1": 256,
+    "raw_p0": 256,
+    "raw_q": 288
+  }
+}

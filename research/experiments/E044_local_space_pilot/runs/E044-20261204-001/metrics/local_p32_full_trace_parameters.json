@@ -1,0 +1,14 @@
+{
+  "case_id": "local_p32_full_trace",
+  "arm": "local_full_trace",
+  "p": 32,
+  "q": null,
+  "actual_p1": 256,
+  "actual_p0": 256,
+  "actual_q": 288,
+  "raw_counts": {
+    "raw_p1": 256,
+    "raw_p0": 256,
+    "raw_q": 288
+  }
+}

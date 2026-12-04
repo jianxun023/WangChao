@@ -1,0 +1,14 @@
+{
+  "case_id": "global_match_p4_q4",
+  "arm": "global_same_dimensions",
+  "p": 4,
+  "q": 4,
+  "actual_p1": 32,
+  "actual_p0": 32,
+  "actual_q": 35,
+  "raw_counts": {
+    "raw_p1": 32,
+    "raw_p0": 32,
+    "raw_q": 35
+  }
+}

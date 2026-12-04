@@ -1,0 +1,12 @@
+[
+  {
+    "attempt": "launch-001",
+    "intended_run_id": "E043-20261204-001",
+    "state": "failed_before_experiment_entry",
+    "python": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "error": "ModuleNotFoundError: No module named torch",
+    "numerical_work_started": false,
+    "run_directory_created": false,
+    "resolution": "use existing /workspace/.venvs/maxwell-neural/bin/python; no package or environment configuration changed"
+  }
+]

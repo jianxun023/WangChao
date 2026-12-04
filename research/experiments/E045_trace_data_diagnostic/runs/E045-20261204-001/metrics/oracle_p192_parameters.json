@@ -1,0 +1,14 @@
+{
+  "case_id": "oracle_p192",
+  "arm": "oracle_exact_target_trace",
+  "p": null,
+  "q": 8,
+  "actual_p1": 192,
+  "actual_p0": 192,
+  "actual_q": 8,
+  "raw_counts": {
+    "raw_p1": 192,
+    "raw_p0": 192,
+    "raw_q": 8
+  }
+}

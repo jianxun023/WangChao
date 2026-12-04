@@ -1,0 +1,85 @@
+{
+  "phase": "U1",
+  "mesh_level": 2,
+  "axis_spacing_h": 0.25,
+  "coarse_size_H": 0.5,
+  "overlap": 0.25,
+  "source_etas": [
+    [
+      1.35,
+      0.25
+    ],
+    [
+      1.8,
+      0.25
+    ],
+    [
+      2.25,
+      0.25
+    ]
+  ],
+  "rectangle": [
+    1.2,
+    2.4,
+    -0.6,
+    0.6
+  ],
+  "capacity_pairs": [
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      32,
+      32
+    ]
+  ],
+  "full_trace_capacities": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "maximum_cases": 20,
+  "input_artifacts": [
+    "research/experiments/E029_neural_preflight/runs/E029-20261201-001/artifacts/neural_data.npz",
+    "research/experiments/E042_inverse_evaluation/runs/E042-20261201-001/artifacts/full_reference_fields.npz",
+    "research/experiments/E043_root_sensitivity/runs/E043-20261204-001/metrics/summary.json",
+    "research/results/u0_20261204/baseline_runs.json"
+  ],
+  "new_training": false,
+  "deterministic": true,
+  "dtype": "float64/complex128",
+  "reference_cluster_relative_tolerance": 1e-08,
+  "matching_cutoff": 0.1,
+  "eta_target": 0.001,
+  "field_subspace_target": 0.01,
+  "structural_tolerance": 1e-09,
+  "control_root_tolerance": 1e-09,
+  "control_field_tolerance": 1e-06,
+  "compression_reference_dimension": 866,
+  "rank_relative_tolerance": 1e-10,
+  "constraint_rank_tolerance": 1e-11,
+  "speedup_claim": false,
+  "scope": "fixed-mesh development pilot with full-boundary source teachers"
+}

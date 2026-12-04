@@ -1,0 +1,14 @@
+{
+  "type": "postprocessing saved fields; no new numerical experiment",
+  "script": "scripts/build_u0_u1_report.py",
+  "script_sha256": "db9f633822456257702aad522aadc06fc50fad01ac8d5a73c0d315c6e382dfcd",
+  "reference_sha256": "3df38d6c6778306b985c5c3e807db30a650582c774caf9758877c7e4c3bc0de2",
+  "data_sha256": "5b3919c1651c6d3ec3c37784a55bd08e1c1da3207ccf364e9480e7c0137711e0",
+  "source_run_manifests": {
+    "E043": "b92e32b47e1ff8b45a59fc05150d90c2efcf1fb4e9d4fb43992e4674947bc4ad",
+    "E044": "54266ad9aaa0e5eb6295a12ead908166b7fd7eda0e11af92e53aa737ac4ffce0",
+    "E045": "41cc559821951df02975cb8e00250e393cc80b86fa3c023dc65893de915d657d"
+  },
+  "metric": "per-field Hcurl subspace; simple root uses joint L2 normalization and one shared phase",
+  "purpose": "supplement per-field metrics promised in the frozen protocol; original runs remain unchanged"
+}

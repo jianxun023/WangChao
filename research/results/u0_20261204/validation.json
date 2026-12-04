@@ -1,0 +1,44 @@
+{
+  "scope": "archive consistency and saved-field recomputation; no spectral certification",
+  "checked_at_utc": "2026-12-04T15:29:48.449768+00:00",
+  "validator_sha256": "256a6187a56a0670672c8bcd9ffba6f4044b4a90a1e8849770f7894c54fa5e81",
+  "historical_runs_preserved": 109,
+  "completed_runs": 112,
+  "new_run_integrity": {
+    "E043": {
+      "manifest_entries_verified": 186,
+      "input_artifacts_verified": 49
+    },
+    "E044": {
+      "manifest_entries_verified": 222,
+      "input_artifacts_verified": 4
+    },
+    "E045": {
+      "manifest_entries_verified": 204,
+      "input_artifacts_verified": 8
+    }
+  },
+  "U0": {
+    "field_cases": 63,
+    "best_derivative_error_max": 9.786274176985822e-10,
+    "interpretable_orders": 210,
+    "order_min": 1.9999425967410493,
+    "order_median": 1.9999991846451677,
+    "order_max": 2.0000418550635657
+  },
+  "saved_fields": {
+    "cases": 33,
+    "eigenfield_pairs_checked": 235,
+    "max_projected_residual": 1.5200779035124839e-15,
+    "max_joint_gap_formula_difference": 2.980227234456961e-08,
+    "max_per_field_formula_difference": 2.9802092257820637e-08,
+    "max_phase_formula_difference": 2.5003513596260228e-08
+  },
+  "documents": {
+    "checked": 13,
+    "local_links": 182,
+    "visual_check": "Three PNGs inspected manually; axes, legends and annotations readable",
+    "errata": "U0-C missing plus recorded separately; frozen bytes unchanged"
+  },
+  "passed": true
+}

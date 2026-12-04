@@ -1,0 +1,29 @@
+{
+  "date_beijing": "2026-12-04",
+  "new_actual_runs": 3,
+  "total_actual_runs": 112,
+  "new_training_runs": 0,
+  "U0": "completed",
+  "U1": "pilot_and_trace_diagnostic_completed_targets_not_met",
+  "U2": "not_started",
+  "U3": "not_started",
+  "old_model_cluster_cases": 63,
+  "space_cases": 33,
+  "outcomes": {
+    "E043": "diagnostics_completed",
+    "E044": "local_targets_not_met",
+    "E045": "coupled_trace_targets_not_met"
+  },
+  "source_runs": {
+    "E043": "research/experiments/E043_root_sensitivity/runs/E043-20261204-001",
+    "E044": "research/experiments/E044_local_space_pilot/runs/E044-20261204-001",
+    "E045": "research/experiments/E045_trace_data_diagnostic/runs/E045-20261204-001"
+  },
+  "figure_sources": {
+    "u0_representation": "u0_arm_cluster.csv",
+    "u1_capacity": "all_space_cases.csv, E044",
+    "u1_trace_gap": "all_space_cases.csv, E045 coupled_source_trace"
+  },
+  "plotting_command": "OPENBLAS_NUM_THREADS=1 /workspace/.venvs/maxwell-neural/bin/python scripts/build_u0_u1_report.py",
+  "scientific_scope": "fixed-grid developmental evidence; no neural, generalization or total-speedup claim"
+}

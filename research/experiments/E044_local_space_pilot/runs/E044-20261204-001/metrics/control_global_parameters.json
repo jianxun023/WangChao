@@ -1,0 +1,14 @@
+{
+  "case_id": "control_global",
+  "arm": "complete_constrained",
+  "p": null,
+  "q": null,
+  "actual_p1": 289,
+  "actual_p0": 289,
+  "actual_q": 288,
+  "raw_counts": {
+    "raw_p1": 289,
+    "raw_p0": 289,
+    "raw_q": 288
+  }
+}
