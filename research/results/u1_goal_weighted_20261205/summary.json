@@ -1,0 +1,39 @@
+{
+  "new_runs": 1,
+  "cumulative_runs": 117,
+  "candidate_count": 49,
+  "new_training": false,
+  "uses_known_target_spectrum": true,
+  "accuracy_success_cases": {
+    "global": [],
+    "left": [],
+    "joint": [
+      "local_o25_joint_m008",
+      "local_o25_joint_m010",
+      "balanced_o25_c0_joint_m010",
+      "balanced_o25_c1_joint_m005",
+      "balanced_o25_c1_joint_m008",
+      "balanced_o25_c1_joint_m010"
+    ]
+  },
+  "first_tested_success_budget": {
+    "local_o25": {
+      "global": null,
+      "left": null,
+      "joint": 8
+    },
+    "balanced_o25_c0": {
+      "global": null,
+      "left": null,
+      "joint": 10
+    },
+    "balanced_o25_c1": {
+      "global": null,
+      "left": null,
+      "joint": 5
+    }
+  },
+  "outcome": "targeted_oracle_accuracy_observed",
+  "U2_started": false,
+  "U3_started": false
+}

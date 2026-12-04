@@ -1,0 +1,80 @@
+{
+  "local_o25_global": {
+    "build_seconds": 0.08897548198001459,
+    "archive_seconds": 0.0,
+    "numerical_rank": 290,
+    "reused_E049_decomposition": true
+  },
+  "local_o25_left": {
+    "build_seconds": 0.18473907798761502,
+    "archive_seconds": 0.0040176099864766,
+    "numerical_rank": 5,
+    "columns": 5,
+    "orthogonality": 2.4180584583283954e-15,
+    "gram_defect": 1.7805019892172643e-15,
+    "reconstruction": 1.1320235174293703e-15,
+    "reused_E049_decomposition": false
+  },
+  "local_o25_joint": {
+    "build_seconds": 0.17169336799997836,
+    "archive_seconds": 0.008667378046084195,
+    "numerical_rank": 10,
+    "columns": 10,
+    "orthogonality": 3.1838217506263735e-15,
+    "gram_defect": 3.434031512144251e-15,
+    "reconstruction": 1.5269624237712993e-15,
+    "reused_E049_decomposition": false
+  },
+  "balanced_o25_c0_global": {
+    "build_seconds": 0.08883623604197055,
+    "archive_seconds": 0.0,
+    "numerical_rank": 290,
+    "reused_E049_decomposition": true
+  },
+  "balanced_o25_c0_left": {
+    "build_seconds": 0.20582540897885337,
+    "archive_seconds": 0.003969841985963285,
+    "numerical_rank": 5,
+    "columns": 5,
+    "orthogonality": 2.4716547909153265e-15,
+    "gram_defect": 1.7346758638537275e-15,
+    "reconstruction": 1.2223035612644939e-15,
+    "reused_E049_decomposition": false
+  },
+  "balanced_o25_c0_joint": {
+    "build_seconds": 0.1895689659868367,
+    "archive_seconds": 0.00634651497239247,
+    "numerical_rank": 10,
+    "columns": 10,
+    "orthogonality": 3.1985659515960078e-15,
+    "gram_defect": 2.9185138967348186e-15,
+    "reconstruction": 1.7589741536124932e-15,
+    "reused_E049_decomposition": false
+  },
+  "balanced_o25_c1_global": {
+    "build_seconds": 0.10200853599235415,
+    "archive_seconds": 0.0,
+    "numerical_rank": 290,
+    "reused_E049_decomposition": true
+  },
+  "balanced_o25_c1_left": {
+    "build_seconds": 0.19609763199696317,
+    "archive_seconds": 0.005652917025145143,
+    "numerical_rank": 5,
+    "columns": 5,
+    "orthogonality": 2.426338736229652e-15,
+    "gram_defect": 1.050372760133374e-15,
+    "reconstruction": 1.0893875320608425e-15,
+    "reused_E049_decomposition": false
+  },
+  "balanced_o25_c1_joint": {
+    "build_seconds": 0.19761285098502412,
+    "archive_seconds": 0.006397807039320469,
+    "numerical_rank": 10,
+    "columns": 10,
+    "orthogonality": 3.0739775442201624e-15,
+    "gram_defect": 3.3846262940183634e-15,
+    "reconstruction": 1.482701848807077e-15,
+    "reused_E049_decomposition": false
+  }
+}

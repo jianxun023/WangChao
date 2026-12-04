@@ -1,0 +1,7 @@
+case_id,cluster_id,field,valid,individual_field_gap,single_root_common_phase_error
+exact_teacher_control,0,E1,True,0.0022516687711829453,0.0022790002628119794
+exact_teacher_control,0,E0,True,0.002307022244742651,0.0022790002628119794
+exact_teacher_control,1,E1,True,0.008365841486633505,
+exact_teacher_control,1,E0,True,0.001831043339417607,
+exact_teacher_control,2,E1,True,0.010850307627867454,
+exact_teacher_control,2,E0,True,0.0026510381184764054,

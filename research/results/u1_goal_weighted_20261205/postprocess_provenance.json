@@ -1,0 +1,10 @@
+{
+  "script": "scripts/build_u1_goal_weighted_report.py",
+  "script_sha256": "723474d6e53dbe0001a1568b70098b7d0611c4657b52c7534b5d71d8f8b345b6",
+  "source_run_manifest_sha256": "0b5f0f81b7c9e4ea0b43671b4761038ced981bc54c7b54fb9e446de4a597b537",
+  "type": "reporting frozen outputs only; no new candidate",
+  "figures": {
+    "field_accuracy": "all 48 enrichment candidates: 100 times joint gap; missing complete matches left blank",
+    "extra_roots": "all scored enrichment candidates: full in-region count minus matched roots"
+  }
+}

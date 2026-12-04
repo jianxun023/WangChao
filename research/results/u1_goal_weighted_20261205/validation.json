@@ -1,0 +1,68 @@
+{
+  "scope": "known-spectrum offline archive verification; no new candidate, training or certification",
+  "checked_at_utc": "2026-12-04T16:42:54.852577+00:00",
+  "validator_sha256": "d3cc0746ca6a21929782316ca4318f7c054c6fb642634a3baf276046508c5de4",
+  "field_audit_sha256": "68a080429e31607947d07a20424be39e0450503bba79ba3dc095055e3e5676dd",
+  "historical_runs_preserved": 116,
+  "completed_runs": 117,
+  "manifest_entries_verified": 516,
+  "inputs_verified": 14,
+  "passed": true,
+  "teacher_maximum_defect": 5.023003441383966e-15,
+  "decomposition_checks": {
+    "local_o25_left": {
+      "orthogonality": 2.4180584583283954e-15,
+      "gram": 1.7805019892172643e-15,
+      "reconstruction": 1.1320235174293703e-15,
+      "singular_values": 4.6027415078689346e-17
+    },
+    "local_o25_joint": {
+      "orthogonality": 3.1838217506263735e-15,
+      "gram": 3.434031512144251e-15,
+      "reconstruction": 1.5269624237712993e-15,
+      "singular_values": 3.7738908223137045e-16
+    },
+    "balanced_o25_c0_left": {
+      "orthogonality": 2.4716547909153265e-15,
+      "gram": 1.7346758638537275e-15,
+      "reconstruction": 1.2223035612644939e-15,
+      "singular_values": 1.2662293152120487e-16
+    },
+    "balanced_o25_c0_joint": {
+      "orthogonality": 3.1985659515960078e-15,
+      "gram": 2.9185138967348186e-15,
+      "reconstruction": 1.7589741536124932e-15,
+      "singular_values": 2.64042920728464e-16
+    },
+    "balanced_o25_c1_left": {
+      "orthogonality": 2.426338736229652e-15,
+      "gram": 1.050372760133374e-15,
+      "reconstruction": 1.0893875320608425e-15,
+      "singular_values": 8.239479992065644e-17
+    },
+    "balanced_o25_c1_joint": {
+      "orthogonality": 3.0739775442201624e-15,
+      "gram": 3.3846262940183634e-15,
+      "reconstruction": 1.482701848807077e-15,
+      "singular_values": 4.4071536720592433e-16
+    }
+  },
+  "maximum_goal_tail_identity_error": 1.2212453270876722e-15,
+  "maximum_block_check_error": 4.448074937893343e-16,
+  "scored_cases": 49,
+  "failed_candidates": [],
+  "field_pairs_checked": 252,
+  "field_errors": {
+    "projected": 1.4432990400595907e-16,
+    "reconstruction": 8.219097953025191e-16,
+    "joint_gap": 2.9063687220776124e-13,
+    "individual_gap": 2.2377802735840113e-13,
+    "phase": 4.957739947741846e-13,
+    "dual": 0.0
+  },
+  "timing_repetitions_verified": 147,
+  "individual_field_summary_rows_verified": 49,
+  "documents_checked": 10,
+  "links_checked": 186,
+  "visual_review": "Both figures manually inspected: all three sources, method labels, units, thresholds and extra-root counts readable."
+}
